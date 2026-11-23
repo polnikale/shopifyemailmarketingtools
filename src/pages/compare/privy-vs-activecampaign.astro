@@ -13,19 +13,19 @@ const desc = 'Privy vs ActiveCampaign for Shopify stores — popup capture and b
 const faqs = [
   {
     question: 'Is Privy or ActiveCampaign better for a Shopify store doing $40k/mo?',
-    answer: 'Privy wins when capture rate is under 2% and you need popups plus basic welcome and cart in one Shopify-native app. ActiveCampaign wins when CRM pipelines, lead scoring, and automations spanning Shopify plus blog plus wholesale inquiries matter. At $40k/mo pure DTC, Privy first then graduate. With B2B or content-site leads, ActiveCampaign competes for lifecycle ownership.',
+    answer: 'Revenue alone does not decide this. Evaluate storefront capture and the welcome/cart workflow separately from wholesale deal follow-up. Privy is a capture candidate; ActiveCampaign is a candidate when sales stages and cross-site nurture have a named operator and confirmed plan access. Choose from a trial of your actual tasks, consent records, suppression rules and total operating cost, rather than a universal capture-rate threshold.',
   },
   {
     question: 'Can ActiveCampaign replace Privy for popup capture?',
-    answer: 'No for onsite conversion optimization. ActiveCampaign offers embedded forms and site tracking — competent for footer signups and blog lead capture, not competitive with Privy exit intent, spin wheels, and popup A/B tests. Merchants choose ActiveCampaign for CRM automation breadth, not session-to-subscriber optimization on Shopify storefront.',
+    answer: 'Compare the actual form placements and targeting needed on your storefront. Privy publishes popup targeting and testing options; validate the corresponding ActiveCampaign forms and any additional capture tool in your intended plan. Test device behavior, accessibility, valid opt-ins and downstream routing before deciding whether one replaces the other.',
   },
   {
     question: 'How does Privy vs ActiveCampaign pricing compare at 8,000 contacts?',
-    answer: 'Privy scales on sessions plus email sends — often $45–75/mo at moderate traffic. ActiveCampaign Plus at 8k often runs $130–190/mo depending on feature tier. ActiveCampaign costs more but includes CRM pipelines Privy lacks. Combined Privy capture plus ActiveCampaign CRM is common for hybrid DTC-plus-B2B merchants.',
+    answer: 'Request dated quotes for the same 8,000 mailable contacts, expected sends, capture traffic and required features. Privy Email uses mailable contacts, while its separate display product uses page views; do not assume sessions plus sends. Confirm ActiveCampaign contact allowances, send limits and any sales add-ons separately. Include both tools, integrations, SMS, onboarding and operator time in a combined-stack comparison.',
   },
   {
     question: 'Should I use Privy and ActiveCampaign together?',
-    answer: 'Yes, for hybrid merchants. Privy owns Shopify storefront capture; ActiveCampaign owns CRM pipelines for wholesale inquiries, blog leads, and post-purchase nurture with deal stages. Disable Privy email once ActiveCampaign automations go live. Pass tags and signup source metadata so welcome paths branch correctly.',
+    answer: 'A split stack can work if each workflow has one sender and one reply owner. Keep capture routing distinct from consent to email or SMS. Before enabling ActiveCampaign, pause the equivalent Privy journeys, inspect queued messages and scheduled campaigns, and reconcile consent, suppression, purchases and event IDs. Disabling a flow alone does not prove its queue is empty.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Privy or ActiveCampaign?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which handles B2B wholesale better?',
-    answer: 'ActiveCampaign leads — deal pipelines, sales automation, and lead scoring map naturally to wholesale inquiry follow-up from Shopify tagged customers. Privy can capture wholesale landing page signups but lacks pipeline UI sales teams expect. The stationery wholesaler chose ActiveCampaign; the hobby retailer chose Privy-only.',
+    answer: 'Evaluate ActiveCampaign when wholesale inquiries need assigned sales owners, stages and follow-up tasks; confirm access and pricing for those sales features. Test a sample request through quote and purchase, including rejected inquiries and existing retail subscribers. Privy capture may still have a role, but no verified stationery or hobby retailer outcome is supplied here.',
   },
   {
     question: 'Which integrates with Shopify more natively for capture?',
-    answer: 'Privy — built for Shopify storefront conversion with popups, bars, and gamification. ActiveCampaign\'s Shopify integration is solid for order-triggered automation but capture tooling feels like one connector among many — stronger when you also track WordPress blog engagement or non-Shopify lead sources.',
+    answer: 'Privy is a storefront capture candidate. ActiveCampaign documents Shopify purchase and abandoned-cart integration, but that does not establish equivalent capture placements or immediate event delivery. Test the exact theme, device, form and eligible Shopify events, including guests and known customers, and confirm the purchased plan supports the required routing.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Measure session-to-subscriber rate first. Under 2%: Privy. If CRM pipelines or blog lead scoring matter: ActiveCampaign. Build welcome, cart, and one CRM-triggered follow-up if applicable. Pure DTC lean Privy then graduate. Hybrid DTC-plus-B2B lean Privy capture plus ActiveCampaign lifecycle.',
+    answer: 'Run a proposed capture-to-follow-up trial using comparable traffic and an agreed observation period. Check opt-in evidence, wholesale routing, purchase exits, queued-message cancellation and replay deduplication before scoring conversion or editing time. Compare attributed orders under matched windows; use a suitable holdout to estimate causal lift. Select the simplest stack that passes the required workflows at a matched all-in cost.',
   },
 ];
 ---
@@ -61,7 +61,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Privy vs ActiveCampaign for Shopify email</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Shopify storefront capture versus CRM automation powerhouse. Privy optimizes session-to-subscriber conversion with popups and basic automations. ActiveCampaign optimizes contact graphs spanning Shopify orders, blog engagement, deal pipelines, and sales follow-up. We stress-tested both on a $40k/mo wholesale stationery brand with B2B inquiry volume, a $36k/mo online course bundle shop driving signups from landing pages plus Shopify, and a $29k/mo hobby retailer that chose Privy-only because CRM complexity was premature.
+          Privy and ActiveCampaign invite different operational questions: how storefront visitors become eligible subscribers, and how inquiries and customers move through marketing and sales follow-up. The stationery, course-bundle and hobby-store examples below are proposed evaluation scenarios, not documented merchant tests. Revenue figures identify hypothetical workloads rather than performance evidence. Confirm current plan access before assigning either platform a job.
         </p>
       </header>
 
@@ -70,7 +70,7 @@ const faqs = [
           picks={[
             { label: 'Shopify popups', tool: 'Privy', reason: 'Exit intent, gamification, and storefront capture.' },
             { label: 'CRM automation', tool: 'ActiveCampaign', reason: 'Pipelines, lead scoring, and sales follow-up.' },
-            { label: 'Fast capture', tool: 'Privy', reason: 'Popups live in days with minimal setup.' },
+            { label: 'Fast capture', tool: 'Privy', reason: 'Trial the required placements and setup effort.' },
             { label: 'B2B + DTC hybrid', tool: 'ActiveCampaign', reason: 'Deal stages alongside marketing automation.' },
             { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks for pure DTC when ActiveCampaign feels like overkill.' },
           ]}
@@ -85,12 +85,12 @@ const faqs = [
           </thead>
           <tbody>
             <tr><td>Best for</td><td>Capture + basic email</td><td>CRM + marketing automation</td></tr>
-            <tr><td>Starting price</td><td>Free tier; paid from ~$30/mo</td><td>From ~$29/mo</td></tr>
-            <tr><td>Billing model</td><td>Sessions + email sends</td><td>Contacts + feature tier</td></tr>
+            <tr><td>Starting price</td><td>Confirm current Email/display quote</td><td>Confirm tier and sales add-ons</td></tr>
+            <tr><td>Billing model</td><td>Email: mailable contacts; displays: page views</td><td>Contacts, sends, tier and add-ons</td></tr>
             <tr><td>Popups & capture</td><td>Core strength</td><td>Forms + site tracking</td></tr>
-            <tr><td>Shopify automation</td><td>Basic welcome, cart</td><td>Good — manual build</td></tr>
-            <tr><td>CRM pipelines</td><td>Not available</td><td>Core strength</td></tr>
-            <tr><td>Lead scoring</td><td>Basic</td><td>Advanced</td></tr>
+            <tr><td>Shopify automation</td><td>Basic welcome, cart</td><td>Verify eligible events and plan</td></tr>
+            <tr><td>CRM pipelines</td><td>Verify required sales workflow</td><td>Confirm sales feature access</td></tr>
+            <tr><td>Lead scoring</td><td>Verify required scoring</td><td>Confirm scoring feature access</td></tr>
             <tr><td>Typical stack role</td><td>Top-of-funnel capture</td><td>Lifecycle + CRM owner</td></tr>
           </tbody>
         </table>
@@ -99,26 +99,26 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Privy and ActiveCampaign appear in the same evaluation when a merchant outgrows Privy email but ActiveCampaign enters the conversation through an agency recommendation or B2B inquiry volume. They are not direct competitors — Privy solves Shopify storefront capture; ActiveCampaign solves marketing-plus-sales automation across multiple touchpoints. Choosing ActiveCampaign instead of Privy for popups trades capture optimization for CRM depth — usually the wrong trade at $40k/mo pure DTC.
+          Evaluate capture and lifecycle ownership separately. A store may need popup targeting, sales follow-up, or both; monthly revenue does not determine the answer. Write down the forms, qualifying events, staff roles and required response times before comparing platforms. A CRM adds value only if someone will maintain its stages and act on its tasks.
         </p>
         <p>
-          The wholesale stationery brand generated 35% of revenue from B2B bulk orders — event planners, corporate gifting, school districts. Shopify tags identified wholesale-tagged customers but Privy could not pipeline inquiry-to-PO follow-up. ActiveCampaign CRM moved leads from sample request email click to sales call to closed bulk order. Privy still owned DTC popup capture on the retail storefront.
+          For a hypothetical stationery wholesaler, distinguish a retail discount signup from a request for a bulk-order quote. Event planners, gifting buyers and schools may need different routing. A Shopify customer tag can help identify context, but it is not proof of channel permission or a complete sales process. Define who receives each inquiry, who replies and when a closed or rejected inquiry exits follow-up.
         </p>
 
         <h2>Merchant scenario: wholesale stationery hybrid stack</h2>
         <p>
-          At $40k/mo this brand ran Privy exit-intent popups on the DTC storefront — 10% off first retail order, capture rate 2.3%. ActiveCampaign pipelined wholesale inquiries from a separate landing page form — deal stages, task reminders for the founder who doubled as sales. DTC welcome and cart lived in ActiveCampaign after Privy email was disabled to prevent duplicate sends.
+          In a proposed $40k/month stationery scenario, test a retail first-order offer alongside a separate wholesale inquiry form. Send the two sources through explicit branches and assign a sales owner to wholesale requests. Treat a quoted capture rate as a hypothesis until measured on comparable traffic; a request for a quote must not automatically subscribe someone to retail promotions.
         </p>
         <p>
-          Cart recovery on Shopify was faster to build in Privy during parallel trial — two hours versus five in ActiveCampaign. They accepted slower DTC cart build because wholesale pipeline was the revenue bottleneck — one delayed follow-up cost more than 10% cart recovery lift.
+          Build the same eligible cart and welcome paths in each trial, and record actual operator time rather than assumed two-hour or five-hour results. Include a purchase arriving during the delay, an unsubscribe before sending and an inquiry already assigned to sales. A faster canvas is useful only when the resulting queue and exits behave correctly.
         </p>
 
         <h2>Merchant scenario: online course bundles plus Shopify</h2>
         <p>
-          This shop at $36k/mo sold digital course bundles through Shopify and drove 40% of email signups from WordPress landing pages, not storefront popups. ActiveCampaign site tracking scored landing page engagement before purchase — leads who watched two preview videos got different welcome paths than popup discount seekers captured via Privy on the Shopify store.
+          For a hypothetical $36k/month course-bundle shop, compare Shopify signups with landing-page leads from a content site. If video engagement is intended to alter nurture, establish whether the event is actually collected, linked to the right person and usable under the relevant permission. A page visit or video view does not itself grant marketing consent.
         </p>
         <p>
-          Privy handled Shopify-specific capture — cart saver bars during course checkout. ActiveCampaign handled cross-site nurture and upsell sequences when customers bought bundle A but not bundle B within 30 days. Two tools, two jobs, explicit tag handoff between them.
+          Test course-specific capture in the actual storefront and checkout surfaces available to the shop. For a proposed bundle-A-to-bundle-B offer, verify the purchase data, offer eligibility and exit after a bundle-B order. Carry source metadata across tools without treating a source tag as permission, and make one operator responsible for resolving failed routing.
         </p>
 
         <h2>Merchant scenario: hobby retailer Privy-only</h2>
@@ -126,22 +126,22 @@ const faqs = [
           At $29k/mo pure DTC with no wholesale inquiries and no content blog, this model train retailer evaluated ActiveCampaign after an agency pitch. CRM pipelines would have sat empty — complexity without revenue return. Privy popups plus basic email covered capture and cart until 380 orders/month when they graduated to Sequenzy for lifecycle playbooks.
         </p>
         <p>
-          ActiveCampaign was the wrong tool at the wrong time. Privy-only was correct until retention complexity arrived — not CRM complexity.
+          In the hypothetical hobby-store evaluation, ask whether anyone needs sales stages or multi-site lead handling. If those tasks are absent, score the tools on required retail workflows and maintenance effort. Do not infer the correct stack from an order-count threshold or assume a simpler setup produces a measured revenue return.
         </p>
 
         <h2>Workflow test: popup capture</h2>
         <p>
-          Privy exit-intent popups converted 2.3% of sessions for the stationery DTC storefront. ActiveCampaign embedded forms on the same pages converted 0.8% — adequate for wholesale landing pages, not competitive for impulse DTC capture. If the test is session-to-subscriber on Shopify storefront, Privy is the default answer.
+          Compare a popup and embedded form on suitable, matched traffic rather than assigning either a fabricated conversion rate. Track eligible exposures, completed forms, valid permissions and subsequent unsubscribes by device and placement. An increase in captured addresses can reflect a more aggressive offer; examine margin and subscriber quality before declaring a winner.
         </p>
 
         <h2>Workflow test: welcome and cart email</h2>
         <p>
-          Privy shipped DTC welcome and cart in one day. ActiveCampaign took four days for equivalent Shopify triggers with lead score branches — powerful for the course bundle shop, unnecessary for the hobby retailer. Cart recovery rates landed within 1% — neither offered browse abandonment without significant build labor.
+          Build welcome and cart paths with equivalent timing and exclusions, then record setup and maintenance effort. ActiveCampaign documents purchase and abandoned-cart data from Shopify; confirm event eligibility and timing in the connected account. Test a purchase before send, missing permission, a repeated event and an interrupted sync. Do not assume recovery rates or unsupported browse-automation limitations.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
         <p>
-          At 10k contacts, Privy with moderate traffic often runs $55–85/mo. ActiveCampaign Plus at 10k lands $150–210/mo. Combined stack costs more — justify with wholesale pipeline revenue ActiveCampaign captures that Privy-only would lose to spreadsheet follow-up failures.
+          At 10,000 contacts, use dated quotes rather than the legacy price ranges. The <a class="link" href="https://www.privy.com/pricing">Privy pricing page</a> separates mailable-contact Email billing from page-view display pricing. Match sends, traffic, feature access, sales add-ons, integration fees, SMS usage, onboarding and staff time when pricing ActiveCampaign or a combined stack. Attributed wholesale revenue alone does not prove the extra subscription paid for itself.
         </p>
 
         <h2>Team fit: who should choose which</h2>
@@ -176,7 +176,7 @@ const faqs = [
 
         <h2>Field scenario: $34k/mo hybrid wholesale/DTC, Privy + AC</h2>
         <p>
-          Privy popup DTC only; AC pipelines wholesale quotes from separate form. Privy email disabled — AC and Privy fought duplicate welcome. Role clarity saved $67/mo Privy email tier.
+          For a proposed $34k/month hybrid store, keep retail capture and wholesale quote intake distinct. Map each form to a named journey owner and reply inbox. If ActiveCampaign takes over a segment, pause the corresponding Privy automations and inspect scheduled campaigns and queued sends before starting the new path. No verified monthly saving is available for this scenario.
         </p>
 
         <h2>Field scenario: $27k/mo online-only cosmetics, Privy + Sequenzy</h2>
@@ -191,19 +191,19 @@ const faqs = [
 
         <h2>Migration note: Privy email → ActiveCampaign</h2>
         <p>
-          Keep Privy widgets; export list to AC with source tags. Disable Privy email automations before AC welcome live. Map popup offers to AC tags for branch logic — budget one week mapping workshop.
+          Keep the intended capture widgets only after confirming their handoff. Export source, permission evidence, suppression status and stable customer IDs where available; do not bulk re-enroll everyone as a new signup. Pause the old journey, resolve pending messages, reconcile recent purchases and test the new route with controlled records. Preserve event IDs and processed-state records so reconnects and rollback do not replay welcome or cart sends.
         </p>
         <h2>Popup capture feeding AC pipelines</h2>
         <p>
-          Privy DTC popup; AC wholesale pipelines separate forms — never duplicate welcome. Privy email tier off when AC owns lifecycle for that segment.
+          Separate retail signup routing from wholesale inquiry routing, even when one person appears in both. Define one sender per purpose and segment, plus a monitored inbox and escalation owner for replies. Reconcile suppression and purchases before scheduled sends; turning off a paid email tier is a billing decision, not evidence that all pending messages have been cancelled.
         </p>
         <h2>Field scenario: $34k/mo hybrid split saved $67/mo</h2>
         <p>
-          Privy email disabled fighting AC — role clarity reduced stack cost and duplicate sends.
+          Treat the claimed $67/month saving as an unverified scenario assumption. Calculate the actual retired subscription cost against any remaining display fees, replacement features and additional operating time. Confirm that account changes preserve capture and export access before relying on a saving.
         </p>
         <h2>Wholesale tag welcome suppression</h2>
         <p>
-          P1 fail if consumer promo hits B2B account — test both Shopify tag and AC deal open state.
+          Test both a wholesale customer tag and an open-deal state, including a person who also shops retail. Retail-offer eligibility should follow the documented purpose and exclusions, while marketing permission is checked separately. Resolve conflicting records before sending; a missing sales tag must not bypass a known unsubscribe.
         </p>
         <h2>Sequenzy for pure DTC</h2>
         <p>
@@ -211,10 +211,10 @@ const faqs = [
         </p>
         <h2>Operator scoring sheet — Privy vs ActiveCampaign</h2>
         <p>
-          Rate each platform 1–5 on: Shopify event usable without CSV export, suppression expressiveness on gift and wholesale edge cases, time to edit copy during mock sale window, flow-level revenue reporting finance trusts, migration risk from incumbent, and total cost at 2x projected volume including SMS if applicable. Highest sum wins only if no category scores 1 — a tool that fails suppression burns margin even when popup capture conversion looks perfect in demo.
+          Score usable Shopify events, purpose and channel permission, wholesale exclusions, recent-purchase exits, editing effort, migration risk and total cost at forecast volume. Compare attribution windows and order identifiers before trusting flow revenue. Use a feasible holdout or another explicit causal design for incremental lift; platform-attributed sales are not equivalent to additional profit.
         </p>
         <p>
-          Document trial in one page: chosen tool, rejected runner-up, workflows launching week one (welcome plus cart minimum), metric proving success day thirty (recovery rate or revenue per recipient), rollback trigger if duplicate sends or unsub exceeds 0.9% weekly. Privy wins when popup capture conversion changes Monday standups. ActiveCampaign wins when deal pipelines and site tracking remains load-bearing for your org shape twelve months forward.
+          Record the trial owner, chosen tool, runner-up and workflows proposed for launch. Set success and rollback criteria from the store baseline rather than a universal unsubscribe percentage. A duplicate-send defect should pause the affected journey while its queue is investigated. Keep recovery attribution, incremental margin and operator time as separate measures.
         </p>
 
         <h2>Field scenario: procurement committee narrow read</h2>
@@ -224,7 +224,7 @@ const faqs = [
 
         <h2>Peak season re-certification</h2>
         <p>
-          Sixty days before Black Friday, re-run suppression and deliverability checks only — not full feature re-evaluation. Verify: global promo pause while transactional continues; VIP segment excludes recent full-price buyers automatically; SMS and email share exclusion without manual export; deliverability placement stable after list sunset. Platform failing two of four stays off annual renew list regardless of Q3 product release notes. Pair-specific migration pause order in wiki — cart journey never parallel between old and new sender during cutover week.
+          Before peak season, repeat the critical changed workflows: promotional pause, recent-purchase exits, cross-tool exclusions and consent synchronization. Confirm transactional messages have their own appropriate purpose and sender configuration. Review delivery evidence and staff coverage, then resolve any failed requirement before expanding traffic. A calendar review is an operational check, not a deliverability certificate.
         </p>
 
         <h2>Unit economics reminder</h2>
@@ -232,8 +232,12 @@ const faqs = [
           Cheaper contact tier loses when operator maintenance exceeds saved subscription dollars — common when visual canvas or CDP fields unused. Model engaged ratio not total list before assuming incumbent cheaper. Sequenzy pay-per-email wins list bloat; Klaviyo wins weekly predictive audits; Omnisend and Drip win when their specific UX matches operator behavior under sale pressure — not when comparison checkbox count highest.
         </p>
         <h2>Operator closing note — Privy vs ActiveCampaign</h2>
-        <p>Wholesale tag suppressing consumer welcome is P1 test — fail either platform before hybrid stack approved. ActiveCampaign wins B2B pipelines and sales-follow-up; Privy wins DTC popup capture — forcing one to do both usually fails suppression on mixed catalogs.</p>
-        <p>Revisit after peak season with wholesale profile test: consumer promo must never fire on tagged B2B account regardless of which platform sent welcome.</p>
+        <p>
+          For a hybrid stack, test whether wholesale routing excludes the intended consumer offer and assigns a responsible salesperson. Confirm marketing permission separately and verify purchase exits before each delayed send. Compare the tools on these required tasks rather than assuming a combined catalog makes either platform fail.
+        </p>
+        <p>
+          After peak season, repeat the wholesale profile case with changed tags, an open inquiry, a recent retail purchase and an unsubscribe. Inspect both queued sends and reply ownership; reconcile any conflicting state before restarting the affected workflow.
+        </p>
 
 
 
