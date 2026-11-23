@@ -8,36 +8,36 @@ import { siteFromHost } from '../../content';
 const site = siteFromHost();
 const path = '/compare/attentive-vs-activecampaign';
 const title = 'Attentive vs ActiveCampaign for Shopify: 2026 Comparison';
-const desc = 'Attentive vs ActiveCampaign for Shopify stores — enterprise SMS personalization vs CRM automation email, hybrid B2B stacks, compliance, and channel ownership.';
+const desc = 'Attentive vs ActiveCampaign for Shopify stores — email and SMS marketing vs CRM-connected automation, illustrative Shopify workflows, quote scope, and channel ownership.';
 
 const faqs = [
   {
     question: 'Is Attentive or ActiveCampaign better for Shopify SMS?',
-    answer: 'Attentive is SMS-native at enterprise scale — keyword journeys, drop alerts, legal review workflows, and conversational recovery built for text-first brands. ActiveCampaign offers SMS as an add-on to its automation and CRM platform — workable for moderate volume tied to complex email automations and deal stages. Choose Attentive when SMS is a primary DTC channel. Choose ActiveCampaign SMS only when text volume is low and automation logic must live in the same tool as CRM pipelines.',
+    answer: 'Compare the SMS workflows your store actually needs: opt-in collection, cart exclusions, reply handling, quiet-hour settings, and opt-out propagation. Attentive offers SMS and email marketing; ActiveCampaign offers automation with an SMS add-on. Eligibility, destination coverage, sender requirements, and plan access need checking in your proposed accounts. This page describes evaluation exercises, not measured vendor performance.',
   },
   {
     question: 'Can ActiveCampaign replace Attentive for Shopify DTC?',
-    answer: 'Not for SMS-heavy DTC. ActiveCampaign SMS lacks Attentive depth on compliance dashboards, conversational reply routing, and Shopify drop-campaign patterns at enterprise volume. ActiveCampaign replaces Attentive when your business is automation-first — courses, B2B wholesale, membership — with SMS as a thin layer on CRM nurture, not flash-sale infrastructure.',
+    answer: 'Potential replacement depends on the required channels and integrations, not the DTC label alone. Reproduce your existing cart, drop-alert, reply, and suppression workflows in the proposed ActiveCampaign account before retiring Attentive. Record gaps and operating effort. Attentive also offers email, so include that channel in the scope rather than assuming every Attentive customer requires a separate email provider.',
   },
   {
     question: 'Should I use ActiveCampaign for email and Attentive for SMS?',
-    answer: 'Common for hybrid merchants — deal pipelines, lead scoring, and wholesale inquiry follow-up stay in ActiveCampaign; Attentive owns promotional and recovery text for DTC. Sync suppressions and purchase events bidirectionally. The failure mode is duplicate cart touches because ActiveCampaign automation and Attentive flows trigger on different timers without coordination.',
+    answer: 'A split stack can make sense when the team needs ActiveCampaign automation alongside Attentive SMS. Assign an owner to each journey, document which system controls marketing eligibility, and verify the purchase and opt-out paths in both accounts. Do not assume an automatic bidirectional connection. Compare that operating cost with consolidating email and SMS in the platform that passes your requirements.',
   },
   {
     question: 'How does Attentive vs ActiveCampaign pricing compare?',
-    answer: 'ActiveCampaign: contact-tier pricing plus SMS credits on higher plans — CRM features inflate base cost before sending a single text. Attentive: enterprise contracts keyed to list size and message volume — often $1,500+/mo minimum. Compare total stack cost: ActiveCampaign at 20k contacts plus Attentive SMS often exceeds Klaviyo for equivalent ecommerce retention unless CRM automation is genuinely load-bearing.',
+    answer: 'Obtain dated proposals using the same contact count, countries, email frequency, SMS segments, and growth assumptions. ActiveCampaign lists SMS as an add-on; confirm the required automation and sales features in the quote. Ask Attentive to itemize email, SMS, usage, onboarding, and contract commitments. No universal minimum or savings figure is established here; compare total annual cost including integration maintenance.',
   },
   {
     question: 'Which handles B2B wholesale better?',
-    answer: 'ActiveCampaign leads — deal pipelines, sales automation, and lead scoring map naturally to wholesale inquiry follow-up and distributor nurture. Attentive is DTC SMS infrastructure — it does not replace CRM pipeline UI sales teams expect. The supplement wholesaler ran ActiveCampaign for B2B deals and Attentive for consumer drop alerts — different problems, both justified.',
+    answer: 'ActiveCampaign is a candidate when wholesale work requires sales follow-up and automation connected to customer data. Demonstrate the required deal stages, rep assignment, lead qualification, and permissions in the selected package. Attentive marketing should be evaluated separately for consumer email and SMS. An illustrative wholesaler could use both, but this page reports no actual wholesaler implementation or measured result.',
   },
   {
     question: 'Which has better automation depth for email?',
-    answer: 'ActiveCampaign wins email and CRM automation — conditional branches, lead scoring, deal stages, site tracking across non-Shopify pages. Attentive automation is SMS-scoped — cart, keyword, broadcast, conversational. If retention strategy requires CRM sophistication, ActiveCampaign remains email brain; Attentive does not replace that regardless of SMS performance.',
+    answer: 'Attentive has an email product and is not limited to SMS automation. Compare its triggered-email workflows with the ActiveCampaign automations your team needs. Use a Shopify purchase, a wholesale inquiry, and an off-store lead as separate test inputs; check available events, branches, exclusions, and sales handoff. A winner depends on verified account capabilities and workflow ownership, not an assumed absence of Attentive Email.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'SMS tests: keyword opt-in, cart abandonment with quiet hours, flash broadcast with legal review, two-way reply handling — Attentive should win at scale. CRM tests: lead tagging from wholesale inquiry form, multi-branch nurture by product interest, deal stage SMS nudge — ActiveCampaign should win if those workflows exist. Pure DTC without CRM should question ActiveCampaign SMS; enterprise SMS without CRM still needs Attentive plus a real email ESP.',
+    answer: 'Use a controlled exercise covering keyword signup where supported, cart entry and purchase exit, reply routing, and channel-specific opt-out. Add a wholesale inquiry with rep assignment and follow-up reminders if sales workflows matter. Define acceptable behavior before testing and record actual logs and editing effort. No test was run for this article, and neither product is assigned an observed conversion or compliance advantage.',
   },
 ];
 ---
@@ -57,17 +57,17 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Attentive vs ActiveCampaign for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Enterprise SMS personalization versus CRM automation powerhouse — two platforms merchants conflate because both appear on enterprise RFPs. Attentive owns text revenue at scale. ActiveCampaign owns deal pipelines, lead scoring, and automations spanning Shopify plus wholesale inbox plus content site. We evaluated both through a B2B supplement wholesaler running ActiveCampaign CRM with Attentive consumer drops, a $185k/mo athleisure brand debating ActiveCampaign for wholesale leads while Attentive handled DTC SMS, and an online course membership on ActiveCampaign that nearly signed Attentive for SMS it would never fully utilize.
+          Compare Attentive email and SMS marketing with ActiveCampaign marketing automation and its SMS add-on against a written Shopify workflow brief. The examples below are hypothetical evaluation exercises: a supplement wholesaler separating distributor inquiries from consumer drops, an athleisure store coordinating wholesale and retail, and a course business assessing whether a second messaging platform is justified. They are not merchant interviews, observed trials, or revenue evidence.
         </p>
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Enterprise SMS', tool: 'Attentive', reason: 'Personalization, compliance, and scale for text-first DTC.' },
-            { label: 'CRM automation', tool: 'ActiveCampaign', reason: 'Pipelines, lead scoring, and multichannel nurture.' },
-            { label: 'DTC drop alerts', tool: 'Attentive', reason: 'Flash sales, VIP texts, and conversational recovery.' },
-            { label: 'B2B + DTC hybrid', tool: 'ActiveCampaign', reason: 'Deal stages alongside marketing automation.' },
+            { label: 'Enterprise SMS', tool: 'Attentive', reason: 'Evaluate consumer messaging requirements.' },
+            { label: 'CRM automation', tool: 'ActiveCampaign', reason: 'Demonstrate the required sales and nurture workflow.' },
+            { label: 'DTC drop alerts', tool: 'Attentive', reason: 'Test drop alerts, exclusions, and reply routing.' },
+            { label: 'B2B + DTC hybrid', tool: 'ActiveCampaign', reason: 'Validate the proposed sales and marketing package.' },
           ]}
         />
       </div>
@@ -80,13 +80,13 @@ const faqs = [
           </thead>
           <tbody>
             <tr><td>Best for</td><td>Enterprise SMS-first DTC</td><td>CRM + marketing automation</td></tr>
-            <tr><td>Starting price</td><td>Enterprise contracts</td><td>From ~$29/mo</td></tr>
+            <tr><td>Starting price</td><td>Enterprise contracts</td><td>Request scoped quote</td></tr>
             <tr><td>Billing model</td><td>Contract + usage tiers</td><td>Contacts + feature tier</td></tr>
-            <tr><td>Email depth</td><td>Not primary — pair required</td><td>Core product</td></tr>
-            <tr><td>SMS depth</td><td>Best-in-class at scale</td><td>Add-on, moderate depth</td></tr>
-            <tr><td>CRM pipelines</td><td>Not available</td><td>Core strength</td></tr>
+            <tr><td>Email depth</td><td>Email product available</td><td>Core product</td></tr>
+            <tr><td>SMS depth</td><td>Verify required SMS workflows</td><td>SMS add-on; verify scope</td></tr>
+            <tr><td>CRM pipelines</td><td>Verify sales workflow fit</td><td>Verify package and sales features</td></tr>
             <tr><td>Shopify fit</td><td>Strong DTC triggers</td><td>Good — one of many connectors</td></tr>
-            <tr><td>Typical role</td><td>SMS layer in combined stack</td><td>Email + CRM brain</td></tr>
+            <tr><td>Typical role</td><td>Email/SMS or split-stack role</td><td>Email + CRM brain</td></tr>
           </tbody>
         </table>
       </div>
@@ -94,42 +94,42 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Merchants search "Attentive vs ActiveCampaign" when procurement bundles enterprise vendors or when a CRM-heavy team wonders if ActiveCampaign SMS can avoid a second contract. The answer is almost always stack architecture, not either/or. Attentive assumes email and CRM live elsewhere. ActiveCampaign assumes you need automation breadth — and SMS is one channel among deal stages, site tracking, and sales follow-up. The membership site nearly paid Attentive minimums for 800 monthly SMS sends that ActiveCampaign credits covered adequately.
+          A procurement shortlist should specify whether the purchase is for consumer messaging, sales follow-up, or both. Attentive supports email as well as SMS; a separate email provider is an architectural choice. ActiveCampaign connects Shopify data to its automation platform. Ask each supplier to demonstrate the exact package, event paths, and account permissions in scope before treating vendor count as the deciding factor.
         </p>
         <p>
-          The supplement wholesaler had genuine need for both: ActiveCampaign managed distributor inquiry pipelines with stage-based email nurture spanning 45-day sales cycles. Attentive ran consumer restock alerts and cart recovery for the Shopify storefront — 28% of DTC revenue via text. Neither platform replaced the other; integration hygiene between them determined customer experience quality.
-        </p>
-
-        <h2>Workflow test: wholesale inquiry to closed deal</h2>
-        <p>
-          ActiveCampaign captured wholesale form submissions, tagged by product line interest, and routed deals through a visual pipeline — automated reminders at day 3, 7, and 14 with different copy for cold vs warm leads. Sales reps updated deal stages manually; automations paused promotional DTC blasts for contacts flagged as wholesale prospects. Attentive played no role — SMS cart recovery to a distributor evaluating bulk pricing would have been a brand disaster.
-        </p>
-        <p>
-          The athleisure brand's wholesale team lived entirely in ActiveCampaign. Their DTC team owned Attentive drop calendars. Quarterly friction occurred when a wholesale contact also subscribed to consumer SMS — resolved only after explicit cross-system suppression rules tagged B2B accounts in both platforms.
+          Illustrative exercise: give a supplement wholesaler a 45-day distributor sales cycle alongside consumer restock alerts. Map inquiry qualification, rep assignment, purchase updates, and promotional eligibility separately. Calculate the administrative cost of maintaining two systems and define a shared customer identifier. No percentage of revenue or supplier advantage is assumed in this scenario.
         </p>
 
-        <h2>Workflow test: DTC flash drop via SMS</h2>
+        <h2>Proposed workflow test: wholesale inquiry to closed deal</h2>
         <p>
-          Attentive broadcast to 44k opted-in subscribers with segment by purchase recency, holdout testing, and legal sign-off workflow. Two-way replies handled sizing exchanges for limited colorways — conversion lift ActiveCampaign SMS could not match without enterprise configuration overhead. ActiveCampaign SMS broadcast to a test segment worked mechanically but lacked Attentive's pre-send compliance audit and conversational routing polish.
+          Proposed wholesale test: submit a controlled inquiry, classify product interest, assign a rep, and schedule reminders on days 3, 7, and 14. Verify available automation actions and sales features in the selected ActiveCampaign package. Check that a wholesale exclusion prevents consumer cart promotions for that profile, and that sales staff can audit why a message was skipped.
         </p>
         <p>
-          The athleisure brand ran ActiveCampaign email for wholesale nurture and Attentive for consumer drops — correct channel ownership. Their near-mistake was consolidating SMS into ActiveCampaign to reduce vendor count; modeled Attentive-attributed revenue on flash events exceeded ActiveCampaign SMS savings by 4x annually.
+          For the hypothetical athleisure team, assign wholesale follow-up and consumer drop calendars to named owners. Test a person who is both a wholesale lead and an SMS subscriber. Write the intended channel eligibility before changing tags, then inspect both systems for the resulting state. A tag alone is not proof that a connected platform received or enforced the change.
+        </p>
+
+        <h2>Proposed workflow test: DTC flash drop via SMS</h2>
+        <p>
+          Proposed drop exercise: use a small internal test audience to inspect purchase-recency segmentation, message approval, reply routing, quiet-hour configuration, and purchase exclusions. Confirm which functions are available in each account and country. A production experiment would require a properly designed holdout and comparable attribution; this article contains no test sends or measured conversion lift.
+        </p>
+        <p>
+          Compare the operating effort of keeping consumer SMS in Attentive with the proposed ActiveCampaign SMS workflow. Include reply staffing, campaign edits, suppression monitoring, and account permissions. Do not treat attributed campaign revenue as incremental profit. Record integration gaps and review the same message schedule before concluding that fewer contracts would improve results.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
         <p>
-          ActiveCampaign Plus at 18k contacts often runs $180–280/mo before SMS credits. Attentive contracts at similar scale frequently start $1,500–3,500/mo depending on features and commit tiers. Combined stack TCO exceeds Klaviyo unified pricing unless CRM automation generates revenue ActiveCampaign uniquely captures — wholesale deals, membership upsells, multi-site lead nurture.
+          Request comparable dated quotes rather than relying on a starting-price badge. Scope contacts, email sends, SMS destinations and segments, sender registration, support, onboarding, and contract term. Confirm which ActiveCampaign marketing and sales functions require separate packaging. Ask Attentive for email and SMS line items. Neither a minimum monthly price nor a cheaper combined stack is established by this comparison.
         </p>
         <p>
-          The membership site calculated Attentive ROI against 12k SMS subscribers sending 40k messages monthly — positive but thin after contract minimum. ActiveCampaign SMS on their existing plan covered volume with $200/mo in credits. Enterprise SMS specialization was overkill for their use case; the course creator's retention was email-nurture dominant.
+          Illustrative budget exercise: model 12,000 eligible SMS subscribers and 40,000 monthly message segments, then repeat at twice that volume. Those are planning inputs, not a merchant invoice. Include seasonal peaks, long-message segmentation, and staff time in the model. Compare incremental margin under conservative assumptions before attributing the entire observed sales total to either platform.
         </p>
 
         <h2>Shopify data depth in production</h2>
         <p>
-          ActiveCampaign's Shopify integration supports ecommerce automations but shines on tag-based CRM logic, form submissions, and automations spanning non-Shopify properties. Attentive triggers on Shopify cart, checkout, and order events for SMS — DTC-first, not CRM replacement. Hybrid merchants need both data models coordinated, not merged naively.
+          ActiveCampaign documents a Shopify integration that passes store data into its account. Attentive documents Shopify subscriber collection and configurable email and SMS consent forwarding. These establish product scope, not automatic parity across every event. Validate cart entry, purchase exit, identity matching, and marketing status in the account configuration you intend to buy.
         </p>
         <p>
-          The supplement wholesaler synced Shopify consumer orders to Attentive while ActiveCampaign tracked wholesale deal value separately — duplicate contact records until they implemented a master ID strategy. Pure DTC stores without CRM complexity should question why ActiveCampaign appears in an Attentive evaluation at all.
+          In the illustrative wholesale setup, keep distributor deal value distinct from consumer order value. Use a stable identifier and inspect guest checkout, repeat orders, and a changed email address before consolidating reports. Log missing or delayed events. A successful connection screen is insufficient evidence that the sales and marketing teams share the same customer state.
         </p>
 
         <h2>Team fit: who should choose which</h2>
@@ -142,68 +142,74 @@ const faqs = [
         </ul>
         <p><strong>Choose Attentive (with ActiveCampaign or another ESP/CRM) if:</strong></p>
         <ul>
-          <li>DTC SMS drives 20%+ of retention revenue with dedicated ownership</li>
+          <li>DTC SMS has dedicated ownership and a documented business case</li>
           <li>Drop alerts, VIP texts, and conversational recovery require enterprise tooling</li>
-          <li>Legal review workflows and audit trails are non-negotiable</li>
-          <li>Contract minimums clear internal ROI thresholds on attributable text revenue</li>
+          <li>Required review workflows and audit trails pass an account demonstration</li>
+          <li>The scoped contract clears internal margin and operating-cost thresholds</li>
         </ul>
 
         <h2>Verdict</h2>
         <p>
-          Attentive vs ActiveCampaign is a stack decision, not a winner-take-all comparison. ActiveCampaign wins CRM automation and moderate SMS tied to complex nurture. Attentive wins enterprise DTC SMS depth ActiveCampaign cannot replicate at scale. The supplement wholesaler needed both with clear ownership boundaries. The membership site needed ActiveCampaign alone. Pure DTC flash brands need Attentive plus a real email ESP — not ActiveCampaign SMS as a shortcut. Map whether CRM or SMS is load-bearing before signing contracts.
+          Choose from demonstrated workflow coverage, account costs, and team ownership. ActiveCampaign is a candidate for automation connected to sales follow-up; Attentive is a candidate for consumer email and SMS. Either a single platform or a split stack may fit. Complete the wholesale and consumer exercises before deciding; no actual merchant outcome or universal performance winner is asserted here.
         </p>
         <h2>Operator runbook: SMS-first vs CRM automation fork</h2>
         <p>
-          Attentive sells mobile-first revenue; ActiveCampaign sells cross-channel automation with CRM depth. On Shopify, most operators comparing these are really asking: do we centralize SMS in an enterprise-grade texting platform, or keep SMS as a node inside AC journeys? Attentive wins when SMS is its own P&amp;L line with compliance owner; AC wins when email + lightweight SMS + deal pipelines share one operator and list.
+          Write a channel ownership map before comparing automation screens. List who maintains email, SMS, sales stages, consent records, and purchase exclusions. A dedicated messaging team may value a different operating model from one person managing both sales follow-up and marketing. Ask both vendors to demonstrate the handoff points using the same store requirements.
         </p>
         <p>
-          Neither replaces the other: Attentive is SMS-first while ActiveCampaign is CRM-and-email-first. Choose based on the channel and workflow being evaluated, rather than adding a third platform to this head-to-head.
-        </p>
-
-        <h2>Field scenario: $38k/mo apparel, SMS 31% of retention revenue</h2>
-        <p>
-          Attentive at $1,800/mo base plus send fees; AC quoted $420/mo for 48k contacts with SMS add-on. AC SMS felt bolted-on — no two-way keyword drops, weaker TCPA dashboard. Stayed Attentive + Klaviyo email; AC trial abandoned after cart SMS compliance review failed internal legal checklist. SMS revenue per recipient $0.42 on Attentive vs $0.19 on AC test sends.
+          Attentive Email belongs in the consolidation assessment. Rebuild one welcome email and one purchase-triggered journey in the proposed account, then compare editing and exclusion behavior with the ActiveCampaign equivalent. Keep sales-stage needs as a separate requirement. Product scope alone does not establish that either platform will satisfy the complete workflow.
         </p>
 
-        <h2>Field scenario: B2B equipment dealer, 890 orders/mo hybrid</h2>
+        <h2>Illustrative scenario: $38k/mo apparel, SMS 31% of retention revenue</h2>
         <p>
-          AC pipelines for quote follow-ups and rep assignment; Attentive rejected for lack of deal-stage logic. Retail DTC line added Attentive for flash-sale texts only — 12% of list opted in via Attentive popup separate from AC email consent. Dual consent stores documented; no shared cart between AC email and Attentive SMS without four-hour stagger rule in ops wiki.
+          Hypothetical apparel case: finance evaluates a store with $38,000 in monthly sales and a substantial SMS program. Obtain current quotes and trial evidence instead of assuming a base fee or revenue per recipient. Have staff check keyword support, reply handling, and review permissions. Use comparable audiences and attribution if a later production experiment is approved; this example supplies no observed results.
         </p>
 
-        <h2>Workflow test: two-way keyword opt-out vs journey SMS</h2>
+        <h2>Illustrative scenario: B2B equipment dealer, 890 orders/mo hybrid</h2>
         <p>
-          Trigger cart abandonment on test profile opted into both channels. Attentive should support STOP handling and conversation view; AC should send journey SMS with documented opt-out sync back to Shopify tags. Verify unsub on one channel suppresses promotional sends on both within fifteen minutes — failure is compliance incident, not marketing nit.
+          Hypothetical equipment dealer: test quote follow-up, rep assignment, and retail flash-sale eligibility for a profile with both wholesale and consumer activity. Keep the evidence for email permission distinct from SMS permission. Choose a message interval based on customer experience and actual triggers; a four-hour gap is merely a possible trial setting, not a universal consent or collision rule.
+        </p>
+
+        <h2>Proposed workflow test: two-way keyword opt-out vs journey SMS</h2>
+        <p>
+          Proposed controlled test: start with a profile eligible for both channels, trigger cart entry, then exercise opt-out using the documented mechanisms. Inspect the destination records and scheduled messages. Decide separately whether your policy also suppresses the other channel. A channel opt-out should not be assumed to update every platform or to revoke every other permission automatically.
         </p>
 
         <h2>Migration note: ActiveCampaign SMS → Attentive</h2>
         <p>
-          Re-collect SMS consent — do not import AC SMS subscribers into Attentive as marketable without attestation. Keep email ownership in ActiveCampaign while rebuilding Attentive journeys from scratch. Budget 3–4 weeks for compliance review and list re-permission on owned channels.
+          Before migrating SMS, inventory existing consent evidence, suppression records, sender setup, and destination requirements with the receiving provider. Determine which records can be accepted and which require renewed permission in the relevant jurisdiction. Assign time for account approval and validation rather than promising a universal three-to-four-week migration window.
         </p>
         <h2>Consent ledger across AC email and Attentive SMS</h2>
         <p>
-          Separate opt-in timestamps for email vs SMS — never assume AC journey signup grants TCPA SMS consent. Attentive popup on mobile PDP; AC footer email on desktop is valid split if documented. Legal holds export from both systems quarterly; mismatch is compliance incident not marketing detail.
+          Maintain channel-specific records of collection source, timestamp, disclosures, status, and subsequent changes. Attentive documents configurable forwarding of email and SMS consent updates to Shopify; verify the selected settings and any onward path to ActiveCampaign. Have the appropriate reviewer assess the proposed collection and retention process. Product configuration alone does not establish legal compliance.
         </p>
         <h2>Field economics: when Attentive minimums clear finance</h2>
         <p>
-          Model SMS-attributed revenue at 15% share of retention before Attentive annual — below that, AC SMS bolt-on or Omnisend SMS may suffice. Above 22%, Attentive specialist depth usually clears implementation fee within two quarters at $50k+/mo stores.
+          Model break-even using contribution margin, message costs, operational effort, and an estimate of incremental orders. Repeat the calculation with weaker attribution and higher usage. No fixed SMS share of revenue, store turnover threshold, or two-quarter payback proves that a specialist platform is worthwhile. Finance should record the assumptions and the conditions that would reverse the decision.
         </p>
         <h2>90-day trial: two-way keyword vs AC journey SMS</h2>
         <p>
-          Week one legal review both platforms. Week two build cart stagger email AC + SMS Attentive with four-hour gap. Week four measure STOP handling and unsub — Attentive must pass stricter checklist or stay AC-only until order volume justifies specialist.
+          Proposed 90-day evaluation: begin with requirements and account eligibility, then build a controlled cart and purchase-exit exercise. Check opt-out propagation and duplicate-message behavior before considering a wider trial. Review logs at agreed intervals and record unresolved gaps. This is a suggested sequence, not a measured timeline or a guarantee that one supplier passes a stricter checklist.
         </p>
-        <h2>Migration note: never port SMS subs without re-permission</h2>
+        <h2>Migration note: verify consent evidence before import</h2>
         <p>
-          AC to Attentive SMS requires new consent capture — budget popup real estate and expect a 30–45 day opt-in rebuild. Keep email migration as a separate project.
+          Do not mark imported records marketable merely because a CSV contains phone numbers. Review consent evidence and receiving-provider requirements before import, preserve suppressions, and seek renewed permission where required. Some records may remain unusable. Keep email cutover separately documented so the team can roll back a channel without losing the audit trail for the other.
         </p>
         <h2>Pre-commit checklist — Attentive vs ActiveCampaign</h2>
         <p>
-          Before annual contract: document trial owner name, four-flow pass/fail scores, mock sale-week edit time in minutes, twelve-month cost at 2x contacts and sends, and rollback trigger if duplicate cart or unsub spike exceeds 0.9% weekly. Finance receives one page — not a comparison bookmark folder. Document the winner for the measured workflow, plus an explicit revisit trigger at order volume or SMS share threshold.
+          Before committing to a contract, record the evaluation owner, scenario pass/fail evidence, campaign editing effort, and twelve-month cost at baseline and doubled volume. Define a rollback threshold from your own historical complaint and unsubscribe patterns rather than adopting an unsupported universal rate. Finance should receive assumptions, unresolved gaps, and the conditions for revisiting the choice.
         </p>
         <p>
-          Re-read migration note on this page the week before cutover — pause order for cart journeys is pair-specific and P1 if violated during peak season.
+          Before cutover, review the journey inventory and named owners again. Pause the old journey before enabling its replacement, test purchase exits and suppressions, and keep a rollback plan with timestamps. This operational checklist does not establish legal sufficiency or guarantee that duplicate messages cannot occur.
         </p>
 
 
 
 
       </article>
+
+      <section class="mt-12 max-w-4xl"><h2>Product scope sources</h2><p>Official documentation establishes the limited product facts used here; examples are proposed exercises.</p><ul><li><a href="https://help.attentive.com/hc/en-us/articles/360041854231-Shopify">Attentive Shopify integration and consent-forwarding settings</a></li><li><a href="https://help.attentive.com/hc/en-us/articles/7755601023892-Migrate-your-triggered-email-program-to-Attentive">Attentive triggered email migration</a></li><li><a href="https://help.activecampaign.com/hc/en-us/articles/115000202150-Connect-your-Shopify-store-to-ActiveCampaign">ActiveCampaign Shopify integration</a></li><li><a href="https://www.activecampaign.com/pricing">ActiveCampaign package and SMS add-on scope</a></li></ul></section>
+      <FaqSection faqs={faqs} />
+    </div>
+  </section>
+</BaseLayout>
