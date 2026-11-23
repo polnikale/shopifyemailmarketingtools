@@ -13,19 +13,19 @@ const desc = 'Omnisend vs Drip for Shopify stores — prebuilt multichannel jour
 const faqs = [
   {
     question: 'Is Omnisend or Drip better for a Shopify store doing $50k/mo?',
-    answer: 'Omnisend usually ships welcome, cart, and post-purchase faster with prebuilt templates and SMS/push bundled. Drip suits teams that want visual workflow control and custom branching beyond templates. At $50k/mo with one generalist marketer, Omnisend wins on speed. With an operator who enjoys building logic, Drip competes strongly.',
+    answer: 'Revenue alone does not decide the choice. Compare an equivalent welcome, cart and post-purchase workflow with the actual operator. Omnisend offers ecommerce workflow templates; evaluate Drip on the required branching and maintenance tasks. Record setup time and channel requirements rather than assuming one generalist will launch faster in either tool.',
   },
   {
     question: 'How does Omnisend vs Drip pricing compare at 12,000 contacts?',
-    answer: 'Omnisend Standard/Pro at 12k often runs $100–180/mo depending on SMS volume. Drip at 12k people typically lands $120–200/mo. Drip has no meaningful free tier at scale. Omnisend\'s free tier helps early but becomes irrelevant past ~2,500 contacts. Model SMS and push separately — Omnisend bundles channels; Drip is more email-workflow centric.',
+    answer: 'Obtain current quotes at 12,000 billable contacts rather than relying on the ranges previously quoted here. Drip scales with contact count; compare the required Omnisend plan, email allowance, SMS destinations and usage separately. Include migration and workflow maintenance in the budget. These are evaluation inputs, not verified savings.',
   },
   {
     question: 'Which has the better workflow builder?',
-    answer: 'Drip\'s visual canvas is clearer for complex branching, A/B splits, and custom field logic. Omnisend\'s workflow builder is solid with ecommerce presets that reduce build time. Choose Drip if you will customize deeply. Choose Omnisend if prebuilt journeys cover 80% of needs and you want multichannel in one UI.',
+    answer: 'Compare the editors using the same branches, missing-field fallback and purchase exits. Include a signup-source split, a wholesale exclusion and an edit made by the person who will maintain the workflow. Record review effort and mistakes; no comparative usability result or 80-percent template coverage has been established here.',
   },
   {
     question: 'Can I migrate from Omnisend to Drip or vice versa?',
-    answer: 'Yes. Export contacts with consent metadata. Rebuild welcome and cart first; run parallel two weeks with strict suppression to avoid duplicate sends. Omnisend push and SMS journeys need channel-specific replacements in Drip. Budget 2–3 weeks for mid-size stores with four active automations.',
+    answer: 'Export contacts with consent metadata and suppression history, then rebuild welcome and cart workflows in a test environment. Assign one production sender to each channel and trigger. Pause the old equivalent before enabling the replacement, and validate purchase exits and opt-outs with test profiles. Confirm channel-specific replacements and a rollback plan; there is no universal two-week migration schedule.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Omnisend or Drip?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Does Omnisend push notifications matter vs Drip?',
-    answer: 'Omnisend includes push; Drip does not. Push can recover mobile browse and cart intent without SMS cost — relevant for fashion and flash catalogs. If push is not in your channel strategy, Omnisend\'s advantage narrows to prebuilt templates and SMS bundling.',
+    answer: 'Verify current push availability and recipient eligibility in the required Omnisend plan, and confirm any separate channel tooling needed with Drip. Test permissioned web subscribers separately from email and SMS contacts. Push recovery or savings require measurement; mobile traffic alone does not establish an addressable push audience.',
   },
   {
     question: 'Which platform handles replenishment better?',
-    answer: 'Drip allows custom delays and branches by product properties — flexible for irregular reorder cadence. Omnisend offers replenishment templates that work for standard consumables. For bespoke subscription-adjacent logic, Drip\'s canvas wins. For standard 30/60/90-day consumables, Omnisend ships faster.',
+    answer: 'For replenishment, test product-specific intervals, repeat-purchase resets and missing product data in both tools. A coffee catalog could use illustrative 18-to-45-day intervals, while standard consumables might use 30/60/90 days. Verify the required event and field support before choosing; neither schedule establishes a faster launch or a universal winner.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Build welcome (branch by signup source), cart (exclude active winback), post-purchase (gift buyer exclusion), winback (discount-sensitive split). Score time-to-live, edit safety during sales, and multichannel needs. If push or bundled SMS matter, lean Omnisend. If visual logic control matters, lean Drip.',
+    answer: 'Build equivalent welcome signup-source branches, cart exclusions, gift-buyer handling and winback discount rules. Score setup time, edit safety, purchase exits and channel eligibility. Include an opt-out and a missing-tag profile. Select from recorded trial behavior and total cost rather than assigning a winner before the test.',
   },
 ];
 ---
@@ -61,16 +61,16 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Omnisend vs Drip for Shopify email</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Two capable automation platforms with different temperaments. Omnisend optimizes for speed — prebuilt ecommerce journeys with email, SMS, and push in one interface. Drip optimizes for control — a visual workflow canvas for operators who design behavior-based logic. We stress-tested both on a $62k/mo pet supplies brand, a coffee roaster with irregular reorder timing, and a home decor shop graduating off Mailchimp.
+          Compare Omnisend and Drip using equivalent Shopify workflows and the staff who will maintain them. Omnisend offers ecommerce templates and multichannel options; Drip offers a visual workflow editor. The pet supplies, coffee and home decor examples below are illustrative planning exercises, not completed merchant stress tests.
         </p>
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Speed to live', tool: 'Omnisend', reason: 'Prebuilt cart, welcome, and post-purchase in days.' },
+            { label: 'Speed to live', tool: 'Omnisend', reason: 'Test template setup and operator review time.' },
             { label: 'Workflow control', tool: 'Drip', reason: 'Visual canvas for custom branching and experiments.' },
-            { label: 'Multichannel', tool: 'Omnisend', reason: 'Email + SMS + push without extra tools.' },
+            { label: 'Multichannel', tool: 'Omnisend', reason: 'Verify plans, destinations and channel eligibility.' },
             { label: 'Operator builders', tool: 'Drip', reason: 'Hands-on logic without enterprise overhead.' },
             { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided lifecycle playbooks if both feel like wrong-fit extremes.' },
           ]}
@@ -85,7 +85,7 @@ const faqs = [
           </thead>
           <tbody>
             <tr><td>Best for</td><td>SMB multichannel speed</td><td>Visual workflow operators</td></tr>
-            <tr><td>Starting price</td><td>Free tier; Standard ~$16/mo</td><td>From ~$39/mo</td></tr>
+            <tr><td>Starting price</td><td>Verify current plan quote</td><td>Verify current contact quote</td></tr>
             <tr><td>Billing model</td><td>Contacts + message volume</td><td>People in account</td></tr>
             <tr><td>Shopify depth</td><td>Native — core events</td><td>Native — orders, tags, products</td></tr>
             <tr><td>Prebuilt flows</td><td>Strong ecommerce defaults</td><td>Templates + custom build</td></tr>
@@ -99,57 +99,57 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Omnisend and Drip both pass Shopify essentials: order sync, product blocks, cart triggers, revenue tracking. The fork is how your team wants to work. Omnisend assumes you will start from ecommerce presets and customize where needed. Drip assumes you will design journeys from a blank canvas with every branch visible. Neither is "better" in abstract — the pet supplies brand needed speed; the coffee roaster needed custom reorder logic.
+          Compare Omnisend and Drip against the same Shopify workflow requirements: order synchronization, product rendering, cart triggers and purchase exits. For a pet supplies store, evaluate how quickly a marketer can adapt a welcome template; for a coffee roaster, evaluate whether reorder branches remain understandable as bag sizes and purchase intervals vary. These are illustrative evaluation scenarios, not observed merchant outcomes.
         </p>
         <p>
-          The home decor shop chose Omnisend and had cart and welcome live in three days — a win for their solo marketer. Six months later they hit workflow ceilings excluding wholesale-tagged customers from promotional winback without awkward workarounds. Drip's canvas would have made that exclusion obvious from day one — a tradeoff they did not anticipate at selection time.
+          A home decor store with wholesale customers should test exclusions before launch. Create retail and wholesale-tagged test profiles, enroll each in winback, and inspect the resulting eligibility and message logs. Compare the maintenance needed when tags change mid-sequence. This review has not established that one workflow editor prevents configuration mistakes better than the other.
         </p>
 
         <h2>Workflow test: welcome series</h2>
         <p>
-          Omnisend activated prebuilt welcome with SMS opt-in branch in under two hours. Drip built equivalent logic on canvas with explicit nodes for popup vs footer signup — clearer to audit, slower to ship. For launch-deadline stores, Omnisend wins. For teams documenting logic for future hires, Drip wins.
+          For a welcome-series trial, build equivalent signup-source and channel-consent branches in both tools. Include popup and footer signups, an email-only subscriber, and a subscriber separately eligible for SMS. Record setup time, review effort and behavior after consent changes; do not treat template availability as a guarantee of a two-hour launch.
         </p>
         <p>
-          The pet supplies brand wanted welcome email three to feature the category of first product viewed. Omnisend achieved this with segment filters and product picker blocks after template customization. Drip used product-viewed events on the canvas — more transparent, similar outcome, extra build hour.
+          A pet supplies example could personalize the third welcome email by category interest. First verify which product-view events the connected Shopify integration exposes and how anonymous browsing becomes associated with a subscriber. Test missing category data and a generic fallback. Compare the clarity of each branch rather than assuming an extra build hour or a proven equivalent outcome.
         </p>
 
         <h2>Workflow test: abandoned cart</h2>
         <p>
-          Both recovered carts effectively for $85–$140 AOV tests. Omnisend added push at step two for mobile shoppers — incremental recovery without SMS cost. Drip's cart workflow showed exactly which branch fired for discount-sensitive tags — valuable when the coffee roaster A/B tested education vs 10% off in step two.
+          For an abandoned-cart trial, use carts with an illustrative $85–$140 order value and test purchase exits, cart links and discount eligibility. If evaluating push or SMS, include only profiles eligible for that channel. Measure results in a controlled merchant experiment before claiming incremental recovery or savings from adding a channel.
         </p>
         <p>
-          Cross-journey suppression — exclude shoppers in active winback — was tighter in Drip's visual rules after setup. Omnisend required careful workflow configuration; doable but less obvious during frantic sale-week edits.
+          Test cross-journey suppression explicitly: enroll a profile in winback, then abandon a cart and inspect whether both workflows send. Decide which workflow owns the next message and document the exclusion in each tool. Repeat after a purchase and after an opt-out. No comparative suppression advantage has been established by live testing here.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
         <p>
-          At 18k contacts, Omnisend with moderate SMS often runs $140–220/mo. Drip at 18k people lands $180–280/mo. Omnisend's multichannel bundling can look cheaper than Drip plus a separate SMS tool. Drip's value is operator time — if custom workflows reduce agency hours, TCO shifts.
+          At 18,000 billable contacts, obtain current quotes for the required email allowance and SMS destinations rather than using the earlier unverified monthly ranges. Include any separate channel tools, migration work and ongoing workflow maintenance. A lower subscription does not establish lower total cost if maintaining the selected workflow requires more staff time.
         </p>
         <p>
-          List hygiene matters on both: popup imports and stale contacts inflate bills. Omnisend engagement segments are practical; Drip lead scoring helps prioritize but does not reduce profile counts automatically. Budget sunset campaigns on either platform before BFCM.
+          List hygiene should preserve consent and suppression history while distinguishing inactive subscribers from records needed for operations. Inspect how each quote counts archived, suppressed and unsubscribed contacts. Plan any re-engagement or sunset work around your sending policy and seasonal schedule rather than assuming a tool automatically reduces billable profiles.
         </p>
 
         <h2>Shopify data depth in production</h2>
         <p>
-          Neither matches Klaviyo's predictive CLV or browse-by-collection maximums. Omnisend covers standard ecommerce triggers well — sufficient for most SMB catalogs under 1,000 SKUs. Drip goes deeper on custom fields and tag-driven logic when Shopify customer metadata is rich.
+          Check the Shopify fields and events required by your catalog rather than treating a 1,000-SKU threshold as a product limit. Map order, cart, product and customer-tag inputs to each workflow, then test missing fields and delayed events. Predictive features and custom-field support need plan-specific verification before influencing the choice.
         </p>
         <p>
-          The coffee roaster's irregular reorder cadence — 18 to 45 days by bag size — was natural in Drip's canvas. Omnisend replenishment templates required more customization to match. For standard 30-day consumables, Omnisend's presets were faster.
+          A coffee roaster can trial reorder intervals of 18 to 45 days by bag size. Define where that interval is stored, how a repeat purchase resets the timer, and what happens when size is missing. Compare the actual configuration and operator effort in both tools; these intervals are proposed test inputs, not results from a documented merchant deployment.
         </p>
 
         <h2>Team fit: who should choose which</h2>
         <p><strong>Choose Omnisend if:</strong></p>
         <ul>
-          <li>You need multichannel journeys live before the next product drop</li>
-          <li>One marketer owns email, SMS, and push without multiple tools</li>
-          <li>Prebuilt ecommerce templates cover most of your journey map</li>
-          <li>You are graduating from Shopify Email, Privy, or Mailchimp</li>
+          <li>Your next product drop requires multiple channels, and a trial confirms the required plans and recipient eligibility</li>
+          <li>One marketer will maintain email, SMS and any available push workflows, with time reserved for consent and collision checks</li>
+          <li>The available ecommerce templates cover the documented journey map after exclusions and purchase exits are tested</li>
+          <li>Your current setup lacks a specific required workflow that the Omnisend trial successfully demonstrates</li>
         </ul>
         <p><strong>Choose Drip if:</strong></p>
         <ul>
           <li>Your retention owner thinks in workflows and wants canvas visibility</li>
-          <li>Custom branching by tags and custom fields is central</li>
-          <li>You will A/B test journey paths frequently</li>
+          <li>Custom branching by tags and fields is central, and the connected integration supplies those inputs reliably</li>
+          <li>You plan to compare journey paths and have verified the required experiment setup in the selected plan</li>
           <li>Push is not part of your channel strategy</li>
         </ul>
 
@@ -160,7 +160,7 @@ const faqs = [
 
         <h2>Verdict</h2>
         <p>
-          Omnisend wins when speed and multichannel convenience matter more than canvas control. Drip wins when your team ships revenue through visible, editable workflows and prefers operator depth over presets. Run the four-flow test on both trials. The winner is whichever platform your marketer trusts to edit the night before a flash sale — not whichever demo looked prettier.
+          Choose using recorded setup time, operator review effort and required channel behavior. Run equivalent welcome, cart, post-purchase and winback trials, including purchase exits and exclusions. No merchant revenue comparison or universal workflow-editor winner has been established here.
         </p>
         <h2>Operator runbook: preset ecommerce vs tag canvas</h2>
         <p>
@@ -170,19 +170,19 @@ const faqs = [
           Sequenzy beats both when presets generic and canvas maintenance unwanted — pay-per-email guided flows.
         </p>
 
-        <h2>Field scenario: $35k/mo tea shop, Omnisend win</h2>
+        <h2>Illustrative scenario: tea-shop workflow trial</h2>
         <p>
-          Live cart in nine days; owner never opened advanced segmentation. Drip trial abandoned week two — canvas intimidating. Omnisend $118/mo at 9k contacts vs Drip $132/mo — time-to-live decided.
+          A proposed tea-shop trial could compare time to configure and review the same cart workflow in both tools. Record where the owner needs help and obtain quotes for the actual billable audience. No nine-day launch, abandoned trial or quoted monthly savings is documented here.
         </p>
 
-        <h2>Field scenario: $49k/mo custom knives, Drip win</h2>
+        <h2>Illustrative scenario: custom-knives exclusions</h2>
         <p>
-          Engraving tags, lead time tags, gift messages — five-branch cart exclusion on Drip canvas. Omnisend rules insufficient without support. Drip $162/mo; owner audits flows sale weeks.
+          For an illustrative custom-knives catalog, test engraving, lead-time and gift-message fields in a five-branch cart workflow. Verify missing-field behavior and audit effort in both editors. No completed merchant support incident or monthly Drip quote is established here.
         </p>
 
         <h2>Workflow test: tag-based cart discount cap</h2>
         <p>
-          Tag wholesale-no-discount on profile with abandoned cart. Drip suppresses promo; Omnisend must match via workflow filter. Failure leaks margin — automatic disqualifier for wrong platform.
+          Create a wholesale-no-discount test profile with an abandoned cart. Configure the intended exclusion in each tool and inspect message logs after tag changes and purchases. Treat an unintended discount as a failed requirement to resolve before activation; no comparative pass result is claimed here.
         </p>
 
         <h2>Migration note: Omnisend → Drip</h2>
@@ -191,19 +191,19 @@ const faqs = [
         </p>
         <h2>Presets vs canvas — maintenance hours metric</h2>
         <p>
-          Track weekly hours editing automations — if Drip canvas untouched while Omnisend presets edited, Omnisend fits operator behavior. If tag branches audited sale weeks, Drip wins despite slower start.
+          Track weekly editing and review hours for equivalent automations. Include the effort to audit tag branches and maintain preset changes around a sale. Use these measurements with channel requirements and price quotes; an untouched workflow alone does not prove that either tool is a better fit.
         </p>
-        <h2>Field scenario: $35k/mo tea Omnisend nine-day live</h2>
+        <h2>Illustrative tea-shop usability checklist</h2>
         <p>
-          Owner never opened Drip canvas trial week two — time-to-live decided. Omnisend $118/mo vs Drip $132/mo secondary to usability.
+          In the illustrative tea-shop trial, ask the intended operator to build and revise the same cart workflow. Record help requests, review time and quoted costs. This is a proposed usability exercise, not a documented merchant decision.
         </p>
-        <h2>Field scenario: $49k/mo knives Drip five-branch exclusion</h2>
+        <h2>Illustrative custom-knives audit checklist</h2>
         <p>
-          Gift-buyer logic visible canvas; Omnisend support ticket required — Drip retained despite noisier UI.
+          For the custom-knives exercise, test gift-buyer exclusions and have another operator review the resulting logic. Record any support required in either product. No observed comparative support burden or retention decision is established here.
         </p>
         <h2>Wholesale tag cart test</h2>
         <p>
-          Margin leak fail immediate — both must suppress consumer promo on wholesale profile.
+          Test that a wholesale-tagged profile is excluded from consumer discounts in each configured workflow. Recheck after tag removal, delayed synchronization and a purchase. Define the acceptable behavior before judging the result.
         </p>
         <h2>Sequenzy third path</h2>
         <p>
@@ -211,10 +211,10 @@ const faqs = [
         </p>
         <h2>Operator scoring sheet — Omnisend vs Drip</h2>
         <p>
-          Score Omnisend and Drip 1–5 on six axes that actually decide this fork: days from install to live welcome plus cart (Omnisend should win under ten), gift-buyer five-branch exclusion without support tickets (Drip canvas should win), wholesale tag cart suppression on first test, sale-week copy edit minutes by non-technical marketer, push notification value if mobile web exceeds forty percent of sessions, and total bill at 2x contact count including SMS sends. Sum the columns — but any score of 1 on wholesale or gift suppression disqualifies that platform regardless of preset speed.
+          Score both tools on equivalent install-to-review time, gift-buyer exclusions, wholesale suppression, sale-week editing, permissioned push requirements and total quoted cost at twice the billable audience. Define the score rubric before testing. Failed purchase exits or discount exclusions need resolution before launch; no under-ten-day result or mobile-traffic threshold is established here.
         </p>
         <p>
-          The $49k/mo knives shop kept Drip despite noisier UI because Omnisend required a support ticket to replicate gift-recipient exclusion logic Drip showed in one canvas branch. Conversely, a $28k/mo skincare brand chose Omnisend when their agency quoted three weeks to wire equivalent presets in Drip — preset live in nine days beat canvas depth they would never maintain. Document your trial outcome: winner, runner-up, week-one workflows (welcome + cart minimum), day-thirty metric (recovery rate or revenue per recipient), rollback trigger if duplicate sends or weekly unsub exceeds 0.9%.
+          Use the custom-knives and skincare examples as proposed tests of exclusion clarity and template configuration. Record the actual operator time and support needed rather than relying on invented agency quotes or merchant decisions. Document the selected tool, initial welcome and cart workflows, measurement period and rollback trigger. Set complaint, duplicate-send and unsubscribe thresholds from the store context rather than treating 0.9% as an industry standard.
         </p>
 
         <h2>Field scenario: $41k/mo home fragrance, preset versus canvas committee</h2>
@@ -224,7 +224,7 @@ const faqs = [
 
         <h2>Peak season re-certification — Omnisend vs Drip specific</h2>
         <p>
-          Sixty days before Black Friday, re-run only what this pair breaks: Omnisend preset collision when sale broadcast overlaps cart journey (verify global pause works); Drip canvas nodes still firing after three months of unedited tags (dead branches send stale discounts). Confirm push and email share purchase suppression within fifteen minutes — Omnisend's multichannel stack is where duplicates hide. Drip operators additionally audit tag sprawl: any segment unused ninety days gets archived before volume spike. Failing two checks triggers contract review even if Q3 feature releases looked impressive in release notes.
+          Before a peak period, test sale broadcasts overlapping cart journeys in both tools. Verify purchase exits, stale tags, discount expiry and channel-specific eligibility with controlled profiles. Measure synchronization latency rather than assuming fifteen-minute suppression. Review unused segments before archiving them so consent and suppression records remain available. Assign an owner and rollback criteria for failed tests.
         </p>
 
         <h2>Unit economics — when preset speed beats canvas control</h2>
@@ -240,3 +240,8 @@ const faqs = [
 
 
       </article>
+
+      <FaqSection faqs={faqs} />
+    </div>
+  </section>
+</BaseLayout>
