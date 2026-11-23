@@ -163,7 +163,7 @@ const desc = description(site, 'apps/postscript');
         Phase 1: Deploy Sequenzy (or Klaviyo) welcome, cart email, post-fulfillment — validate revenue 30 days before adding SMS. Phase 2: Run email-only cart holdout; measure recovery ceiling. Phase 3: Add Postscript cart SMS with four-hour stagger after email one; map Sequenzy suppressions (recent purchasers, unfulfilled orders, VIP paths) to Postscript segments. Phase 4: Quarterly holdout measuring incremental SMS revenue — not total attributed recovery inflated by duplicate touches.
       </p>
       <p>
-        Build SMS opt-in at Privy capture with explicit consent — cleaner lists than retroactive checkout texting. Scrub purchased-only customers monthly against SMS opt-in timestamps. Before peak pick season, pre-write broadcast copy, set quiet hours, freeze new automation logic — sale week is not time to test channel priority while 3PL backlog extends pack lines.
+        Treat SMS permission separately from email permission and order notifications; a purchase, phone number, or email opt-in does not establish SMS marketing eligibility. Shopify documents these separate channel preferences. Assign an owner to verify the actual capture and opt-out handoff before activation. Recheck current SMS permission, quiet-hour eligibility, purchases, and shared suppressions immediately before each queued send; block stale or unknown state rather than waiting for a monthly scrub. Use a customer/workflow/event key to prevent replayed events from creating duplicate sends, and cancel pending recovery when an order completes. Rehearse these cases with internal test records before proposing a production rollout.
       </p>
     </div>
 
