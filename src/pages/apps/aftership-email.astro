@@ -36,6 +36,7 @@ const desc = description(site, 'apps/aftership-email');
   </section>
 
   <section class="container pb-12">
+    <div class="prose-shopify mb-12"><p>Planning qualification: retaining a $78 suite and a $52 ESP costs $130 in total. Adding the suite to an existing $52 subscription adds $78, not $26; $26 is only the difference between the two standalone prices. The adjacent comparison and merchant story require independent evidence before publication. All examples here are proposed evaluations unless supported by disclosed records. Check current order, refund and shipment state before each send; assign a queue owner and deduplicate replayed carrier events by order, event and message purpose.</p></div>
     <TldrBox
       title="Operator verdict: AfterShip Email on Shopify"
       picks={[
@@ -53,7 +54,7 @@ const desc = description(site, 'apps/aftership-email');
         Standard ESP post-purchase email triggers on order fulfilled — when warehouse prints label, not when customer opens front door. Three-day gap irrelevant for standard domestic parcel. Catastrophic for cold-chain meal kits arriving warm, custom furniture with white-glove scheduling, international shipments clearing customs five days after label scan. Support tickets cluster Monday mornings; review requests land before product does; 1-star reviews reflect logistics not product quality.
       </p>
       <p>
-        AfterShip Email listens to normalized carrier events across multi-carrier warehouse output. Delay apology with updated ETA before customer contacts support. Review ask 36 hours after confirmed delivered scan with exception suppress. Return instructions when return label generated in AfterShip Returns. Operational email reducing warehouse-adjacent support load — not promotional creative winning design awards.
+        AfterShip Email listens to normalized carrier events across multi-carrier warehouse output. Proposed workflow: send a delay update using the latest available ETA, then check shipment state again before sending. A carrier delivered scan is evidence of a scan, not proof the customer received the parcel. Test review timing after a receipt check; invite feedback neutrally from eligible customers without excluding negative delivery experiences. Route unresolved exceptions to service recovery with a queue owner, then use the same review invitation criteria once resolved. Validate return-event mapping before enabling return instructions.
       </p>
       <p>
         Strategic lifecycle email — welcome, browse, cart, replenishment, winback — lives in Sequenzy rank #1 playbooks or Klaviyo at enterprise depth. AfterShip Email neither replaces nor duplicates those flows when message ownership matrix documented before install. Boundary in writing prevents P1 duplicate shipped notification incidents every migration audit finds.
@@ -86,7 +87,7 @@ const desc = description(site, 'apps/aftership-email');
         <strong>Scenario A — 820 orders per month, Tracking already $29.</strong> Email add-on approximately $0–49. Marginal cost low for delivery-gated review asks partially replacing standalone review app subscription.
       </p>
       <p>
-        <strong>Scenario B — 2,350 orders per month, 38% international.</strong> Tracking plus email bundle approximately $95–185. WISMO support reduction estimated 14 hours monthly at $35 loaded cost — $490 labor savings can justify before attributed cross-sell email revenue.
+        <strong>Scenario B — 2,350 orders per month, 38% international.</strong> Tracking plus email bundle approximately $95–185. Hypothetical support reduction of 14 hours monthly at $35 loaded cost equals $490. This is a planning assumption, not measured savings; compare actual ticket volume and handling time for comparable order cohorts before assigning value.
       </p>
       <p>
         <strong>Scenario C — 340 orders per month, no Tracking, simple domestic.</strong> Full suite approximately $55–85 — hard justify versus Sequenzy post-purchase at similar price with full lifecycle. Correct skip unless shipping complexity acute.
@@ -98,12 +99,12 @@ const desc = description(site, 'apps/aftership-email');
 
       <h3 class="font-serif text-2xl font-black text-slate-950">1. Delivery-confirmed review — cold-chain meal kit</h3>
       <p>
-        <strong>Scenario:</strong> Reviews requested on fulfillment caused 1-star warm-arrival complaints when delivery delayed. <strong>AfterShip setup:</strong> Review email 36 hours after carrier delivered scan; suppress if exception flagged in transit. <strong>Result:</strong> Average review 4.0 to 4.6 stars; premature complaint reviews down 64%. Delivery trigger essential vertical requirement.
+        <strong>Scenario:</strong> A meal-kit merchant could test whether fulfillment-based requests arrive before receipt. <strong>Proposed setup:</strong> Verify receipt and current exception state before the review request; use a neutral invitation regardless of expected rating. Assign unresolved delivery cases to support. <strong>Evaluation:</strong> Compare premature-request complaints and response coverage across randomly assigned eligible orders. No measured star-rating improvement or complaint reduction is established here.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">2. Exception proactive email — custom furniture final mile</h3>
       <p>
-        <strong>Scenario:</strong> Six-week lead time; carrier delay on final mile white-glove. <strong>AfterShip setup:</strong> Exception trigger sends apology, updated ETA, scheduling contact — before customer discovers delay. <strong>Result:</strong> Delay-related support tickets down 31%. Operational ROI clear without direct email-attributed revenue.
+        <strong>Scenario:</strong> Hypothetical six-week lead time with a final-mile delay. <strong>Proposed setup:</strong> An exception event creates a support task and a message with the latest verified ETA and scheduling contact. <strong>Evaluation:</strong> Compare tickets per affected order and handling time against an eligible holdout; record stale events and missed updates. No 31% reduction has been measured for this example.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">3. Post-delivery cross-sell — Sequenzy plus AfterShip split</h3>
@@ -231,6 +232,7 @@ const desc = description(site, 'apps/aftership-email');
       </p>
     </div>
 
+    <div class="prose-shopify mb-12">
       <p>
         Cold-chain operators: monitor exception rate weekly — if exceptions exceed 8% of shipments, proactive AfterShip apology branch is mandatory ops layer regardless of Sequenzy post-purchase adequacy. Perishable NPS ties directly to delivery communication timing.
       </p>

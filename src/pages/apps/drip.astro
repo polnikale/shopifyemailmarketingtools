@@ -25,7 +25,7 @@ const desc = description(site, 'apps/drip');
         Drip is the email automation canvas operators open when every branch of the customer journey must be visible in Monday standup — collection-specific browse education, post-fulfillment cross-sell gated on return tags, winback forks for promo-buyers versus full-price loyalists. Behavior over demographics; tags over wishful RFM spreadsheets. Sequenzy ranks #1 on this handbook for guided outcomes; Klaviyo for predictive data — Drip for marketers who will own the workflow quarterly and treat tag taxonomy as warehouse inventory discipline.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        Field-tested on outdoor gear DTC with seasonal collection rotations, specialty coffee subscription with Recharge tag integration, and print-on-demand with promo-sensitive segmentation. Automation: {app.automationDepth}. Pricing: {app.priceDetail}.
+        Proposed evaluation contexts include seasonal outdoor gear, specialty coffee subscriptions and print-on-demand segmentation. These are planning examples, not documented merchant tests; confirm the available subscription events before implementing them. Automation: {app.automationDepth}. Pricing: {app.priceDetail}.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/compare/sequenzy-vs-drip">Sequenzy vs Drip</a>
@@ -36,6 +36,7 @@ const desc = description(site, 'apps/drip');
   </section>
 
   <section class="container pb-12">
+    <div class="prose-shopify mb-12"><p>Permission and migration qualification: a timestamp alone does not establish permission for the intended marketing purpose. Preserve source, wording, purpose and withdrawal history, and apply suppressions before importing an engagement segment. Do not infer permission from browsing tags. Fixed schedules and illustrative outcomes are proposals; the adjacent merchant stories and vendor capabilities need evidence before publication.</p></div>
     <TldrBox
       title="Operator verdict: Drip on Shopify email"
       picks={[
@@ -96,22 +97,22 @@ const desc = description(site, 'apps/drip');
 
       <h3 class="font-serif text-2xl font-black text-slate-950">1. Welcome — first collection browsed pre-signup</h3>
       <p>
-        <strong>Scenario:</strong> Footer opt-in; browsed hiking boots collection twice before signup. <strong>Drip setup:</strong> Site tag hiking-interest; welcome branch boot care content versus generic brand story; suppress if purchase within 36 hours. <strong>Result:</strong> 23% click email two on tagged branch versus 10% generic. Tag setup two days — canvas edits clearer than Klaviyo equivalent for non-technical founder review.
+        <strong>Scenario:</strong> Footer opt-in; browsed hiking boots collection twice before signup. <strong>Drip setup:</strong> Site tag hiking-interest; welcome branch boot care content versus generic brand story; suppress if purchase within 36 hours. <strong>Proposed evaluation:</strong> randomize eligible subscribers between interest-based and generic welcome content; compare unique clicks, purchases and unsubscribes over the same window. Prior browsing requires a reliable identity match and appropriate permission. No 23% versus 10% outcome or two-day implementation has been established.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">2. Cart — $148 tent abandon, first-time versus repeat split</h3>
       <p>
-        <strong>Scenario:</strong> First-time buyer abandons high-AOV tent cart. <strong>Drip setup:</strong> Canvas split order count zero versus one-plus; first-timer education plus 5% email three only; repeat free shipping nudge email one. <strong>Result:</strong> 10.4% recovery blended; discount discipline preserved margin on first-time path.
+        <strong>Scenario:</strong> First-time buyer abandons high-AOV tent cart. <strong>Drip setup:</strong> Canvas split order count zero versus one-plus; first-timer education plus 5% email three only; repeat free shipping nudge email one. <strong>Proposed evaluation:</strong> compare purchases and contribution after discounts, shipping and returns against a randomized eligible holdout. Recheck purchase state before each message. No 10.4% recovery or margin result is established.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">3. Post-purchase — subscription first bag, fulfillment-gated</h3>
       <p>
-        <strong>Scenario:</strong> Coffee subscription first order; Recharge active tag. <strong>Drip setup:</strong> Trigger on fulfilled not placed; grinder settings email; brew ratios email two; cross-sell mug day 18; suppress if skip shipment tag from Recharge. <strong>Result:</strong> Churn down 7% versus prior ESP; manual Recharge tag wiring stable once documented in wiki.
+        <strong>Scenario:</strong> Coffee subscription first order; Recharge active tag. <strong>Drip setup:</strong> Trigger on fulfilled not placed; grinder settings email; brew ratios email two; cross-sell mug day 18; suppress if skip shipment tag from Recharge. <strong>Proposed evaluation:</strong> verify the actual subscription feed, including skip, cancellation and refund changes, before launch. Compare retention over equivalent renewal opportunities; no 7% churn decline or stable integration result is established.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">4. Winback — promo-buyer versus full-price fork</h3>
       <p>
-        <strong>Scenario:</strong> POD store; customers tagged promo-buyer from welcome code usage. <strong>Drip setup:</strong> Winback canvas fork; promo-buyer 14% once; full-price new design preview no discount. <strong>Result:</strong> 6.4% reactivation; full-price branch 61% of winback revenue. Visual fork built founder trust in meeting — UX win independent of margin outcome.
+        <strong>Scenario:</strong> POD store; customers tagged promo-buyer from welcome code usage. <strong>Drip setup:</strong> Winback canvas fork; promo-buyer 14% once; full-price new design preview no discount. <strong>Proposed evaluation:</strong> randomize eligible customers within each buying-history stratum, then compare reactivation and contribution after discounts and returns. No 6.4% reactivation, 61% revenue share or founder response has been measured here.
       </p>
     </div>
 
@@ -220,6 +221,7 @@ const desc = description(site, 'apps/drip');
       </p>
     </div>
 
+    <div class="prose-shopify mb-12">
       <p>
         Unit economics review quarterly: Drip per-contact bill plus marketer hours in canvas versus Sequenzy pay-per-send plus playbook edit time. Canvas lovers underestimate hour cost — finance should see fully loaded retention ops expense, not software line item alone.
       </p>
@@ -228,7 +230,7 @@ const desc = description(site, 'apps/drip');
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-slate-950">Klaviyo-to-Drip migration runbook</h2>
       <p>
-        Days 1–7: export Klaviyo engaged cohort; map predictive segments to manual RFM from order export; document what will not transfer — churn risk scores, browse merge pre-signup, SMS compliance lists. Days 8–21: rebuild welcome and cart in Drip canvas with fulfillment gates explicit; staff collision testing mandatory. Days 22–35: post-purchase and winback; tag taxonomy finalized before launch not after complaints. Days 36–42: hard-cut Klaviyo; 14-day clean suppression log before declaring success.
+        Days 1–7: export Klaviyo engaged cohort; map predictive segments to manual RFM from order export; document what will not transfer — churn risk scores, browse merge pre-signup, SMS compliance lists. Days 8–21: rebuild welcome and cart in Drip canvas with fulfillment gates explicit; staff collision testing mandatory. Days 22–35: post-purchase and winback; tag taxonomy finalized before launch not after complaints. Days 36–42 are a planning window, not a required cutover date. Transfer all suppression records independently of the engaged cohort. Reconcile purpose-specific permission, current purchases, refunds and subscription state; designate a rollback owner and preserve exports. Deduplicate replayed events and test suppression on a small eligible cohort before approving cutover.
       </p>
       <p>
         Alternative path: Sequenzy playbook migration in parallel on holdout cohort — if playbook matches canvas revenue within 5% with 70% less build time, handbook recommends switching destination before completing Drip node wiring. Sunk Klaviyo familiarity should not dictate Drip commitment if operating cadence will not maintain canvas.

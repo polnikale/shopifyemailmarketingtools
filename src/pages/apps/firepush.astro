@@ -36,6 +36,7 @@ const desc = description(site, 'apps/firepush');
   </section>
 
   <section class="container pb-12">
+    <div class="prose-shopify mb-12"><p>Evidence qualification: the adjacent mixed-channel merchant examples remain unverified. Device mix alone does not establish suitability: test supported browsers, permission capture and actual eligible reach. Treat two-per-week, sync timing and recovery thresholds as proposed operating targets, not demonstrated performance; recheck current cart and purchase state, assign failed-sync ownership and deduplicate retries.</p></div>
     <TldrBox
       title="Verdict: Firepush for Shopify"
       picks={[
@@ -83,7 +84,7 @@ const desc = description(site, 'apps/firepush');
         Firepush pricing: {app.priceDetail}. Free tier; paid from {app.pricing}.
       </p>
       <p>
-        <strong>Scenario A — 120 orders/mo, push plus email only.</strong> Free to $15/mo. Incremental 5 cart recoveries/mo at $45 AOV — $225 gross revenue vs ~$12 cost. Easy ROI for startup phase.
+        <strong>Scenario A — 120 orders/mo, push plus email only.</strong> Free to $15/mo. Hypothetical five purchases/mo at $45 AOV equal $225 gross sales against a hypothetical $12 channel charge. This is neither margin nor proven incremental recovery: subtract product, fulfillment, discount, return and channel costs, and compare purchases with an eligible randomized holdout.
       </p>
       <p>
         <strong>Scenario B — 450 orders/mo, push SMS email combined.</strong> ~$45–75/mo depending on impressions. Omnisend comparable multichannel ~$85–110/mo with better email depth — Firepush wins on price, Omnisend wins on consolidation quality.
@@ -101,7 +102,7 @@ const desc = description(site, 'apps/firepush');
         <strong>Scenario:</strong> Gadget shop; 62% desktop traffic; $130 cart abandoned. <strong>Firepush setup:</strong> Push 30 minutes post-abandon with cart link; no discount.
       </p>
       <p>
-        <strong>Result:</strong> 8.1% push recovery on opted-in cohort — incremental over email alone in holdout test. Mobile push opt-in too low to measure meaningfully.
+        <strong>Proposed evaluation:</strong> randomize eligible opted-in browsers to push plus the existing email program or email alone. Compare completed purchases and contribution over the same window, separately by device; no 8.1% recovery or mobile sample result is established.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">2. Back-in-stock push — single SKU hype product</h3>
@@ -109,7 +110,7 @@ const desc = description(site, 'apps/firepush');
         <strong>Scenario:</strong> Limited gadget restock; 400 push subscribers waitlisted via onsite opt-in. <strong>Firepush setup:</strong> Instant push on inventory positive in Shopify.
       </p>
       <p>
-        <strong>Result:</strong> Sold 85 units in 4 hours; push drove 61% of restock purchases vs email 39%. Speed advantage clear.
+        <strong>Proposed evaluation:</strong> allocate eligible subscribers before the restock and compare purchases, stock availability and time to purchase. Channel attribution alone cannot identify incremental sales; no 85-unit or 61% outcome is established.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">3. SMS cart recovery — budget alternative to Postscript</h3>
@@ -117,7 +118,7 @@ const desc = description(site, 'apps/firepush');
         <strong>Scenario:</strong> Startup fashion; 280 orders/mo; testing SMS before Postscript budget. <strong>Firepush setup:</strong> Two-touch SMS cart sequence with 10% cap email two equivalent.
       </p>
       <p>
-        <strong>Result:</strong> 9.4% SMS recovery — adequate at volume. Compliance documentation less rigorous than Postscript — upgraded at 600 orders/mo.
+        <strong>Proposed evaluation:</strong> use only recipients eligible for the specific SMS marketing purpose, honoring withdrawals and quiet-hour requirements. Compare net contribution against a randomized eligible holdout. No 9.4% recovery or documented vendor compliance comparison is established.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">4. Price drop alert — viewed product notification</h3>
@@ -125,7 +126,7 @@ const desc = description(site, 'apps/firepush');
         <strong>Scenario:</strong> Home goods; customer viewed $240 lamp, no purchase; price reduced 15%. <strong>Firepush setup:</strong> Push alert to viewers who opted in within 14 days.
       </p>
       <p>
-        <strong>Result:</strong> 12% conversion on price drop push cohort — incremental revenue without blanket sale email to full list.
+        <strong>Proposed evaluation:</strong> randomize eligible price-watch subscribers and compare purchases and contribution after the price reduction. No 12% conversion or incremental revenue result is established.
       </p>
     </div>
 
@@ -213,7 +214,7 @@ const desc = description(site, 'apps/firepush');
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three Firepush push scenarios</h2>
-      <p><strong>Scenario A — Mobile web heavy.</strong> Fifty-two percent sessions mobile web; Firepush push cart recovered carts email missed for non-opt-in SMS profiles — incremental eight percent of mobile abandonment at fraction of SMS cost during flash sale.</p>
+      <p><strong>Scenario A — Mobile web heavy.</strong> For a hypothetical store with 52% mobile-web sessions, first measure supported-browser reach and valid push opt-ins by device. Randomize eligible browsers to evaluate purchases beyond email alone; no eight-percent mobile recovery result is established.</p>
       <p><strong>Scenario B — Push plus SMS overlap.</strong> Firepush and Postscript both fired within twenty minutes until push staggered to T+2h after SMS cart — duplicate classified P1, fixed in ops wiki.</p>
       <p><strong>Scenario C — Graduated to Omnisend.</strong> Store consolidated Firepush push into Omnisend multichannel when email, SMS, and push needed unified suppression — one subscription beat three point tools.</p>
     </div>
@@ -222,7 +223,7 @@ const desc = description(site, 'apps/firepush');
     <div class="ledger-card">
       <p class="editorial-kicker">Operator handbook</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Firepush fit criteria</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Firepush wins when mobile web traffic is high and SMS opt-in lags — push reaches browsers without TCPA SMS consent.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Evaluate push using supported-browser reach and valid push permission on both desktop and mobile. Browser notification permission is distinct from SMS marketing permission; neither grants the other. Confirm purpose and jurisdiction eligibility before sending, and do not treat push as a workaround for SMS restrictions.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Does not replace ESP — pair with Klaviyo, Omnisend, or Sequenzy for email lifecycle. Compare firepush-vs-omnisend if considering consolidation.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Track push opt-in rate and notification permission denials — iOS changes degrade capture fast without PDP prompt refresh.</p>
     </div>

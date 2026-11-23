@@ -25,7 +25,7 @@ const desc = description(site, 'apps/justuno');
         Justuno is what happens when list capture becomes segmentation strategy — not just a spin wheel collecting emails. Product quizzes, smart popups with behavioral targeting, gamification, and AI onsite recommendations convert traffic into tagged subscribers your lifecycle ESP can actually use. It does not send winback or cart recovery at scale. Pair with Sequenzy or Klaviyo; Justuno makes downstream email smarter by fixing upstream capture quality.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        We tested Justuno on a skincare quiz funnel, a fashion store with collection-specific exit intent, and a supplement shop comparing Privy. Quiz-sourced welcome outperformed footer capture by 24% click rate. Automation: {app.automationDepth}.
+        Proposed evaluation contexts include skincare quizzes, collection-specific exit intent and supplement recommendations. These are illustrative experiments, not documented merchant tests. A quiz cohort and a footer cohort may differ in intent; comparing their click rates alone cannot establish a quiz effect. Automation: {app.automationDepth}.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps/privy">Privy review</a>
@@ -36,6 +36,7 @@ const desc = description(site, 'apps/justuno');
   </section>
 
   <section class="container pb-12">
+    <div class="prose-shopify mb-12"><p>Architecture qualification: capture is the proposed role in this stack, not a verified claim that every current Justuno tier excludes email. Confirm the actual installed plan and enabled sending features before assigning welcome ownership. The adjacent email-tier and mixed-vendor outcome claims require evidence. Keep one sending owner per purpose and carry permission and suppression state with source data; cohort selection and signup growth alone do not establish profit.</p></div>
     <TldrBox
       title="Verdict: Justuno for Shopify"
       picks={[
@@ -73,7 +74,7 @@ const desc = description(site, 'apps/justuno');
         <strong>Gaps:</strong> Not an email sender for lifecycle depth. Setup complexity exceeds Privy — requires experimentation mindset. Traffic-based pricing surprises during influencer spikes. Onsite performance depends on theme compatibility — test mobile thoroughly.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        <strong>Handoff requirement:</strong> Map every Justuno tag to ESP segment within 24 hours of launch. Document in shared glossary: justuno_quiz_dry_skin → welcome branch A. Without mapping, quiz is expensive entertainment.
+        <strong>Handoff requirement:</strong> Map every capture field to the receiving ESP before enabling sends. Document a glossary entry such as justuno_quiz_dry_skin → welcome branch A, alongside source, purpose, permission evidence and suppression state. Assign a sync owner, alert on failed delivery and use idempotent retries. Measure end-to-end latency and agree one handoff target appropriate to the welcome delay; a tag alone is not permission.
       </p>
     </div>
 
@@ -109,7 +110,7 @@ const desc = description(site, 'apps/justuno');
         <strong>Scenario:</strong> Home goods; exit intent only when cart exceeds $120 and no purchase in session. <strong>Justuno setup:</strong> Free shipping offer popup; suppress repeat viewers 7 days.
       </p>
       <p>
-        <strong>Result:</strong> Capture rate 8.1% on qualified exits vs 3.4% blanket exit intent prior — fewer low-intent subscribers inflating ESP bill.
+        <strong>Proposed evaluation:</strong> randomize visitors within the same eligible exit population between the two creatives. Measure valid opt-ins, purchases and unsubscribes over the same window; no 8.1% versus 3.4% capture result or subscriber-quality improvement is established.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">3. Collection-specific popup — denim landing traffic</h3>
@@ -117,7 +118,7 @@ const desc = description(site, 'apps/justuno');
         <strong>Scenario:</strong> Fashion; Instagram ads land on /collections/denim. <strong>Justuno setup:</strong> Denim-specific creative and offer; UTM source tagging.
       </p>
       <p>
-        <strong>Result:</strong> Klaviyo welcome using collection tag saw 31% first-purchase rate vs 18% generic — capture source data flowed correctly.
+        <strong>Proposed evaluation:</strong> randomize eligible subscribers within capture-source strata between collection-specific and generic welcome content. Verify source and permission mapping separately; no 31% versus 18% purchase result is established.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">4. Onsite AI recommendations — AOV lift without email</h3>
@@ -125,7 +126,7 @@ const desc = description(site, 'apps/justuno');
         <strong>Scenario:</strong> Supplement brand; AI cross-sell module on cart page. <strong>Justuno setup:</strong> Recommend complementary SKUs based on cart contents.
       </p>
       <p>
-        <strong>Result:</strong> AOV +$11.40 on sessions with module vs holdout — value independent of email capture; Justuno paid for itself before ESP metrics counted.
+        <strong>Proposed evaluation:</strong> randomize eligible sessions to the recommendation module or control and compare contribution per visitor, including nonbuyers and returns. AOV among buyers can change through selection alone; no $11.40 lift or payback is established.
       </p>
     </div>
 
@@ -181,7 +182,7 @@ const desc = description(site, 'apps/justuno');
         <strong>Skincare quiz plus Sequenzy:</strong> Justuno quiz tags feed Sequenzy welcome branches — 24% welcome click lift vs footer capture. Capture and execution both required; either alone underperformed.
       </p>
       <p>
-        <strong>Fashion UTM popups:</strong> Collection-specific Justuno creative on paid social landers; Klaviyo welcome uses capture source tag. First-purchase rate 31% on segmented path.
+        <strong>Fashion UTM popups:</strong> Proposed collection-specific creative on paid social landers could pass capture source to welcome content. Compare randomized eligible visitors within traffic-source strata; no 31% first-purchase result is established.
       </p>
       <p>
         <strong>Low traffic misfit:</strong> 25k sessions/mo — downgraded to Privy. Justuno A/B program needs volume to reach statistical significance within reasonable test windows.
@@ -213,7 +214,7 @@ const desc = description(site, 'apps/justuno');
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three Justuno capture scenarios</h2>
-      <p><strong>Scenario A — Gamified popup lift.</strong> Spin-to-win popup on Justuno drove twenty-two percent list growth in sixty days; tag synced to Klaviyo welcome within thirty minutes — offer on popup matched welcome email one.</p>
+      <p><strong>Scenario A — Gamified popup lift.</strong> Test a spin-to-win popup against an eligible randomized control, recording valid opt-ins and downstream purchases over a defined window. Verify that the offer matches the welcome and measure sync latency; no twenty-two-percent growth or thirty-minute sync result is established.</p>
       <p><strong>Scenario B — Exit intent overuse.</strong> Three competing Justuno popups fired on same PDP until global frequency cap wired — unsub spike dropped after reducing to one intent per session.</p>
       <p><strong>Scenario C — Capture-only architecture.</strong> Justuno handles popups; Sequenzy owns lifecycle — Justuno email tier disabled day one to avoid duplicate welcome with ESP.</p>
     </div>
@@ -222,7 +223,7 @@ const desc = description(site, 'apps/justuno');
     <div class="ledger-card">
       <p class="editorial-kicker">Operator handbook</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Justuno ops discipline</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Justuno wins capture experiments — popups, gamification, A/B on offer — not full lifecycle ESP at scale. Tag handoff to welcome branch under forty-five minutes is load-bearing.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Justuno wins capture experiments — popups, gamification, A/B on offer — not full lifecycle ESP at scale. Agree a measured handoff target with the ESP owner before launch, using the mapping and retry contract above; forty-five minutes is not a verified platform guarantee.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Compare privy-vs-justuno if capture is the only job; both lose when expected to run cart and winback alone.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Mobile capture rate below six percent triggers creative refresh, not more popups.</p>
     </div>
