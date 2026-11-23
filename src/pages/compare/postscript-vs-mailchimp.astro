@@ -13,19 +13,19 @@ const desc = 'Postscript vs Mailchimp for Shopify stores — SMS-native speciali
 const faqs = [
   {
     question: 'Is Postscript or Mailchimp better for Shopify SMS?',
-    answer: 'Postscript is SMS-native — compliance, two-way conversations, keyword opt-in, and cart recovery via text are the product. Mailchimp added SMS as an extension to its email platform — functional for moderate volume but lacks Postscript depth for DTC operators. Choose Postscript when SMS is a dedicated revenue channel. Use Mailchimp SMS only when text volume is low and consolidation beats specialization.',
+    answer: 'Compare the Shopify SMS workflows your store actually needs in Postscript and Mailchimp. Require demonstrations of consent capture, cart-event delivery, reply routing, opt-out handling, and scheduled promotions for the proposed region and account. A dedicated SMS operator may value different controls from a team consolidating channels. Low volume alone does not prove Mailchimp is suitable, and specialization alone does not prove Postscript performs better.',
   },
   {
     question: 'Can Mailchimp replace Postscript for a Shopify store?',
-    answer: 'Rarely at scale. Mailchimp SMS covers basic broadcasts and simple automations tied to email audiences. It does not match Postscript on TCPA tooling, conversational reply workflows, or Shopify-specific SMS campaign patterns. Mailchimp replaces Postscript only when SMS is under 10% of retention revenue and your team refuses another vendor login.',
+    answer: 'Replacement requires a requirement-by-requirement check of the proposed Mailchimp account against the current Postscript setup. Include supported destinations, capture methods, Shopify triggers, reply ownership, permissions, and peak campaigns. Document any integration or staffing gaps before cutover. Neither a retention-revenue percentage nor a preference for one login establishes equivalence, legal safety, or acceptable operating effort.',
   },
   {
     question: 'Should I keep Mailchimp for email and add Postscript for SMS?',
-    answer: 'Common architecture for Mailchimp-native stores outgrowing bundled SMS. Mailchimp owns newsletters, welcome series, and simple automations; Postscript owns text. Critical: sync suppressions and purchase events so cart email and cart SMS do not pile on after conversion. Many stores stay on Mailchimp too long for email — evaluate ESP upgrade separately from SMS decision.',
+    answer: 'A split stack needs a named owner for each channel and a tested path for purchase events and exclusions. Mailchimp email eligibility is not permission to send SMS through Postscript. Check that purchases stop the intended recovery steps, and separately verify SMS opt-outs and email unsubscribes. Evaluate an email migration on its own requirements rather than assuming adding an SMS supplier resolves email workflow gaps.',
   },
   {
     question: 'How does Postscript vs Mailchimp pricing compare for SMS?',
-    answer: 'Postscript: plan plus per-message — transparent spikes during sales. Mailchimp: contact-based plans plus SMS credits bundled into existing billing — looks convenient until promotional volume spikes. Model flash sale SMS explicitly; Mailchimp credits exhaust faster than teams expect when they treat SMS like email batch size.',
+    answer: 'Request current quotes for the same destinations, message lengths, send volumes, and peak calendar. Include applicable platform charges, SMS credits, carrier fees, overages, minimums, expiry rules, and integration maintenance. Model a normal month and a peak month separately. No verified evidence here establishes a price winner or a predictable credit-exhaustion outcome for either supplier.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Mailchimp or Postscript?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which integrates better with Shopify?',
-    answer: 'Postscript is Shopify DTC-first — cart, checkout, and browse triggers are core. Mailchimp Shopify sync handles products and orders adequately for email-centric stores but SMS triggering feels secondary. Stores with heavy Shopify behavioral segmentation for SMS favor Postscript; stores sending monthly email newsletters with occasional SMS promos tolerate Mailchimp.',
+    answer: 'Test the Shopify integration available in each proposed account using the same profiles and events. Check product and order data, abandoned-checkout triggers, consent fields, purchase exits, and delays before designing production flows. Inspect failures as well as successful events. An integration listing or Shopify-focused positioning does not by itself establish that a required field or trigger is available with equivalent timing.',
   },
   {
     question: 'Which has better deliverability and compliance for SMS?',
-    answer: 'Postscript leads on TCPA — keyword management, opt-out handling, quiet hours. Mailchimp SMS compliance exists but email-native teams underestimate SMS legal risk. If you imported email subscribers to SMS without proper opt-in, Postscript pre-send checks catch problems Mailchimp workflows may not emphasize.',
+    answer: 'This page does not establish superior delivery or legal compliance for either supplier. Review current supported regions, sender registration, opt-out processing, quiet-hour settings, and consent evidence. Test ineligible profiles without sending to them. Email subscription does not authorize SMS, and a pre-send check cannot replace lawful collection practices. Delivery rates also need comparable measured evidence rather than a vendor-category assumption.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Run keyword opt-in from Shopify popup, cart abandonment SMS with two-way reply, flash broadcast with quiet hours, and post-purchase cross-sell via text. Postscript should win all SMS-specific tests. Run Mailchimp email welcome and simple automation to confirm whether email migration is a separate project — Postscript does not solve Mailchimp email limitations.',
+    answer: 'Use isolated test profiles to check capture, cart recovery, a reply, and a scheduled promotion. Confirm purchase exits, channel-specific permission, opt-outs, and quiet-hour behavior before any live test. If comparing live recovery, use mutually exclusive eligible groups and a defined holdout; do not enable overlapping cart journeys. Evaluate Mailchimp email separately, and treat reported attribution as distinct from incremental sales.',
   },
 ];
 ---
@@ -61,7 +61,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Postscript vs Mailchimp for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Mailchimp is where many Shopify stores start; Postscript is where they land when SMS revenue justifies a second platform. We evaluated both through a vintage apparel brand clinging to Mailchimp for email while adding Postscript for drop alerts, a cookbook publisher trying Mailchimp SMS alone and hitting credit walls during a product launch, and a home decor shop delaying Postscript because "Mailchimp already has SMS."
+          Compare whether your Shopify SMS requirements fit the proposed Mailchimp account or call for a separate Postscript workflow. The examples below are proposed evaluations: a vintage apparel drop, a cookbook bundle launch and a home-decor cart journey. No merchant tests or measured outcomes are established here.
         </p>
       </header>
 
@@ -85,10 +85,10 @@ const faqs = [
           </thead>
           <tbody>
             <tr><td>Best for</td><td>SMS-native Shopify marketing</td><td>Email-first with optional SMS</td></tr>
-            <tr><td>Starting price</td><td>Usage-based plans</td><td>Free tier; paid from ~$13/mo</td></tr>
+            <tr><td>Starting price</td><td>Usage-based plans</td><td>Obtain current account quote</td></tr>
             <tr><td>Billing model</td><td>Plan + per-message</td><td>Contacts + SMS credits</td></tr>
             <tr><td>Email depth</td><td>Not included — pair required</td><td>Core product (limited ecommerce)</td></tr>
-            <tr><td>SMS depth</td><td>Best-in-class for Shopify</td><td>Basic broadcasts and automations</td></tr>
+            <tr><td>SMS depth</td><td>Verify required Shopify SMS controls</td><td>Basic broadcasts and automations</td></tr>
             <tr><td>Shopify behavioral triggers</td><td>Core design</td><td>Adequate for simple use cases</td></tr>
             <tr><td>Two-way SMS</td><td>Core strength</td><td>Limited</td></tr>
             <tr><td>Typical role</td><td>SMS layer alongside ESP</td><td>Primary ESP with bolt-on SMS</td></tr>
@@ -99,57 +99,57 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Merchants search "Postscript vs Mailchimp" when Mailchimp's SMS checkbox tempts them to avoid another subscription — or when Mailchimp SMS credits vanish during a launch and finance asks why Postscript exists. These tools overlap in name only: Mailchimp is an email platform that texts; Postscript is a text platform that assumes email lives elsewhere. Conflating them produces either overspending on Mailchimp credits or underinvesting in email migration.
+          A merchant comparing these tools should map the proposed email and SMS responsibilities before comparing subscriptions. Check which account supports the required destinations, event fields, replies and sending controls. A second supplier adds integration and operator work; one login does not establish equivalent workflows or lower total cost.
         </p>
         <p>
-          The vintage apparel brand ran Mailchimp for eight years — weekly newsletters, simple welcome automation, adequate for catalog storytelling. SMS drop alerts converted at 4.2x email on mobile traffic once Postscript went live. Mailchimp SMS tests months earlier generated 0.8% CTR on the same audience; the difference was tooling, not subscribers.
+          For a proposed vintage-apparel evaluation, keep weekly newsletters and catalog storytelling in the email baseline. Compare SMS drop alerts using equivalent eligible groups and a defined measurement window. Click-through and attributed sales alone cannot show that tooling caused a difference; audience selection, inventory and offer timing need controls.
         </p>
 
         <h2>Workflow test: flash sale broadcast</h2>
         <p>
-          Postscript broadcast to 28k SMS opt-ins for a 4-hour vintage drop — quiet hours, recency segmentation, real-time opt-out. Message cost: $1,650; attributed revenue: $24k. Mailchimp SMS broadcast to the same segment during a test month exhausted prepaid credits mid-send, paused the campaign, and required emergency credit purchase — unacceptable during timed inventory releases.
+          For an illustrative four-hour vintage drop to 28,000 eligible SMS subscribers, ask each supplier to demonstrate recency segmentation, quiet-hour handling, opt-outs and capacity. Obtain a quote for the same message lengths and destinations. Check what happens when a budget or credit limit is reached, including alerts, partial sends, retry ownership and duplicate prevention; no failure or revenue result is claimed.
         </p>
         <p>
-          The cookbook publisher learned the same lesson on a bundle launch: Mailchimp treated SMS like a small email batch until credits ran dry at hour two of a 48-hour promo. Postscript's per-message billing stung on the invoice but did not stop the send mid-flight.
+          Use a proposed 48-hour cookbook bundle promotion to model launch-day volume and replenishment rules. Record who monitors limits, who can pause the campaign and whether resuming can resend to already-contacted profiles. Compare both systems under the same peak assumptions rather than assuming a billing model guarantees uninterrupted delivery.
         </p>
 
         <h2>Workflow test: cart abandonment via SMS</h2>
         <p>
-          Postscript cart SMS fired at 20 minutes with product-specific short links. A shopper replied asking about international shipping; human reply closed a $340 cart Mailchimp's one-way SMS could not recover. Mailchimp cart SMS automation existed but lacked reply routing and Shopify variant dynamic fields the apparel brand needed for size-specific reminders.
+          For a synthetic cart worth $340, propose a reminder at twenty minutes with a product-specific link. Exercise a shopper reply about international shipping and document the human owner and response queue. Verify variant fields and reply routing in each proposed account; do not infer a recovered sale or unavailable capability from supplier positioning.
         </p>
         <p>
-          Suppression sync between Mailchimp email and Postscript SMS took engineering — purchase webhooks to both platforms, shared customer ID via email hash. Duplicate touches lasted ten days until fixed; document this integration before Black Friday, not during.
+          Assign an explicit owner for each email and SMS journey and verify event delivery to each sender. A purchase should exit the appropriate recovery queues using current order state, while channel-specific permission and opt-outs remain distinct. Test delayed and replayed webhooks for deduplication; do not assume a customer identifier alone coordinates suppression across vendors.
         </p>
 
         <h2>Workflow test: keyword opt-in from popup</h2>
         <p>
-          Postscript keyword flow from Shopify popup achieved 10.1% mobile opt-in with compliant double opt-in language. Mailchimp SMS signup forms collected numbers but TCPA documentation for keyword consent was thinner — fine for occasional promos, insufficient when SMS became 30% of retention revenue and legal reviewed consent artifacts.
+          For a proposed mobile popup and keyword test, inspect the exact disclosure, purpose, channel and consent evidence attached to the profile. Check withdrawal handling and collection records against the requirements applicable to the merchant. A higher opt-in rate does not establish lawful permission, and low send volume does not excuse missing evidence. No measured opt-in rate or comparative legal assessment is established.
         </p>
         <p>
-          The home decor shop stayed on Mailchimp SMS for fourteen months because setup was "already done." When they modeled Postscript ROI against lost drop revenue, the delay cost an estimated $18k in recoverable SMS sales — inertia is expensive.
+          In an illustrative home-decor evaluation, compare the effort of keeping the current SMS setup with a specialist trial. Measure operator work, all-in costs and contribution margin under equivalent conditions. No recoverable-sales estimate or loss from delaying migration is established here; attributed sales cannot be treated as sales caused by the platform.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
         <p>
-          Mailchimp contact pricing climbs with list size whether or not you send SMS; SMS credits add variable cost on top. Postscript separates platform from message fees — two line items finance can attribute. At 15k email contacts with 25k monthly SMS, Mailchimp all-in often looks cheaper until promotional spikes; Postscript total cost frequently wins above moderate SMS volume when credits exhaust predictably every quarter.
+          For a planning case with 15,000 email contacts and 25,000 monthly SMS messages, obtain current account-specific quotes. Compare the same destinations, message segments, campaign peaks and email scope. Include platform charges, carrier fees, credits, minimums, expiry, overages and integration maintenance. Neither volume nor a credit model alone establishes a cost winner.
         </p>
         <p>
-          Stack math for Mailchimp plus Postscript: $80–150/mo Mailchimp at 15k contacts plus $400–1,200/mo Postscript during heavy SMS quarters. Replacing Postscript with Mailchimp SMS saves the second subscription until revenue proves the specialization paid for itself — most DTC brands cross that line before 20k SMS subs.
+          Compare Mailchimp email plus Postscript SMS with the proposed consolidated Mailchimp scope on matched all-in terms. Include operator hours, migration work and the cost of maintaining event and exclusion delivery. Model both normal and peak months, and compare contribution margin using controlled incremental sales where available; no subscriber-count crossover is established.
         </p>
 
         <h2>Team fit: who should choose which</h2>
         <p><strong>Choose Mailchimp SMS (without Postscript) if:</strong></p>
         <ul>
-          <li>SMS is occasional — under 5k promotional messages monthly</li>
+          <li>SMS is occasional and the required volume and destination tests pass</li>
           <li>Your team will not operate a second platform regardless of ROI</li>
           <li>Email needs stay newsletter-simple without ecommerce flow depth</li>
-          <li>TCPA risk is low and two-way conversations are irrelevant</li>
+          <li>SMS permission evidence and sending controls pass your documented review</li>
         </ul>
         <p><strong>Choose Postscript (with Mailchimp or another ESP for email) if:</strong></p>
         <ul>
           <li>SMS drives drops, urgency, and mobile-first conversion</li>
           <li>Flash sales and cart recovery via text are revenue-critical</li>
-          <li>Compliance documentation and keyword opt-in are non-negotiable</li>
+          <li>Required permission records and keyword capture controls pass the same review for every candidate</li>
           <li>You plan to migrate email off Mailchimp eventually but need SMS now</li>
         </ul>
 
@@ -160,7 +160,7 @@ const faqs = [
 
         <h2>Verdict</h2>
         <p>
-          Postscript vs Mailchimp is not a either/or platform choice — it is whether SMS deserves specialization beyond Mailchimp's bolt-on. Mailchimp wins stores sending occasional texts from an email-centric workflow. Postscript wins when SMS revenue justifies dedicated tooling, compliance, and conversational recovery. The apparel brand paired them; the cookbook publisher abandoned Mailchimp SMS after one failed launch; the decor shop waited too long. If SMS exceeds 15% of retention revenue, run Postscript trials before the next drop — not after credit exhaustion.
+          Decide whether the demonstrated SMS workflow warrants a separate supplier alongside the email system. A consolidated account may simplify operations if its required controls pass; a split stack may be appropriate if verified capabilities justify its added cost and ownership burden. Use the apparel, cookbook and decor scenarios as planning cases, not evidence of supplier wins or losses. No retention-revenue threshold determines the choice.
         </p>
         <h2>Operator runbook: Mailchimp SMS bolt-on vs SMS-native platform</h2>
         <p>
@@ -174,12 +174,12 @@ const faqs = [
 
         <h2>Field scenario: $22k/mo crafts, Mailchimp-only delay</h2>
         <p>
-          SMS experimental — Mailchimp SMS "good enough" at 4% opt-in and 280 orders/mo. Postscript deferred until opt-in crosses 8% or orders 500/mo.
+          In an illustrative crafts-store case with 280 monthly orders, test occasional SMS against documented requirements before adding another platform. Record mobile capture quality, permission evidence, reply workload and costs. A future order increase can trigger another review, but neither an opt-in percentage nor order count proves that a supplier change will pay off.
         </p>
 
         <h2>Workflow test: Mailchimp journey SMS vs Postscript cart</h2>
         <p>
-          Run parallel cart on test profile. Postscript must beat Mailchimp on STOP handling, send-time optimization, and attributed RPR — document numbers for finance. Email handled separately — no Mailchimp email in final architecture when Postscript wins SMS.
+          Use isolated synthetic profiles to exercise each cart workflow without overlapping live journeys. Test STOP handling, purchase exits before dispatch, delayed event delivery and replay deduplication. Align attribution windows and message costs for reporting; a randomized no-message holdout is needed for causal incremental lift. Record results without requiring Postscript to win or presupposing an email migration.
         </p>
 
         <h2>Migration note: Mailchimp SMS → Postscript</h2>
@@ -196,14 +196,14 @@ const faqs = [
         </p>
         <h2>Parallel cart RPR test</h2>
         <p>
-          Postscript must beat Mailchimp SMS journey on STOP handling and RPR — document finance case 30-day trial.
+          Use mutually exclusive test profiles and the same cart fixtures for both candidates. Require current channel permission, purchase exits and STOP handling before considering reported revenue per recipient. Document a measurement window and cost basis; the trial has no predetermined winner and no measured result is claimed here.
         </p>
         <h2>Operator scoring sheet — Postscript vs Mailchimp</h2>
         <p>
-          Rate each platform 1–5 on: Shopify event usable without CSV export, suppression expressiveness on gift and wholesale edge cases, time to edit copy during mock sale window, flow-level revenue reporting finance trusts, migration risk from incumbent, and total cost at 2x projected volume including SMS if applicable. Highest sum wins only if no category scores 1 — a tool that fails suppression burns margin even when SMS recovery RPR and STOP handling looks perfect in demo.
+          Rate each platform 1–5 on: Shopify event usable without CSV export, suppression expressiveness on gift and wholesale edge cases, time to edit copy during mock sale window, flow-level attribution with documented windows and a separate incremental-lift evaluation, migration risk from incumbent, and total cost at 2x projected volume including SMS if applicable. Use the score to organize evidence; a failed mandatory suppression requirement blocks launch regardless of the total.
         </p>
         <p>
-          Document trial in one page: chosen tool, rejected runner-up, workflows launching week one (welcome plus cart minimum), metric proving success day thirty (recovery rate or revenue per recipient), rollback trigger if duplicate sends or unsub exceeds 0.9% weekly. Postscript wins when SMS recovery RPR and STOP handling changes Monday standups. Mailchimp wins when journey SMS afterthought remains load-bearing for your org shape twelve months forward.
+          Document the trial in one page: chosen tool, rejected runner-up, week-one welcome and cart workflows, measurement window and rollback owner. Set store-specific thresholds before testing for duplicate sends, opt-outs and operator effort. Treat recovery rate and revenue per recipient as reporting metrics, and use an eligible holdout for causal lift. The result should follow observed requirements rather than a predetermined supplier winner.
         </p>
 
         <h2>Field scenario: procurement committee narrow read</h2>
@@ -213,7 +213,7 @@ const faqs = [
 
         <h2>Peak season re-certification</h2>
         <p>
-          Sixty days before Black Friday, re-run suppression and deliverability checks only — not full feature re-evaluation. Verify: global promo pause while transactional continues; VIP segment excludes recent full-price buyers automatically; SMS and email share exclusion without manual export; deliverability placement stable after list sunset. Platform failing two of four stays off annual renew list regardless of Q3 product release notes. Pair-specific migration pause order in wiki — cart journey never parallel between old and new sender during cutover week.
+          As a proposed peak-season checkpoint, rerun suppression and delivery checks sixty days before Black Friday. Verify a promotional pause separately from any eligible transactional traffic; test VIP exclusions, recent-purchaser handling and event delivery to each sender. Inspect current channel permission immediately before dispatch and record queue ownership and replay deduplication. Investigate failures before renewal rather than using an arbitrary pass count. Document the cart cutover order so the old and new sender cannot both dispatch the same step.
         </p>
 
         <h2>Unit economics reminder</h2>
