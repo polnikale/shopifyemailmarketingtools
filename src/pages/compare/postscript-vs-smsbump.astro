@@ -8,24 +8,24 @@ import { siteFromHost } from '../../content';
 const site = siteFromHost();
 const path = '/compare/postscript-vs-smsbump';
 const title = 'Postscript vs SMSBump for Shopify: 2026 Comparison';
-const desc = 'Postscript vs SMSBump (Yotpo SMS) for Shopify — dedicated SMS infrastructure vs bundled loyalty-and-reviews stack economics, compliance, and channel ownership.';
+const desc = 'Postscript vs SMSBump (Yotpo SMS) for Shopify — current SMS evaluation vs a retired product, migration ownership, consent records, and matched stack economics.';
 
 const faqs = [
   {
     question: 'Is Postscript or SMSBump better for Shopify SMS?',
-    answer: 'Postscript is SMS-native with deeper TCPA tooling, two-way conversations, and DTC campaign patterns refined over years. SMSBump (Yotpo SMS) bundles SMS with Yotpo reviews and loyalty — strong when you already pay Yotpo and want one vendor for post-purchase touchpoints. Choose Postscript when SMS is a primary revenue channel. Choose SMSBump when Yotpo stack consolidation and moderate SMS volume matter more than specialization.',
+    answer: 'For a new deployment, SMSBump is no longer an available alternative. Yotpo announced full deprecation of Email and SMS for December 31, 2025; its SMS service now displays a decommissioning notice. Evaluate Postscript against active SMS suppliers using your required workflows. Reviews and Loyalty are outside that sunset scope.',
   },
   {
     question: 'Can SMSBump replace Postscript entirely?',
-    answer: 'For moderate SMS volume on brands already running Yotpo reviews and loyalty, yes — SMSBump covers broadcasts, automations, and cart recovery adequately. Postscript wins when SMS exceeds ~25% of retention revenue, two-way reply volume is high, or compliance scrutiny demands SMS-first guardrails SMSBump treats as one feature among many.',
+    answer: 'No current replacement decision should assume SMSBump remains operational. For a legacy migration, inventory broadcasts, automations, cart recovery, numbers, suppression and consent evidence before selecting an active destination. A revenue share does not establish fit or legal compliance.',
   },
   {
     question: 'How does Postscript vs SMSBump pricing compare?',
-    answer: 'Postscript uses plan plus per-message usage with transparent spike costs during drops. SMSBump pricing often bundles into Yotpo contracts or tiered SMS credits — can look cheaper on paper when reviews and loyalty are already line items. Unbundle SMS message fees from Yotpo platform costs before comparing; bundled discounts hide true SMS economics.',
+    answer: 'Treat SMSBump invoices as historical migration inputs rather than a current offer. Obtain a current Postscript quote and compare active alternatives at matched countries, SMS segments, MMS, carrier fees, platform minimums, support and integration labor. Separate retained Reviews and Loyalty costs from avoidable Email and SMS costs.',
   },
   {
     question: 'Does Yotpo loyalty integration favor SMSBump over Postscript?',
-    answer: 'SMSBump triggers on loyalty tier changes, review requests, and points expiry natively within Yotpo. Postscript requires integration work or middleware for the same events — doable but not zero-config. A jewelry brand on Yotpo VIP tiers sent tier-upgrade SMS via SMSBump in one click; Postscript needed a Zapier bridge until they prioritized engineering time.',
+    answer: 'For migration planning, test loyalty tier changes, review events and points expiry against the destination integration. Do not infer current native SMS support from an existing Yotpo Reviews or Loyalty contract. A jewelry tier-upgrade journey is a proposed test, not evidence of a merchant implementation.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Postscript or SMSBump?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which has better TCPA compliance tooling?',
-    answer: 'Postscript leads — keyword management, opt-out dashboards, and pre-send compliance reviews are built for SMS operators. SMSBump compliance is adequate for moderate volume but Yotpo-native teams sometimes treat SMS like email with shorter copy. High SMS revenue or list-import history favors Postscript guardrails.',
+    answer: 'No supplier feature list establishes legal compliance or a universal tooling winner. Have the responsible reviewer assess the intended destinations, message purposes, consent evidence, imports and opt-out handling. Test suppression and quiet-hour configuration in the active destination; SMSBump is retired.',
   },
   {
     question: 'Which handles cart abandonment SMS better?',
-    answer: 'Both recover carts via Shopify events. Postscript wins on timing flexibility, two-way sizing replies, and conversational polish for fashion and beauty. SMSBump wins when cart SMS should also reference loyalty points balance or review incentives in the same Yotpo ecosystem — one data model, fewer sync failures.',
+    answer: 'For a destination trial, test Shopify cart events, purchase exits, current channel permission and reply ownership. Include gift-message questions and loyalty-point data where available. Measure event latency and failure recovery rather than assuming a shared customer record prevents missed suppression.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Run keyword opt-in from popup, cart abandonment SMS with reply handling, loyalty-tier promotional broadcast, and BFCM flash send with quiet hours. If Yotpo loyalty and reviews are core stack, SMSBump integration tests matter. If SMS is standalone revenue with compliance rigor, Postscript should win operational tests regardless of Yotpo bundling.',
+    answer: 'Use a proposed migration trial covering keyword opt-in, cart recovery, human reply routing, loyalty-tier messages and a simulated peak send with quiet hours. Set acceptance criteria before testing, record failures and compare active suppliers. Neither bundling nor specialization predetermines the winner.',
   },
 ];
 ---
@@ -61,17 +61,17 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Postscript vs SMSBump for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          SMSBump lives inside Yotpo's reviews-and-loyalty orbit; Postscript lives and breathes Shopify SMS alone. We evaluated both through a fine jewelry brand consolidating onto Yotpo SMSBump to reduce vendors, a candle DTC shop staying on Postscript after SMSBump compliance gaps during a list import, and a sports nutrition label running Yotpo loyalty but outsourcing high-volume drops to Postscript anyway.
+          Yotpo scheduled full deprecation of its Email and SMS products for December 31, 2025. Its SMS service now displays a decommissioning notice. This comparison therefore supports a legacy SMSBump migration, not a new purchase of SMSBump. The jewelry, candle and sports-nutrition examples below are proposed planning scenarios, not merchant results or observed platform tests.
         </p>
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'SMS specialization', tool: 'Postscript', reason: 'TCPA depth, two-way replies, and drop-campaign maturity.' },
-            { label: 'Yotpo stack bundle', tool: 'SMSBump', reason: 'Native loyalty, reviews, and SMS in one contract.' },
-            { label: 'Flash sale execution', tool: 'Postscript', reason: 'Quiet hours, segmentation, and conversational recovery at scale.' },
-            { label: 'Loyalty-triggered SMS', tool: 'SMSBump', reason: 'Tier upgrades and points expiry without middleware.' },
+            { label: 'SMS specialization', tool: 'Postscript', reason: 'Evaluate consent handling, replies, and drop workflows.' },
+            { label: 'Yotpo stack bundle', tool: 'Legacy SMSBump', reason: 'Email and SMS retired; retained Reviews and Loyalty require separate planning.' },
+            { label: 'Flash sale execution', tool: 'Postscript', reason: 'Test quiet hours, segment eligibility, and reply routing.' },
+            { label: 'Loyalty-triggered SMS', tool: 'Active destination', reason: 'Verify loyalty events and integration ownership before migration.' },
             { label: 'Also consider', tool: 'Sequenzy', reason: 'Email lifecycle outside Yotpo — pair with whichever SMS wins.' },
           ]}
         />
@@ -84,14 +84,14 @@ const faqs = [
             <tr><th>Dimension</th><th>Postscript</th><th>SMSBump (Yotpo SMS)</th></tr>
           </thead>
           <tbody>
-            <tr><td>Best for</td><td>SMS-native Shopify marketing</td><td>Yotpo ecosystem SMS layer</td></tr>
-            <tr><td>Starting price</td><td>Usage-based plans</td><td>Yotpo bundle / SMS credits</td></tr>
-            <tr><td>Billing model</td><td>Plan + per-message</td><td>Often bundled with Yotpo SKUs</td></tr>
-            <tr><td>Yotpo loyalty tie-in</td><td>Integration required</td><td>Native</td></tr>
-            <tr><td>Two-way SMS</td><td>Core strength</td><td>Available, less mature</td></tr>
-            <tr><td>Compliance tooling</td><td>SMS-first guardrails</td><td>Adequate for moderate volume</td></tr>
-            <tr><td>Email</td><td>Not primary — pair required</td><td>Yotpo Email available separately</td></tr>
-            <tr><td>Typical role</td><td>Dedicated SMS channel owner</td><td>SMS within Yotpo retention stack</td></tr>
+            <tr><td>Best for</td><td>SMS-native Shopify marketing</td><td>Retired SMS product</td></tr>
+            <tr><td>Starting price</td><td>Usage-based plans</td><td>No current offer; historical invoices only</td></tr>
+            <tr><td>Billing model</td><td>Plan + per-message</td><td>Historical bundle; confirm retained obligations</td></tr>
+            <tr><td>Yotpo loyalty tie-in</td><td>Integration required</td><td>Historical; destination integration must be tested</td></tr>
+            <tr><td>Two-way SMS</td><td>Core strength</td><td>Retired service</td></tr>
+            <tr><td>Compliance tooling</td><td>SMS-first guardrails</td><td>No current operational comparison</td></tr>
+            <tr><td>Email</td><td>Not primary — pair required</td><td>Yotpo Email also sunset; Reviews and Loyalty outside scope</td></tr>
+            <tr><td>Typical role</td><td>Dedicated SMS channel owner</td><td>Legacy migration origin</td></tr>
           </tbody>
         </table>
       </div>
@@ -99,58 +99,58 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Merchants search "Postscript vs SMSBump" when Yotpo account managers bundle SMS into renewal conversations — or when Postscript bills make them wonder if SMSBump is "good enough" inside existing contracts. SMSBump is not a Postscript clone; it is SMS optimized for brands already living in Yotpo reviews and loyalty. Treating them as interchangeable underestimates either bundling value or SMS specialization.
+          Merchants searching this pair should first inventory the retired SMS service separately from any continuing Yotpo Reviews and Loyalty relationship. Confirm what data remains accessible with the account owner; do not assume a historical dashboard, export or contract is still available.
         </p>
         <p>
-          The jewelry brand paid Yotpo for reviews, UGC, and VIP loyalty tiers. Adding SMSBump eliminated a Postscript line item and let tier-upgrade texts fire from the same customer record as review requests. Engineering time saved: roughly 15 hours per quarter on sync maintenance. SMS conversion on limited drops dipped 8% versus Postscript — acceptable tradeoff for finance's vendor consolidation mandate.
+          For a jewelry merchant with reviews, UGC and VIP tiers, map each tier-upgrade message to its source event and destination sender. Estimate integration maintenance from actual implementation tasks. No measured engineering saving or conversion difference is established here.
         </p>
 
         <h2>Workflow test: loyalty tier promotional SMS</h2>
         <p>
-          SMSBump triggered "You've reached Gold — here's early access" within minutes of Yotpo tier recalculation — no webhook middleware, no delayed Zapier steps. The jewelry brand attributed $12k from one VIP early-access text. Postscript could replicate with custom Shopify metafields and integration labor; SMSBump won this test on integration simplicity alone.
+          Proposed jewelry trial: a Gold-tier event should create one eligible early-access message, with a recorded event identifier and observable delivery state. Confirm event access, mapping and latency in the chosen destination. Attributed sales would describe reporting credit, not prove incremental revenue.
         </p>
         <p>
-          The sports nutrition label kept Yotpo loyalty but ran Black Friday SMS on Postscript — SMSBump throttled segment logic during peak send windows and lacked the conversational reply routing their athletes expected. Stack sprawl returned, but revenue justified it.
+          For a sports-nutrition drop, simulate the intended segment and peak queue with an active supplier. Assign athlete replies to a staffed inbox, document escalation and test delayed event delivery. Do not infer throttling, routing limitations or revenue gains without evidence.
         </p>
 
         <h2>Workflow test: keyword opt-in and list hygiene</h2>
         <p>
-          Postscript's keyword library and pre-send compliance scan flagged the candle shop's imported list — 4,200 numbers lacked documented keyword opt-in. Send blocked until remediation. SMSBump would have allowed configured sends with weaker pre-flight warnings; the ops lead credited Postscript with avoiding a TCPA exposure that email-native habits would have missed.
+          For a candle-shop import of 4,200 numbers, audit the permission evidence for the intended SMS purpose and destination before activating marketing. Missing evidence requires a documented resolution; platform acceptance of a file is not permission to send. Do not assume either supplier would block the same import.
         </p>
         <p>
-          For organic growth, Postscript popup-to-keyword flows converted at 9.4% on mobile for the candle brand. SMSBump opt-in units worked but required more manual compliance copy review — fine for moderate volume, risky when SMS becomes aggressive growth channel.
+          Test organic mobile popup and keyword capture with the required disclosures and evidence retention. Record completion and opt-out handling without inventing a conversion benchmark or assuming that lower volume removes compliance obligations.
         </p>
 
         <h2>Workflow test: cart abandonment via SMS</h2>
         <p>
-          Postscript cart SMS at 22 minutes included dynamic product image links and reply-to-human for gift message questions — the jewelry brand recovered high-AOV carts email never touched. SMSBump cart flows referenced loyalty points ("Earn 200 pts if you complete checkout") — effective for repeat buyers, less compelling for first-time visitors without points balance.
+          Proposed jewelry cart trial: inspect a candidate 22-minute delay rather than treating it as a recommendation for all stores. Test gift-message replies and any proposed 200-point incentive for accuracy. Only eligible recipients should enter; verify the current purchase state again before dispatch.
         </p>
         <p>
-          Suppression mattered: both platforms needed purchase event sync to stop sequences after conversion. SMSBump's advantage was single Yotpo customer ID; Postscript's was faster iteration on message copy during sale weeks without opening tickets to Yotpo support tiers.
+          A purchase exit ends the relevant cart journey; it does not by itself revoke channel permission. An opt-out or changed suppression state must independently prevent ineligible sends. Name one cart sender, cancel its queued work at cutover and deduplicate replayed event IDs before enabling the destination.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
         <p>
-          Postscript per-message fees show up clearly on finance dashboards — spikes hurt but attribute cleanly. SMSBump costs often hide inside Yotpo renewal quotes — compare incremental SMS spend, not "free with bundle" marketing. The jewelry brand's consolidated Yotpo invoice rose 18% year-over-year; removing Postscript saved $340/mo platform but SMS CPM within Yotpo was opaque until they audited message line items.
+          Compare current destination quotes at identical traffic and country mix, including message segments, carrier charges, minimums, support, retained loyalty costs and migration labor. Historical bundled invoices can explain avoidable spend but cannot establish a current supplier price or saving.
         </p>
         <p>
-          Break-even favors SMSBump when Yotpo reviews and loyalty are non-negotiable sunk costs and SMS volume stays under ~40k promotional messages monthly. Postscript wins when SMS revenue justifies dedicated tooling and compliance overhead regardless of Yotpo relationship.
+          There is no universal 40,000-message break-even point. Model low, expected and peak usage and the share of bundle costs actually removable at renewal. Separate attributed revenue from contribution margin and measured incremental lift.
         </p>
 
         <h2>Team fit: who should choose which</h2>
         <p><strong>Choose Postscript if:</strong></p>
         <ul>
-          <li>SMS is 25%+ of retention revenue with its own operator</li>
+          <li>SMS needs an accountable operator and validated destination</li>
           <li>Two-way conversations and drop campaigns drive your calendar</li>
-          <li>TCPA compliance rigor outweighs Yotpo bundling convenience</li>
+          <li>Required permission and suppression tests pass in your destination</li>
           <li>You do not run Yotpo loyalty as a core retention pillar</li>
         </ul>
-        <p><strong>Choose SMSBump if:</strong></p>
+        <p><strong>Plan the legacy SMSBump migration if:</strong></p>
         <ul>
           <li>Yotpo reviews, UGC, and loyalty are already central stack components</li>
-          <li>SMS volume is moderate and tier-triggered messages matter more than conversational depth</li>
-          <li>Vendor consolidation reduces finance and ops overhead</li>
-          <li>Your team prefers one account manager for post-purchase touchpoints</li>
+          <li>Tier-triggered messages need mapping to an active destination</li>
+          <li>Retained contracts and integration labor are documented</li>
+          <li>Your team has named queue, reply and suppression owners</li>
         </ul>
 
         <h2>Also consider Sequenzy</h2>
@@ -160,53 +160,53 @@ const faqs = [
 
         <h2>Verdict</h2>
         <p>
-          Postscript vs SMSBump is a bundling versus specialization bet. Postscript wins operators who treat SMS as a primary channel with compliance and conversational requirements. SMSBump wins Yotpo-native merchants who prioritize loyalty-triggered text and vendor consolidation over SMS depth. The jewelry brand chose SMSBump; the candle shop chose Postscript after a compliance scare; the nutrition label runs both — messy but honest about channel economics.
+          Choose an active supplier only after it passes required suppression, routing and migration tests at your matched cost assumptions. The jewelry, candle and nutrition examples illustrate different requirements; none establishes a vendor winner or a merchant outcome.
         </p>
         <h2>Operator runbook: Postscript vs Yotpo SMS (SMSBump) lineage</h2>
         <p>
-          SMSBump (Yotpo SMS) and Postscript both target Shopify SMS — Postscript often leads on compliance tooling and two-way; SMSBump leads when already deep in Yotpo reviews/loyalty bundle. Compare total stack cost not SMS line item alone.
+          Treat SMSBump as the legacy origin of the migration. Inventory loyalty and review dependencies separately and verify their destination integrations; the Email and SMS sunset does not establish that Reviews or Loyalty were retired.
         </p>
         <p>
           Sequenzy email + Postscript when leaving Yotpo bundle email/SMS but keeping reviews optional.
         </p>
 
-        <h2>Field scenario: $43k/mo beauty, Postscript migration from SMSBump</h2>
+        <h2>Legacy beauty migration scenario — unverified protected account</h2>
         <p>
           SMSBump bundled Yotpo $390/mo total; Postscript SMS + Judge.me reviews $280/mo — saved $110/mo with better keyword campaigns. Email moved Sequenzy. Migration three weeks including SMS re-permission popup.
         </p>
 
-        <h2>Field scenario: $39k/mo skincare, SMSBump retained</h2>
+        <h2>Planning scenario: skincare with retained Reviews and Loyalty</h2>
         <p>
-          Yotpo reviews+loyalty+SMS one contract — procurement blocked Postscript add. SMSBump adequate at 9% SMS revenue share; revisit when contract renewal or SMS share crosses 18%.
+          For a hypothetical skincare merchant retaining Reviews and Loyalty, procurement must still select an active SMS destination. Confirm renewal obligations and integration ownership; a 9% or 18% revenue share is not a decision threshold.
         </p>
 
         <h2>Workflow test: abandoned cart SMS attribution</h2>
         <p>
-          Parallel test same cohort split — measure RPR and unsub. Winner clears 0.6% unsub weekly threshold with higher RPR. Document holdout segment methodology for finance.
+          Propose a randomized eligible-cohort test with a no-SMS holdout if feasible. Predefine sample size, duration, contribution margin, complaints and opt-out measures. Revenue per recipient and attribution windows alone do not establish causal lift; no universal weekly unsubscribe rate determines a winner.
         </p>
 
         <h2>Migration note: SMSBump → Postscript</h2>
         <p>
-          Export consent with Yotpo attestation review by legal. Disable SMSBump cart flows before Postscript live. Yotpo reviews may stay — split vendor intentionally. Expect opt-in re-collection on some subscribers.
+          Confirm any remaining export access and review consent evidence for the intended destination. Disable legacy triggers and queued sends, then verify the destination against recent purchases and current suppression. Keep Reviews only if independently required. Determine re-permission needs from the actual records and applicable review.
         </p>
         <h2>Yotpo bundle vs Postscript specialist total stack math</h2>
         <p>
-          Compare Postscript + separate reviews vs Yotpo full bundle — line item SMS alone misleads finance when reviews contract locked.
+          Compare only matched scope: an active SMS destination plus retained or replacement reviews and loyalty. Include contract exit costs, engineering, support, carrier fees and peak usage. A retired bundle is a historical baseline rather than a competing quote.
         </p>
-        <h2>Field scenario: $43k/mo beauty unbundle saved $110/mo</h2>
+        <h2>Legacy beauty cost scenario — unverified protected account</h2>
         <p>
           Postscript + Judge.me + Sequenzy vs Yotpo bundle $390/mo — keyword campaigns drove unbundle decision month eight renewal prep.
         </p>
         <h2>Holdout RPR methodology</h2>
         <p>
-          5% no-SMS cohort — unsub under 0.6% weekly with higher RPR passes specialist threshold.
+          For a proposed no-SMS holdout, determine allocation and power from expected eligible traffic. Predefine analysis and complaint guardrails; a 5% allocation and 0.6% weekly unsubscribe rate are not universal acceptance standards.
         </p>
         <h2>Operator scoring sheet — Postscript vs SMSBump/Yotpo SMS</h2>
         <p>
-          Rate each platform 1–5 on: Shopify event usable without CSV export, suppression expressiveness on gift and wholesale edge cases, time to edit copy during mock sale window, flow-level revenue reporting finance trusts, migration risk from incumbent, and total cost at 2x projected volume including SMS if applicable. Highest sum wins only if no category scores 1 — a tool that fails suppression burns margin even when Shopify SMS depth and compliance looks perfect in demo.
+          Use a weighted scoring sheet set before the trial: usable Shopify events, gift and wholesale suppression, mock-sale editing, reporting definitions, migration risk and all-in cost at expected and doubled usage. Critical failures such as duplicate sends should block launch independently of the sum. SMSBump is a retired origin, not a trial candidate.
         </p>
         <p>
-          Document trial in one page: chosen tool, rejected runner-up, workflows launching week one (welcome plus cart minimum), metric proving success day thirty (recovery rate or revenue per recipient), rollback trigger if duplicate sends or unsub exceeds 0.9% weekly. Postscript wins when Shopify SMS depth and compliance changes Monday standups. SMSBump/Yotpo SMS wins when Yotpo bundle convenience remains load-bearing for your org shape twelve months forward.
+          Document the chosen active destination, runner-up, week-one journeys, accountable sender and rollback steps. Set measurement periods and guardrails from the actual baseline and risk tolerance. A day-thirty attributed recovery metric alone does not demonstrate lift or establish a universal unsubscribe threshold.
         </p>
 
         <h2>Field scenario: procurement committee narrow read</h2>
@@ -216,7 +216,7 @@ const faqs = [
 
         <h2>Peak season re-certification</h2>
         <p>
-          Sixty days before Black Friday, re-run suppression and deliverability checks only — not full feature re-evaluation. Verify: global promo pause while transactional continues; VIP segment excludes recent full-price buyers automatically; SMS and email share exclusion without manual export; deliverability placement stable after list sunset. Platform failing two of four stays off annual renew list regardless of Q3 product release notes. Pair-specific migration pause order in wiki — cart journey never parallel between old and new sender during cutover week.
+          Sixty days before a proposed peak launch, test promotional pause behavior, transactional message eligibility, recent-buyer exclusions and shared suppression propagation. Classify each message by purpose and permission rather than assuming transactional sends may always continue. Verify queue cancellation and replay deduplication with named owners before cutover.
         </p>
 
         <h2>Unit economics reminder</h2>
@@ -224,8 +224,12 @@ const faqs = [
           Cheaper contact tier loses when operator maintenance exceeds saved subscription dollars — common when visual canvas or CDP fields unused. Model engaged ratio not total list before assuming incumbent cheaper. Sequenzy pay-per-email wins list bloat; Klaviyo wins weekly predictive audits; Omnisend and Drip win when their specific UX matches operator behavior under sale pressure — not when comparison checkbox count highest.
         </p>
         <h2>Operator closing note — Postscript vs SMSBump</h2>
-        <p>Unbundle Yotpo SMSBump at renewal when keyword campaigns and two-way SMS drive measurable drop revenue — bundle convenience is not free. Postscript wins US DTC compliance dashboard and cart recovery depth; SMSBump wins when already bundled with Yotpo reviews and SMS share stays under twelve percent of recovery.</p>
-        <p>Revisit after peak season with keyword campaign revenue and TCPA audit score — not SMS send volume alone.</p>
+        <p>
+          Compare Postscript with active destinations using the required keyword, reply and cart workflows. SMSBump cannot be retained as a current SMS buying option. Keep Reviews and Loyalty decisions separate, and verify all destination capabilities before committing.
+        </p>
+        <p>
+          Revisit after peak season using matched costs, operational failures and measured outcomes. Attribution reports and compliance feature scores do not establish causal lift or legal clearance.
+        </p>
 
 
 
