@@ -13,7 +13,7 @@ const desc = 'Sendlane vs Klaviyo for Shopify stores — guided ecommerce retent
 const faqs = [
   {
     question: 'Is Sendlane or Klaviyo better for a Shopify store doing $150k/mo?',
-    answer: 'Klaviyo wins when your team can maintain ecommerce-native flows — browse abandonment, predictive CLV, and segment-level revenue reporting are load-bearing. Sendlane wins when order volume justifies guided migration, hands-on onboarding, and ecommerce-first templates because internal bandwidth cannot support Klaviyo complexity alone. At $150k/mo with a skilled retention operator, Klaviyo competes on data depth. At $150k/mo exiting Klaviyo because nobody maintained flows for nine months, Sendlane\'s migration support can justify consideration.',
+    answer: 'Revenue alone does not decide the fit. Inventory cart, browse, welcome, post-purchase and winback requirements, the event fields each needs and who will maintain them. Compare current account capabilities and the onboarding scope actually included. A recovery-focused team and a team maintaining predictive or cross-channel rules can need different support at the same monthly revenue. Choose from observed workflow checks and matched all-in costs rather than a revenue boundary.',
   },
   {
     question: 'How does Sendlane vs Klaviyo pricing compare at 20,000 contacts?',
@@ -21,11 +21,11 @@ const faqs = [
   },
   {
     question: 'Which has better Shopify ecommerce automation?',
-    answer: 'Klaviyo by a margin on data maximums — real-time browse events, predictive CLV, catalog segmentation, and flow revenue attribution are native and mature. Sendlane covers cart, welcome, post-purchase, and winback with ecommerce-first templates and strong migration recreation — sufficient for most DTC catalogs but less depth on browse-by-collection and predictive segments.',
+    answer: 'Compare recovery using representative cart and browse events, viewed variants and completed purchases. Verify the current integration exposes the fields needed for creative and exits, then measure setup and maintenance effort with the responsible operator. Recheck current purpose/channel permission, suppression and purchases at dispatch. Inspect queued work and replay stable event-plus-step identifiers without live sends. Attributed recovery revenue alone does not establish causal lift or a vendor winner.',
   },
   {
     question: 'Can Sendlane help with migration from Klaviyo?',
-    answer: 'Yes — Sendlane positions guided migration for DTC brands leaving Klaviyo when complexity exceeded team capacity, not when features failed. Flow recreation, deliverability warm-up coaching, and quarterly performance reviews are core value props. Budget 2–4 weeks with guided support vs self-maintaining Klaviyo if the team has operator bandwidth.',
+    answer: 'Migration support and revenue continuity must be verified for your account; neither a fixed timeline nor a revenue guarantee follows from choosing a platform. Inventory flows, queued messages, sender domains, event mappings, and channel-specific permission records before cutover. Preserve opt-outs and suppression history, test browse and purchase events without live sends, and assign one sender to each workflow step. Pause old triggers and cancel or drain old queues before enabling replacements; reconcile current consent, purchases, and suppressions at dispatch. Use stable event and workflow-step identifiers to prevent replay duplicates. Stage eligible cohorts with monitoring and a rollback owner; rollback must clear replacement queues before restoring old triggers. Confirm the vendor support scope in writing and set timing from the migration inventory.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Sendlane or Klaviyo?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Does Klaviyo SMS matter vs Sendlane SMS?',
-    answer: 'Both offer SMS automations. Klaviyo bundles SMS with unified segments and email suppression — one platform for multichannel lifecycle. Sendlane includes SMS in visual automations with guided setup during onboarding. Choose Klaviyo when unified email-plus-SMS reporting matters. Choose Sendlane when migration support and human review matter more than browse depth.',
+    answer: 'Verify current SMS availability, destination coverage, number setup and onboarding scope for each account. Test channel-specific permission separately from email permission and apply current purpose eligibility, suppression, quiet-hour rules and purchase exits before dispatch. Assign one sender per step, inspect pending queues and deduplicate replayed events. Compare matched message and carrier costs plus operator effort; an SMS branch does not by itself establish incremental recovery.',
   },
   {
     question: 'Which platform handles Black Friday better?',
-    answer: 'Klaviyo offers segment-level VIP early access, recent purchaser suppression, holdout testing, and sunset tools refined over years of BFCM scale — critical when volume spikes 5x. Sendlane handles BFCM with ecommerce templates and onboarding support for suppression audits — competent with external eyes catching gaps internal teams normalize. Klaviyo wins edit safety for experienced operators; Sendlane wins when the team needs guided sale-week review.',
+    answer: 'Plan a non-sending sale-week rehearsal with VIP eligibility, recent-purchaser exclusions, overlapping cart and campaign queues, and a promotional pause that respects separately eligible transactional messages. Check current purpose/channel permission at dispatch and verify queue cancellation and replay deduplication. Record who can safely edit the rules and what vendor support is actually included. Set readiness criteria from the store baseline; no fixed volume multiplier or platform winner is established here.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Build welcome (branch by signup source), browse abandonment, three-step cart (winback suppression), post-purchase cross-sell, winback (VIP vs one-time buyer). Score time-to-live, browse depth needs, and whether your team will self-maintain Klaviyo or needs Sendlane guided support. If operator bandwidth exists and browse/predictive matter, lean Klaviyo. If migration complexity and maintenance neglect are constraints, lean Sendlane.',
+    answer: 'Propose welcome branching by signup source, cart with an active-winback exclusion, browse using known viewed products, post-purchase with gift-buyer handling, and winback with an explicit offer policy. Verify current purpose/channel permission, suppression and purchases at dispatch. Inspect paused queues and replayed event identifiers without live sends; require one sender per step and deduplication. Record safe editing effort and maintenance ownership, then compare matched all-in costs. No test winner or merchant outcome is established here.',
   },
 ];
 ---
@@ -99,7 +99,7 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Merchants search "Sendlane vs Klaviyo" when Klaviyo bills spike, flows break from neglect, or an agency recommends a guided alternative. The decision is rarely feature checklist — it is whether your team can maintain Klaviyo's depth or needs Sendlane's human safety net. The home goods store left Klaviyo not because browse abandonment failed but because nobody maintained flows for nine months and BFCM suppression was a manual panic. Sendlane's guided migration recreated four core journeys in two weeks with deliverability warm-up coaching included.
+          A migration evaluation should separate neglected workflows from missing capabilities. Inventory cart, welcome, browse and winback rules, their owners and their pending messages before obtaining onboarding scope. Require the vendor to identify which recreation and deliverability tasks are included; no two-week rebuild or completed home-goods migration is documented here.
         </p>
         <p>
           The pet supplies brand had the opposite profile: one retention owner who built browse abandonment by collection on Klaviyo, runs holdout tests quarterly, and edits winback logic before every promo. Sendlane's premium would have bought support they would not use. Klaviyo's browse recovery alone attributed $18k/mo — depth Sendlane templates could approximate but not exceed without equivalent operator investment.
@@ -107,18 +107,18 @@ const faqs = [
 
         <h2>Workflow test: browse abandonment</h2>
         <p>
-          Klaviyo browse flows segmented by collection viewed, time on site, and price tier — the pet supplies brand recovered high-margin freeze-dried treats separately from commodity litter with different creative and discount thresholds. Sendlane browse abandonment templates activated during migration with recommended two-step structure; customization for collection-level branching required onboarding specialist review versus self-serve Klaviyo segment builder depending on package level.
+          Propose browse fixtures for high-margin treats and commodity litter, including collection, product variant and purchase exits. Verify which fields each current integration exposes and what customization needs external help. Record creative accuracy and operator effort; no completed specialist-assisted migration or segmentation outcome is observed here.
         </p>
         <p>
-          For catalogs where browse recovery is 15%+ of email revenue, Klaviyo's depth is load-bearing. For stores where browse is secondary to cart and welcome, Sendlane's guided setup ships comparable outcomes faster with fewer operator hours.
+          Compare browse recovery using the same eligible audience, collection data and creative on Sendlane and Klaviyo. Include the operator time needed to maintain the workflow and confirm which onboarding work is included in the current agreement. A fifteen-percent attributed revenue share does not establish platform superiority or causal lift; no faster setup or comparable outcome has been observed here.
         </p>
 
         <h2>Workflow test: abandoned cart</h2>
         <p>
-          Both recovered carts effectively for $95–$160 AOV tests. Klaviyo's cart workflow integrated SMS suppression and recent purchaser exclusion with segment-level clarity — the beauty label A/B tested education vs 10% off with holdout reporting native to the platform. Sendlane cart templates shipped faster during migration with recommended three-step structure; quarterly performance reviews caught a VIP exclusion gap the home goods team had normalized for six months.
+          Propose a cart workflow with matched representative carts, education-versus-discount branches and recent-purchaser exits. Inspect email and SMS permission separately, including message-purpose eligibility. Check a VIP exclusion and an active-winback overlap using known fixtures before any live experiment; no recovered-cart result or discovered merchant defect is established here.
         </p>
         <p>
-          Cross-journey suppression — exclude shoppers in active winback — was achievable on both after proper setup. Klaviyo's visual rules made sale-week edits safer for skilled solo operators. Sendlane's external review value showed when internal teams lack bandwidth to audit before BFCM.
+          Test overlapping cart and winback journeys with one sender assigned per workflow step. Recheck current consent, suppression and purchases before dispatch; inspect pending queues when a journey pauses. Replay a stable event-plus-step identifier to confirm duplicate work is rejected. Record who audits the rules and which external review is actually included in the agreement.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
@@ -131,10 +131,10 @@ const faqs = [
 
         <h2>Shopify data depth in production</h2>
         <p>
-          Klaviyo's predictive CLV, catalog segmentation, and browse-by-collection maximums have no Sendlane equivalent at full depth. Sendlane covers standard ecommerce triggers well — cart, order, product, tags — with revenue attribution and A/B testing sufficient for most DTC catalogs under 2,000 SKUs with onboarding help for edge cases.
+          Verify predictive-field eligibility, collection data and branching on the current account rather than using catalog size as a proxy for integration depth. Test standard cart, order, product and tag inputs and record any workaround. A 2,000-SKU boundary does not establish which platform can support a catalog.
         </p>
         <p>
-          The home goods store's 120-day purchase cycle required trust sequences before promo — Sendlane migration included winback audit cadence quarterly; reactivation rate stable, unsubscribes down 22% after guided restructure. Klaviyo could achieve identical outcomes with a skilled operator; Sendlane compressed the learning curve with pattern libraries from comparable migrations.
+          For a home-goods catalog with a long purchase cycle, propose education before promotion and test a gift-buyer exclusion. Record who maintains winback timing and whether vendor review is included. No stable reactivation rate or twenty-two-percent unsubscribe reduction is established by this illustrative workload.
         </p>
 
         <h2>Team fit: who should choose which</h2>
@@ -160,7 +160,7 @@ const faqs = [
 
         <h2>Verdict</h2>
         <p>
-          Klaviyo wins when operator bandwidth exists and Shopify data depth — especially browse and predictive — is load-bearing. Sendlane wins when migration complexity, maintenance neglect, or retention investment justify guided platform economics. The pet supplies brand thrived on Klaviyo autonomy. The home goods store needed Sendlane's migration safety net. The beauty label fixed Klaviyo hygiene without switching. Run the five-flow test and honestly assess whether your team will maintain workflows monthly — pick the platform that matches team shape, not the one with the better sales demo.
+          Choose after running welcome, cart, browse, post-purchase and winback checks with the responsible operator. Compare actual event coverage, safe editing and the support needed to keep rules current. The home-goods, pet-supplies and beauty examples are proposed workloads; no merchant success or hygiene outcome has been observed. Match all-in costs and measure incremental margin separately from attributed revenue.
         </p>
         <h2>Operator runbook: unified canvas vs Shopify CDP</h2>
         <p>
@@ -177,12 +177,12 @@ const faqs = [
 
         <h2>Field scenario: $78k/mo skincare, Klaviyo win</h2>
         <p>
-          780 SKUs browse-by-collection revenue 13% email-attributed. Sendlane could not replicate collection triggers cleanly. Klaviyo migration twelve weeks; Sendlane retired post-peak.
+          For an illustrative skincare catalog, verify collection and variant fields and inspect the maintenance cost of any workaround. Compare browse creative and purchase exits on equivalent records. No thirteen-percent revenue contribution or twelve-week migration has been documented here.
         </p>
 
         <h2>Workflow test: collection browse trigger</h2>
         <p>
-          Klaviyo should fire with collection merge tags; Sendlane document workaround or honest fail. Purchase suppression timing under 10 minutes both platforms.
+          Propose a collection-browse check using known viewed products and verify the exact event fields available to Sendlane and Klaviyo. Confirm the message selects the intended variant, exits after purchase and respects current purpose/channel permission. Test late and replayed events without sending to customers; inspect queue cancellation and stable-event deduplication rather than assuming a ten-minute suppression target is sufficient.
         </p>
 
         <h2>Migration note: Sendlane → Klaviyo</h2>
@@ -195,7 +195,7 @@ const faqs = [
         </p>
         <h2>Field scenario: $78k/mo skincare Klaviyo catalog complexity</h2>
         <p>
-          780 SKUs collection browse 13% email revenue — Sendlane workaround insufficient; Klaviyo migration twelve weeks post-peak.
+          Treat skincare collection browsing as a proposed event-coverage test. Verify product and collection mappings, purchase exits and workaround ownership before estimating a migration schedule. Neither catalog size nor attributed revenue share establishes incremental lift.
         </p>
         <h2>Sequenzy cost alternative</h2>
         <p>
@@ -206,7 +206,7 @@ const faqs = [
           Rate each platform 1–5 on: Shopify event usable without CSV export, suppression expressiveness on gift and wholesale edge cases, time to edit copy during mock sale window, flow-level revenue reporting finance trusts, migration risk from incumbent, and total cost at 2x projected volume including SMS if applicable. Highest sum wins only if no category scores 1 — a tool that fails suppression burns margin even when canvas SMS unified mid-market looks perfect in demo.
         </p>
         <p>
-          Document trial in one page: chosen tool, rejected runner-up, workflows launching week one (welcome plus cart minimum), metric proving success day thirty (recovery rate or revenue per recipient), rollback trigger if duplicate sends or unsub exceeds 0.9% weekly. Sendlane wins when canvas SMS unified mid-market changes Monday standups. Klaviyo wins when browse CDP predictive remains load-bearing for your org shape twelve months forward.
+          Record a proposed evaluation with welcome, cart, browse, post-purchase and winback journeys, the responsible operator and a rollback owner. During cutover, assign one sender to each journey and inspect paused and queued work before its replacement starts. Keep reply ownership explicit and distinguish consent withdrawal from purchase exits. Set review criteria from the store baseline instead of using a universal weekly unsubscribe threshold. Compare subscription, SMS/carrier fees, onboarding, integrations and maintenance on the same workload before choosing.
         </p>
 
         <h2>Field scenario: procurement committee narrow read</h2>

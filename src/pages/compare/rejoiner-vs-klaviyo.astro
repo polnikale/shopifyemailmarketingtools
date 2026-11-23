@@ -13,7 +13,7 @@ const desc = 'Rejoiner vs Klaviyo for Shopify — automated retargeting focus vs
 const faqs = [
   {
     question: 'Is Rejoiner or Klaviyo better for a Shopify store doing $80k/mo?',
-    answer: 'At $80k/mo with a lean team, Rejoiner often ships cart, browse, and post-purchase recovery faster because the product assumes ecommerce retargeting is the job. Klaviyo wins when you need predictive CLV, collection-level browse segmentation, and SMS in one stack. Rejoiner suits recovery-first operators; Klaviyo suits retention owners who audit segments weekly.',
+    answer: 'Revenue alone does not decide the fit. Inventory cart, browse, welcome, post-purchase and winback requirements, the event fields each needs and who will maintain them. Compare current account capabilities and the onboarding scope actually included. A recovery-focused team and a team maintaining predictive or cross-channel rules can need different support at the same monthly revenue. Choose from observed workflow checks and matched all-in costs rather than a revenue boundary.',
   },
   {
     question: 'How does Rejoiner vs Klaviyo pricing compare at 20,000 contacts?',
@@ -21,11 +21,11 @@ const faqs = [
   },
   {
     question: 'Which has better abandoned cart recovery?',
-    answer: 'Both recover carts well. Rejoiner was built around browse and cart retargeting — dynamic product blocks, session stitching, and recovery-first templates are defaults. Klaviyo adds predictive discount sensitivity, cross-flow suppression visibility, and SMS branching at hour six. Rejoiner wins on speed-to-live; Klaviyo wins on conditional depth at scale.',
+    answer: 'Compare recovery using representative cart and browse events, viewed variants and completed purchases. Verify the current integration exposes the fields needed for creative and exits, then measure setup and maintenance effort with the responsible operator. Recheck current purpose/channel permission, suppression and purchases at dispatch. Inspect queued work and replay stable event-plus-step identifiers without live sends. Attributed recovery revenue alone does not establish causal lift or a vendor winner.',
   },
   {
     question: 'Can I migrate from Rejoiner to Klaviyo without losing revenue?',
-    answer: 'Yes. Export contacts with consent timestamps, rebuild welcome and cart first, run parallel two weeks with strict suppression on order ID. Rejoiner session-based browse triggers need Klaviyo browse event configuration — budget extra setup time. Pause Rejoiner flows before enabling Klaviyo equivalents to avoid duplicate cart emails.',
+    answer: 'Migration support and revenue continuity must be verified for your account; neither a fixed timeline nor a revenue guarantee follows from choosing a platform. Inventory flows, queued messages, sender domains, event mappings, and channel-specific permission records before cutover. Preserve opt-outs and suppression history, test browse and purchase events without live sends, and assign one sender to each workflow step. Pause old triggers and cancel or drain old queues before enabling replacements; reconcile current consent, purchases, and suppressions at dispatch. Use stable event and workflow-step identifiers to prevent replay duplicates. Stage eligible cohorts with monitoring and a rollback owner; rollback must clear replacement queues before restoring old triggers. Confirm the vendor support scope in writing and set timing from the migration inventory.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Rejoiner or Klaviyo?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Does Rejoiner handle replenishment and winback?',
-    answer: 'Rejoiner supports post-purchase and winback templates but the product DNA is recovery, not full lifecycle orchestration. Klaviyo offers richer replenishment by SKU, predicted reorder dates, and winback splits by CLV decile. For consumables with complex reorder cadence, Klaviyo is safer long-term. For stores where 70% of email revenue is cart and browse recovery, Rejoiner stays sufficient.',
+    answer: 'Test replenishment and winback using known SKU purchases, irregular reorder intervals and gift buyers. Verify the current account supports the required events and any predictive fields before relying on them. Compare the operator effort needed to maintain exclusions and timing. A seventy-percent attributed recovery share does not establish sufficiency, and attributed revenue is not causal lift.',
   },
   {
     question: 'Which platform handles Black Friday better?',
-    answer: 'Klaviyo offers VIP early access segments, recent purchaser suppression, holdout testing, and predictive decile targeting when send volume spikes 4–8x. Rejoiner handles sale-week cart recovery reliably but lacks Klaviyo-grade broadcast segmentation for promotional drops. Recovery-heavy BFCM strategies lean Rejoiner; full-funnel sale orchestration leans Klaviyo.',
+    answer: 'Plan a non-sending sale-week rehearsal with VIP eligibility, recent-purchaser exclusions, overlapping cart and campaign queues, and a promotional pause that respects separately eligible transactional messages. Check current purpose/channel permission at dispatch and verify queue cancellation and replay deduplication. Record who can safely edit the rules and what vendor support is actually included. Set readiness criteria from the store baseline; no fixed volume multiplier or platform winner is established here.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Build welcome (branch by signup source), abandoned cart (exclude active winback), browse abandonment (collection filter), post-purchase (gift buyer exclusion), and winback (discount-sensitive split). Score time-to-live, cross-flow suppression clarity, and whether your marketer can edit logic during a flash sale. Rejoiner should win on recovery speed; Klaviyo should win on data granularity.',
+    answer: 'Propose welcome branching by signup source, cart with an active-winback exclusion, browse using known viewed products, post-purchase with gift-buyer handling, and winback with an explicit offer policy. Verify current purpose/channel permission, suppression and purchases at dispatch. Inspect paused queues and replayed event identifiers without live sends; require one sender per step and deduplication. Record safe editing effort and maintenance ownership, then compare matched all-in costs. No test winner or merchant outcome is established here.',
   },
 ];
 ---
@@ -99,7 +99,7 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Rejoiner and Klaviyo both sync Shopify orders, products, and cart events. The fork is scope. Rejoiner assumes your highest-ROI email work is bringing back people who already showed intent — cart abandoners, product viewers, category browsers. Klaviyo assumes retention is a data platform problem where every touchpoint feeds segmentation for the next quarter. Neither framing is wrong; the outdoor gear brand proved Rejoiner's narrow focus paid off when 34% of attributed email revenue came from browse and cart alone.
+          For a recovery-first evaluation, trace Shopify orders, viewed products and cart events into each candidate workflow. Check which identifiers survive session changes and which fields can actually select creative or exit a journey. A large attributed browse-revenue share may explain why recovery receives attention, but does not prove that a platform caused those orders or that recovery should replace lifecycle work.
         </p>
         <p>
           The beauty DTC had the opposite problem: 22k profiles, $341/mo Klaviyo bill, and a retention owner spending four hours weekly on segments nobody acted on. They did not need more predictive fields — they needed fewer profiles and clearer replenishment timing. Rejoiner would have been cheaper for recovery-only; Klaviyo still won once they sunset stale popup leads and focused on purchaser-only segments. Tool fit follows operational reality, not feature matrices.
@@ -107,7 +107,7 @@ const faqs = [
 
         <h2>Merchant scenario: outdoor gear at $88k/mo</h2>
         <p>
-          This catalog had high browse-to-cart friction — $220 AOV tents and packs where shoppers compared specs for days. Browse abandonment drove more recoverable sessions than classic cart abandonment. Rejoiner's browse retargeting went live in four days with dynamic product grids from viewed SKUs. Klaviyo required browse event configuration and collection filters the solo marketer deferred for six weeks.
+          For an illustrative outdoor catalog selling considered purchases such as tents and packs, propose a browse journey that distinguishes product viewers from cart abandoners. Use viewed SKU and variant fixtures, repeat visits and completed orders to check creative selection and exits. Measure configuration effort in your own trial rather than assigning either vendor a four-day or six-week setup result.
         </p>
         <p>
           At month three, Rejoiner attributed $14.2k monthly from browse plus cart combined. Klaviyo trial on the same traffic recovered marginally more on high-CLV segments but took eleven days to configure equivalent browse logic. The brand stayed on Rejoiner — not because Klaviyo lacked capability, but because recovery speed beat CDP depth for their team size. When they hit $150k/mo and hired a retention specialist, Klaviyo re-entered the conversation.
@@ -115,18 +115,18 @@ const faqs = [
 
         <h2>Workflow test: abandoned cart</h2>
         <p>
-          Both platforms recovered $95–160 AOV carts effectively. Rejoiner activated a three-email cart series with product blocks and session-aware timing in under three hours. Klaviyo matched outcome with more branches: exclude customers in active winback, cap discount by predicted sensitivity, add SMS at hour six for VIP profiles.
+          Propose a three-email cart test using representative carts and known purchase events. Check product blocks, an active-winback exclusion and discount caps. Add an SMS branch only for recipients with the relevant current permission and supported regional setup. Treat any predicted discount sensitivity as a capability to verify, not a required field assumed available in every account.
         </p>
         <p>
-          Cross-journey suppression — exclude shoppers already in replenishment — was clearer in Klaviyo flow analytics after setup. Rejoiner handled basic purchase suppression but required operator discipline when multiple automations ran concurrently. For sale-week edits, Klaviyo rewarded teams who documented rules; Rejoiner rewarded teams who kept automation count low.
+          For overlapping cart and replenishment journeys, assign one sender to each step and recheck current purpose/channel permission, suppression and purchases before dispatch. Pause new triggers and inspect or cancel queued work before enabling a replacement. Replay a stable event identifier in a non-sending test and verify that the same workflow step is not enqueued twice.
         </p>
 
         <h2>Workflow test: browse abandonment</h2>
         <p>
-          Browse abandonment is where Rejoiner earns its reputation. The furniture shop's warehouse sale had 40% of sessions ending on product pages without add-to-cart. Rejoiner browse emails with dynamic room-scene imagery recovered 8.3% of eligible sessions within two weeks. Klaviyo achieved similar recovery after browse event setup and collection-level filters — better for merchandising iteration long-term, slower for launch-deadline merchants.
+          For a furniture catalog approaching a warehouse sale, propose a browse test with room collections, viewed variants and a later purchase. Verify that data used to select a room-scene message is actually available in each integration. Measure eligible-recipient conversion on matched windows; no 8.3% recovery result or two-week trial is documented here.
         </p>
         <p>
-          For catalogs under 400 SKUs where browse recovery is the primary email job, Rejoiner's defaults often beat Klaviyo's blank canvas. For 2,000+ SKU stores iterating browse creative weekly against collection performance, Klaviyo's catalog sync wins.
+          Evaluate browse recovery using your actual catalog: a shopper viewing several tent variants, a furniture shopper returning to a room collection and a gift buyer who has already purchased need different exits and creative. Record which viewed product and variant reaches each message, whether collection data is available and how late order events cancel pending sends. SKU count alone does not establish a winner; these are proposed checks, not observed vendor results.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
@@ -139,7 +139,7 @@ const faqs = [
 
         <h2>Shopify data depth in production</h2>
         <p>
-          Klaviyo's predictive CLV changed winback strategy for the beauty DTC once they cleaned their list — education-first sequences for high-CLV deciles, aggressive offers only for predicted discount-sensitive profiles. Rejoiner winback templates work but lack native predictive splits. For irregular reorder cadence and gift-buyer exclusion at scale, Klaviyo's flow filters are safer. For stores where browse and cart recovery dominate the P&L, Rejoiner's integration depth is sufficient.
+          For beauty replenishment, verify which predictive fields are available and appropriate for the account history. Test education-first messaging, gift-buyer exclusion and irregular reorder intervals against known records. A field being present does not establish that it improves outcomes; compare incremental margin and maintenance effort before relying on predictive splits.
         </p>
 
         <h2>Team fit: who should choose which</h2>
@@ -152,7 +152,7 @@ const faqs = [
         </ul>
         <p><strong>Choose Klaviyo if:</strong></p>
         <ul>
-          <li>You have 1,000+ monthly orders and a retention owner who audits segments weekly</li>
+          <li>You have a retention owner who can maintain the required segments and verify their value; order count alone does not decide fit</li>
           <li>Predictive analytics and browse segmentation justify profile pricing</li>
           <li>Native SMS plus email with shared suppression is non-negotiable</li>
           <li>Replenishment, winback, and VIP programs need the same platform as recovery</li>
@@ -196,11 +196,11 @@ const faqs = [
         </p>
         <h2>Legacy ESP renewal vs CDP migration ROI</h2>
         <p>
-          Rejoiner embedded workflows sunk cost — parallel Klaviyo browse test often justifies migration at 800+ orders/mo despite agency quote sticker shock.
+          Inventory embedded Rejoiner workflows before evaluating a migration. Separate avoidable future maintenance from sunk setup cost, then compare verified replacement capabilities and matched all-in quotes. An 800-order threshold does not establish migration ROI.
         </p>
         <h2>Field scenario: $58k/mo outdoor nine-week migration</h2>
         <p>
-          Klaviyo browse beat Rejoiner cart 11%; break-even month five post-peak avoidance strategy.
+          Treat the outdoor migration as an evaluation plan: compare browse and cart on equivalent eligibility, include peak-season constraints and record implementation costs. Do not infer an eleven-percent lift or a month-five break-even without attributable evidence and an incremental-margin analysis.
         </p>
         <h2>Sequenzy lighter exit</h2>
         <p>
@@ -208,18 +208,18 @@ const faqs = [
         </p>
         <h2>Browse workflow pass/fail</h2>
         <p>
-          Collection-level trigger — Klaviyo native benchmark Rejoiner must match or migrate.
+          Verify a collection-level trigger using actual integration fields and viewed-product fixtures. Record any workaround and its owner; a missing collection field does not automatically prove that the entire platform must be replaced.
         </p>
         <h2>Migration timing against peak</h2>
         <p>
           Rejoiner to Klaviyo nine-week SMB benchmark includes avoiding cutover two weeks before Black Friday — pause at week six if peak imminent. Sequenzy 2–3 week alternative when browse depth not required — evaluate before $18k agency Klaviyo quote accepted on fear alone.
         </p>
         <h2>Operator closing note — Rejoiner vs Klaviyo</h2>
-        <p>Browse collection test is binary Klaviyo advantage — Rejoiner renew only if test not revenue-relevant at your SKU count. Rejoiner wins single-minded cart recovery under 600 SKUs; Klaviyo wins catalog breadth and browse abandonment above that threshold.</p>
-        <p>Revisit after peak season with collection browse revenue as percent of email-attributed GMV — if above eight percent, Rejoiner alone is leaving money on table.</p>
+        <p>Compare Rejoiner and Klaviyo on the browse events your store actually receives. Require a documented path from viewed product to segment, creative and purchase exit, and distinguish a missing integration field from a missing platform feature. Record who maintains any workaround and its recurring effort. Neither a 600-SKU boundary nor a catalog-size rule establishes which service will fit.</p>
+        <p>After peak season, reconcile collection-browse attribution on matched windows and deduplicate orders credited to cart, browse and campaigns. Attributed GMV is not causal lift; use a suitable randomized holdout where feasible and disclose uncertainty. Include subscription, SMS, migration, agency and ongoing operator costs before treating a reported revenue share as a reason to migrate.</p>
         <h2>Cart specialist hygiene — Rejoiner to Klaviyo migration</h2>
         <p>
-          Rejoiner operators migrating to Klaviyo: export cart recovery performance baseline before cutover — finance needs pre-migration recovery rate not vendor promise. Sunset unengaged profiles before Klaviyo import; Rejoiner's list often smaller but Klaviyo bills all profiles. Warm Klaviyo domain on welcome and cart two weeks before scaling browse abandonment — Rejoiner never sent browse volume, inbox providers notice the shift. Hard-pause Rejoiner cart before Klaviyo cart enables; parallel recovery is P1. Week four review: browse flow revenue must justify Klaviyo premium over Rejoiner cart-only economics.
+          Before migrating, export a recovery baseline with eligible recipients, attribution windows and deduplicated orders. Preserve opt-outs and channel-specific permission when cleaning records; suppression must not disappear with a profile deletion. Confirm the destination billing definition and stage eligible volume according to observed delivery health. Assign one sender per step, cancel or drain old queues, and reconcile current purchases at dispatch. Judge recurring cost and incremental margin over a suitable observation period rather than requiring a universal week-four revenue target.
         </p>
 
 
