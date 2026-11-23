@@ -13,19 +13,19 @@ const desc = 'Privy vs Drip for Shopify stores — popup capture and basic autom
 const faqs = [
   {
     question: 'Is Privy or Drip better for a Shopify store doing $45k/mo?',
-    answer: 'Drip wins when you have 800+ subscribers, need cart recovery with custom branching, and an operator who maintains visual workflows monthly. Privy wins when capture rate is under 2% and you need popups plus adequate welcome and cart in one app today. At $45k/mo, most merchants need Drip for lifecycle — or Privy plus Drip with clear ownership boundaries.',
+    answer: 'Revenue and subscriber count do not establish fit. Compare capture, welcome, cart and post-purchase requirements with the same eligible audience. Test the actual branching and editing work your operator needs; no universal capture threshold determines the winner.',
   },
   {
     question: 'Can Privy replace Drip for email automation?',
-    answer: 'No past ~400 orders/month for most catalogs. Privy handles basic welcome and cart saver campaigns. Drip offers visual canvas logic, tag-driven branches, workflow A/B tests, and revenue attribution operators expect at $45k+ monthly revenue. Stores outgrow Privy email when post-purchase, winback, and cross-journey suppression become strategic.',
+    answer: 'It depends on required events, branches and suppression rules. Prototype the same welcome, cart, post-purchase and winback journeys in both accounts. Check field availability and current entitlements rather than assuming that a monthly order threshold forces migration.',
   },
   {
     question: 'How does Privy vs Drip pricing compare at 10,000 contacts?',
-    answer: 'Privy scales on sessions plus email sends — often $50–90/mo at moderate traffic with 10k profiles. Drip at 10k people typically lands $100–170/mo. Privy looks cheaper until traffic spikes; Drip looks expensive until you value operator time saved on custom logic. Combined Privy capture plus Drip lifecycle is common — model TCO together.',
+    answer: 'Obtain matched current quotes for 10,000 stored and mailable contacts, expected sends and peak page views. Privy email uses mailable contacts; standalone displays use page views. Verify Drip billing eligibility and send allowances. Include both subscriptions, integrations, SMS, support and operator labor before comparing total cost.',
   },
   {
     question: 'Should I use Privy and Drip together?',
-    answer: 'Yes, often. Privy owns onsite capture; Drip owns welcome-through-winback with visual workflow control. Pass signup source metadata so Drip welcome branches correctly. Disable Privy email automations once Drip journeys go live — duplicate sends destroy deliverability. Capture solved is not retention solved.',
+    answer: 'A split stack can work with explicit ownership. Transfer signup source and purpose-specific channel permission, not just an audience tag. Pause old enrollment and inspect queued messages before activating new journeys. Assign capture, welcome, cart, retries and reply handling to named owners; replay events to verify deduplication.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Privy or Drip?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which has the better workflow builder?',
-    answer: 'Drip decisively for post-capture lifecycle. Visual canvas with explicit nodes for cart value splits, tag exclusions, and A/B path tests. Privy\'s automation UI is template-driven with low branching visibility — fine for welcome and cart, inadequate for winback with discount-sensitive splits.',
+    answer: 'Evaluate builder fit with your actual branches. Drip provides visual workflows, but visual clarity alone does not prove safe execution. Test current purchase and suppression state before each delayed marketing step, missing fields, retries and edits during a mock sale. Record operator effort and failures in both tools.',
   },
   {
     question: 'Which has better popup tools?',
-    answer: 'Privy decisively. Exit intent, gamification, cart saver bars, and popup tests are Privy\'s core. Drip offers signup forms but they are secondary — not competitive for session-to-subscriber optimization. If popup conversion is a KPI, Privy belongs in the stack regardless of Drip.',
+    answer: 'Privy is a capture-focused candidate, but do not assume Drip forms cannot meet the requirement. Verify the current popup options, targeting and plan access in both accounts. Compare the same offer and eligible exposure rules on desktop and mobile, including confirmation and withdrawal behavior.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Measure session-to-subscriber rate first. Under 2%: Privy. Above 2% with weak cart recovery: Drip. Build welcome, cart, post-purchase, and winback in Drip — Privy only wins if capture remains the binding constraint. Score cross-journey suppression edit safety during sale week.',
+    answer: 'Run a proposed matched test of capture, welcome, cart, post-purchase and winback. Include withdrawal, a purchase during queue delay, a duplicate webhook and missing source metadata. Record queue and reply ownership, implementation work and all-in cost. Separate attributed orders from incremental lift measured with an appropriate holdout.',
   },
 ];
 ---
@@ -60,9 +60,7 @@ const faqs = [
       <header class="max-w-4xl">
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Privy vs Drip for Shopify email</h1>
-        <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Capture infrastructure versus workflow canvas control. Privy optimizes session-to-subscriber conversion with popups and basic automations. Drip optimizes post-opt-in revenue with visual behavior-based journeys operators can audit and edit. We stress-tested both on a $45k/mo specialty coffee roaster with irregular reorder timing, a $58k/mo outdoor gear brand pairing Privy capture with Drip lifecycle, and a $31k/mo vitamin DTC that stayed Privy-only six months too long.
-        </p>
+        <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">These hypothetical evaluation scenarios compare capture and workflow control: a $45k/mo specialty coffee roaster with irregular reorder timing, a $58k/mo outdoor gear brand considering a split stack, and a $31k/mo vitamin DTC reviewing post-purchase work. No merchant stress tests or measured outcomes are claimed. Validate the required events, permissions and operator work in the actual accounts.</p>
       </header>
 
       <div class="mt-12 max-w-4xl">
@@ -70,7 +68,7 @@ const faqs = [
           picks={[
             { label: 'List capture', tool: 'Privy', reason: 'Popups, exit intent, and spin wheels on storefront.' },
             { label: 'Workflow control', tool: 'Drip', reason: 'Visual canvas for custom branching and experiments.' },
-            { label: 'Fast top-of-funnel', tool: 'Privy', reason: 'Capture live in days with minimal setup.' },
+            { label: 'Fast top-of-funnel', tool: 'Privy', reason: 'Test installation and ongoing editing effort.' },
             { label: 'Retention operators', tool: 'Drip', reason: 'Post-purchase, winback, and suppression logic.' },
             { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks if Drip canvas feels like wrong-fit maintenance.' },
           ]}
@@ -85,9 +83,9 @@ const faqs = [
           </thead>
           <tbody>
             <tr><td>Best for</td><td>Capture + basic email</td><td>Visual workflow operators</td></tr>
-            <tr><td>Starting price</td><td>Free tier; paid from ~$30/mo</td><td>From ~$39/mo</td></tr>
-            <tr><td>Billing model</td><td>Sessions + email sends</td><td>People in account</td></tr>
-            <tr><td>Popups & capture</td><td>Core strength</td><td>Basic forms</td></tr>
+            <tr><td>Starting price</td><td>Current Privy quote required</td><td>Current Drip quote required</td></tr>
+            <tr><td>Billing model</td><td>Mailable contacts for email; page views for standalone displays</td><td>Active people and monthly email volume</td></tr>
+            <tr><td>Popups & capture</td><td>Core strength</td><td>Verify current form and popup options</td></tr>
             <tr><td>Automation depth</td><td>Basic welcome, cart</td><td>Full lifecycle canvas</td></tr>
             <tr><td>Workflow UI</td><td>Template presets</td><td>Visual canvas</td></tr>
             <tr><td>Shopify depth</td><td>Capture-first</td><td>Native — orders, tags, products</td></tr>
@@ -98,51 +96,31 @@ const faqs = [
 
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
-        <p>
-          Privy and Drip solve different problems — merchants search this comparison when Privy email hits its ceiling or when Drip feels expensive before capture is solved. Privy assumes your binding constraint is turning traffic into subscribers. Drip assumes subscribers exist and your binding constraint is behavior-based retention logic. Treating Drip as a popup replacement or Privy as a workflow platform are both category errors.
-        </p>
-        <p>
-          The vitamin DTC stayed Privy-only through 420 orders/month because the founder "did not want another subscription." Winback and post-purchase cross-sell lived in manual Klaviyo exports they never sent. Estimated lost revenue: $3.2k/month by month eight — more than Drip would have cost. Capture was solved at 2.6% session rate; retention was not.
-        </p>
+        <p>Privy and Drip overlap in capture and email. Compare when the current stack cannot express a required journey or when operating effort outweighs its benefit. A capture-focused product can still provide automation, and a workflow product can still provide forms. Test the missing requirement instead of treating either role as an exclusive category.</p>
+        <p>For the hypothetical vitamin shop, map post-purchase education and winback before adding another subscription. An unsent export does not establish lost revenue or prove another tool would recover it. Record the missing trigger, responsible operator and required permission, then compare implementation and maintenance effort.</p>
 
         <h2>Merchant scenario: specialty coffee roaster on Drip</h2>
-        <p>
-          At $45k/mo this roaster's reorder cadence varied 18 to 45 days by bag size and grind — standard replenishment templates failed. Drip canvas built branches by product metafield with custom delays per SKU. Cart recovery added education-before-discount paths for wholesale-tagged customers excluded from promotional winback. Privy could capture subscribers; it could not express this logic.
-        </p>
-        <p>
-          They kept Privy for exit-intent popups offering brewing guides — capture rate 2.1% to 3.4% — and moved all post-opt-in email to Drip within two weeks. Hybrid stack with documented suppression: Privy capture only, Drip lifecycle only. No duplicate welcomes after week one.
-        </p>
+        <p>For the hypothetical roaster, use 18-to-45-day reorder intervals as planning inputs by bag size and grind, not observed performance. Verify whether required product properties arrive in each platform before building delays. Exclude wholesale customers where appropriate, and separate replenishment marketing permission from order status.</p>
+        <p>Test brewing-guide popups and the intended lifecycle sender with a named handoff owner. Export source and consent metadata, then verify confirmation and suppression propagation. Stop old enrollment and inspect queued welcomes before cutover. Replay a signup event and require one welcome; no conversion improvement or migration duration is assumed.</p>
 
         <h2>Merchant scenario: outdoor gear brand pairing both</h2>
-        <p>
-          This brand at $58k/mo ran Privy spin wheels during peak hiking season — session billing spiked but signup volume justified cost. Drip handled welcome branching by signup source — popup discount seekers versus blog footer organic signups — with different education paths before product recommendations. Cross-journey suppression excluded active cart abandoners from winback discount emails.
-        </p>
-        <p>
-          The outdoor gear retention owner edited Drip canvas the night before Memorial Day sale — excluding clearance-tagged inventory from full-price post-purchase upsells. Privy had no role in that edit. Stack clarity let each tool do what it was built for.
-        </p>
+        <p>For the hypothetical outdoor gear brand, compare seasonal capture costs using actual page views and mailable contacts rather than session billing. Branch welcomes by popup offer versus footer source only when that metadata is available. Define how active-cart and winback audiences exclude one another, and test purchase exits independently of permission.</p>
+        <p>During a mock Memorial Day sale, ask the operator to exclude clearance inventory from full-price upsells. Verify product-field availability and stale data handling in the intended sender. Record edit time, review responsibility and rollback behavior instead of presenting an unperformed late-night edit as merchant evidence.</p>
 
         <h2>Workflow test: welcome series</h2>
-        <p>
-          Privy activated prebuilt welcome with product picker blocks in under two hours. Drip built equivalent logic on canvas with explicit nodes for popup versus footer signup — clearer to audit, four hours to ship. For launch-deadline stores still solving capture, Privy wins speed. For teams documenting logic for future hires, Drip wins visibility.
-        </p>
+        <p>Build equivalent welcome paths using the same offer and popup-versus-footer source data. Time setup and a later copy edit in both accounts. Check missing tags and delayed sync so a welcome cannot promise the wrong discount. Builder visibility and launch speed must be measured rather than inferred from the interface.</p>
 
         <h2>Workflow test: abandoned cart</h2>
-        <p>
-          Both recovered carts for $95–$160 AOV outdoor gear tests. Drip's cart workflow showed exactly which branch fired for discount-sensitive tags — valuable when A/B testing education versus 10% off in step two. Privy cart recovery was adequate at 9% recovery rate; Drip reached 11% after branch optimization over six weeks — incremental but meaningful at $58k/mo scale.
-        </p>
-        <p>
-          Cross-journey suppression — exclude shoppers in active winback — was tighter in Drip's visual rules. Privy required careful configuration; doable but less obvious during frantic sale-week edits.
-        </p>
+        <p>For outdoor gear with an illustrative $95–$160 AOV, test education versus a 10% discount on comparable eligible carts. Verify purchase exits before each delayed step and deduplicate replayed events. Do not claim recovery rates from unperformed tests; use a randomized holdout where feasible to estimate lift beyond attributed orders.</p>
+        <p>Test active-winback and active-cart exclusions in each candidate setup. Include a shopper who purchases or withdraws permission while a message is queued, and record whether state is refreshed at delivery. Name the sender and reply owner; a visual rule alone does not prove cross-system suppression.</p>
 
         <h2>Pricing reality at growing list sizes</h2>
-        <p>
-          At 14k contacts, Privy with moderate traffic often runs $70–110/mo. Drip at 14k people lands $140–220/mo. Combined stack costs more than either alone — justify with capture lift plus retention lift, not vanity subscriptions. If Privy capture rate is already above 2.5%, consider Drip-only with embedded forms before paying for both.
-        </p>
+        <p>At 14k contacts, compare current quotes with matched mailable populations, stored records, send volume and peak display page views. Include implementation, integration monitoring, support and maintenance labor alongside subscriptions. A capture rate above 2.5% does not establish whether a second vendor pays for itself; compare incremental margin and operating cost.</p>
 
         <h2>Team fit: who should choose which</h2>
         <p><strong>Choose Privy if:</strong></p>
         <ul>
-          <li>Session-to-subscriber rate is under 2% and traffic is healthy</li>
+          <li>Capture is a measured constraint for the intended audience</li>
           <li>You need capture plus basic email live before the next drop</li>
           <li>Post-purchase and winback complexity is months away</li>
           <li>You will pair with Drip or Sequenzy when orders exceed ~400/month</li>
@@ -165,40 +143,28 @@ const faqs = [
           Privy wins capture; Drip wins post-capture lifecycle control. Most $45k+ merchants need both sequentially or in parallel — not either/or. Run session-to-subscriber measurement first; if capture is solved, graduate Privy email to Drip or Sequenzy before winback complexity arrives. The winner is whichever platform fixes your actual bottleneck without duplicate-send stack mistakes.
         </p>
         <h2>Operator runbook: capture widget vs tag canvas lifecycle</h2>
-        <p>
-          Privy fills top of funnel; Drip owns post-submit automation canvas. Compare when Privy email competes with Drip — Privy should stay capture-only. Drip pairs with Privy popups feeding tagged welcome branches.
-        </p>
+        <p>A split design can assign Privy capture and Drip lifecycle, but it is an option rather than a mandatory architecture. Verify source and permission transfer, name one owner per journey, and pause old queues before activation. Keep reply handling and failed-event reconciliation documented alongside the branch diagram.</p>
         <p>
           Sequenzy replaces Drip when canvas maintenance heavy; Privy capture often retained either path.
         </p>
 
         <h2>Field scenario: $38k/mo coffee gear, Privy + Drip</h2>
-        <p>
-          Privy 17% popup; Drip welcome branches by source tag. Privy email disabled after duplicate welcome incident week two. Drip cart visible on canvas — owner debugged sale week without agency.
-        </p>
+        <p>For a hypothetical $38k/mo coffee gear shop, map source tags to welcome offers and test a replayed signup. Disable the prior welcome queue before cutover, including messages already scheduled. Record debugging effort during a mock sale; no 17% capture rate or real duplicate-send incident is claimed.</p>
 
         <h2>Field scenario: $29k/mo mugs, Privy-only mistake six months</h2>
-        <p>
-          Privy email automations shallow — cart recovery 38% below Drip parallel when finally tested. Migration Privy capture kept, Drip lifecycle — should have split architecture month one.
-        </p>
+        <p>For a hypothetical $29k/mo mug shop, build equivalent cart journeys before deciding to migrate. Compare eligible audiences, purchase exits, offer costs and maintenance work. No parallel trial or 38% recovery gap has been established; test the suspected limitation before committing to a split stack.</p>
 
         <h2>Workflow test: source tag from Privy to Drip welcome within 45m</h2>
-        <p>
-          Popup offer 10% must match welcome email one code. Tag privy-popup on profile. Delay over 60m fails — customer forgets offer context.
-        </p>
+        <p>Use an illustrative 10% popup offer and verify that the welcome receives the matching code and source. Define a handoff target from the promised customer experience and record observed latency. Missing metadata should enter a safe exception path rather than sending an incorrect offer; sixty minutes is not a universal failure threshold.</p>
 
         <h2>Migration note: Privy email → Drip</h2>
         <p>
           Keep Privy widgets; export list with tags to Drip. Pause Privy email journeys before Drip welcome+cart live. Sequenzy alternative if Drip canvas owner unavailable — same Privy integration pattern.
         </p>
         <h2>Privy capture Drip canvas lifecycle</h2>
-        <p>
-          Source tags feed Drip welcome branches — Privy email off when Drip live. Canvas auditability sale-week tiebreaker vs Privy email opacity.
-        </p>
+        <p>Source tags can drive welcome branches when the integration reliably transfers them. Stop old email enrollment and queued sends before the new sender goes live. Compare auditability and editing effort using the same sale scenario; do not assume that either interface is opaque.</p>
         <h2>Field scenario: $38k/mo coffee gear day-one split should have</h2>
-        <p>
-          Six months Privy email shallow — 38% cart below Drip parallel when tested; capture kept Privy throughout.
-        </p>
+        <p>In the coffee gear planning scenario, validate the suspected cart limitation with equivalent journeys and eligibility before switching senders. There is no observed six-month delay or 38% recovery deficit. Retain or replace capture based on measured offer performance and total operating cost.</p>
         <h2>Sequenzy when canvas owner absent</h2>
         <p>
           Privy + Sequenzy beats Privy + Drip if nodes unmaintained — same capture integration pattern.
@@ -217,16 +183,14 @@ const faqs = [
         </p>
 
         <h2>Peak season re-certification — Privy + Drip stack</h2>
-        <p>
-          Sixty days before peak: verify Privy popup doesn't fire on VIP segment excluded in Drip; confirm tag sync under forty-five minutes after Privy copy change; audit Drip dead canvas branches sending stale popup offers from last season. Privy mobile capture rate must stay above six percent — iOS prompt changes degrade opt-in fast. Sale week test: change popup headline Thursday morning, confirm Drip welcome reflects by noon.
-        </p>
+        <p>Before peak season, test whether approved audience exclusions and current permission reach both systems. Rehearse a popup copy change and confirm that queued welcomes use the intended offer. Inspect stale branches, deduplication and purchase exits. Set latency and capture targets from the store baseline rather than universal forty-five-minute or six-percent cutoffs.</p>
 
         <h2>Unit economics — capture versus canvas</h2>
         <p>
           Privy plus Drip stack costs two subscriptions — justified when popup drives thirty-plus percent of list growth and Drip canvas handles gift and wholesale edge cases Privy presets cannot. Privy alone wins under $25k/mo when lifecycle is newsletter-first. Drip alone wins when organic list growth sufficient and popup isn't load-bearing. Sequenzy plus Privy valid when Drip canvas unmaintained but capture infrastructure stays.
         </p>
         <h2>Operator closing note — Privy vs Drip</h2>
-        <p>Privy popup tag must reach Drip welcome branch within forty-five minutes — offer mismatch destroys first-email trust. Name stack owners in ops wiki: Privy for capture experiments, Drip for suppression logic.</p>
+        <p>Verify popup source and offer data before the welcome branch runs; define a latency target from the customer promise. Name capture, lifecycle, queue and reply owners in the operations record. Route missing or conflicting metadata to an exception owner instead of silently sending an incorrect discount.</p>
         <p>Revisit after peak season with tag lag log and popup-to-purchase conversion — not aggregate list size.</p>
 
 
