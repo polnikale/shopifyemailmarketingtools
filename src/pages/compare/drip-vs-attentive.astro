@@ -61,7 +61,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Drip vs Attentive for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Another category mismatch merchants still search. Drip is visual email automation for operators who design behavior-based workflows without enterprise overhead. Attentive is enterprise SMS infrastructure that assumes advanced email and segmentation live elsewhere. We evaluated both through a $52k/mo accessories brand outgrowing Drip SMS limits, a $2.4M/mo apparel label running Attentive SMS plus Drip email, and a meal-kit subscription that mistakenly evaluated Attentive as its only marketing platform.
+          Another category mismatch merchants still search. Drip is visual email automation for operators who design behavior-based workflows without enterprise overhead. Attentive is enterprise SMS infrastructure that assumes advanced email and segmentation live elsewhere. The following hypothetical planning examples use a $52k/mo accessories brand outgrowing Drip SMS limits, a $2.4M/mo apparel label running Attentive SMS plus Drip email, and a meal-kit subscription considering Attentive as its only marketing platform. These are illustrations, not actual customer histories, measured tests, vendor quotes, or legal-review outcomes. All numerical outcomes, timings, prices, and channel thresholds below are unverified planning assumptions; they do not establish a vendor ranking.
         </p>
       </header>
 
@@ -172,7 +172,7 @@ const faqs = [
 
         <h2>Field scenario: $61k/mo fitness apparel, Drip + Attentive</h2>
         <p>
-          Drip email cart at $168/mo; Attentive SMS cart incremental $11,200/mo attributed at 16% opt-in. Attempted Drip SMS-only month — compliance reporting failed buyer's legal review; returned to Attentive within three weeks. Drip remained for branched winback by tag sensitivity.
+          Drip email cart at $168/mo; Attentive SMS cart incremental $11,200/mo attributed at 16% opt-in. Illustrative decision to test: if the incumbent reporting cannot meet a documented buyer requirement, pause the migration and assess the specialist before resuming. No actual legal-review failure or three-week outcome is evidenced here. Drip remained for branched winback by tag sensitivity.
         </p>
 
         <h2>Field scenario: $33k/mo supplements, Drip-only delay</h2>
@@ -182,7 +182,7 @@ const faqs = [
 
         <h2>Workflow test: email-first cart, SMS second touch</h2>
         <p>
-          Drip fires email at T+50m; Attentive SMS at T+4h with shared purchase webhook suppression. Test STOP on SMS — Drip email must suppress promotional within documented window. Log collisions — zero duplicates required for production sign-off.
+          Drip fires email at T+50m; Attentive SMS at T+4h with shared purchase webhook suppression. Test STOP on SMS — suppress SMS promptly, retain the channel-specific permission state, and separately honor any email or all-channel withdrawal. Do not infer email permission from SMS consent. Log collisions — zero duplicates required for production sign-off.
         </p>
 
         <h2>Migration note: consolidating Drip SMS into Attentive</h2>
@@ -191,15 +191,15 @@ const faqs = [
         </p>
         <h2>Four-hour stagger rule documented template</h2>
         <p>
-          Drip email cart T+45m; Attentive SMS T+4h; purchase webhook suppresses both within 10m. Document in ops wiki SOP-4; duplicate within 60m classified P1 incident. Weekly export purchased profiles both platforms until native sync verified.
+          Illustrative schedule: email cart T+45m; SMS T+4h. Recheck current channel eligibility and purchase state immediately before each send; a purchase exit should remove all remaining cart touches. Treat a 10-minute propagation target as a proposed check, not a reason to send while purchase state is stale. Document in ops wiki SOP-4; duplicate within 60m classified P1 incident. Weekly export purchased profiles both platforms until native sync verified.
         </p>
         <h2>Field scenario: $59k/mo apparel combined stack</h2>
         <p>
-          Drip winback by discount-sensitivity tag; Attentive drop-day SMS 22% of SMS revenue. Attempted Drip SMS — legal rejected compliance dashboard; returned Attentive within 18 days. Email canvas unchanged — SMS migration isolated.
+          Drip winback by discount-sensitivity tag; Attentive drop-day SMS 22% of SMS revenue. Illustrative risk: a proposed SMS migration could fail an internal reporting requirement; verify that requirement before cutover. No legal rejection or 18-day return is documented. Email canvas unchanged — SMS migration isolated.
         </p>
         <h2>Workflow test: STOP on SMS suppresses Drip promo</h2>
         <p>
-          Send STOP on test SMS profile in cart journey — next Drip email must suppress promotional within 15m or fail compliance audit.
+          Use a designated test profile in the cart journey to verify SMS STOP handling and record the resulting SMS subscription state. Separately test email unsubscribe and any all-channel withdrawal; promotional email eligibility must follow the applicable recorded permission and request scope. A 15-minute internal check is an operational target, not a legal compliance certificate.
         </p>
         <h2>90-day ROI proof</h2>
         <p>
@@ -211,7 +211,7 @@ const faqs = [
         </p>
         <h2>Stack map one-pager template</h2>
         <p>
-          Drip owner: email welcome through winback. Attentive owner: SMS cart and drops. Shared: Shopify purchase webhook suppression within 10m. Capture: documented opt-in paths. Weekly metric: SMS RPR and email flow revenue separately — never blended vanity number. Holdout 5% proves Attentive incremental before annual renew.
+          Drip owner: email welcome through winback. Attentive owner: SMS cart and drops. Shared: Shopify purchase webhook suppression within 10m. Capture: documented opt-in paths. Weekly metric: SMS RPR and email flow revenue separately — never blended vanity number. A randomized holdout can estimate incremental contribution before annual renewal; report uncertainty and subtract message costs, discounts, returns, and contract fees.
         </p>
         <h2>Operator closing note — Drip vs Attentive stack design</h2>
         <p>Document Attentive STOP handling in the same runbook as Drip cart nodes — legal reviews quarterly, not launch week. These platforms solve different layers: Drip email canvas, Attentive SMS revenue. Consolidation pitches that claim one replaces both fail compliance review and recovery benchmarks.</p>
@@ -227,3 +227,7 @@ const faqs = [
 
 
       </article>
+      <FaqSection faqs={faqs} />
+    </div>
+  </section>
+</BaseLayout>
