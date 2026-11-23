@@ -61,7 +61,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Omnisend vs Attentive for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          A category mismatch merchants still search. Omnisend is SMB multichannel automation — email, SMS, push in one interface. Attentive is enterprise SMS infrastructure that assumes email and advanced segmentation live elsewhere. We evaluated both through a $48k/mo accessories brand outgrowing Omnisend SMS limits, a $2.1M/mo apparel label on Attentive plus Klaviyo email, and a food subscription box that mistakenly evaluated Attentive as its only marketing platform.
+          A category mismatch merchants still search. Omnisend is SMB multichannel automation — email, SMS, push in one interface. Attentive offers email as well as SMS; a separate email provider is an architectural choice, not a universal requirement. We evaluated both through a $48k/mo accessories brand outgrowing Omnisend SMS limits, a $2.1M/mo apparel label on Attentive plus Klaviyo email, and a food subscription box that mistakenly evaluated Attentive as its only marketing platform.
         </p>
       </header>
 
@@ -87,9 +87,9 @@ const faqs = [
             <tr><td>Best for</td><td>SMB email + SMS + push</td><td>Enterprise SMS-first</td></tr>
             <tr><td>Starting price</td><td>Free tier; Standard ~$16/mo</td><td>Enterprise contracts</td></tr>
             <tr><td>Billing model</td><td>Contacts + message volume</td><td>Contract + usage tiers</td></tr>
-            <tr><td>Email</td><td>Core product</td><td>Secondary — pair required</td></tr>
+            <tr><td>Email</td><td>Core product</td><td>Email product available; evaluate journeys and fit</td></tr>
             <tr><td>SMS depth</td><td>Strong for SMB</td><td>Best-in-class at scale</td></tr>
-            <tr><td>Push</td><td>Built-in</td><td>Not available</td></tr>
+            <tr><td>Push</td><td>Built-in</td><td>Push product listed; verify channel and plan eligibility</td></tr>
             <tr><td>Compliance</td><td>Solid for SMB</td><td>Enterprise-grade</td></tr>
             <tr><td>Typical role</td><td>Primary ESP + SMS</td><td>SMS layer in combined stack</td></tr>
           </tbody>
@@ -99,7 +99,7 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Merchants search "Omnisend vs Attentive" when SMS bills spike or when enterprise peers name-drop Attentive at conferences. The decision is rarely either/or — it is whether SMS deserves enterprise infrastructure on top of your email platform, or whether Omnisend's bundled channels suffice for your volume and risk tolerance. Attentive as your only marketing platform is a category error the food subscription box learned during a failed RFP.
+          Merchants search "Omnisend vs Attentive" when SMS bills spike or when enterprise peers name-drop Attentive at conferences. The decision is rarely either/or — it is whether SMS deserves enterprise infrastructure on top of your email platform, or whether Omnisend's bundled channels suffice for your volume and risk tolerance. A unified Attentive email and SMS deployment is also a candidate; evaluate it against a split stack using the same acceptance tests.
         </p>
         <p>
           The apparel label treated SMS as 38% of attributable retention revenue at $2.1M/mo. Attentive's keyword campaigns, drop alerts, and AI-assisted segmentation justified dedicated SMS ownership alongside Klaviyo email. The accessories brand at $48k/mo sent 12k SMS monthly — Attentive's contract floor would have consumed 8% of marketing budget before message fees. Omnisend remained the rational choice until SMS revenue crossed an internal threshold.
@@ -139,7 +139,7 @@ const faqs = [
 
         <h2>Shopify data depth in production</h2>
         <p>
-          Omnisend's email flows, push, and SMB SMS cover standard Shopify events well. Attentive's advantage is SMS operational maturity at scale: reply handling, subscriber growth tied to TCPA, and personalization refined over years of enterprise DTC focus. Email behavioral depth — browse abandonment, replenishment — belongs in Omnisend or Klaviyo, not Attentive alone.
+          Omnisend's email flows, push, and SMB SMS cover standard Shopify events well. Attentive's advantage is SMS operational maturity at scale: reply handling, subscriber growth tied to TCPA, and personalization refined over years of enterprise DTC focus. Attentive also markets email journeys and shared audiences. Test browse and replenishment requirements in the proposed plan rather than assuming a second email platform is required.
         </p>
 
         <h2>Team fit: who should choose which</h2>
@@ -165,7 +165,7 @@ const faqs = [
 
         <h2>Verdict</h2>
         <p>
-          Omnisend vs Attentive is not a replacement decision — it is a scale and channel architecture decision. Omnisend wins email and offers sufficient SMS for most SMB stores. Attentive wins enterprise SMS depth and belongs in stacks where text revenue justifies contract minimums. The food subscription box's mistake was treating Attentive as Omnisend's upgrade path; the apparel label's win was pairing Attentive SMS with Klaviyo email. Map revenue and contract economics before picking vendors.
+          Evaluate both vendors for the channels and journeys you actually intend to operate. Attentive offers email, SMS, and a listed push product, so an SMS-only comparison cannot establish that another email provider is required. Request current plan details and test shared audiences, opt-outs, purchase exclusions, and queued-send cancellation. Compare written total costs and operator effort; attributed revenue alone does not establish incremental lift.
         </p>
         <h2>Operator runbook: unified SMB multichannel vs enterprise SMS</h2>
         <p>
@@ -237,3 +237,7 @@ const faqs = [
 
 
       </article>
+      <FaqSection faqs={faqs} />
+    </div>
+  </section>
+</BaseLayout>

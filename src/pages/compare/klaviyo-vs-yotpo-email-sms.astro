@@ -63,6 +63,7 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Consolidation vs specialization. Yotpo wants to be your retention suite — reviews, loyalty, email, SMS in one vendor relationship. Klaviyo wants to be your customer data platform for everything that happens after someone browses. We evaluated both through a beauty brand already on Yotpo Reviews, a supplement shop weighing suite vs best-of-breed, and a home goods store drowning in duplicate post-purchase messages from overlapping tools.
         </p>
+      <p class="mt-7 max-w-3xl text-lg leading-8">Product status: Yotpo announced full deprecation of its native Email and SMS products for December 31, 2025. This sunset does not mean Yotpo Reviews and Loyalty were discontinued. This comparison retains historical material that must not be used as a current Email &amp; SMS purchase recommendation. <a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">Yotpo migration notice</a>.</p>
       </header>
 
       <div class="mt-12 max-w-4xl">
@@ -160,7 +161,7 @@ const faqs = [
 
         <h2>Verdict</h2>
         <p>
-          Klaviyo wins when email is the retention engine and reviews/loyalty are supporting actors. Yotpo Email & SMS wins when you are already invested in the Yotpo ecosystem and UGC-plus-loyalty context should inform every send. Greenfield stores without reviews infrastructure should default Klaviyo unless loyalty-led retention is the explicit strategy. Run the post-purchase and cart workflow tests with your actual module stack — the winner is whichever eliminates duplicate customer touches while maximizing attributable revenue.
+          Yotpo native Email &amp; SMS is a retired product, so a new messaging purchase should be evaluated among available providers. Retaining Yotpo Reviews or Loyalty is a separate decision. For migration, inventory review requests, loyalty notifications, and marketing journeys; assign one owner to each trigger, verify channel-specific permission and suppression records, and test purchase cancellation before enabling replacement sends. Compare integration maintenance and current written quotes rather than historical bundle prices.
         </p>
         <h2>Operator runbook: CDP benchmark vs reviews-bundle email</h2>
         <p>
@@ -232,3 +233,7 @@ const faqs = [
 
 
       </article>
+      <FaqSection faqs={faqs} />
+    </div>
+  </section>
+</BaseLayout>

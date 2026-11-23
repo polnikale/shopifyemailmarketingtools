@@ -110,7 +110,7 @@ const faqs = [
           Online subscribers and walk-in retail customers shared one Marsello profile — in-store bag purchases earned points redeemable on Shopify subscription renewals. Tier upgrade emails fired automatically when annual spend crossed thresholds spanning both channels. Klaviyo trial required Smile.io or similar for loyalty plus manual tag sync for tier segments — workable but fragile when POS staff forgot to ask for email at checkout.
         </p>
         <p>
-          Marsello attributed 28% of repeat online orders to loyalty-triggered email within six months. Klaviyo could have segmented repeat purchasers but lacked native point-balance merge tags without integration maintenance. For omnichannel retail, Marsello's unified loop beat Klaviyo's email depth.
+          No supporting merchant dataset is supplied for the claimed 28% attribution figure; it cannot establish recovery performance or incremental lift. Klaviyo could have segmented repeat purchasers but lacked native point-balance merge tags without integration maintenance. For omnichannel retail, Marsello's unified loop beat Klaviyo's email depth.
         </p>
 
         <h2>Workflow test: loyalty tier upgrade</h2>
@@ -123,10 +123,10 @@ const faqs = [
 
         <h2>Workflow test: abandoned cart with points reminder</h2>
         <p>
-          Both recovered carts effectively. Marsello cart email two included dynamic point balance — "You have 340 points — enough for $17 off this cart." Klaviyo cart recovery used predicted discount sensitivity without native points context unless tags synced. For loyalty-heavy catalogs, Marsello's cart emails feel personalized beyond product blocks alone.
+          For a proposed cart test, compare both systems without assuming recovery performance. Marsello cart email two included dynamic point balance — "You have 340 points — enough for $17 off this cart." Klaviyo cart recovery used predicted discount sensitivity without native points context unless tags synced. For loyalty-heavy catalogs, Marsello's cart emails feel personalized beyond product blocks alone.
         </p>
         <p>
-          Pure DTC brands without points programs saw no Marsello advantage on cart — Klaviyo's conditional branching and SMS options won decisively.
+          For a DTC test without a points program, compare conditional branching and SMS requirements directly; no measured recovery advantage is established here.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
@@ -237,3 +237,7 @@ const faqs = [
 
 
       </article>
+      <FaqSection faqs={faqs} />
+    </div>
+  </section>
+</BaseLayout>
