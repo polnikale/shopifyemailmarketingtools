@@ -13,19 +13,19 @@ const desc = 'Privy vs Brevo for Shopify stores — popup capture and basic emai
 const faqs = [
   {
     question: 'Is Privy or Brevo better for a Shopify store doing $55k/mo?',
-    answer: 'Privy wins when capture rate is under 2% and you need popups plus basic welcome and cart in one Shopify-native app. Brevo wins when CRM pipelines, transactional API email, multilingual campaigns, or EU GDPR tooling matter alongside marketing sends. At $55k/mo pure DTC with weak capture, Privy first. With EU legal review or transactional needs, Brevo competes for lifecycle ownership alongside Privy capture.',
+    answer: 'Revenue alone does not decide fit. Test Privy when storefront capture is the constraint and Brevo when CRM or transactional delivery is needed. Compare the same eligible audience and language paths; neither a capture-rate threshold nor European operations establishes a winner.',
   },
   {
     question: 'Can Brevo replace Privy for popup capture?',
-    answer: 'No for onsite conversion optimization. Brevo offers embedded forms and landing pages — adequate for footer signups, not competitive with Privy exit intent, spin wheels, and popup A/B tests. Merchants choose Brevo for CRM breadth and transactional email, not session-to-subscriber optimization on Shopify storefront.',
+    answer: 'Potentially. Brevo documents pop-up forms with exit-intent and page targeting, so embedded forms are not its only option. Verify plan access, tracker installation and behavior on your Shopify theme. Compare equivalent offers, audiences and exposure rules rather than assuming a conversion advantage.',
   },
   {
     question: 'How does Privy vs Brevo pricing compare at 10,000 contacts?',
-    answer: 'Privy scales on sessions plus email sends — often $60–95/mo at moderate traffic. Brevo Business at 10k often runs $65–95/mo with daily send limits per tier. Similar bands at contact count — differentiate on capture versus CRM/transactional fit, not sticker price alone. Model BFCM session spikes for Privy; verify Brevo send volume caps.',
+    answer: 'Get matched quotes for 10,000 stored and mailable contacts, expected email volume and peak page views. Privy email uses mailable contacts; its standalone displays plan uses page views. Brevo pricing depends on selected volume, contact capacity and features. Add integration, CRM, transactional, SMS and operating labor before comparing totals.',
   },
   {
     question: 'Should I use Privy and Brevo together?',
-    answer: 'Yes, for merchants needing both capture and CRM/transactional depth. Privy owns Shopify storefront capture; Brevo owns lifecycle automations, CRM pipelines, and API-driven transactional email. Disable Privy email once Brevo journeys go live. EU merchants often run this pairing — Privy capture with Brevo GDPR tooling for post-opt-in communication.',
+    answer: 'A split stack can work if responsibilities are explicit. Assign capture, welcome, cart, transactional delivery and replies to named owners. Transfer channel-specific consent and suppressions, stop the old queue before activating the new one, and test duplicate events and purchases during cutover. A shared contact record does not grant permission for every purpose.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Privy or Brevo?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which handles transactional email better?',
-    answer: 'Brevo leads with API-driven transactional sends, SMTP relay, and order-triggered email from its Sendinblue heritage. Privy transactional capability is thin — marketing capture oriented. If marketing and transactional must share one vendor with consent logging, Brevo competes strongly while Privy remains capture owner.',
+    answer: 'Brevo documents transactional delivery options; verify required API, SMTP and Shopify trigger support in your account. Route order notices separately from promotional replenishment reminders. Assign reply handling and retry ownership, deduplicate webhook events, and check current purchase and suppression state before any marketing step.',
   },
   {
     question: 'Which is better for EU merchants?',
-    answer: 'Brevo — EU company, GDPR tooling, consent logging, and data residency options that pass stricter legal review. Privy is US-centric; GDPR compliance is achievable but European agencies often prefer Brevo for audit trails. Typical EU stack: Privy capture plus Brevo lifecycle — capture solved, compliance solved post-opt-in.',
+    answer: 'Neither vendor guarantees legal compliance. Review processing terms, transfers, retention, consent evidence and your actual implementation with the responsible adviser. Data location and vendor nationality do not approve an imported list. Decide double opt-in and purpose-specific permission rules for your markets before launching.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Measure session-to-subscriber rate first. Under 2%: Privy. If CRM, transactional, or GDPR audit trails matter: Brevo for lifecycle. Build welcome, cart, and one transactional trigger if applicable. Pure DTC with weak capture lean Privy. EU or CRM-heavy lean Privy capture plus Brevo lifecycle.',
+    answer: 'Run a proposed capture, welcome, cart and transactional test with equivalent offers and eligibility rules. Include unconfirmed opt-ins, revoked permission, purchase before a queued send and replayed events. Record queue and reply ownership, implementation time and all-in cost; attributed revenue alone does not establish causal lift.',
   },
 ];
 ---
@@ -61,7 +61,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Privy vs Brevo for Shopify email</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Shopify storefront capture versus CRM and transactional breadth. Privy optimizes session-to-subscriber conversion with popups and basic automations. Brevo optimizes marketing-plus-transactional email with CRM pipelines, multilingual campaigns, and EU-friendly compliance. We evaluated both through a $55k/mo European fashion brand selling in three languages, a $48k/mo multilingual home goods shop facing GDPR review on influencer imports, and a $33k/mo cosmetics DTC that chose Privy-only until transactional API needs pushed them toward Brevo.
+          Shopify storefront capture and CRM or transactional delivery are different evaluation needs. These are hypothetical planning scenarios, not observed merchant tests: a $55k/mo European fashion brand selling in three languages, a $48k/mo multilingual home goods shop reviewing influencer imports, and a $33k/mo cosmetics DTC considering API-triggered order notices. Compare actual entitlements and implementation effort before choosing a stack.
         </p>
       </header>
 
@@ -70,7 +70,7 @@ const faqs = [
           picks={[
             { label: 'Shopify popups', tool: 'Privy', reason: 'Exit intent, gamification, and storefront capture.' },
             { label: 'CRM + transactional', tool: 'Brevo', reason: 'Pipelines, API email, and EU GDPR tooling.' },
-            { label: 'Fast capture', tool: 'Privy', reason: 'Popups live in days with minimal setup.' },
+            { label: 'Fast capture', tool: 'Privy', reason: 'Test theme setup and ongoing editing effort.' },
             { label: 'Multilingual + EU', tool: 'Brevo', reason: 'Language variants and consent logging for European ops.' },
             { label: 'Also consider', tool: 'Sequenzy', reason: 'Shopify lifecycle playbooks when Brevo automation build feels slow.' },
           ]}
@@ -85,12 +85,12 @@ const faqs = [
           </thead>
           <tbody>
             <tr><td>Best for</td><td>Capture + basic email</td><td>CRM + transactional + EU</td></tr>
-            <tr><td>Starting price</td><td>Free tier; paid from ~$30/mo</td><td>Free tier; paid from ~$25/mo</td></tr>
-            <tr><td>Billing model</td><td>Sessions + email sends</td><td>Contacts + send limits</td></tr>
-            <tr><td>Popups & capture</td><td>Core strength</td><td>Basic forms only</td></tr>
+            <tr><td>Starting price</td><td>Current Privy quote required</td><td>Current Brevo quote required</td></tr>
+            <tr><td>Billing model</td><td>Mailable contacts for email; page views for standalone displays</td><td>Selected email volume, contact capacity and feature tier</td></tr>
+            <tr><td>Popups & capture</td><td>Core strength</td><td>Embedded and popup forms; verify entitlement</td></tr>
             <tr><td>Shopify automation</td><td>Basic welcome, cart</td><td>Good — manual build</td></tr>
             <tr><td>Transactional API</td><td>Not available</td><td>Core strength</td></tr>
-            <tr><td>GDPR tooling</td><td>Adequate</td><td>Strong — EU native</td></tr>
+            <tr><td>GDPR tooling</td><td>Implementation review required</td><td>Implementation and legal review required</td></tr>
             <tr><td>Typical stack role</td><td>Top-of-funnel capture</td><td>Lifecycle + transactional owner</td></tr>
           </tbody>
         </table>
@@ -99,23 +99,23 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Privy and Brevo enter the same conversation when European merchants need GDPR-compliant lifecycle email or when transactional API requirements exceed Privy's marketing-only scope. They are not direct competitors — Privy solves Shopify storefront capture; Brevo solves marketing-plus-transactional communication with CRM depth. Replacing Privy popups with Brevo forms trades capture optimization for compliance and API breadth — usually the wrong trade until capture is solved.
+          Privy and Brevo overlap in capture and marketing, while Brevo also documents CRM and transactional options. Start from the missing workflow rather than a presumed capture-versus-compliance tradeoff. Brevo documents popup forms as well as embedded forms; confirm access and Shopify installation before comparing conversion.
         </p>
         <p>
-          The European fashion brand at €52k/mo sold in French, German, and English with separate popup copy per locale. Privy handled localized exit-intent capture — Brevo's forms could not match popup conversion rates on the storefront. Brevo owned post-opt-in lifecycle in three languages with consent logging their Paris agency required for audit trails Privy email never provided.
+          For a hypothetical €52k/mo fashion shop selling in French, German and English, define locale-specific offers and language fallback behavior. Compare popup eligibility and confirmation copy in each language. Export consent source, purpose and timestamp to the chosen sender; an agency preference is not evidence that another vendor lacks an audit trail.
         </p>
 
         <h2>Merchant scenario: European fashion three-language stack</h2>
         <p>
-          Privy popups converted 2.7% of sessions across DE/FR/EN storefronts with locale-specific offers — free shipping threshold varied by market. Brevo welcome series branched by language tag and signup country with double opt-in defaults for German subscribers. Cart abandonment in Brevo required four days of manual workflow construction — slower than Omnisend presets but acceptable for GDPR documentation requirements.
+          In the fashion scenario, test localized offers against the same eligible sessions and free-shipping thresholds. Build language and country branches in the intended sender, then test confirmation and suppression propagation. Record measured construction time instead of assuming a four-day build or any conversion rate.
         </p>
         <p>
-          They disabled Privy email automations after Brevo journeys went live — duplicate welcome prevention with explicit tag sync from Privy capture to Brevo lists. Capture stayed Privy; lifecycle stayed Brevo; no tool tried to do both poorly.
+          Before activating Brevo journeys, stop Privy welcome and cart enrollment and inspect already queued messages. Assign one sender per journey, document reply routing and reconcile failed syncs. Use stable event identifiers so retries cannot create duplicate welcomes; a tag alone is not deduplication.
         </p>
 
         <h2>Merchant scenario: multilingual home goods and GDPR review</h2>
         <p>
-          At $48k/mo this shop faced legal review on influencer list imports and cross-border consent from Instagram collaborations in four EU markets. Privy capture was compliant enough for popup opt-in with timestamp logging. Brevo's consent audit trail and data residency options satisfied their agency's stricter checklist for post-opt-in marketing and transactional order updates sharing one contact record.
+          For the hypothetical $48k/mo home goods shop, review influencer imports in each market before enrollment. Record what each person agreed to and which channel and purpose it covers. Test consent withdrawal across capture and lifecycle systems. Neither a timestamp nor a shared contact record establishes a lawful basis for all future messages.
         </p>
         <p>
           Migration from Privy-only email to Brevo lifecycle took three weeks of automation rebuild — acceptable for compliance peace of mind. Cart recovery in Brevo underperformed Sequenzy benchmarks during parallel trial — they kept Brevo for GDPR and transactional, added Sequenzy for cart and winback playbooks six months later.
@@ -123,25 +123,25 @@ const faqs = [
 
         <h2>Merchant scenario: cosmetics DTC transactional trigger</h2>
         <p>
-          At $33k/mo this brand ran Privy-only until subscription-adjacent replenishment reminders needed API-triggered transactional email outside marketing send windows — order confirmation variants, shipment delay notifications, refill reminders tied to Shopify order webhooks. Privy could not send transactional API email; Brevo could.
+          For the hypothetical $33k/mo cosmetics brand, separate order confirmations and shipment delays from promotional refill reminders. Document the Shopify event and required API mapping for each. Confirm Brevo delivery access and evaluate Privy against the actual requirement rather than assuming that every replenishment message is transactional.
         </p>
         <p>
-          They kept Privy for capture — skincare sample popups converting 3.1% of sessions — and added Brevo for transactional plus marketing lifecycle. The graduation trigger was API need, not contact count — a pattern cosmetics and supplement brands hit earlier than generic DTC.
+          The cosmetics evaluation can retain Privy capture while testing another delivery route, but sample-offer conversion is unknown. Check subscriber permission at enrollment, current suppression before sending, and purchase exits while messages wait. Replay the same order webhook and require a single intended notice; document failed-event ownership and reply handling.
         </p>
 
         <h2>Workflow test: popup capture</h2>
         <p>
-          Privy localized exit-intent popups converted 2.7% versus Brevo embedded forms at 0.9% on the same European fashion storefront pages. Capture test winner: Privy decisively. Brevo was never evaluated for popup optimization — wrong tool for that job.
+          Compare equivalent localized offers on matched pages, devices and traffic sources. Brevo documents exit-intent popup support, so do not compare a Privy popup against a footer form and attribute the difference to vendor quality. Define eligible exposures and confirmed subscribers; use randomized allocation where feasible and report uncertainty.
         </p>
 
         <h2>Workflow test: welcome and cart email</h2>
         <p>
-          Privy shipped basic welcome and cart in one day — adequate until multilingual branching and consent logging requirements arrived. Brevo built equivalent logic in four days with language tags and double opt-in paths — slower build, stronger audit trail. Cart recovery rates: Privy 9%, Brevo 8% after manual optimization — similar early stage, neither matched dedicated Shopify ESP browse depth.
+          Build welcome and cart journeys in both candidate setups using the same language paths and timing. Test confirmed and unconfirmed signups, withdrawal, purchase after enrollment and a replayed cart event. Measure setup effort and duplicate-send failures. Recovery attribution is descriptive; use a suitable holdout to estimate incremental orders.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
         <p>
-          At 12k contacts, Privy with moderate traffic often runs $70–100/mo. Brevo Business at 12k lands $75–110/mo with send caps to monitor. Combined stack costs more than either alone — justify with GDPR compliance and transactional API needs Privy cannot address, not vanity dual subscriptions.
+          At 12k contacts, obtain current quotes using the same mailable population, stored-contact capacity, monthly and peak sends, page views and required features. Privy email and standalone displays use different billing meters; Brevo volume tiers also set contact capacity. Include transactional delivery, SMS, integration, support and maintenance labor, with taxes and currency treated consistently.
         </p>
 
         <h2>Team fit: who should choose which</h2>
@@ -149,7 +149,7 @@ const faqs = [
         <ul>
           <li>Shopify storefront capture is the binding constraint</li>
           <li>Transactional API email is not yet required</li>
-          <li>US-centric operations without strict EU audit requirements</li>
+          <li>Your actual consent and data-processing requirements are supported</li>
           <li>You will pair with Brevo or Sequenzy when lifecycle complexity arrives</li>
         </ul>
         <p><strong>Choose Brevo if:</strong></p>
@@ -171,7 +171,7 @@ const faqs = [
         </p>
         <h2>Operator runbook: popup tool vs EU CRM inbox</h2>
         <p>
-          Privy wins onsite capture UX; Brevo wins inbox, deals, transactional EU stack. Rare direct competitors — compare when finance wants fewer vendors and asks "can Brevo popups replace Privy?" Usually no for conversion-optimized capture; yes for minimal popups on tight budget.
+          When finance asks whether Brevo can replace Privy capture, test Brevo popup access and theme installation alongside the current Privy display. Compare targeting, confirmation, exposure frequency and ongoing editing effort. Keep CRM, transactional queues and reply ownership in the decision instead of treating vendor consolidation as automatic savings.
         </p>
         <p>
           Sequenzy lifecycle after Privy capture beats Brevo marketing automation for Shopify DTC.
@@ -189,7 +189,7 @@ const faqs = [
 
         <h2>Workflow test: double opt-in EU flow</h2>
         <p>
-          Brevo must complete DOI chain; Privy must sync DOI state to lifecycle ESP. Failure = compliance risk. Pick architecture legal approves then optimize capture second.
+          Where the approved design uses double opt-in, keep promotional enrollment pending until confirmation and synchronize withdrawals promptly. Treat purpose-specific permission separately from purchase exits. A delayed confirmation, failed sync or replay must not create a second welcome or bypass a suppression.
         </p>
 
         <h2>Migration note: Privy → Brevo forms (compliance-driven)</h2>
@@ -206,14 +206,14 @@ const faqs = [
         </p>
         <h2>DOI chain workflow test</h2>
         <p>
-          EU promotional send blocked until DOI complete — Brevo native vs Privy sync latency scored.
+          Test pending confirmation, confirmation replay, withdrawal during queue delay and a new purchase. Apply the consent rules approved for the relevant purpose and market; double opt-in is not a universal legal rule. Compare native and cross-system state propagation with recorded timestamps and a named incident owner.
         </p>
         <h2>Operator scoring sheet — Privy vs Brevo</h2>
         <p>
           Rate each platform 1–5 on: Shopify event usable without CSV export, suppression expressiveness on gift and wholesale edge cases, time to edit copy during mock sale window, flow-level revenue reporting finance trusts, migration risk from incumbent, and total cost at 2x projected volume including SMS if applicable. Highest sum wins only if no category scores 1 — a tool that fails suppression burns margin even when capture UX and A/B looks perfect in demo.
         </p>
         <p>
-          Document trial in one page: chosen tool, rejected runner-up, workflows launching week one (welcome plus cart minimum), metric proving success day thirty (recovery rate or revenue per recipient), rollback trigger if duplicate sends or unsub exceeds 0.9% weekly. Privy wins when capture UX and A/B changes Monday standups. Brevo wins when EU DOI and inbox remains load-bearing for your org shape twelve months forward.
+          Document the chosen tool, rejected runner-up, launch journeys and measured setup work. Define rollback thresholds from the store baseline and monitoring capacity, rather than a universal unsubscribe cutoff. Record eligible recipients, attributed orders, holdout results where available, and matched all-in costs before calling either tool the winner.
         </p>
 
         <h2>Field scenario: procurement committee narrow read</h2>
@@ -223,7 +223,7 @@ const faqs = [
 
         <h2>Peak season re-certification</h2>
         <p>
-          Sixty days before Black Friday, re-run suppression and deliverability checks only — not full feature re-evaluation. Verify: global promo pause while transactional continues; VIP segment excludes recent full-price buyers automatically; SMS and email share exclusion without manual export; deliverability placement stable after list sunset. Platform failing two of four stays off annual renew list regardless of Q3 product release notes. Pair-specific migration pause order in wiki — cart journey never parallel between old and new sender during cutover week.
+          Before Black Friday, rehearse promotional pause while necessary order notices continue, recent-purchase exclusions, channel-specific suppression and list-quality monitoring. Assign owners and deadlines to failures instead of an arbitrary two-of-four rule. Record the migration pause order; inspect queued cart messages so old and new senders cannot both deliver during cutover.
         </p>
 
         <h2>Unit economics reminder</h2>
