@@ -8,24 +8,24 @@ import { siteFromHost } from '../../content';
 const site = siteFromHost();
 const path = '/compare/recart-vs-postscript';
 const title = 'Recart vs Postscript for Shopify SMS: 2026 Comparison';
-const desc = 'Recart vs Postscript for Shopify — cart-focused SMS and messenger vs full SMS marketing platform, pricing, compliance, and when narrow recovery beats broadcast depth.';
+const desc = 'Recart vs Postscript for Shopify — managed SMS and list growth versus an SMS marketing platform, workflow ownership, permission, migration and matched costs.';
 
 const faqs = [
   {
     question: 'Is Recart or Postscript better for a Shopify store doing $70k/mo?',
-    answer: 'Recart wins when SMS revenue is primarily cart and checkout recovery — narrow focus, lower complexity. Postscript wins when promotional broadcasts, keyword opt-in growth, two-way conversations, and full SMS marketing program matter. At $70k/mo with SMS as recovery channel only, Recart competes on cost and focus. With SMS as retention engine, Postscript leads.',
+    answer: 'For a $70k/mo store, compare the service model and workload: managed SMS and list growth with Recart versus the Postscript program you would operate. Reproduce cart, campaign, capture and reply workflows against the same permission records and staffing budget. Store revenue alone does not decide fit.',
   },
   {
     question: 'How does Recart vs Postscript pricing compare?',
-    answer: 'Recart often uses revenue-share or lower base plus message pricing focused on recovery ROI. Postscript bills plan plus per-message with tiered subscriber counts — typically $100–300+/mo at scale depending on volume. Recart can look cheaper when broadcast SMS was Postscript cost culprit. Postscript value rises when broadcast and conversational SMS drive equal revenue to cart recovery.',
+    answer: 'Request current quotes for the same subscriber count, message destinations, SMS/MMS mix and send volume. Include subscriptions, managed service, carrier and message fees, integrations and operator time. Attributed recovery revenue alone cannot establish which offer costs less.',
   },
   {
     question: 'Which has better abandoned cart SMS?',
-    answer: 'Both recover carts effectively. Recart was built for cart and messenger recovery — dynamic product links, reply handling, and recovery attribution are defaults. Postscript cart abandonment is mature with broader segmentation and two-way support routing. Recart wins simplicity and recovery focus; Postscript wins when cart is one SMS workflow among many.',
+    answer: 'Evaluate both with the same eligible cart cohort, product links, purchase exits and reply routing. Recart has a managed SMS and list-growth scope beyond recovery. Do not assume either service wins recovery without a controlled evaluation of your setup.',
   },
   {
     question: 'Can I migrate from Recart to Postscript or vice versa?',
-    answer: 'Yes, with TCPA compliance care. Export SMS opt-in timestamps and consent source — re-opt-in may be required for some subscribers depending on consent language. Rebuild cart SMS first; run parallel one week with strict purchase suppression. Budget 2–3 weeks including compliance review for mid-size lists.',
+    answer: 'Check export/import support and whether the recorded channel, purpose and wording authorize the proposed sender and use. Messenger permission alone is not SMS permission; fresh permission may be necessary where evidence is insufficient. Assign one sending owner per journey, pause old queues and test retries before cutover. No fixed parallel period guarantees a safe migration.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Recart or Postscript?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Does Postscript broadcast SMS matter vs Recart?',
-    answer: 'Postscript excels at promotional broadcasts, drop alerts, and keyword campaigns — core revenue for many DTC brands. Recart focuses on recovery flows over broadcast breadth. If flash sale SMS drives 40%+ of text revenue, Postscript is necessary. If SMS exists only for cart abandonment, Recart avoids paying for unused broadcast infrastructure.',
+    answer: 'Evaluate promotional campaigns and capture alongside cart recovery on both services. Recart is not a recovery-only service. Use your campaign calendar, approval process, staffing needs and measured incremental contribution rather than an arbitrary broadcast revenue threshold.',
   },
   {
     question: 'Which platform handles Facebook Messenger vs SMS?',
-    answer: 'Recart historically emphasized Messenger alongside SMS for cart recovery — relevant for brands with Messenger audience legacy. Postscript is SMS-native with Shopify focus. Messenger importance has declined for many merchants; evaluate current channel attribution before choosing on Messenger capability.',
+    answer: 'Recart has a Messenger recovery history, but that history does not describe its current managed SMS offering. Verify any required Messenger functionality directly before relying on it. Compare current SMS, capture and service scope for the actual project.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Measure cart SMS recovery rate, broadcast SMS revenue share, and keyword opt-in growth. Build cart abandonment with reply routing and purchase suppression. If 90%+ of SMS revenue is recovery, Recart likely suffices. If broadcasts and conversational support drive meaningful revenue, Postscript justifies higher cost.',
+    answer: 'Propose a cart journey, a launch campaign, an opt-in capture and an inbound reply handoff. Verify permission, suppression, purchase exits, queue ownership and replay deduplication. Measure delivery and opt-outs alongside attributed revenue, and use a suitable holdout to assess incremental lift where feasible.',
   },
 ];
 ---
@@ -61,16 +61,16 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Recart vs Postscript for Shopify SMS</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Postscript wants to be your SMS marketing department — broadcasts, keywords, cart recovery, and two-way support. Recart wants to recover checkout — cart SMS and messenger flows without paying for broadcast infrastructure you barely use. We evaluated both through a $85k/mo beauty brand where Postscript broadcast costs exceeded cart recovery ROI, a footwear DTC where SMS drops drove 22% of launch revenue, and a supplements shop that cut Postscript for Recart and re-added Postscript six months later when keyword growth mattered.
+          Recart presents a managed SMS and list-growth service, not simply a checkout-recovery or legacy Messenger tool. Compare that service scope with Postscript against your actual broadcast, cart, keyword-capture and reply workload. A beauty catalog trimming broadcasts, a footwear brand planning limited drops and a supplements store building opt-in capture are useful evaluation scenarios; no merchant trial, revenue result or migration outcome is documented here.
         </p>
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Cart recovery focus', tool: 'Recart', reason: 'Narrow SMS recovery without broadcast overhead.' },
+            { label: 'Managed SMS', tool: 'Recart', reason: 'Evaluate managed campaigns, recovery and list growth.' },
             { label: 'Full SMS marketing', tool: 'Postscript', reason: 'Broadcasts, keywords, and two-way conversations at scale.' },
-            { label: 'Recovery ROI pricing', tool: 'Recart', reason: 'Cost structure aligned with cart attribution.' },
+            { label: 'Service fit', tool: 'Recart', reason: 'Compare workload ownership and the current written proposal.' },
             { label: 'Shopify SMS ecosystem', tool: 'Postscript', reason: 'Larger partner network and integration depth.' },
             { label: 'Also consider', tool: 'Sequenzy', reason: 'Email lifecycle playbooks to pair with either SMS tool.' },
           ]}
@@ -84,14 +84,14 @@ const faqs = [
             <tr><th>Dimension</th><th>Recart</th><th>Postscript</th></tr>
           </thead>
           <tbody>
-            <tr><td>Best for</td><td>Cart-focused SMS recovery</td><td>Full Shopify SMS marketing</td></tr>
-            <tr><td>Starting price</td><td>Varies; recovery-focused tiers</td><td>From ~$25/mo + per-message</td></tr>
-            <tr><td>Billing model</td><td>Recovery-oriented pricing</td><td>Plan + subscriber + messages</td></tr>
+            <tr><td>Best for</td><td>Managed SMS and list growth</td><td>Full Shopify SMS marketing</td></tr>
+            <tr><td>Starting price</td><td>Current quote required</td><td>Current quote required</td></tr>
+            <tr><td>Billing model</td><td>Verify service and usage fees</td><td>Verify plan and usage fees</td></tr>
             <tr><td>Shopify depth</td><td>Native — cart, checkout</td><td>Native — full commerce events</td></tr>
             <tr><td>Cart abandonment SMS</td><td>Core strength</td><td>Strong, broader context</td></tr>
-            <tr><td>Broadcast SMS</td><td>Limited</td><td>Core strength</td></tr>
-            <tr><td>Keyword opt-in</td><td>Basic</td><td>Mature</td></tr>
-            <tr><td>Two-way SMS</td><td>Recovery replies</td><td>Full conversational support</td></tr>
+            <tr><td>Broadcast SMS</td><td>Evaluate managed campaigns</td><td>Core strength</td></tr>
+            <tr><td>Keyword opt-in</td><td>Verify required capture workflow</td><td>Mature</td></tr>
+            <tr><td>Two-way SMS</td><td>Verify reply ownership</td><td>Full conversational support</td></tr>
           </tbody>
         </table>
       </div>
@@ -99,59 +99,59 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          SMS economics punish breadth. Postscript per-message pricing on 40k-subscriber lists adds up fast when monthly broadcasts are habit. Recart entered conversations when merchants asked: what if I only need cart SMS? The beauty brand's Postscript bill hit $340/mo while cart recovery attributed $8k and broadcasts attributed $2k — paying full platform cost for minority use case. Recart consolidation recovered margin without losing cart SMS performance.
+          For an illustrative beauty brand with 40k SMS subscribers, compare a restrained campaign calendar with its present broadcast habit. Model the same cart and campaign workload under both proposals. A lower bill from sending fewer messages is not evidence that one service recovered more orders; retain attribution windows and a suitable holdout for that question.
         </p>
         <p>
-          The footwear DTC had opposite math — launch-day SMS to 28k opted-in subscribers generated $31k attributed on limited drops. Postscript broadcast infrastructure was the product. Recart could not replicate keyword growth and drop orchestration. Narrow versus full SMS is a revenue mix question, not a feature checklist.
+          For a footwear brand planning limited drops to 28k permissioned subscribers, campaign scheduling and capture may matter as much as carts. Ask both services to demonstrate the launch segment, approval deadline, frequency controls and reply escalation. Do not infer that Recart cannot support campaigns from its recovery history.
         </p>
 
         <h2>Merchant scenario: beauty brand trimming SMS stack</h2>
         <p>
-          19k SMS subscribers, heavy popup opt-in, moderate broadcast cadence. Postscript monthly cost crept with subscriber count regardless of send volume. Cart SMS at 20 minutes with dynamic variant links recovered steadily. Recart migration kept cart flows, dropped broadcast habit, paired with Klaviyo email for promotional sends — total retention cost dropped 24%.
+          Consider a beauty store with 19k SMS subscribers, popup capture and moderate broadcasts. Reproduce a cart reminder at a proposed twenty-minute delay with variant links, a current purchase check and channel permission. Compare the managed service proposal with the staffing needed to operate the same program internally; no cost reduction or merchant outcome is documented here.
         </p>
         <p>
-          Tradeoff: lost keyword campaign that drove 800 new opt-ins quarterly. Re-evaluated Postscript when list growth stalled — recovery-only SMS does not grow list.
+          Include packaging and keyword capture in the evaluation. Track eligible exposures, recorded permission and retained subscribers, not just gross opt-ins. Verify the exact capture paths with each supplier before assuming a migration sacrifices list growth.
         </p>
 
         <h2>Merchant scenario: footwear drop culture</h2>
         <p>
-          Limited colorways, 15-minute sellout windows, SMS as primary launch channel. Postscript quiet hours, segment by browse history, and broadcast to 28k drove launch-hour revenue Recart scope could not match. Cart recovery was secondary to drop alerts — Postscript keyword "DROP" added 1,200 subscribers before last release.
+          For a footwear drop with a fifteen-minute sellout window, test inventory-aware segment selection, quiet-hour handling and suppression after purchase. A proposed keyword campaign can support launch capture, but neither subscriber growth nor launch revenue has been observed here.
         </p>
         <p>
-          Recart trial recovered carts comparably but lacked broadcast orchestration the brand's retention model required. Full SMS marketing was non-negotiable.
+          Evaluate Recart managed campaign execution and Postscript campaign operation against the same approval and launch schedule. A successful cart test alone would not establish that either service meets the wider launch workload.
         </p>
 
         <h2>Workflow test: abandoned cart SMS</h2>
         <p>
-          Both recovered $90–150 carts effectively. Recart two-message cart series at 18 minutes and 4 hours with product image link — live in under two hours. Postscript equivalent with segment exclusions and reply routing for sizing questions — live in four hours, stronger support integration for footwear catalog.
+          Use illustrative $90–150 carts to inspect product links, quiet-hour delays, reply routing and purchase exits. A proposed two-message sequence at eighteen minutes and four hours is a test design, not a demonstrated optimum or implementation time. Confirm who owns copy changes and support handoffs in each service.
         </p>
         <p>
-          Recovery rates were within 0.4 percentage points on beauty SKUs — platform choice did not change cart physics; cost structure and adjacent capabilities did.
+          No comparative recovery rates are documented here. Use consistent eligible cohorts, delivery denominators and attribution windows; platform-attributed orders cannot by themselves show incremental recovery.
         </p>
 
         <h2>Workflow test: keyword opt-in growth</h2>
         <p>
-          Postscript "VIP" keyword at checkout and packaging inserts added 2,400 net opt-ins in one quarter with compliance documentation. Recart keyword support was basic — sufficient for recovery-triggered opt-in, insufficient for growth-as-strategy.
+          Propose a VIP keyword on packaging and the checkout-adjacent capture surface where supported. Verify the actual permission disclosure, source and timestamp records, and opt-out processing. Compare net retained subscribers per eligible exposure; no quarterly growth result is documented.
         </p>
         <p>
-          Supplements shop learned this after Recart migration — re-added Postscript specifically for keyword infrastructure while keeping Recart cart flows during transition, then consolidated Postscript once growth recovered.
+          A supplements store should inventory keyword and popup dependencies before selecting a service. During transition, keep one owner per capture surface and one sender per recovery journey; running duplicate cart programs is not a safe way to compare list growth.
         </p>
 
         <h2>Compliance and suppression</h2>
         <p>
-          Both require TCPA-compliant opt-in with clear marketing consent language. Postscript compliance dashboard and quiet hours are mature — important for multi-state US shipping. Recart handles recovery consent but broadcast-heavy programs need Postscript-grade compliance tooling.
+          For both services, record the channel, purpose, source, timestamp and wording of permission and obtain jurisdiction-specific review where needed. A cart event or purchase is not marketing permission. Check current suppression separately from purchase-based journey exits, including STOP handling and quiet-hour settings. A platform dashboard does not establish legal compliance or automatically withdraw permission for a different channel.
         </p>
         <p>
-          Coordinate with email ESP — cart SMS and cart email within 30 minutes damages trust. Document channel priority regardless of SMS platform.
+          Coordinate with the email ESP and set channel priority, frequency controls and journey ownership. Inspect overlapping queues and measure recipient response; a universal thirty-minute rule does not establish the right cadence for every store.
         </p>
 
         <h2>Team fit: who should choose which</h2>
         <p><strong>Choose Recart if:</strong></p>
         <ul>
-          <li>90%+ of SMS revenue comes from cart and checkout recovery</li>
-          <li>Postscript broadcast costs exceed broadcast attributed revenue</li>
-          <li>Email handles promotional sends; SMS is recovery-only</li>
-          <li>You want narrow tool scope and simpler billing alignment with ROI</li>
+          <li>You want a managed SMS service covering the required journeys</li>
+          <li>You need help planning and operating campaigns and capture</li>
+          <li>Your SMS plan includes measured recovery and list growth</li>
+          <li>The written service scope and matched costs fit your team</li>
         </ul>
         <p><strong>Choose Postscript if:</strong></p>
         <ul>
@@ -168,11 +168,11 @@ const faqs = [
 
         <h2>Verdict</h2>
         <p>
-          Recart wins when cart SMS recovery is the job and Postscript broadcast infrastructure is paid but unused. Postscript wins when SMS marketing — drops, keywords, broadcasts, conversations — drives retention revenue beyond checkout recovery. Audit twelve-month SMS attribution by workflow type before choosing. The winner matches how you actually use text, not how you plan to use it in a strategy deck.
+          Choose between managed SMS service and your planned operating model using cart, campaign, capture and reply requirements. Review twelve-month attributed performance by workflow, then distinguish it from causal lift. Compare service scope and matched all-in costs before selecting a supplier.
         </p>
-        <h2>Operator runbook: Messenger/recovery legacy vs modern SMS</h2>
+        <h2>Operator runbook: current SMS scope and legacy journeys</h2>
         <p>
-          Recart (Messenger-focused recovery heritage) vs Postscript (SMS-native) reflects channel shift — many operators deprecate Messenger recovery as SMS opt-in scales. Postscript wins new Shopify stacks; Recart only if Messenger DAU still measurable revenue.
+          Recart managed SMS and list growth should be evaluated as a current service, not treated as a Messenger-only legacy system. If a store still uses Messenger, inventory those specific journeys separately and verify current supplier support before planning their replacement.
         </p>
         <p>
           Sequenzy email + Postscript SMS is modern default when leaving Recart entirely.
@@ -185,21 +185,21 @@ const faqs = [
 
         <h2>Field scenario: $24k/mo EU fashion, Recart retained briefly</h2>
         <p>
-          Messenger still 8% recovery in Germany — Recart + Postscript SMS dual during transition Q1. Recart sunset Q2 when SMS surpassed Messenger RPR consistently four weeks running.
+          Illustrative EU fashion planning case: verify whether any Messenger journeys remain in use and supported. Keep their permission scope separate from SMS. Switch each eligible journey only after its replacement and rollback process have been checked; calendar quarters are not cutover criteria.
         </p>
 
         <h2>Workflow test: Messenger vs SMS cart recovery RPR</h2>
         <p>
-          Split holdout cohort — measure RPR and unsub. SMS must beat Messenger RPR or justify switch with strategic opt-in growth plan. Document finance case with 30-day trial numbers not vendor promises.
+          If both channels are available and authorized, design eligible cohorts carefully: channel permission and reach may differ. Measure delivered messages, opt-outs and attributed orders under matched windows. A suitable holdout may estimate incremental lift; a simple cross-channel revenue-per-recipient comparison does not prove it.
         </p>
 
         <h2>Migration note: Recart → Postscript</h2>
         <p>
           SMS re-permission required — Messenger subs do not transfer. Wind down Recart flows channel-by-channel. Add Postscript popup before disabling Recart cart — avoid recovery gap week. Email lifecycle separate migration Sequenzy/Omnisend.
         </p>
-        <h2>Messenger decline SMS modernization</h2>
+        <h2>Review current channel requirements</h2>
         <p>
-          Recart Messenger recovery declining year-over-year many US DTC — Postscript SMS cart modern default when opt-in scales. Holdout RPR test proves switch with numbers not nostalgia.
+          Do not infer current Recart suitability from a presumed Messenger decline. Evaluate the managed SMS proposal against current capture, campaign and recovery requirements, with permission-aware measurement and a documented cutover owner.
         </p>
         <h2>Field scenario: $32k/mo gadgets Recart sunset</h2>
         <p>
@@ -207,11 +207,11 @@ const faqs = [
         </p>
         <h2>Recovery gap prevention</h2>
         <p>
-          Enable Postscript popup before disabling Recart cart — no zero-recovery week during transition.
+          Test new capture and consent records before cutover. Recovery delivery needs its own check: pause equivalent old sends, reconcile pending queues and validate current purchase and permission state before enabling a single replacement sender.
         </p>
         <h2>Operator scoring sheet — Recart vs Postscript</h2>
         <p>
-          Score Recart and Postscript 1–5 on: SMS cart recovery rate at current opt-in (Postscript should lead), remaining Messenger-attributed revenue as percent of total recovery (Recart legacy only), TCPA consent documentation quality for audit, same-day cart copy edit by marketer without dev, email layer availability (Recart bundled vs Postscript requires ESP pairing), and migration downtime risk during cutover week. Disqualify any platform scoring 1 on consent documentation — SMS compliance failures cost more than recovery lift.
+          Score both services against the same required cart, campaign, capture and reply workflows, permission evidence, marketer editing process, staffing and cutover risk. Do not predetermine a winner from Messenger history or assume an email bundle. A scoring sheet organizes the decision; it cannot certify legal compliance.
         </p>
         <p>
           The $44k/mo apparel brand documented Recart Messenger recovery down sixty-two percent year-over-year while Postscript SMS cart added $4,800/mo incremental in parallel test. Zero-gap rule: Postscript popup and cart journey live before Recart Messenger nodes disabled — one week with no recovery channel is unacceptable during transition. Pair Sequenzy or Klaviyo for email; neither Recart nor Postscript replaces full lifecycle ESP at scale.
@@ -222,9 +222,9 @@ const faqs = [
           Recart had been primary recovery for three years; Messenger opt-in decayed to four percent of list while SMS opt-in hit eleven percent via Postscript popup on product pages. Finance approved Postscript annual contract only after holdout test proved 3.2x SMS line-item ROI. Recart stayed live thirty days overlap — Messenger nodes paused first, SMS cart enabled day one of overlap, email cart on Sequenzy added week two. Legal required exported consent timestamps before import; Recart export format needed manual cleanup. Total modernization six weeks; incremental recovery covered Postscript plus Sequenzy delta by month two.
         </p>
 
-        <h2>Peak season re-certification — Recart vs Postscript specific</h2>
+        <h2>Peak season review — Recart vs Postscript specific</h2>
         <p>
-          Sixty days before peak, verify: Postscript STOP handling suppresses email promotional within fifteen minutes if paired ESP connected; Recart Messenger nodes fully disabled (zombie Messenger sends still fire if nodes left in draft); SMS and email cart never duplicate within four-hour window; opt-in capture on mobile PDP still above eight percent after iOS prompt changes. Re-run TCPA consent audit on imported lists — Recart-era Messenger subscribers do not automatically qualify for SMS without fresh opt-in proof.
+          Before peak, verify actual STOP processing and scope in the connected stack. An SMS opt-out must suppress the relevant SMS program; email eligibility requires its own permission and preference checks, with broader withdrawal requests honored where applicable. Inspect queued sends and purchase exits. Set capture and complaint monitoring thresholds from the actual program and provider requirements; neither an eight-percent capture target nor a fixed delay is a universal standard.
         </p>
 
         <h2>Unit economics — legacy Messenger versus SMS-native</h2>
@@ -232,11 +232,11 @@ const faqs = [
           Recart retains value only while Messenger recovery justifies subscription — declining channel, do not renew on nostalgia. Postscript wins when SMS share of recovery exceeds twenty percent and legal reviews compliance dashboard quarterly. Email remains separate line item: Sequenzy pay-per-email for lean teams migrating off Recart bundles; Klaviyo when browse depth binds. Model incremental SMS lift with holdout cohort, not platform-attributed vanity numbers.
         </p>
         <h2>Operator closing note — Recart vs Postscript</h2>
-        <p>Enable Postscript recovery before Recart sunset — zero-gap week unacceptable during transition month. If email also migrates, sequence SMS first (faster opt-in ROI), email second — not same-week cutover.</p>
-        <p>Revisit after peak season: Messenger revenue should be near zero in reporting; if Recart line item persists, finish the migration — half-modernized stacks duplicate cart across channels.</p>
+        <p>Before enabling Postscript recovery, assign one sender to each cart journey, pause equivalent Recart sends and inspect queued retries. Keep an owner for inbound replies and escalation during cutover. Validate current permission and purchase state at send time, and use stable event identifiers to prevent replayed events from re-enrolling the same cart. A working popup does not prove recovery delivery or prevent a duplicate queued message.</p>
+        <p>After peak season, review Recart and Postscript against the same SMS and list-growth requirements rather than assuming Messenger revenue must disappear. Reconcile delivered messages, eligible recipients and attribution windows; distinguish attributed orders from incremental orders using a suitable holdout where feasible. Compare subscription, service, carrier, message, integration and operator costs on the same workload before renewing or switching.</p>
         <h2>SMS list hygiene gate — Recart to Postscript cutover</h2>
         <p>
-          Re-opt-in beats bulk import for TCPA: run Postscript popup thirty days before disabling Recart capture — fresh consent beats inherited Messenger lists that won't survive carrier audit. Warm SMS sends at fifty percent volume week one post-migration; spike only after complaint rate stable under 0.08%. Sunset SMS profiles with no click in ninety days before Black Friday volume — Postscript bills per message, not per contact, but dead numbers still hurt deliverability. Hard-pause Recart cart nodes before Postscript cart enabled; parallel SMS cart classified P1 in operator handbook. Finance reviews incremental recovery week four with holdout methodology, not Recart's legacy Messenger attribution charts.
+          Before import, inspect channel, purpose, wording, source, timestamp and suppression evidence. Fresh capture does not validate older records. Agree a send ramp and complaint response with the provider using actual traffic and requirements, rather than a universal fifty-percent ramp or 0.08% threshold. Engagement aging is a review signal, not an automatic permission rule. Assign one cart sender, inspect queued retries and review incremental contribution separately from dashboard attribution.
         </p>
 
 
