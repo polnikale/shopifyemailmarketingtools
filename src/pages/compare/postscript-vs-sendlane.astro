@@ -13,19 +13,19 @@ const desc = 'Postscript vs Sendlane for Shopify stores — SMS-native specializ
 const faqs = [
   {
     question: 'Is Postscript or Sendlane better for Shopify SMS?',
-    answer: 'Postscript is SMS-native with superior TCPA tooling, two-way conversations, keyword campaigns, and drop execution refined for DTC. Sendlane bundles SMS with email automations as a Klaviyo alternative — strong unified segments for moderate SMS volume. Choose Postscript when SMS is 25%+ of retention revenue with dedicated ownership. Choose Sendlane SMS when you want one platform for email and text without Klaviyo pricing.',
+    answer: 'Evaluate Postscript and Sendlane against the same Shopify SMS requirements: consent evidence, required events, reply handling, sending restrictions, purchase exits, and operator access. If consolidating email and SMS, include the email workflows in a separate acceptance checklist. No retention-revenue percentage establishes the better platform, and this page does not verify a compliance, conversion, or cost advantage for either supplier.',
   },
   {
     question: 'Can Sendlane replace Postscript entirely?',
-    answer: 'For moderate SMS volume on brands already committed to Sendlane email, often yes — cart SMS, broadcasts, and basic automations are included. Postscript wins when promotional SMS exceeds ~30k messages monthly, two-way reply volume is high, or TCPA compliance demands SMS-first guardrails Sendlane treats as one channel among two.',
+    answer: 'A replacement is suitable only if the proposed Sendlane setup demonstrates all required Postscript workflows for your regions and account. Check capture, cart triggers, replies, opt-outs, campaign scheduling, and peak operating needs. Record any missing integrations or staffing requirements before cutover. There is no verified monthly-message threshold that determines when a merchant needs a separate SMS platform.',
   },
   {
     question: 'Should I use Sendlane for email and Postscript for SMS?',
-    answer: 'Common when Sendlane email wins on price versus Klaviyo but SMS revenue outgrows Sendlane text depth. Sendlane owns email flows and unified reporting; Postscript owns drop campaigns and conversational recovery. Sync purchase suppressions bidirectionally — duplicate cart touches destroy trust faster than redundant software spend.',
+    answer: 'A split setup needs documented ownership and tested event delivery between Shopify and each sender. Confirm that purchases stop the intended recovery steps, while preserving separate email and SMS permission records. Do not assume purchase exclusions synchronize bidirectionally or that an unsubscribe applies identically across channels. Compare the demonstrated workflow benefit with the maintenance cost before choosing a second sending system.',
   },
   {
     question: 'How does Postscript vs Sendlane pricing compare?',
-    answer: 'Sendlane bundles SMS into contact-based plans plus per-message costs — predictable platform fee with variable text. Postscript separates SMS platform from message usage — often higher total at peak SMS but transparent attribution. Model BFCM promotional volume; Sendlane looks cheaper until conversion gap on flash sends exceeds fee delta.',
+    answer: 'Use current written quotes for equivalent contacts, email sends, SMS destinations, message lengths, and promotional volume. Include applicable platform fees, usage charges, carrier fees, minimums, overages, onboarding, and integration work. Compare ordinary and peak months. Neither consolidated billing nor separate SMS billing proves lower total cost, and attributed sales should not be treated as measured incremental profit.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Sendlane or Postscript?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which has better email automation for Shopify?',
-    answer: 'Sendlane wins email — browse abandonment, post-purchase, winback, and Shopify segment depth are core product. Postscript does not compete on email; comparing email features misses the point. If email migration to Sendlane is the project, evaluate SMS separately; do not assume Sendlane SMS equals Postscript because both send text.',
+    answer: 'If email automation is part of the project, demonstrate the proposed Sendlane workflows against a separate Shopify checklist: welcome, cart or checkout recovery, post-purchase, and winback. Verify events, permissions, exits, and operator effort. Scope the Postscript proposal independently rather than assuming equivalent email coverage or no email capability from an older comparison. Current product scope and account terms need confirmation.',
   },
   {
     question: 'Which has stronger TCPA compliance for SMS?',
-    answer: 'Postscript leads — keyword libraries, pre-send compliance scans, and opt-out dashboards built for SMS operators. Sendlane SMS compliance is adequate for brands running unified email-SMS with moderate promotional volume. High SMS revenue stores with aggressive list growth favor Postscript guardrails.',
+    answer: 'No comparative legal assurance is established here. Ask both vendors to demonstrate consent evidence, opt-out handling, quiet-hour configuration, audit exports, and access controls for the regions and account tier you intend to use. Test ineligible profiles without sending. A unified platform or SMS-focused dashboard does not establish TCPA compliance; merchant collection practices and the intended configuration require their own review.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'SMS tests: keyword opt-in, cart abandonment with reply, flash broadcast with quiet hours — Postscript should win depth tests. Unified tests: email welcome plus SMS cart in one Sendlane journey — Sendlane should win if consolidation matters. If Sendlane SMS passes all tests at your volume, skip Postscript; if flash sends underperform, specialize.',
+    answer: 'Run controlled capture, cart, reply, and scheduled-promotion checks in each proposed setup. For a consolidated email-SMS journey, test purchase exits and channel permissions separately, including an SMS-only opt-out and an email-only subscriber. Record integration effort, operator time, reporting definitions, and current quoted costs. Use isolated eligible groups for any live trial; no depth, conversion, or consolidation winner is assumed.',
   },
 ];
 ---
@@ -61,7 +61,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Postscript vs Sendlane for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Sendlane markets itself as the Klaviyo escape hatch with bundled SMS; Postscript assumes you already chose an email home and need text done right. We evaluated both through a fitness apparel brand migrating Klaviyo to Sendlane while keeping Postscript for drops, a protein powder shop going Sendlane-only to cut stack cost, and a wellness subscription box that added Postscript after Sendlane SMS throttled during a restock flash.
+          Compare a consolidated email-SMS proposal with a split stack using the same requirements. The fitness-apparel migration, protein-powder replenishment and wellness restock cases below are illustrative evaluations, not observed merchant results. Verify current product scope in each proposed account before assigning responsibilities.
         </p>
       </header>
 
@@ -85,10 +85,10 @@ const faqs = [
           </thead>
           <tbody>
             <tr><td>Best for</td><td>SMS-native Shopify DTC</td><td>Email + SMS Klaviyo alternative</td></tr>
-            <tr><td>Starting price</td><td>Usage-based plans</td><td>From ~$99/mo with SMS included</td></tr>
+            <tr><td>Starting price</td><td>Usage-based plans</td><td>Obtain current account quote</td></tr>
             <tr><td>Billing model</td><td>Plan + per-message</td><td>Contacts + per-message SMS</td></tr>
             <tr><td>Email depth</td><td>Not included</td><td>Core product strength</td></tr>
-            <tr><td>SMS depth</td><td>Best-in-class for Shopify</td><td>Strong bundled, less specialized</td></tr>
+            <tr><td>SMS depth</td><td>Verify required Shopify SMS controls</td><td>Strong bundled, less specialized</td></tr>
             <tr><td>Unified reporting</td><td>Requires integration</td><td>Email and SMS in one dashboard</td></tr>
             <tr><td>Two-way SMS</td><td>Core strength</td><td>Available</td></tr>
             <tr><td>Typical role</td><td>SMS layer or specialist</td><td>Primary ESP with bundled SMS</td></tr>
@@ -99,42 +99,42 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Merchants search "Postscript vs Sendlane" when Sendlane migration quotes include SMS and finance asks why Postscript still bills — or when Sendlane SMS underperforms during a drop and ops wonders if specialization returns. Sendlane is an email platform that bundles SMS competitively; Postscript is SMS-only infrastructure. The comparison is consolidation versus specialization within retention stacks fleeing Klaviyo pricing.
+          A merchant comparing Postscript and Sendlane should identify which workflows consolidation must preserve and which specialist requirements justify another sender. Document email and SMS scope separately, including event delivery, replies, permission records and operating effort. Neither a migration quote nor supplier positioning establishes lower costs or higher conversion.
         </p>
         <p>
-          The fitness apparel brand left Klaviyo for Sendlane email — 30% platform savings at 45k profiles — but kept Postscript because legging drops and size-specific cart SMS drove 38% of quarterly retention revenue. Sendlane SMS worked for post-purchase cross-sell; Postscript owned urgency. Clear channel ownership prevented the duplicate-message chaos Klaviyo-plus-Postscript stacks sometimes inherit without governance.
+          For an illustrative fitness-apparel migration at 45,000 profiles, compare current written quotes and model legging drops alongside size-specific cart reminders. Assign one owner per journey and verify queued-message cancellation before changing senders. No platform savings or retention-revenue share is established by this planning example.
         </p>
 
         <h2>Workflow test: unified email and SMS cart in Sendlane</h2>
         <p>
-          The protein powder shop built Sendlane journey: browse email day 1, cart email hour 4, cart SMS hour 6 — single suppression on purchase, unified revenue attribution in one dashboard. Implementation took two afternoons; Postscript would have required sync middleware. For moderate AOV replenishment products, coordinated multichannel in Sendlane beat specialized SMS alone — subscription reorder reminders do not need conversational reply routing.
+          For a proposed protein-powder journey, test browse email on day one, cart email at hour four and cart SMS at hour six. A purchase should exit the relevant recovery queues, while email and SMS permission remain separate. Inspect event timing, sender ownership and replay deduplication in each setup. A unified attribution dashboard is not evidence of incremental sales or shorter implementation time.
         </p>
         <p>
-          Same shop's influencer code drop — 15k SMS in three hours — Sendlane segment refresh lagged four minutes behind real-time opt-outs; minor compliance anxiety and 6% lower CTR versus prior Postscript drop benchmarks. They stayed Sendlane-only accepting peak compromise; fitness brand with higher drop frequency could not.
+          For a proposed influencer-code drop of 15,000 SMS messages over three hours, test how current opt-outs reach the dispatch decision, including queued messages and delayed segment updates. Use synthetic profiles first. Record any failures without assuming a four-minute lag or a click-through disadvantage for either supplier.
         </p>
 
         <h2>Workflow test: flash restock via SMS</h2>
         <p>
-          The wellness subscription box restock SMS on Sendlane stalled mid-broadcast — rate limits during concurrent email winback send competed for platform throughput. Migration to Postscript for drops only: 29k messages in 45 minutes, quiet hours by timezone, $22k attributed. Sendlane remained email home; Postscript became SMS fire department for inventory events.
+          For an illustrative wellness restock of 29,000 messages over forty-five minutes, ask both suppliers to demonstrate capacity and any limits while an email winback workflow is scheduled. Inspect pause, retry and partial-send behavior and assign a recovery owner. Neither throughput interference nor a measured revenue result is established here.
         </p>
         <p>
-          Postscript two-way replies handled "skip this month but add the serum" requests during restock — human resolution revenue Sendlane one-way SMS missed. Not every brand needs that; subscription boxes with modification requests do.
+          Exercise a synthetic reply asking to skip a subscription month while adding a serum. Verify reply routing, operator access and how an authorized subscription change reaches the system of record in each proposed account. A conversation must not be treated as an observed recovered order or proof that the other supplier lacks replies.
         </p>
 
         <h2>Workflow test: keyword opt-in growth</h2>
         <p>
-          Postscript keyword campaigns from Shopify popup converted at 9.8% mobile for the fitness brand — compliant double opt-in, collection tagging, integration with influencer UTMs. Sendlane SMS opt-in forms worked inside unified popups but keyword-specific TCPA audit trail was thinner; legal accepted both for moderate growth, favored Postscript documentation when SMS exceeded 30% of new customer acquisition.
+          For a proposed fitness-brand keyword and popup test, inspect the purpose, channel, disclosure version, collection source and withdrawal record attached to each profile. Check how influencer UTMs enter reporting without treating them as proof of causal acquisition. No opt-in rate, comparative legal assurance or revenue-share threshold is established.
         </p>
         <p>
-          Growth teams choosing Sendlane-only should document SMS consent separately from email — unified forms convenience creates compliance ambiguity Postscript keyword flows avoid by design.
+          For either supplier, document email and SMS permission separately even when a form collects both. Check current eligibility at dispatch and keep purchase exits distinct from channel opt-outs. A unified form or a specialist keyword flow does not by itself establish lawful collection.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
         <p>
-          Sendlane at 40k contacts: roughly $200–350/mo platform including SMS capability plus per-message fees. Postscript addition: $400–1,200/mo during heavy promotional quarters. Sendlane-only saves second platform subscription until SMS-attributed incremental revenue exceeds Postscript fee plus migration labor — fitness brand math said yes to both; protein powder said Sendlane-only; wellness box split the difference.
+          For a planning case at 40,000 contacts, request matched written quotes for email and SMS destinations, message lengths, ordinary volume and peak campaigns. Include platform charges, carrier fees, credits, minimums, overages, migration labor and integration maintenance. Compare contribution margin using measured incremental sales where available; attributed revenue alone does not establish that an extra subscription pays off.
         </p>
         <p>
-          Klaviyo refugees comparing Sendlane-plus-Postscript to Klaviyo-alone often still save net — but only if Sendlane email migration succeeds and Postscript SMS ROI is measured, not assumed from Klaviyo SMS benchmarks.
+          When comparing a move from Klaviyo with a Sendlane-plus-Postscript proposal, include email migration work and ongoing event coordination in the same cost model. Do not assume net savings or transfer historical SMS benchmarks into a forecast without comparable conditions and a documented measurement design.
         </p>
 
         <h2>Team fit: who should choose which</h2>
@@ -160,7 +160,7 @@ const faqs = [
 
         <h2>Verdict</h2>
         <p>
-          Postscript vs Sendlane is specialization versus bundled Klaviyo-alternative economics. Sendlane wins merchants consolidating email and moderate SMS with unified segments and platform savings. Postscript wins when SMS revenue and drop execution justify dedicated tooling alongside any email platform. The fitness brand runs both; the protein powder shop consolidated; the wellness box split by use case. Run flash SMS tests in Sendlane before canceling Postscript — spreadsheet savings mean nothing if drop conversion drops double digits.
+          Choose based on demonstrated workflows and matched all-in costs. Consolidation may reduce coordination work if required controls pass; a separate sender may justify its extra ownership burden if it meets requirements the consolidated proposal cannot. Use the fitness, protein and wellness examples as proposed tests. No measured drop-conversion loss or predetermined winner is established.
         </p>
         <h2>Operator runbook: best-of-breed SMS vs unified canvas SMS</h2>
         <p>
@@ -169,41 +169,41 @@ const faqs = [
 
         <h2>Field scenario: $47k/mo fitness, Sendlane unified</h2>
         <p>
-          SMS 13% attributed — Sendlane SMS step in cart journey sufficient. Postscript minimums unjustified. One canvas for email+SMS edits during sale week — owner passed thirty-minute edit test.
+          For the illustrative fitness-store case, ask the operator to edit cart email and SMS during a mock sale within a proposed thirty-minute window. Record assistance, approval steps, queue ownership and purchase exits. Compare subscription minimums using current quotes; an attributed SMS share does not establish that another platform is unnecessary.
         </p>
 
         <h2>Field scenario: $64k/mo streetwear, Postscript + Klaviyo</h2>
         <p>
-          Sendlane trial SMS weak on keyword drops; Postscript won drop campaigns driving 22% of SMS revenue. Sendlane retired; email Klaviyo for browse depth. Specialization beat consolidation at scale.
+          For the illustrative streetwear case, demonstrate keyword capture and drop scheduling in both proposed accounts alongside the email browse workflow. Record required integrations, permission evidence and operator effort. No supplier was observed winning this trial, and attributed drop revenue alone cannot establish incremental return.
         </p>
 
         <h2>Workflow test: canvas SMS node edit under pressure</h2>
         <p>
-          Mock sale launch in 30 minutes — change SMS copy and delay in Sendlane vs Postscript. Sendlane wins if operator solo; Postscript wins if SMS campaigns complex and email elsewhere.
+          Proposed operator test: use an isolated mock sale to change SMS copy and delay in each candidate, then inspect approval, queue ownership and rollback behavior. Use the same task and operator constraints, record assistance needed and confirm purchase exits after the edit. Solo ownership or campaign complexity alone does not predetermine a platform winner.
         </p>
 
         <h2>Migration note: Sendlane SMS → Postscript</h2>
         <p>
-          Disable Sendlane SMS nodes; re-permission in Postscript. Email can remain Sendlane or move separately. Phone port timeline 2 weeks — plan quiet week.
+          Before cutover, review existing SMS permission evidence and obtain new permission where required by that evidence and intended use. Disable the old SMS nodes and cancel or drain their queues before assigning the new sender. Reconcile opt-outs and purchase exits and deduplicate replayed events. Confirm number-port feasibility and timing with both providers; a two-week port is not guaranteed. Email changes can be scheduled separately.
         </p>
         <h2>Unified canvas SMS vs specialist threshold</h2>
         <p>
-          Sendlane SMS sufficient under 15% SMS revenue share; Postscript when keyword drops and two-way load-bearing. Edit-under-pressure test breaks tie solo operators.
+          Decide whether a unified workflow meets the required keyword, reply and cart tasks using demonstrations on the proposed plan. Compare operator effort and matched all-in costs. SMS revenue share alone does not establish a specialist threshold; attributed revenue does not establish causal lift.
         </p>
         <h2>Field scenario: $47k/mo fitness Sendlane unified</h2>
         <p>
-          SMS 13% share; Postscript minimums rejected; thirty-minute edit test passed Sendlane.
+          Repeat the fitness-store edit test with the same operator constraints and cart fixtures. Document elapsed time and queued-message behavior rather than claiming a pass or rejecting supplier minimums without a quote.
         </p>
         <h2>Field scenario: $64k/mo streetwear Postscript + Klaviyo</h2>
         <p>
-          Sendlane SMS weak keywords; specialization won at drop revenue scale.
+          Repeat the streetwear keyword test against the same capture, reply and suppression requirements. Add another sender only when verified workflow gaps and matched costs justify it; no specialization win is established.
         </p>
         <h2>Operator scoring sheet — Postscript vs Sendlane</h2>
         <p>
-          Rate each platform 1–5 on: Shopify event usable without CSV export, suppression expressiveness on gift and wholesale edge cases, time to edit copy during mock sale window, flow-level revenue reporting finance trusts, migration risk from incumbent, and total cost at 2x projected volume including SMS if applicable. Highest sum wins only if no category scores 1 — a tool that fails suppression burns margin even when keyword drops and specialist reporting looks perfect in demo.
+          Rate each platform 1–5 on: Shopify event usable without CSV export, suppression expressiveness on gift and wholesale edge cases, time to edit copy during mock sale window, flow-level attribution with documented windows and a separate causal-lift evaluation, migration risk from incumbent, and total cost at 2x projected volume including SMS if applicable. Use scores to organize evidence; a failed mandatory suppression requirement blocks launch regardless of the total.
         </p>
         <p>
-          Document trial in one page: chosen tool, rejected runner-up, workflows launching week one (welcome plus cart minimum), metric proving success day thirty (recovery rate or revenue per recipient), rollback trigger if duplicate sends or unsub exceeds 0.9% weekly. Postscript wins when keyword drops and specialist reporting changes Monday standups. Sendlane wins when canvas SMS unified with email remains load-bearing for your org shape twelve months forward.
+          Document the proposed trial in one page: chosen tool, runner-up, welcome and cart workflows, measurement window and rollback owner. Define store-specific duplicate-send and opt-out triggers before testing. Separate attribution from causal lift and use eligible holdouts for the latter. Select the supplier on recorded requirements rather than a preset score or revenue threshold.
         </p>
 
         <h2>Field scenario: procurement committee narrow read</h2>
@@ -213,7 +213,7 @@ const faqs = [
 
         <h2>Peak season re-certification</h2>
         <p>
-          Sixty days before Black Friday, re-run suppression and deliverability checks only — not full feature re-evaluation. Verify: global promo pause while transactional continues; VIP segment excludes recent full-price buyers automatically; SMS and email share exclusion without manual export; deliverability placement stable after list sunset. Platform failing two of four stays off annual renew list regardless of Q3 product release notes. Pair-specific migration pause order in wiki — cart journey never parallel between old and new sender during cutover week.
+          As a proposed checkpoint sixty days before Black Friday, test promotional pauses separately from eligible transactional traffic, VIP exclusions and recent-purchaser handling. Verify event delivery and current channel permission at each sender, including queued messages and replayed events. Assign a rollback owner and investigate failures before renewal. Document cart cutover so old and new senders cannot dispatch the same step.
         </p>
 
         <h2>Unit economics reminder</h2>
@@ -221,8 +221,12 @@ const faqs = [
           Cheaper contact tier loses when operator maintenance exceeds saved subscription dollars — common when visual canvas or CDP fields unused. Model engaged ratio not total list before assuming incumbent cheaper. Sequenzy pay-per-email wins list bloat; Klaviyo wins weekly predictive audits; Omnisend and Drip win when their specific UX matches operator behavior under sale pressure — not when comparison checkbox count highest.
         </p>
         <h2>Operator closing note — Postscript vs Sendlane</h2>
-        <p>Sendlane unified SMS sufficient until keyword drop revenue exceeds twenty percent of SMS-attributed total — then Postscript specialist depth justifies second subscription. Sendlane wins solo operators wanting email and SMS one dashboard; Postscript wins drop-day keyword campaigns and TCPA audit trail.</p>
-        <p>Revisit after peak season with keyword campaign revenue line item — if zero, Sendlane unified likely sufficient.</p>
+        <p>
+          Evaluate the proposed unified SMS workflow against keyword capture, reply routing, purchase exits and permission evidence. Add a specialist only if demonstrated requirements and matched all-in economics justify the extra sender and coordination work. A percentage of attributed keyword revenue is not a universal threshold or proof of incremental return.
+        </p>
+        <p>
+          After peak season, review the required workflows, operator time and all-in costs alongside aligned attribution reports. Zero attributed keyword revenue can reflect measurement or usage choices and does not establish that a unified platform is sufficient. Use an appropriate holdout to estimate causal impact before treating a revenue line as incremental profit.
+        </p>
 
 
 
