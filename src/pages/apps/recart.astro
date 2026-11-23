@@ -25,7 +25,7 @@ const desc = description(site, 'apps/recart');
         Recart is mobile-first cart recovery for promo-heavy Shopify DTC — SMS reminders, Messenger abandoned cart nudges, browse abandonment texts, and discount automation tuned for urgency catalogs. Not a full email platform. When your bottleneck is checkout abandonment on phones and email recovery flatlined, Recart specializes where general ESPs treat SMS as checkbox feature. Pair with Sequenzy or Klaviyo for everything before and after the cart moment.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        We tested Recart on a promo-driven beauty brand, a streetwear shop comparing against Postscript, and a home goods store where Messenger underperformed. Shopify depth: {app.shopifyDepth}.
+        Suggested evaluation contexts are a promo-driven beauty brand, a streetwear shop comparing recovery tools, and a home goods store comparing permitted channels. These are proposed evaluations, not documented merchant tests. Shopify depth: {app.shopifyDepth}.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps/postscript">Postscript review</a>
@@ -73,7 +73,7 @@ const desc = description(site, 'apps/recart');
         <strong>Gaps:</strong> No email lifecycle suite. Compliance tooling less enterprise than Postscript. Segmentation depth limited vs Klaviyo. Messenger channel policy dependency creates platform risk. International SMS support varies.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        <strong>Stack coordination:</strong> Export suppression segments from email ESP daily during launch week or use integration if available. Duplicate cart touches destroy trust faster on SMS than email — customers feel personally intruded.
+        <strong>Stack coordination:</strong> Assign one recovery owner per customer and cart before launch. Recheck channel-specific permission, opt-outs, purchases, cancellations, refunds, and recent touches immediately before each send; a daily suppression export alone can be stale. Block sends when state cannot be confirmed, cancel queued recovery after purchase, and deduplicate replayed events by customer, cart, and workflow step. Verify the required integration in your account rather than assuming these controls are native.
       </p>
     </div>
 
@@ -222,9 +222,9 @@ const desc = description(site, 'apps/recart');
     <div class="ledger-card">
       <p class="editorial-kicker">Operator handbook</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Recart modernization path</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Track Messenger-attributed recovery monthly — declining channel, don't renew on nostalgia. SMS migration requires TCPA re-opt-in; bulk import of Messenger subscribers fails compliance audit.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Review channel-attributed recovery against contribution margin and a defined comparison period before renewal. Messenger permission does not establish SMS marketing permission. Preserve the evidence and scope of existing channel-specific consent and all opt-outs during migration; exclude contacts without valid SMS permission and use an appropriate consent collection process. Whether existing SMS consent transfers requires review of the actual disclosure, sender, destination, and applicable requirements; no compliance audit is documented here.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Pair Recart email layer with full ESP for welcome and winback — Recart cart-only at scale leaves browse and replenishment gaps.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Zero-gap cutover: enable Postscript recovery before disabling Recart — one week without recovery channel unacceptable during transition.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Prepare the replacement in a non-sending state and verify permission mapping, suppressions, current purchase state, and event replay handling with controlled test records. Pause old recovery entry and resolve or cancel its queued messages before enabling the replacement for the same audience. Record the cutover owner, timestamp, rollback plan, and customer/cart deduplication key; never run both platforms against the same eligible cart during transition.</p>
     </div>
   </section>
   <section class="container py-12">
