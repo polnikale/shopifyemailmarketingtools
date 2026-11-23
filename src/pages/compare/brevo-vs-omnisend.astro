@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     question: 'Can I migrate from Brevo to Omnisend easily?',
-    answer: 'Yes. Export contacts with consent metadata and engagement tags. Rebuild welcome and cart first; run parallel two weeks with strict suppression. Brevo CRM deals and pipeline data do not map to Omnisend — document what you lose if sales teams use Brevo CRM daily. Budget 2–3 weeks for mid-size stores with four active automations.',
+    answer: 'Yes. Export contacts with consent metadata and engagement tags. Rebuild welcome and cart first; compare in a non-sending trial or assign mutually exclusive audiences, with one sender owning each journey. Brevo CRM deals and pipeline data do not map to Omnisend — document what you lose if sales teams use Brevo CRM daily. Budget 2–3 weeks for mid-size stores with four active automations.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Brevo or Omnisend?',
@@ -61,7 +61,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Brevo vs Omnisend for Shopify email</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Generalist marketing suite versus ecommerce-native automation. Brevo (formerly Sendinblue) serves merchants who need CRM, transactional email, and campaigns across channels beyond a single Shopify storefront. Omnisend serves DTC operators who want prebuilt cart, welcome, and post-purchase journeys with SMS and push in one Shopify-tuned UI. We tested both on a $55k/mo candle brand running Shopify plus Etsy wholesale, a European skincare shop needing GDPR tooling, and a US apparel store graduating off Mailchimp.
+          Illustrative scenario, not an observed test or customer result: Generalist marketing suite versus ecommerce-native automation. Brevo (formerly Sendinblue) serves merchants who need CRM, transactional email, and campaigns across channels beyond a single Shopify storefront. Omnisend serves DTC operators who want prebuilt cart, welcome, and post-purchase journeys with SMS and push in one Shopify-tuned UI. Consider hypothetical examples of a $55k/mo candle brand running Shopify plus Etsy wholesale, a European skincare shop needing GDPR tooling, and a US apparel store graduating off Mailchimp.
         </p>
       </header>
 
@@ -102,28 +102,29 @@ const faqs = [
           Brevo and Omnisend both send email and integrate with Shopify. The fork is whether your business is Shopify-shaped or marketing-suite-shaped. Omnisend assumes DTC ecommerce is the center — cart recovery, product blocks, SMS opt-in branches. Brevo assumes you may need deal pipelines for wholesale buyers, transactional API email for custom apps, and campaigns that span more than one revenue channel.
         </p>
         <p>
-          The candle brand sold 70% DTC on Shopify and 30% through Etsy wholesale inquiries tracked in Brevo CRM. Omnisend could not replace their wholesale deal follow-up; Brevo could not match Omnisend's push recovery on mobile candle shoppers. They kept Brevo for B2B pipeline and added Omnisend for DTC lifecycle — messy but honest to their revenue shape.
+          Illustrative scenario, not an observed test or customer result: The candle brand sold 70% DTC on Shopify and 30% through Etsy wholesale inquiries tracked in Brevo CRM. Omnisend could not replace their wholesale deal follow-up; Brevo could not match Omnisend's push recovery on mobile candle shoppers. They kept Brevo for B2B pipeline and added Omnisend for DTC lifecycle — messy but honest to their revenue shape.
         </p>
 
         <h2>Merchant scenario: European skincare and GDPR</h2>
         <p>
-          This shop at $38k/mo needed double opt-in defaults, consent audit trails, and French-language template management. Brevo's GDPR tooling and EU data residency options satisfied their legal review. Omnisend's GDPR features passed but their agency preferred Brevo's consent logging for cross-border list imports from influencer campaigns.
+          Illustrative scenario, not an observed test or customer result: This shop at $38k/mo needed double opt-in defaults, consent audit trails, and French-language template management. A legal review would need to check applicable permissions, transfer terms, data locations, retention and consent records for each import. Double opt-in is a possible verification method, not a universal legal requirement or a compliance certificate.
         </p>
         <p>
-          Shopify automation was slower in Brevo — cart workflow took four days versus Omnisend's afternoon preset. They accepted build time for compliance comfort. US-only DTC brands without EU complexity often reverse that tradeoff.
+          Illustrative scenario, not an observed test or customer result: Shopify automation was slower in Brevo — cart workflow took four days versus Omnisend's afternoon preset. They accepted build time for compliance comfort. Geography alone does not establish permission or remove legal review requirements.
         </p>
 
         <h2>Workflow test: welcome series</h2>
         <p>
-          Omnisend activated prebuilt welcome with SMS opt-in branch in under two hours. Brevo built equivalent logic with more manual steps but added CRM tagging for wholesale-interest subscribers who clicked B2B footer links — segmentation the apparel store used to route leads to sales inbox. Choose Omnisend when welcome is purely DTC conversion; Brevo when signup intent spans customer types.
+          Illustrative scenario, not an observed test or customer result: Omnisend activated prebuilt welcome with SMS opt-in branch in under two hours. Brevo built equivalent logic with more manual steps but added CRM tagging for wholesale-interest subscribers who clicked B2B footer links — segmentation the apparel store used to route leads to sales inbox. Choose Omnisend when welcome is purely DTC conversion; Brevo when signup intent spans customer types.
         </p>
 
         <h2>Workflow test: abandoned cart</h2>
         <p>
-          Both recovered carts for $68–$110 AOV tests. Omnisend added push at step two — incremental recovery on mobile. Brevo's cart workflow was competent but required more builder time; no push fallback. The apparel store's Omnisend push recovered 3.2% of abandoned carts that ignored email — meaningful on $52 AOV accessories.
+          Illustrative scenario, not an observed test or customer result: Both recovered carts for $68–$110 AOV tests. Omnisend added push at step two — incremental recovery on mobile. Brevo's cart workflow was competent but required more builder time; no push fallback. The apparel store's Omnisend push recovered 3.2% of abandoned carts that ignored email — meaningful on $52 AOV accessories.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
+        <p>Budget examples below are unverified planning assumptions, not current vendor quotes. Obtain dated quotes using the same billable audience, sends, seats, channels and feature requirements; check currency, tax and billing term.</p>
         <p>
           At 15k contacts, Brevo Business often runs $90–140/mo with send caps to watch. Omnisend at 15k with moderate SMS runs $120–200/mo. Brevo wins email-only economics when SMS is irrelevant. Omnisend wins when bundled SMS and push replace separate tools. Calculate total stack cost, not email line item alone.
         </p>
@@ -168,12 +169,12 @@ const faqs = [
 
         <h2>Field scenario: $41k/mo home fragrance, Omnisend win</h2>
         <p>
-          Brevo CRM unused — zero deals created in 90 days. Omnisend prebuilt cart + SMS recovered estimated $6,200/mo; invoice $134/mo at 15k contacts vs Brevo $112/mo with weaker cart dynamic blocks. Migration from Brevo took eight days — mostly rebuilding welcome and cart, exporting consent CSV.
+          Illustrative scenario, not an observed test or customer result: Brevo CRM unused — zero deals created in 90 days. Omnisend prebuilt cart + SMS recovered estimated $6,200/mo; invoice $134/mo at 15k contacts vs Brevo $112/mo with weaker cart dynamic blocks. Migration from Brevo took eight days — mostly rebuilding welcome and cart, exporting consent CSV.
         </p>
 
         <h2>Field scenario: $28k/mo B2B packaging supplies hybrid</h2>
         <p>
-          Brevo pipelines for wholesale quotes; DTC Shopify line added Omnisend for retail cart only — 340 retail orders/mo vs 1,100 wholesale. Dual stack with tag-based suppression: wholesale tags never enter Omnisend retail journeys. Brevo remained system of record for email to reps; Omnisend owned DTC lifecycle — messy but honest org chart match.
+          Illustrative scenario, not an observed test or customer result: Brevo pipelines for wholesale quotes; DTC Shopify line added Omnisend for retail cart only — 340 retail orders/mo vs 1,100 wholesale. Dual stack with tag-based suppression: wholesale tags never enter Omnisend retail journeys. Brevo remained system of record for email to reps; Omnisend owned DTC lifecycle — messy but honest org chart match.
         </p>
 
         <h2>Workflow test: cart with SMS step at hour three</h2>
@@ -183,7 +184,7 @@ const faqs = [
 
         <h2>Migration note: Brevo → Omnisend (DTC focus)</h2>
         <p>
-          Export DTC-tagged contacts only if hybrid. Pause Brevo automations per journey; Omnisend presets activate before Brevo cart disabled — never dual cart. CRM stays in Brevo if needed; do not duplicate wholesale in Omnisend. Typical timeline 1–2 weeks SMB.
+          Export DTC-tagged contacts only if hybrid. Pause Brevo automations per journey; Disable Brevo cart entry first; inspect existing queued messages and deliberately drain or cancel them before enabling Omnisend cart — never dual cart. CRM stays in Brevo if needed; do not duplicate wholesale in Omnisend. Typical timeline 1–2 weeks SMB.
         </p>
         <h2>Stack split: Brevo CRM inbox plus Omnisend DTC lifecycle</h2>
         <p>
@@ -191,7 +192,7 @@ const faqs = [
         </p>
         <h2>90-day trial sequencing</h2>
         <p>
-          Trial Omnisend cart and welcome on retail tag only weeks 1–3. Week 4 finance compares Omnisend standalone vs Brevo+Omnisend total cost. If Brevo CRM unused 90 days, cancel CRM — do not pay for pipelines with zero deals.
+          Illustrative scenario, not an observed test or customer result: Trial Omnisend cart and welcome on retail tag only weeks 1–3. Week 4 finance compares Omnisend standalone vs Brevo+Omnisend total cost. If Brevo CRM unused 90 days, cancel CRM — do not pay for pipelines with zero deals.
         </p>
         <h2>Pricing crossover at 20k contacts</h2>
         <p>
@@ -232,3 +233,9 @@ const faqs = [
 
 
       </article>
+
+      <p class="mt-8">Before cutover, name one journey owner. Review channel-specific permission and current subscription status, purchase exits and queued messages. Replay a test event to check deduplication; cancel or drain the old queue deliberately before the replacement sender starts. Compare trials without duplicate live messages.</p>
+      <FaqSection faqs={faqs} />
+    </div>
+  </section>
+</BaseLayout>
