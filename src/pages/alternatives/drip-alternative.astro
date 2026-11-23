@@ -73,14 +73,14 @@ const faqs = [
           <li><strong>Map Shopify triggers</strong> used in Drip — order, browse, product tags.</li>
           <li><strong>Install new platform and sync Shopify</strong> before bulk import.</li>
           <li><strong>Rebuild welcome and cart</strong> with simplified logic — do not copy every branch.</li>
-          <li><strong>14-day suppression</strong> on overlapping recovery emails.</li>
+          <li><strong>Recovery ownership</strong> — suppress overlapping recovery by customer and checkout identity; recheck current order state before each send. A fixed fourteen-day window alone does not prevent duplicates.</li>
           <li><strong>Sunset unused tags</strong> — do not import legacy segmentation debt.</li>
           <li><strong>Archive Drip account 90 days</strong> for workflow reference screenshots.</li>
         </ol>
       
         <h2>Operator handbook: exiting Drip without breaking lifecycle revenue</h2>
         <p>
-          Migration starts with consent archaeology — export marketing permissions, SMS opt-in timestamps, and suppression flags before you touch creative. Map every live automation in Drip: welcome, cart, browse, post-purchase, replenishment, winback, and any sale-triggered journeys. For each, write the trigger, exclusion rules, discount policy, and owner. Parallel-run is non-negotiable for high-risk flows: pause the old journey only after the new one is verified with test profiles.
+          Migration starts with consent archaeology — export marketing permissions, SMS opt-in timestamps, and suppression flags before you touch creative. Map every live automation in Drip: welcome, cart, browse, post-purchase, replenishment, winback, and any sale-triggered journeys. For each, write the trigger, exclusion rules, discount policy, and owner. Validate high-risk flows with test profiles before cutover. Assign one production sender per journey; pause old enrollment and account for queued messages before enabling the replacement. Use disjoint test cohorts if both systems must remain active.
         </p>
         <p>
           Segment hygiene determines whether the move saves money or burns deliverability. Sunset unengaged contacts during the transition; do not import dead weight into a new bill model. Rebuild VIP and discount-sensitive segments explicitly — tags from Drip rarely translate one-to-one into Shopify-native logic. Budget two to four weeks for a store with four active journeys; never cut over the week before Black Friday.
@@ -111,7 +111,7 @@ const faqs = [
           Deliverability is an operating metric, not an IT ticket. Warm domains gradually, sunset unengaged contacts before peak season, and watch Gmail and Yahoo placement after every volume spike. A migration that doubles send volume without hygiene work will underperform even if the new tool is objectively stronger. Plan list cleaning as part of the switch, not as a post-mortem after spam complaints.
         </p>
         <p>
-          Finally, measure incrementality. Platform attribution is optimistic by design. Where possible, hold out small segments on new flows, compare cohort repeat rates, and track margin after incentives — not just attributed revenue. If ninety days after migration those numbers flatline, the issue is implementation rhythm or wrong fit, not the calendar date you went live.
+          Finally, measure incrementality. Platform-attributed orders do not establish causal lift. Where possible, hold out small segments on new flows, compare cohort repeat rates, and track margin after incentives — not just attributed revenue. If ninety days after migration those numbers flatline, the issue is implementation rhythm or wrong fit, not the calendar date you went live.
         </p>
 
       </article>
@@ -141,7 +141,7 @@ const faqs = [
         ]} />
 
         <ToolReview app={alternatives[5]} rank={6} paragraphs={[
-          'Mailchimp downgrade if Drip was overkill and you only need broadcasts — rare but happens after workflow audit shows 80% of revenue from two flows.',
+          'Mailchimp is worth evaluating if the workflow audit shows a simpler program is sufficient. Compare the actual automations and Shopify events you use; do not assume an unmeasured share of revenue comes from two flows.',
         ]} />
 
         <ToolReview app={alternatives[6]} rank={7} paragraphs={[

@@ -10,7 +10,7 @@ import { appBySlug } from '../../data/apps';
 const site = siteFromHost();
 const path = '/alternatives/aftership-email-alternative';
 const title = 'Best AfterShip Email Alternatives for Shopify (2026)';
-const desc = 'Why merchants leave AfterShip Email — shipping-first scope, thin pre-purchase lifecycle, bundle cost with tracking — plus eight ranked alternatives and migration checklist.';
+const desc = 'Compare AfterShip Email alternatives by required lifecycle flows, separate tracking responsibilities, integration costs, and migration controls.';
 
 const altSlugs = ['sequenzy', 'klaviyo', 'omnisend', 'yotpo-email-sms', 'drip', 'mailchimp', 'postscript', 'shopify-email'];
 const alternatives = altSlugs.map((s) => appBySlug(s)!);
@@ -18,7 +18,7 @@ const alternatives = altSlugs.map((s) => appBySlug(s)!);
 const faqs = [
   {
     question: 'Why do Shopify stores leave AfterShip Email?',
-    answer: 'AfterShip Email excels at post-purchase and shipping-triggered messages because AfterShip owns tracking data. Merchants leave when pre-purchase lifecycle — welcome, cart, browse, winback — becomes revenue-critical and AfterShip Email feels like a shipping notification tool with marketing bolted on. Bundle pricing with AfterShip Tracking also triggers exits when email ROI must stand alone.',
+    answer: 'AfterShip Email supports marketing automation, including abandoned-checkout flows; it is distinct from AfterShip Tracking. Consider leaving when a verified requirement, integration limitation, or total cost fails your store-specific evaluation. Compare the live marketing configuration rather than assuming the product only sends shipping notifications.',
   },
   {
     question: 'Can I keep AfterShip Tracking and leave AfterShip Email?',
@@ -30,7 +30,7 @@ const faqs = [
   },
   {
     question: 'How long does AfterShip Email migration take?',
-    answer: 'Plan 2–3 weeks. AfterShip Email automations are narrower than Klaviyo — fewer flows to rebuild, but post-purchase overlap with tracking emails needs careful suppression mapping. Week one: rebuild welcome and cart. Week two: parallel suppression on recovery. Week three: post-purchase marketing distinct from shipping transactional.',
+    answer: 'Plan 2–3 weeks. Inventory actual active flows rather than assuming a smaller library; post-purchase overlap with tracking emails needs careful suppression mapping. Week one: rebuild welcome and cart. Week two: parallel suppression on recovery. Week three: post-purchase marketing distinct from shipping transactional.',
   },
   {
     question: 'What about AfterShip Email SMS?',
@@ -70,7 +70,7 @@ const faqs = [
         <p class="editorial-kicker">Beyond tracking triggers</p>
         <h1 class="hero-title mt-5">Best AfterShip Email alternatives for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          AfterShip Email makes sense when you already pay for AfterShip Tracking and post-purchase is mostly "your order shipped." Merchants search for alternatives when retention becomes pre-purchase — welcome that branches by signup source, cart recovery with discount discipline, winback before clearance — and AfterShip Email's shipping-native worldview cannot stretch there without awkward workarounds.
+          AfterShip Email and AfterShip Tracking serve different responsibilities. Evaluate marketing requirements such as welcome branching, abandoned checkout, and winback against the actual Email configuration before deciding to migrate. AfterShip documents abandoned-checkout automation with trigger and recent-order filters; a shipping-only characterization would be misleading.
         </p>
         <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
           This guide assumes you may keep AfterShip Tracking while graduating marketing lifecycle elsewhere — the stack most scaling DTC brands converge on. Sequenzy ranks first for full lifecycle strategy. Klaviyo ranks when predictive Shopify data drives margin. Read <a class="link" href="/compare/aftership-email-vs-klaviyo">AfterShip Email vs Klaviyo</a> and <a class="link" href="/compare/postscript-vs-aftership-email">Postscript vs AfterShip Email</a> for adjacent splits.
@@ -84,7 +84,7 @@ const faqs = [
             { label: 'Best lifecycle upgrade', tool: 'Sequenzy', reason: 'Agent-first welcome, cart, winback, and replenishment — everything AfterShip Email treats as secondary to shipping triggers.' },
             { label: 'Best Shopify data platform', tool: 'Klaviyo', reason: 'Predictive segmentation and browse abandonment when post-purchase alone was never the bottleneck.' },
             { label: 'Best fast multichannel', tool: 'Omnisend', reason: 'Prebuilt journeys with SMS and push when AfterShip bundle felt narrow.' },
-            { label: 'Best reviews + loyalty bundle', tool: 'Yotpo Email & SMS', reason: 'Consolidate post-purchase marketing with reviews and loyalty if UGC drives repeat purchase.' },
+            { label: 'Historical SMS entry', tool: 'Yotpo Email & SMS', reason: 'Yotpo reports its SMS application decommissioned; do not shortlist it for a new SMS migration. Reviews and Loyalty are separate products.' },
             { label: 'Best SMS consolidation', tool: 'Postscript', reason: 'Dedicated SMS when AfterShip SMS was a side feature, not a strategy.' },
           ]}
         />
@@ -93,10 +93,10 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why Shopify merchants leave AfterShip Email</h2>
         <p>
-          Shipping-first scope defines the ceiling. AfterShip Email shines when triggers are Fulfilled, In Transit, Delivered — operational messages customers expect. A supplement brand realizes 70% of email revenue should come from welcome, cart, and replenishment, but AfterShip Email's builder and templates orient around shipment milestones. Every pre-purchase flow feels like fighting the product's identity.
+          Start with the required flow, not an assumed product ceiling. For a hypothetical supplement store, test welcome, abandoned checkout, and replenishment against real event and exclusion requirements. No merchant revenue split or comparative test result has been established here. <a class="link" href="https://support.aftership.com/en/email/articles/15440875-how-to-increase-conversions-with-abandoned-checkout-emails">AfterShip documents abandoned-checkout flows</a>, including recent-order filtering.
         </p>
         <p>
-          Bundle economics with AfterShip Tracking complicates ROI math. You pay for tracking infrastructure and email together; finance asks whether marketing lifecycle could cost less standalone. When AfterShip Email was "free with tracking" mentally, upgrading to real retention platforms clarifies that shipping notifications are not a marketing strategy — they are table stakes operations.
+          Separate Tracking and Email subscriptions, usage allowances, and integration costs in the actual quote. Do not assume email is included with tracking. Compare the annual total for the same contact and send volumes, adding migration labor and any overlapping subscription period.
         </p>
         <p>
           Thin browse and winback logic pushes growth-focused stores elsewhere. Collection browse abandonment, VIP early access, seasonal winback with suppression — AfterShip Email approximates some post-purchase cross-sell but not the pre-purchase and lapsed-buyer playbooks that protect margin during slow months. Teams bolt on Klaviyo or Sequenzy anyway, then question why AfterShip Email remains connected.
@@ -113,7 +113,7 @@ const faqs = [
           <li><strong>Document live AfterShip Email flows.</strong> Post-purchase, review request, cross-sell — screenshot triggers and delays.</li>
           <li><strong>Define suppression between tracking and marketing.</strong> Customers should not get duplicate "order delivered" and "how was your purchase" from two platforms same hour.</li>
           <li><strong>Connect new platform to Shopify.</strong> Sync catalog, orders, and customers before import.</li>
-          <li><strong>Rebuild welcome and cart first.</strong> AfterShip Email rarely owns these — net-new revenue impact.</li>
+          <li><strong>Rebuild welcome and cart first.</strong> Check existing enrollment and queued messages; do not assume these flows are new or create incremental revenue automatically.</li>
           <li><strong>Run parallel suppression 14 days.</strong> Critical if AfterShip post-purchase and new platform post-purchase overlap.</li>
           <li><strong>Rebuild marketing post-purchase.</strong> Education, cross-sell, replenishment — not shipment status clones.</li>
           <li><strong>Keep AfterShip Tracking webhooks active.</strong> Branded tracking pages remain AfterShip's job.</li>
@@ -160,8 +160,8 @@ const faqs = [
           app={alternatives[3]}
           rank={4}
           paragraphs={[
-            'Yotpo Email & SMS when post-purchase marketing should include reviews and loyalty triggers — natural extension of "how was your order" moments AfterShip Email started. Consolidates UGC and campaigns if Yotpo Reviews is already active.',
-            'Email depth trails Klaviyo; suite breadth adds dashboard complexity. Best when Yotpo modules justify bundle.',
+            'Historical entry: Yotpo reports its SMS application decommissioned, with dashboard and background services inactive. It is not a new SMS migration destination; this notice does not mean Yotpo Reviews or Loyalty ended.',
+            'Check the <a class="link" href="https://email-and-sms.yotpo.com/">official lifecycle notice</a> and evaluate any continuing Reviews or Loyalty integration separately.',
           ]}
         />
 
@@ -228,8 +228,8 @@ const faqs = [
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three AfterShip Email exit scenarios</h2>
-      <p><strong>Scenario A — Post-purchase only.</strong> Store used AfterShip Email for shipping notifications and review asks — no cart flows. Migrated transactional to Klaviyo on same domain; marketing stayed minimal. Cut duplicate tracking pixels in one afternoon.</p>
-      <p><strong>Scenario B — Tracking plus weak cart.</strong> AfterShip cart recovered three percent; Omnisend cart test hit seven percent with product blocks. Cancelled AfterShip marketing tier, kept tracking integration via webhook to ESP.</p>
+      <p><strong>Scenario A — Post-purchase only.</strong> Illustrative planning case: inventory shipping notifications and review requests separately, then verify which sender owns each purpose. Test for duplicate events and tracking pixels; no completed merchant migration or timing result is claimed.</p>
+      <p><strong>Scenario B — Tracking plus weak cart.</strong> Illustrative comparison: test the required cart content and purchase exclusions in both tools with disjoint cohorts. Compare incremental margin using a suitable holdout before changing the marketing subscription; no measured recovery uplift is claimed.</p>
       <p><strong>Scenario C — Full stack replacement.</strong> Sequenzy welcome and cart rebuilt in three weeks; AfterShip kept for branded tracking pages only. Suppression sync via Shopify tags prevented post-delivery review ask during active cart sequence.</p>
     </div>
   </section>
@@ -247,7 +247,7 @@ const faqs = [
       <p class="editorial-kicker">Operator depth</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Migration off AfterShip Email: thirty-day bridge plan</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Week one: inventory every automation — shipment triggered, review request, cart if enabled. Export engaged profiles with consent source. Map which messages stay on AfterShip tracking versus move to ESP.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Week two: rebuild post-purchase and review flows in destination ESP with delivered-not-opened branches. Week three: cart and winback with seven-day purchase suppression. Week four: parallel send on one campaign; compare complaint rate and revenue per recipient.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Week two: rebuild post-purchase and review flows in destination ESP with delivered-not-opened branches. Week three: cart and winback with seven-day purchase suppression. Week four: send to disjoint cohorts with one sender per recipient and purpose; compare complaints and margin with a suitable holdout.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Do not cancel marketing tier until destination post-purchase beats holdout on review submission rate, not just open rate.</p>
     </div>
   </section>
