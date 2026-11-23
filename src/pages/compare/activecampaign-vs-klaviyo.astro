@@ -17,11 +17,11 @@ const faqs = [
   },
   {
     question: 'How does ActiveCampaign vs Klaviyo pricing compare at 20,000 contacts?',
-    answer: 'At 20k contacts Klaviyo typically bills on active profiles and often lands in the $250–450/mo band before SMS credits; ActiveCampaign Plus-tier with CRM seats and Shopify sync frequently runs $250–500/mo depending on seats and feature gates. Both punish list bloat in different ways — profiles versus contacts. Model a 90-day forecast at your engaged audience and real send volume, then check both official pricing pages before approving a budget, because tiers, seat rules, and overage rates change.',
+    answer: 'A 20,000-contact address book does not establish either bill: billable audience definitions, email volume, channel usage, plan features, and seats must be specified. Obtain dated quotes from both suppliers for the same eligible audience and workload; this page has no verified 20,000-contact price comparison. Model a 90-day forecast at your engaged audience and real send volume, then check both official pricing pages before approving a budget, because tiers, seat rules, and overage rates change.',
   },
   {
     question: 'Which platform suppresses recent purchasers more reliably?',
-    answer: 'Klaviyo, in most Shopify tests, because the purchase, refund, and fulfillment events arrive as native profile states that flows can check in real time. ActiveCampaign can express the same suppression through tags and automations, but the Shopify event contract is one integration layer deeper, so timestamp lag and identity merges need explicit testing. Either way, prove it with staff test orders before a peak season — a duplicated post-purchase discount costs more than a month of subscription.',
+    answer: 'No comparative reliability result is established here. Both integrations need a purchase-exit test using the actual event and identity mapping. Check event arrival, filter evaluation at send time, duplicate events, and customer merges rather than inferring reliability from a native-integration label. Either way, prove it with staff test orders before a peak season — a duplicated post-purchase discount costs more than a month of subscription.',
   },
   {
     question: 'Can I run ActiveCampaign and Klaviyo together on one Shopify store?',
@@ -41,11 +41,11 @@ const faqs = [
   },
   {
     question: 'Which platform handles Black Friday volume better?',
-    answer: 'Klaviyo handles consumer peak-season mechanics more natively: VIP early-access segments, recent-purchaser suppression during a flash sale, and holdout testing when send volume multiplies. ActiveCampaign copes if its automation map was kept simple, but stores that spent the year building conditional CRM branches often freeze sends rather than risk triggering them. Whichever you run, re-certify suppression and deliverability sixty days before the peak — not during it.',
+    answer: 'Neither has a verified peak-volume advantage in this comparison. Design a pilot around VIP eligibility, recent-purchaser exits during a flash sale, frequency limits, and holdout assignment. For either tool, map conditional branches and check account sending limits and support arrangements before scheduling the peak. Whichever you run, re-certify suppression and deliverability sixty days before the peak — not during it.',
   },
   {
     question: 'How hard is it to migrate between ActiveCampaign and Klaviyo?',
-    answer: 'Budget two to four weeks for a store with four active journeys. Export consent timestamps and suppression flags first; rebuild flows from scratch rather than expecting template transfer; connect Shopify and verify event timestamps with test profiles before importing the full audience; then run a bounded overlap where only one platform can send each trigger. Pause the incumbent’s cart journey before enabling the new one — duplicate recovery emails are the fastest way to burn deliverability and customer trust in the same week.',
+    answer: 'As an illustrative planning allowance, reserve two to four weeks for four active journeys, then revise the schedule after auditing data and integrations; this is not a measured migration duration. Export consent timestamps and suppression flags first; rebuild flows from scratch rather than expecting template transfer; connect Shopify and verify event timestamps with test profiles before importing the full audience; then run a bounded overlap where only one platform can send each trigger. Pause the incumbent’s cart journey before enabling the new one — duplicate recovery emails are the fastest way to burn deliverability and customer trust in the same week.',
   },
 ];
 ---
@@ -128,7 +128,7 @@ const faqs = [
 
         <h2>Workflow test: abandoned cart with margin guardrails</h2>
         <p>
-          Run the same three-SKU abandoned cart through both. Klaviyo renders line items from the Shopify catalog, checks recent-purchase state at send time, and can cap the discount by cart value with a flow filter. ActiveCampaign renders the cart through the integration and expresses the margin guardrail as automation conditions — achievable, but the conditions live beside deal and scoring logic, so a misconfigured branch can discount a wholesale account by accident.
+          Run the same three-SKU abandoned cart through both. For each platform, verify line items, variants, checkout links, and the purchase-exit condition using the configured Shopify integration. Make cart value and wholesale eligibility explicit acceptance criteria for the discount branch. A margin floor is a business rule to configure and prove, not an assumed built-in guarantee. ActiveCampaign documents Shopify purchase and abandoned-cart sync; Klaviyo documents cart flows and warns that sync timing affects send timing.
         </p>
         <p>
           Measure three things: whether the rendered email shows accurate variants, how quickly a completed purchase stops the sequence, and what the discount actually cost in margin for recovered orders. A platform that fires a coupon after checkout completed did not recover revenue — it gave margin away.
@@ -136,7 +136,7 @@ const faqs = [
 
         <h2>Workflow test: wholesale versus consumer split</h2>
         <p>
-          This is ActiveCampaign’s home turf. A wholesale customer who browses the consumer site should never receive a 15% consumer popup offer, and a rep-assigned account should route reorder reminders to the owner, not a marketing blast. ActiveCampaign expresses that as contact-to-account relationships and owner-based branching. Klaviyo can approximate it with custom properties and segment exclusions, but the store must maintain the wholesale flag in Shopify and trust the sync.
+          This is a proposed CRM-routing test, not a measured product win. A wholesale customer who browses the consumer site should never receive a 15% consumer popup offer, and a rep-assigned account should route reorder reminders to the owner, not a marketing blast. ActiveCampaign expresses that as contact-to-account relationships and owner-based branching. Klaviyo can approximate it with custom properties and segment exclusions, but the store must maintain the wholesale flag in Shopify and trust the sync.
         </p>
         <p>
           If the store’s margin lives in repeat wholesale orders, the CRM context is not optional — it is the reason ActiveCampaign stays on the shortlist despite weaker native commerce depth.
@@ -163,10 +163,10 @@ const faqs = [
 
         <h2>Cost scenarios by store type</h2>
         <div class="overflow-x-auto"><table><thead><tr><th>Store type</th><th>Lean toward</th><th>Why</th><th>Watch the bill for</th></tr></thead><tbody>
-          <tr><td>Pure DTC under 500 orders/mo</td><td>Klaviyo</td><td>Cart and welcome flows pay for themselves fastest</td><td>Profile growth from popup sweeps</td></tr>
+          <tr><td>Pure DTC under 500 orders/mo</td><td>Klaviyo</td><td>Pilot cart and welcome flows against contribution margin</td><td>Profile growth from popup sweeps</td></tr>
           <tr><td>Wholesale-plus-retail hybrid</td><td>ActiveCampaign</td><td>Account ownership and reorder routing</td><td>Seat count and CRM feature tier</td></tr>
           <tr><td>High-AOV considered purchases</td><td>Either</td><td>Longer flows, objection handling, sales handoff</td><td>Operator hours and attribution setup</td></tr>
-          <tr><td>Subscription brands</td><td>Klaviyo</td><td>Replenishment and churn events as native states</td><td>SMS credits if texting reminders</td></tr>
+          <tr><td>Subscription brands</td><td>Klaviyo</td><td>Verify subscription-app events and replenishment eligibility</td><td>SMS credits if texting reminders</td></tr>
         </tbody></table></div>
 
         <h2>Where Sequenzy fits in this decision</h2>
@@ -195,22 +195,23 @@ const faqs = [
           Week one is data and consent: connect Shopify, map products, orders, refunds, subscriptions, and consent states, then run ten test profiles through signup, cart, purchase, refund, and unsubscribe. No broadcast sends until events arrive once, with correct timestamps and exits. Week two launches welcome only, segmented by acquisition source, with different offer policies per source — measure first purchase within fourteen days and unsubscribe rate by branch.
         </p>
         <p>
-          Week three adds cart recovery with purchase suppression and a margin floor on any incentive. Week four introduces post-purchase or winback with a holdout group, and finance compares contribution margin — not platform-attributed revenue. Document every suppression rule in a shared runbook so the next operator is not guessing why a segment exists. If ninety days after the decision those numbers flatline, the problem was implementation rhythm or tool fit, not the migration date.
+          Week three adds cart recovery with purchase suppression and a margin floor on any incentive. Week four introduces post-purchase or winback with a holdout group, and finance compares contribution margin — not platform-attributed revenue. Document every suppression rule in a shared runbook so the next operator is not guessing why a segment exists. If results flatten after ninety days, investigate seasonality, acquisition mix, offers, implementation, and tool fit before assigning a cause.
         </p>
 
-        <h2>Field scenario: $48k/mo home goods, wholesale 20% of revenue</h2>
+        <h2>Illustrative scenario: $48k/mo home goods, wholesale 20% of revenue</h2>
         <p>
-          A home-goods merchant ran this exact fork. Klaviyo’s cart flow recovered more consumer revenue per dollar, but every test eventually bumped into the wholesale question — rep-assigned accounts receiving consumer offers, reorder timing invisible to marketing. ActiveCampaign won on the account-routing test but rendered multi-variant carts less reliably. They chose ActiveCampaign for the account layer, kept Shopify Email for simple broadcasts, and capped consumer email at three flows until an operator owned the automation map full-time.
+          Illustrative decision exercise, not a merchant case study: suppose a home-goods store earns $48k monthly and wholesale supplies 20% of revenue. Compare a consumer cart journey against an account-owner reorder journey. Test whether rep-assigned customers are excluded from consumer offers and whether multi-variant carts render correctly in both tools. ActiveCampaign would remain a candidate if account routing meets the acceptance criteria; Klaviyo would remain a candidate if the commerce pilot does. Keeping Shopify Email for broadcasts would require a third sender-ownership boundary and shared permission controls, rather than being an automatic simplification.
         </p>
 
-        <h2>Field scenario: $31k/mo supplements, pure DTC</h2>
+        <h2>Illustrative scenario: $31k/mo supplements, pure DTC</h2>
         <p>
-          A supplements store evaluated both and chose Klaviyo after the three-cart test: variant rendering, purchase exit timing, and replenishment segments all worked without middleware. ActiveCampaign’s scoring was compelling in demo but nobody on the team would maintain scoring rules weekly — the veto condition from the selection framework. Their warning: price Klaviyo at the post-popup profile count, not the current list, before signing.
+          Illustrative decision exercise, not observed results: a $31k monthly DTC supplements store could compare variant rendering, purchase exits, and replenishment eligibility with three staff carts. Check what data comes from Shopify and what requires a subscription app or custom property. If nobody will maintain scoring rules, leave those rules out of the initial scope. Price both finalists at the expected post-popup audience and record configuration time alongside suppression failures before selecting a platform.
         </p>
 
+        <h2>Source scope</h2><p>Official documentation supports <a class="link" href="https://help.activecampaign.com/hc/en-us/articles/360012461919">ActiveCampaign Shopify purchase and cart sync</a> and <a class="link" href="https://help.klaviyo.com/hc/en-us/articles/115002779411">Klaviyo cart-flow setup and sync timing</a>. These establish capabilities, not comparative performance or merchant outcomes.</p>
         <h2>Final verdict</h2>
         <p>
-          ActiveCampaign wins when CRM ownership and Shopify marketing need to operate together. Klaviyo wins when commerce data depth and merchandising execution are the center of gravity. Choose after a representative pilot proves identity, event freshness, suppression, reporting, and twelve-month operating cost.
+          ActiveCampaign is a candidate when CRM ownership and Shopify marketing need to operate together. Klaviyo is a candidate when commerce data depth and merchandising execution are the center of gravity. Choose after a representative pilot proves identity, event freshness, suppression, reporting, and twelve-month operating cost.
         </p>
         <p class="mt-6">
           Continue with the <a class="link" href="/guides">email-marketing guides</a>, <a class="link" href="/for/high-aov">high-AOV store guidance</a>, and the <a class="link" href="/alternatives">alternatives library</a>. For adjacent matchups, read <a class="link" href="/compare/klaviyo-vs-mailchimp">Klaviyo vs Mailchimp</a>, <a class="link" href="/compare/drip-vs-activecampaign">Drip vs ActiveCampaign</a>, and <a class="link" href="/compare/sequenzy-vs-klaviyo">Sequenzy vs Klaviyo</a>. The <a class="link" href="/guides/selection-framework">selection framework</a> scores either finalist on six dimensions before you sign, and the <a class="link" href="/guides/pricing-models">pricing-model guide</a> explains how profile, contact, and send-based bills diverge at scale.
