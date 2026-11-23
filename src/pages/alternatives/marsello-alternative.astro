@@ -10,7 +10,7 @@ import { appBySlug } from '../../data/apps';
 const site = siteFromHost();
 const path = '/alternatives/marsello-alternative';
 const title = 'Best Marsello Alternatives for Shopify (2026)';
-const desc = 'Why merchants leave Marsello — loyalty-first complexity, email as secondary, modular bill creep — plus eight ranked alternatives and migration checklist.';
+const desc = 'Evaluate Marsello loyalty, POS integration and marketing requirements alongside eight alternatives and a migration checklist.';
 
 const altSlugs = ['sequenzy', 'yotpo-email-sms', 'klaviyo', 'omnisend', 'drip', 'mailchimp', 'postscript', 'shopify-email'];
 const alternatives = altSlugs.map((s) => appBySlug(s)!);
@@ -18,7 +18,7 @@ const alternatives = altSlugs.map((s) => appBySlug(s)!);
 const faqs = [
   {
     question: 'Why do Shopify stores leave Marsello?',
-    answer: 'Marsello leads with loyalty and retention gamification — email and SMS feel secondary to points, tiers, and referrals. Merchants leave when lifecycle strategy needs dedicated email depth Marsello bundles awkwardly, or when modular pricing for loyalty plus email plus SMS exceeds best-of-breed stacks. Some exit because loyalty program complexity exceeded team capacity while email underperformed.',
+    answer: 'Marsello combines loyalty with email and SMS marketing. Its documented custom automations include order, segment, signup and loyalty triggers, with plan and add-on requirements. Consider leaving when a demonstrated workflow, operating model or fully costed stack comparison fails your requirements; loyalty-first positioning alone does not establish an email capability limit.',
   },
   {
     question: 'Can I keep Marsello loyalty and leave Marsello email?',
@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     question: 'How long does Marsello email migration take?',
-    answer: 'Plan 3–4 weeks if loyalty stays on Marsello — coordinate tier-triggered emails between systems. Week one: map loyalty events and export contacts. Week two: rebuild welcome and cart in new platform. Week three: parallel suppression. Week four: winback and replenishment with loyalty suppression rules.',
+    answer: 'Assign one active sender per channel and journey across the old provider, destination, Shopify Messaging and specialist apps. Record queued-send ownership; cancel or transfer pending sends before enabling the replacement. Use stable person and account identifiers separately from channel-and-purpose permission, check current purchase state and suppressions at send time, and deduplicate retries, imports and replayed events against send history. Set monitoring and rollback windows from actual queue latency, not a universal overlap duration.',
   },
   {
     question: 'Export Marsello contacts and loyalty data?',
@@ -93,13 +93,13 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why Shopify merchants leave Marsello</h2>
         <p>
-          Loyalty-first complexity without email payoff frustrates growth teams. A coffee subscription brand runs Marsello tiers, referral bonuses, and double-points weekends — ops meetings discuss points liability while welcome and cart emails stay generic templates. Email attributed revenue per send trails benchmarks; loyalty costs show clearly on P&amp;L. Merchants question whether Marsello email is a feature or a compromise.
+          Consider a hypothetical coffee subscription brand with tiers, referral bonuses and double-points weekends. Its audit would compare points liability, discount costs and incremental contribution from welcome and cart journeys. Generic templates or low attributed revenue would be investigation prompts, not proof of a Marsello product limitation. This is an evaluation scenario, not an observed merchant result.
         </p>
         <p>
           Modular bill creep mirrors Yotpo suite dynamics. Marsello loyalty plus email plus SMS plus integrations stack until finance compares against Sequenzy lifecycle plus Postscript SMS at lower total cost with clearer attribution. All-in-one convenience becomes expensive opacity when modules activate incrementally.
         </p>
         <p>
-          Email as secondary shows in product UX — campaign builders feel loyalty-adjacent, not lifecycle-native. Browse abandonment by collection, education-first post-purchase, seasonal winback with discount suppression — Marsello approximates through loyalty triggers, not merchandising intelligence. Catalog-complex DTC outgrows the model faster than single-SKU brands.
+          Marsello documents custom email flows triggered by orders, segment entry, signups and loyalty actions, with audience and exit controls. Evaluate collection-based browse, education-first post-purchase and seasonal winback requirements against the actual integration and plan. A failed requirement demonstration can justify a switch; the presence of loyalty features does not establish that these journeys are limited to tier triggers. See <a class="link" href="https://help.marsello.com/how-do-i-create-a-custom-automation-flow-marsello-help-center">Marsello custom automation documentation</a>.
         </p>
         <p>
           Marsello loyalty can still work — this guide does not mandate killing points programs. Split stacks (Marsello loyalty + Sequenzy email) are valid. Full exit makes sense when loyalty engagement is weak and email migration consolidates tools. Stay when tiers drive measurable repeat lift and email satisfies current ambitions.
@@ -114,9 +114,9 @@ const faqs = [
           <li><strong>Plan customer communication.</strong> If migrating loyalty too, explain point balance continuity — avoid support tsunami.</li>
           <li><strong>Connect new email platform to Shopify.</strong> Sync catalog and orders before import.</li>
           <li><strong>Rebuild welcome and cart.</strong> Independent of loyalty triggers initially — validate core flows.</li>
-          <li><strong>Run parallel suppression 14 days.</strong> No duplicate cart recovery or tier bonus emails from both systems.</li>
+          <li><strong>Control sender ownership and pending queues.</strong> Assign one active sender per channel and journey across the old provider, destination, Shopify Messaging and specialist apps. Record queued-send ownership; cancel or transfer pending sends before enabling the replacement. Use stable person and account identifiers separately from channel-and-purpose permission, check current purchase state and suppressions at send time, and deduplicate retries, imports and replayed events against send history. Set monitoring and rollback windows from actual queue latency, not a universal overlap duration.</li>
           <li><strong>Integrate loyalty events.</strong> If Marsello loyalty stays, webhook tier upgrades to Sequenzy or Klaviyo segments.</li>
-          <li><strong>Add winback and replenishment.</strong> Lifecycle gaps Marsello email never filled.</li>
+          <li><strong>Add winback and replenishment.</strong> Rebuild any verified lifecycle gaps rather than assuming these flows are absent in Marsello.</li>
           <li><strong>Migrate SMS if bundled.</strong> Postscript or Omnisend — cancel Marsello SMS before dual-send.</li>
           <li><strong>Downgrade Marsello to loyalty-only tier</strong> if available.</li>
         <h2>POS plus ecommerce loyalty timing</h2>
@@ -252,8 +252,8 @@ const faqs = [
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three Marsello loyalty exit scenarios</h2>
-      <p><strong>Scenario A — POS plus online split.</strong> Marsello points synced retail and Shopify but email lived in Klaviyo — duplicate birthday offers until Marsello owned rewards only, Klaviyo owned sends.</p>
-      <p><strong>Scenario B — Yotpo loyalty consolidation.</strong> Migrated points history to Yotpo Loyalty; Marsello cancelled after sixty-day parallel earn-burn test with staff accounts.</p>
+      <p><strong>Scenario A — POS plus online split.</strong> Illustrative plan: map retail and Shopify loyalty identities, then assign rewards notices and marketing journeys separately to avoid duplicate birthday offers. No merchant result is claimed.</p>
+      <p><strong>Scenario B — Yotpo loyalty consolidation.</strong> Illustrative plan: verify destination support for points history and expiry rules, test earn-and-redeem behavior with authorized test profiles, and cancel only after reconciliation. No fixed sixty-day test or completed migration is claimed.</p>
       <p><strong>Scenario C — Lean DTC unwind.</strong> Under 200 orders/mo, Marsello fixed fee exceeded loyalty-attributed revenue. Moved to Sequenzy VIP tag segments without formal points program.</p>
     </div>
   </section>
@@ -272,7 +272,7 @@ const faqs = [
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Migration off Marsello: thirty-day bridge plan</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Week one: export member tiers, point balances, referral rules, and live email automations tied to loyalty events.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Week two: import points into destination loyalty or map to VIP tags in ESP. Week three: rebuild tier-upgrade and points-expiry emails with purchase suppression. Week four: customer comms announcing any program change — surprise downgrades generate support tickets.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Run earn-and-burn test on ten real customer accounts before disabling Marsello webhooks.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Use authorized test profiles to verify earn, redemption, expiry and rollback cases before disabling Marsello webhooks; do not alter real customer balances for a test.</p>
     </div>
   </section>
   <FaqSection faqs={faqs} title="Marsello alternatives FAQ" />

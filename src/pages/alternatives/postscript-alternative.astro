@@ -18,9 +18,9 @@ const alternatives = altSlugs.map((s) => appBySlug(s)!);
 const faqs = [
   { question: 'Why leave Postscript?', answer: 'SMS bills spiking during promos without clear incrementality, need for email lifecycle in same budget, or enterprise SMS features at lower minimums elsewhere.' },
   { question: 'Best Postscript alternative for SMS only?', answer: 'Attentive at enterprise scale; SMSBump in Yotpo ecosystem; Klaviyo or Omnisend SMS if consolidating email+SMS.' },
-  { question: 'Can I port my Postscript number?', answer: 'Short code and toll-free transfers require compliance review — plan 2–4 week lead time; run one platform until port completes.' },
+  { question: 'Can I port my Postscript number?', answer: 'Confirm number ownership, number type, destination support, registration and sender eligibility with both providers. Port approval and timing vary; retain one active sender and confirm queued messages and reply routing before cutover.' },
   { question: 'Does Sequenzy replace Postscript SMS?', answer: 'Sequenzy is email-first lifecycle — pair with Postscript alternative for SMS or use Klaviyo/Omnisend bundled SMS.' },
-  { question: 'Export Postscript subscribers?', answer: 'Export with SMS consent timestamp and opt-in source — TCPA requires proof for new platform.' },
+  { question: 'Export Postscript subscribers?', answer: 'Request available channel-and-purpose permission records, disclosure versions, timestamps, sources and suppressions. Confirm destination acceptance and applicable jurisdiction requirements; a CSV or timestamp alone does not establish permission to send.' },
   { question: 'Postscript vs Attentive switch?', answer: 'Attentive for enterprise volume and managed services; Postscript for mid-market Shopify-native — switch when minimums or support model changes.' },
   { question: 'Reduce SMS spend without leaving?', answer: 'Frequency caps, suppress recent purchasers, segment VIP-only texts — if still over budget, evaluate Omnisend SMS or Klaviyo SMS with stricter automation.' },
   { question: 'Migration checklist priority?', answer: 'Compliance export first, pause promotional SMS during port, rebuild cart SMS triggers, then campaign automations.' },
@@ -54,10 +54,10 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why Shopify merchants leave Postscript</h2>
         <p>
-          Cost visibility during sale weeks tops complaints — cart recovery SMS pays for itself; fourth promotional text in five days does not, but bills the same. Email gap is structural: Postscript is SMS-native, so stores run Klaviyo or Shopify Email separately — duplicate suppression mistakes send text and email cart recovery within an hour.
+          Evaluate sale-week costs using message type, segments, recipient country, carrier fees and plan minimums; neither cart recovery nor a fourth promotion has guaranteed economics. Postscript currently advertises Email with a waitlist, so confirm account access and supported workflows before assuming either availability or a permanent email gap. Coordinate any separate email platform through explicit sender ownership. See <a class="link" href="https://postscript.io/pricing">Postscript pricing and channel availability</a>.
         </p>
         <p>
-          Attribution arguments flare when finance compares SMS-attributed revenue against message spend and finds 0.8x ROAS on blasts but 4x on automations — yet volume skews toward blasts because they are easy. Compliance anxiety during list imports or keyword changes pushes risk-averse teams toward Attentive's enterprise hand-holding.
+          For an illustrative finance review, compare campaign and automation costs against contribution after discounts, returns, fulfillment and fixed platform fees. Attributed ROAS is not incremental profit. No 0.8x or 4x merchant result was measured here; evaluate import and keyword support with each provider instead of treating managed support as legal clearance.
         </p>
 
         <h2>Postscript migration checklist</h2>
@@ -74,7 +74,7 @@ const faqs = [
       
         <h2>Operator handbook: exiting Postscript without breaking lifecycle revenue</h2>
         <p>
-          Migration starts with consent archaeology — export marketing permissions, SMS opt-in timestamps, and suppression flags before you touch creative. Map every live automation in Postscript: welcome, cart, browse, post-purchase, replenishment, winback, and any sale-triggered journeys. For each, write the trigger, exclusion rules, discount policy, and owner. Parallel-run is non-negotiable for high-risk flows: pause the old journey only after the new one is verified with test profiles.
+          Migration starts with consent archaeology — export marketing permissions, SMS opt-in timestamps, and suppression flags before you touch creative. Map every live automation in Postscript: welcome, cart, browse, post-purchase, replenishment, winback, and any sale-triggered journeys. For each, write the trigger, exclusion rules, discount policy, and owner. Assign one active sender per channel and journey across the old provider, destination, Shopify Messaging and specialist apps. Record queued-send ownership; cancel or transfer pending sends before enabling the replacement. Use stable person and account identifiers separately from channel-and-purpose permission, check current purchase state and suppressions at send time, and deduplicate retries, imports and replayed events against send history. Set monitoring and rollback windows from actual queue latency, not a universal overlap duration.
         </p>
         <p>
           Segment hygiene determines whether the move saves money or burns deliverability. Sunset unengaged contacts during the transition; do not import dead weight into a new bill model. Rebuild VIP and discount-sensitive segments explicitly — tags from Postscript rarely translate one-to-one into Shopify-native logic. Budget two to four weeks for a store with four active journeys; never cut over the week before Black Friday.
@@ -135,7 +135,7 @@ const faqs = [
         ]} />
 
         <ToolReview app={alternatives[5]} rank={6} paragraphs={[
-          'Recart narrows focus to cart and browse recovery via SMS/messenger — not full campaign suite. When Postscript felt like paying for features you never used.',
+          'Recart offers SMS campaigns, list-growth popups and flows including welcome, recovery and replenishment. Evaluate its current SMS operating model rather than treating it as a Messenger-only recovery plugin.',
         ]} />
 
         <ToolReview app={alternatives[6]} rank={7} paragraphs={[
@@ -152,7 +152,7 @@ const faqs = [
         <table class="data-table">
           <thead><tr><th>Platform</th><th>Typical SMB</th><th>Strength</th></tr></thead>
           <tbody>
-            <tr><td>Postscript</td><td>$100–500+/mo</td><td>Shopify-native SMS depth</td></tr>
+            <tr><td>Postscript</td><td>Plan fee/minimum plus usage and carrier fees; obtain matched quote</td><td>SMS; confirm country, sender and account eligibility</td></tr>
             <tr><td>Attentive</td><td>$500+/mo custom</td><td>Enterprise acquisition</td></tr>
             <tr><td>Klaviyo SMS</td><td>Usage + profiles</td><td>Unified email+SMS</td></tr>
             <tr><td>Omnisend SMS</td><td>Bundle pricing</td><td>SMB multichannel</td></tr>

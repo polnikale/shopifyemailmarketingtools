@@ -10,7 +10,7 @@ import { appBySlug } from '../../data/apps';
 const site = siteFromHost();
 const path = '/alternatives/recart-alternative';
 const title = 'Best Recart Alternatives for Shopify (2026)';
-const desc = 'Why merchants leave Recart — Messenger decline, recovery-only ceiling, channel consolidation — plus eight ranked alternatives and migration checklist.';
+const desc = 'Evaluate Recart SMS, capture and campaign requirements alongside eight alternatives and a migration checklist.';
 
 const altSlugs = ['sequenzy', 'postscript', 'omnisend', 'klaviyo', 'rejoiner', 'attentive', 'smsbump', 'privy'];
 const alternatives = altSlugs.map((s) => appBySlug(s)!);
@@ -18,7 +18,7 @@ const alternatives = altSlugs.map((s) => appBySlug(s)!);
 const faqs = [
   {
     question: 'Why do Shopify stores leave Recart?',
-    answer: 'Recart built recovery around Facebook Messenger when opt-in rates were high. Messenger marketing collapsed under platform policy changes and consumer habit shifts — merchants leave when Messenger recovery revenue flatlines while email and SMS become the reliable channels. Recovery-only scope also triggers exits when full lifecycle — welcome, winback, replenishment — becomes necessary.',
+    answer: 'Recart now advertises SMS campaigns, capture popups and lifecycle flows rather than recovery alone. A replacement should address a demonstrated gap in channel coverage, integration, support or fully costed economics. Audit any legacy Messenger setup independently; it does not describe all current Recart accounts.',
   },
   {
     question: 'Can Recart subscribers migrate to SMS?',
@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     question: 'How long does Recart migration take?',
-    answer: 'Plan 2–3 weeks for email and SMS recovery rebuild. Messenger sunset is immediate — do not wait for parity. Week one: cart recovery in new platform. Week two: parallel suppression. Week three: welcome and post-purchase if graduating beyond recovery-only.',
+    answer: 'Assign one active sender per channel and journey across the old provider, destination, Shopify Messaging and specialist apps. Record queued-send ownership; cancel or transfer pending sends before enabling the replacement. Use stable person and account identifiers separately from channel-and-purpose permission, check current purchase state and suppressions at send time, and deduplicate retries, imports and replayed events against send history. Set monitoring and rollback windows from actual queue latency, not a universal overlap duration.',
   },
   {
     question: 'Recart vs Postscript for SMS?',
@@ -70,7 +70,7 @@ const faqs = [
         <p class="editorial-kicker">Channel sunset</p>
         <h1 class="hero-title mt-5">Best Recart alternatives for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Recart was built for a world where Facebook Messenger opt-ins recovered carts at scale. That world ended — policy changes, notification fatigue, and customers who forgot they subscribed via chat bubble. Merchants leave Recart when Messenger revenue goes to zero but the invoice remains, or when recovery-only tooling cannot grow into welcome, winback, and replenishment the business now requires.
+          Recart currently markets SMS campaigns, list growth and automated journeys including welcome, recovery, fulfillment updates and replenishment. Legacy Messenger deployments need a separate account audit. Evaluate a replacement when current channel coverage, capture, support or economics fails a documented requirement; historical Messenger positioning does not make the current product recovery-only. See <a class="link" href="https://recart.com/">Recart product scope</a>.
         </p>
         <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
           This guide ranks replacements for Shopify stores exiting Recart — not Messenger nostalgia. Sequenzy leads for full lifecycle. Postscript leads for SMS recovery. Rejoiner leads for email recovery specialization. See <a class="link" href="/compare/recart-vs-postscript">Recart vs Postscript</a> for SMS-specific comparison.
@@ -93,32 +93,32 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why Shopify merchants leave Recart</h2>
         <p>
-          Messenger decline is the forcing function. A fashion brand that recovered 12% of abandoned carts via Messenger in 2019 sees 0.8% in 2025 — same flows, same creative, dead channel. Recart's identity was tied to chat opt-in mechanics Facebook throttled. Merchants cannot optimize their way out of platform extinction; they migrate channels.
+          For a hypothetical fashion brand with legacy Messenger flows, first establish which channels and journeys still operate in its account. Compare current delivery, permission and contribution against a dated baseline. No 12% to 0.8% merchant decline was measured here; a legacy channel issue does not establish that current Recart SMS campaigns are unavailable.
         </p>
         <p>
-          Recovery-only ceiling arrives next. Recart excels at cart nudges — email, SMS, and formerly Messenger. When welcome series, post-purchase education, replenishment, and seasonal winback become weekly ops, Recart feels like a single-purpose plugin in a lifecycle program. Paying for recovery while manually sending campaigns elsewhere is stack sprawl Recart migrants want to end.
+          Recart advertises welcome, replenishment, recovery and campaign capabilities. Compare the specific event data, segmentation and creative controls required for your lifecycle plan instead of assuming these journeys cannot run there. If email lives elsewhere, document the cross-channel handoff and total operating cost before deciding whether consolidation helps.
         </p>
         <p>
           Channel consolidation economics push unified platforms. Recart plus Klaviyo plus Privy popups creates three bills and suppression collision risk. Stores consolidate into Omnisend, Sequenzy plus Postscript, or Klaviyo SMS when finance asks why recovery lives in isolation from the rest of retention.
         </p>
         <p>
-          Recart SMS may still work — this guide is not "delete Recart tomorrow" for everyone. If SMS recovery attributes cleanly and you accept recovery-only scope, optimize before migrating. If Messenger is dead weight and lifecycle ambitions grew, the alternatives below are the upgrade path — not a lateral move.
+          Keep Recart when its current SMS campaigns, capture and automated journeys meet requirements at an acceptable fully loaded cost. Investigate an account-specific gap before migrating; a historical Messenger deployment does not establish a current SMS limitation or prove that another platform will improve contribution.
         </p>
 
         <h2>Recart migration checklist</h2>
-        <p>Messenger sunset is immediate — prioritize email and SMS recovery rebuild. Do not wait for Messenger parity that will never return.</p>
+        <p>Audit active channels and queues before disabling anything. Identify which legacy features remain in the account and which current SMS campaigns, capture forms and flows must be retained or replaced.</p>
         <ol>
-          <li><strong>Disable Messenger flows first.</strong> Stop enrolling dead channel subscribers. Redirect capture budget to SMS and email opt-in.</li>
+          <li><strong>Audit legacy flows first.</strong> Confirm which Messenger features remain active and whether they have pending messages before planning a channel-specific shutdown.</li>
           <li><strong>Export email subscribers with consent.</strong> Verify TCPA separately for SMS — Messenger consent does not transfer.</li>
           <li><strong>Document Recart recovery logic.</strong> Timing, discount escalation, suppression after purchase — rebuild spec for new platform.</li>
           <li><strong>Choose stack strategy.</strong> Single platform (Omnisend) vs best-of-breed (Sequenzy + Postscript) vs recovery specialist (Rejoiner + Sequenzy).</li>
           <li><strong>Connect new platform to Shopify.</strong> Sync orders and browse events before enabling recovery.</li>
           <li><strong>Rebuild cart recovery.</strong> Email and SMS with purchase suppression — test with abandoned test carts.</li>
-          <li><strong>Run parallel suppression 14 days.</strong> No duplicate recovery from Recart and new tool during overlap.</li>
+          <li><strong>Control sender ownership and pending queues.</strong> Assign one active sender per channel and journey across the old provider, destination, Shopify Messaging and specialist apps. Record queued-send ownership; cancel or transfer pending sends before enabling the replacement. Use stable person and account identifiers separately from channel-and-purpose permission, check current purchase state and suppressions at send time, and deduplicate retries, imports and replayed events against send history. Set monitoring and rollback windows from actual queue latency, not a universal overlap duration.</li>
           <li><strong>Re-permission SMS subscribers.</strong> Popup or checkout TCPA flows for numbers Recart collected under old consent models.</li>
-          <li><strong>Add welcome and post-purchase.</strong> Lifecycle flows Recart never owned — the graduation payoff.</li>
+          <li><strong>Map welcome and post-purchase requirements.</strong> Recart advertises welcome and fulfillment flows; establish which existing journeys need rebuilding and which requirements are new.</li>
           <li><strong>Update popups to feed new lists.</strong> Privy or native forms pointing at Sequenzy, Omnisend, or Klaviyo.</li>
-          <li><strong>Cancel Recart Messenger features.</strong> Stop paying for dead channel capacity.</li>
+          <li><strong>Confirm remaining services before cancellation.</strong> Reconcile current SMS and capture subscriptions, pending queues and any legacy channel charges with the provider.</li>
         <h2>Recart SMS consent audit</h2>
         <p>
           Before porting numbers to Postscript, verify TCPA source per subscriber — checkout checkbox text, keyword opt-in, or popup disclosure. Messenger-era captures may lack compliant SMS proof. Budget two weeks re-permission via email driving to compliant SMS signup rather than assuming bulk port succeeds legally.
@@ -203,7 +203,7 @@ const faqs = [
         <table class="data-table">
           <thead><tr><th>Stack</th><th>Typical cost</th><th>Recovery</th><th>Full lifecycle</th></tr></thead>
           <tbody>
-            <tr><td>Recart (Messenger + SMS + email)</td><td>$50–300/mo</td><td>Recovery-only</td><td>Minimal</td></tr>
+            <tr><td>Recart SMS and capture</td><td>Current matched quote required</td><td>Cart and browse flows</td><td>SMS campaigns, welcome and replenishment; verify email requirements separately</td></tr>
             <tr><td>Sequenzy + Postscript</td><td>$80–250/mo</td><td>Strong</td><td>Advanced</td></tr>
             <tr><td>Omnisend unified</td><td>$100–250/mo</td><td>Strong</td><td>Good</td></tr>
             <tr><td>Rejoiner + Sequenzy</td><td>$90–220/mo</td><td>Specialist</td><td>Advanced</td></tr>
@@ -213,7 +213,7 @@ const faqs = [
 
       <div class="container max-w-4xl pb-8 text-sm">
         <p class="font-black text-slate-950">Messenger sunset timeline</p>
-        <p class="mt-2 text-slate-700">Disable Messenger enrollment day one of migration — dead channel burns setup hours. Rebuild SMS and email recovery week one; welcome week two; parallel suppress days 8–21. Recart customers who delay email rebuild chasing Messenger parity lose Q4 recovery revenue permanently.</p>
+        <p class="mt-2 text-slate-700">Sequence the migration from an inventory of active capture forms, SMS campaigns, flows and pending queues. Assign one sender for each journey, validate destination event delivery and current purchaser suppression, then retire replaced enrollment paths. Monitoring duration depends on event latency and purchase cycles; no permanent Q4 revenue loss is established here.</p>
       </div>
 
       <div class="container max-w-4xl pb-8 text-sm">
@@ -232,29 +232,29 @@ const faqs = [
   <section class="container py-12">
     <article class="prose-shopify max-w-4xl">
       <h2>Recart customer communication</h2>
-      <p>During migration, send one transactional email explaining channel shift from Messenger to email/SMS — reduces "why am I getting texts" support volume. Transparency beats silent channel swap. Include opt-out and preference center link; TCPA respect builds trust during uncomfortable platform transition.</p>
+      <p>A channel-change notice does not create SMS or email marketing permission, and describing it as transactional does not determine its legal classification. Review the notice purpose, recipient permissions and local requirements before any communication. Keep opt-out and preference handling functional; do not silently convert Messenger opt-ins into SMS subscribers.</p>
     </article>
   </section>
 
   <section class="container py-12">
     <article class="prose-shopify max-w-4xl">
       <h2>Recart lifecycle graduation ROI</h2>
-      <p>Measure opportunity cost: welcome plus post-purchase plus replenishment revenue that never existed during Recart-only years. SMS recovery ceiling is structural — email lifecycle unlocks incremental streams Recart cannot host. Messenger sunset is permanent; redirect engineering hours to TCPA-clean SMS and owned email immediately.</p>
+      <p>Compare the existing Recart SMS welcome, recovery and replenishment program with any proposed email expansion. Measure incremental contribution rather than assuming new journeys create revenue that was previously impossible. Confirm account capabilities and permission for each channel; no universal Messenger shutdown instruction or structural revenue ceiling follows from this comparison.</p>
       <h2>Recart Messenger-to-lifecycle graduation</h2>
       <p>Phase one: export SMS consent with source and timestamp; verify TCPA compliance before first send on new provider. Phase two: rebuild cart SMS branch in Postscript or Sequenzy SMS with email suppression keys. Phase three: add welcome and post-purchase email flows Recart never hosted — measure incremental revenue not migration parity alone.</p>
-      <p>Recart merchants often underestimate email lifecycle gap — recovery rate headline masks missing welcome LTV and replenishment streams. Holdout five percent across email plus SMS combined for ninety days before declaring graduation success.</p>
+      <p>Evaluate whether additional email journeys improve the combined email-and-SMS program without claiming that Recart lacks SMS welcome or replenishment. Choose holdout allocation and observation duration from sample size, seasonality and purchase cycles; five percent and ninety days are not universal requirements.</p>
       <h2>Recart SMS list quality audit</h2>
       <p>Verify TCPA consent source per subscriber before porting — Recart lists with weak opt-in proof cannot migrate to Postscript or Attentive without re-permission campaign. Budget list rebuild month if consent gaps found; skipping audit creates compliance liability larger than Recart subscription savings.</p>
-      <p>Recart exit without email lifecycle rebuild leaves thirty to fifty percent of attainable retention revenue on table — graduation scope must include welcome and post-purchase, not cart SMS port alone.</p>
+      <p>Define the scope from demonstrated gaps across welcome, post-purchase, recovery and replenishment. Estimate incremental contribution after discounts, fulfillment, returns, fixed fees and labor. No evidence here establishes a thirty-to-fifty-percent revenue loss from keeping Recart or omitting an email rebuild.</p>
     </article>
   </section>
   <section class="container py-12">
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three Recart migration paths</h2>
-      <p><strong>Scenario A — Postscript SMS modernization.</strong> $52k/mo supplements: Messenger recovery negligible, SMS opt-in eleven percent via Postscript popup. Recart canceled after thirty-day parallel test; TCPA re-opt-in campaign beat bulk import for compliance.</p>
+      <p><strong>Scenario A — Postscript SMS modernization.</strong> Illustrative supplements-store plan: compare current Recart and proposed Postscript capture, campaigns, permission records and recovery economics. No $52k monthly merchant, eleven-percent opt-in result, completed cancellation or legal superiority of a re-opt-in campaign was observed.</p>
       <p><strong>Scenario B — Full stack unbundle.</strong> Recart email cart plus Messenger replaced by Klaviyo email and Postscript SMS. Six-week cutover; Sequenzy evaluated for email but Klaviyo won browse depth. Recart line item eliminated entirely.</p>
-      <p><strong>Scenario C — Partial retention.</strong> $19k/mo store kept Recart email cart only, dropped Messenger when opt-in fell below three percent. Added Privy capture to rebuild list for future SMS migration — honest runway, not indefinite deferral.</p>
+      <p><strong>Scenario C — Partial retention.</strong> Illustrative partial-retention plan: verify existing Recart services and capture routing, keep journeys that satisfy requirements, and evaluate additional Privy capture only against a defined gap. No $19k merchant, three-percent threshold or completed email-only Recart deployment is established.</p>
     </div>
   </section>
   <section class="container py-12">
@@ -262,7 +262,7 @@ const faqs = [
       <p class="editorial-kicker">Operator handbook</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Choosing Recart alternatives</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Postscript for SMS-native recovery when opt-in exceeds eight percent and TCPA audit required. Klaviyo or Sequenzy for full lifecycle when Recart email layer underperforms parallel test. Omnisend when multichannel preset speed beats migration labor.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Zero-gap rule non-negotiable: destination recovery live before Recart nodes disabled. Export consent timestamps before any import.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Validate destination recovery using authorized test profiles, then disable the replaced sender and reconcile its pending queue before live destination enrollment. A controlled gap may be preferable to duplicate sends; permission evidence and suppressions require more than timestamps.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Holdout baseline on margin before canceling — gross Recart attribution overstates if discounts trained waiting behavior.</p>
     </div>
   </section>
