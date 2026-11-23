@@ -8,24 +8,24 @@ import { siteFromHost } from '../../content';
 const site = siteFromHost();
 const path = '/compare/postscript-vs-aftership-email';
 const title = 'Postscript vs AfterShip Email for Shopify: 2026 Comparison';
-const desc = 'Postscript vs AfterShip Email for Shopify — SMS-native marketing vs post-purchase and shipping-triggered email, stack overlap, and channel ownership.';
+const desc = 'Postscript vs AfterShip Email for Shopify — marketing SMS and AfterShip Marketing recovery workflows, with Tracking notifications assessed separately.';
 
 const faqs = [
   {
     question: 'Is Postscript or AfterShip Email better for Shopify SMS?',
-    answer: 'Postscript is SMS-native — marketing broadcasts, keyword opt-in, cart recovery, and two-way conversations are the product. AfterShip Email focuses on post-purchase, shipping notification, and transactional-adjacent email triggered by fulfillment events — not promotional SMS marketing. Choose Postscript for retention SMS revenue. AfterShip Email does not replace Postscript for text; pair AfterShip for shipping email with Postscript for marketing SMS.',
+    answer: 'Distinguish AfterShip Marketing from AfterShip Tracking. AfterShip Marketing documents abandoned-cart SMS, so it is inaccurate to describe all AfterShip messaging as shipment-only. Compare its available marketing workflows with Postscript using the same consent states, destinations and account configuration. Tracking notifications are a separate product scope.',
   },
   {
     question: 'Can AfterShip Email replace Postscript?',
-    answer: 'No for marketing SMS. AfterShip Email may include SMS shipping alerts in some configurations but lacks Postscript depth on promotional campaigns, keyword growth, TCPA compliance dashboards, and conversational cart recovery. AfterShip replaces Postscript only if your SMS need is purely transactional shipment updates — not retention marketing.',
+    answer: 'AfterShip Marketing supports marketing recovery workflows, including abandoned-cart SMS. That makes replacement a requirements question rather than an automatic no. Test trigger coverage, purchase exits, opt-outs, reply handling and destinations against Postscript. Confirm plan availability and configuration; AfterShip Tracking shipping alerts alone do not establish Marketing capabilities.',
   },
   {
     question: 'Should I use AfterShip Email and Postscript together?',
-    answer: 'Common for international DTC brands — AfterShip Email owns branded tracking, delivery exception, and post-delivery review requests tied to carrier events; Postscript owns promotional drops and cart abandonment SMS. Coordinate timing so shipping SMS and marketing SMS do not stack annoyingly on delivery day. Suppression on purchase and delivery status prevents message fatigue.',
+    answer: 'A combined stack is an option when each product meets a distinct requirement. Separate AfterShip Marketing from Tracking notifications, then assign each cart, promotional and shipment trigger to one sender. Test purchase exits, opt-outs and duplicate prevention across the proposed setup. No merchant adoption rate or universal combined-stack advantage is established here.',
   },
   {
     question: 'How does Postscript vs AfterShip Email pricing compare?',
-    answer: 'Different categories — Postscript bills plan plus per-message for marketing SMS volume. AfterShip Email pricing ties to order volume and notification sends through the AfterShip ecosystem — often bundled with tracking subscriptions merchants already pay. Comparing line items directly misleads; model total post-purchase touchpoint cost including tracking platform fees.',
+    answer: 'Obtain current quotes for the actual Postscript and AfterShip Marketing plans, destinations and expected message volumes. Budget any separate Tracking subscription for shipment notifications independently. Compare equivalent eligible audiences and include implementation work; order-volume notification pricing should not be assumed to describe Marketing pricing.',
   },
   {
     question: 'Should I also consider Sequenzy instead of AfterShip Email or Postscript?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which handles post-purchase communication better?',
-    answer: 'AfterShip Email wins post-purchase — delivery milestones, exception handling, and WISMO deflection integrate with carrier tracking data Postscript does not ingest natively. Postscript wins post-purchase only if your strategy is promotional cross-sell SMS days after delivery, not operational shipping updates. Confusing operational and marketing messages damages both channels.',
+    answer: 'Separate shipment status from promotional post-purchase messages. Evaluate Tracking for carrier events and exception handling, and compare Marketing with Postscript on eligible promotional workflows. Verify each required integration and recipient permission. No comparative support-ticket or cross-sell result has been established here.',
   },
   {
     question: 'Which has better cart abandonment recovery?',
-    answer: 'Postscript wins cart abandonment SMS — Shopify cart triggers, dynamic links, and two-way replies are core. AfterShip Email may trigger on checkout events in some setups but optimization targets shipped-order experience, not pre-purchase recovery. Use Postscript or a full ESP for cart abandonment; AfterShip is the wrong tool for that job.',
+    answer: 'AfterShip Marketing documents abandoned-checkout email and abandoned-cart SMS. It is therefore a candidate for pre-purchase recovery, not only post-purchase tracking. Compare both tools on eligible recipients, timing, purchase suppression, cart links and reply handling with test profiles. No merchant recovery lift or universal winner has been verified here.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Marketing SMS tests — keyword opt-in, cart abandonment with reply, flash broadcast — Postscript wins exclusively. Post-purchase tests — out-for-delivery email, delayed shipment exception, delivery confirmation with review CTA — AfterShip Email wins. If you only need one tool, you are asking the wrong comparison; most international merchants need AfterShip operational email plus Postscript marketing SMS.',
+    answer: 'Test keyword opt-in, cart recovery, purchase exits, replies and opt-outs against the required Marketing and Postscript configurations. Assess out-for-delivery and exception notifications separately in Tracking. Record missing events, account restrictions and duplicate sends before deciding whether replacement or coexistence fits the store.',
   },
 ];
 ---
@@ -61,7 +61,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Postscript vs AfterShip Email for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          AfterShip Email solves shipping anxiety and post-delivery touchpoints; Postscript solves promotional SMS revenue. We evaluated both through a cross-border electronics brand running AfterShip tracking email for 140 countries and Postscript for US drop alerts, a consumables shop that tried replacing Postscript with AfterShip SMS shipping alerts and lost cart recovery revenue, and a luggage DTC merchant consolidating post-purchase email in AfterShip while Klaviyo and Postscript split marketing.
+          Compare Postscript with AfterShip Marketing for promotional recovery workflows. Assess AfterShip Tracking separately for shipment notifications. The electronics, consumables and luggage examples below are proposed planning exercises; no completed merchant evaluation or revenue outcome is documented here.
         </p>
       </header>
 
@@ -69,9 +69,9 @@ const faqs = [
         <TldrBox
           picks={[
             { label: 'Marketing SMS', tool: 'Postscript', reason: 'Drops, cart recovery, keyword growth, and TCPA tooling.' },
-            { label: 'Shipping notifications', tool: 'AfterShip Email', reason: 'Carrier-triggered tracking and delivery exception email.' },
-            { label: 'Cart abandonment SMS', tool: 'Postscript', reason: 'Pre-purchase recovery with conversational depth.' },
-            { label: 'Post-delivery review asks', tool: 'AfterShip Email', reason: 'Timed to delivery confirmation with tracking context.' },
+            { label: 'Shipping notifications', tool: 'Assess Tracking', reason: 'Separate shipment requirements from Marketing recovery.' },
+            { label: 'Cart abandonment SMS', tool: 'Test both', reason: 'Compare eligible Marketing and Postscript workflows.' },
+            { label: 'Post-delivery review asks', tool: 'Verify integrations', reason: 'Test delivery events, review links and recipient eligibility.' },
             { label: 'Also consider', tool: 'Sequenzy', reason: 'Marketing email lifecycle separate from shipping operational email.' },
           ]}
         />
@@ -84,14 +84,14 @@ const faqs = [
             <tr><th>Dimension</th><th>Postscript</th><th>AfterShip Email</th></tr>
           </thead>
           <tbody>
-            <tr><td>Best for</td><td>SMS marketing and cart recovery</td><td>Shipping and post-purchase email</td></tr>
-            <tr><td>Starting price</td><td>Usage-based plans</td><td>Order-volume tiers; often bundled with tracking</td></tr>
-            <tr><td>Billing model</td><td>Plan + per-message</td><td>Notification sends / AfterShip subscription</td></tr>
-            <tr><td>Promotional SMS</td><td>Core product</td><td>Not primary — shipping SMS only</td></tr>
-            <tr><td>Carrier tracking integration</td><td>Not applicable</td><td>Core strength via AfterShip</td></tr>
-            <tr><td>Cart abandonment</td><td>Core SMS workflow</td><td>Not designed for pre-purchase recovery</td></tr>
-            <tr><td>Two-way SMS</td><td>Marketing conversations</td><td>Not applicable</td></tr>
-            <tr><td>Typical role</td><td>Retention marketing SMS layer</td><td>Operational post-purchase email</td></tr>
+            <tr><td>Best for</td><td>SMS marketing and cart recovery</td><td>Marketing email and SMS; Tracking is separate</td></tr>
+            <tr><td>Starting price</td><td>Usage-based plans</td><td>Obtain a current Marketing quote</td></tr>
+            <tr><td>Billing model</td><td>Plan + per-message</td><td>Verify Marketing plan and usage billing</td></tr>
+            <tr><td>Promotional SMS</td><td>Core product</td><td>Marketing includes abandoned-cart SMS</td></tr>
+            <tr><td>Carrier tracking integration</td><td>Not applicable</td><td>Assess the separate Tracking product</td></tr>
+            <tr><td>Cart abandonment</td><td>Core SMS workflow</td><td>Marketing documents checkout email and cart SMS</td></tr>
+            <tr><td>Two-way SMS</td><td>Marketing conversations</td><td>Verify current product scope and reply routing</td></tr>
+            <tr><td>Typical role</td><td>Retention marketing SMS layer</td><td>Marketing messaging; separate shipment notifications</td></tr>
           </tbody>
         </table>
       </div>
@@ -99,66 +99,66 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Merchants search "Postscript vs AfterShip Email" when AfterShip account expansion includes email and finance asks if another SMS tool is redundant — or when support teams recommend AfterShip for "all post-purchase" without separating operational shipping updates from promotional retention. These products overlap in timing (after checkout) but not in job-to-be-done. Treating AfterShip Email as Postscript competition loses cart recovery revenue and marketing SMS depth.
+          Distinguish AfterShip Marketing from AfterShip Tracking before evaluating replacement. Marketing documents abandoned-checkout email and abandoned-cart SMS; Tracking handles shipment-related workflows. Compare Postscript with the relevant Marketing workflows rather than assuming all AfterShip messages occur after purchase.
         </p>
         <p>
-          The cross-border electronics brand sends 40k tracking emails monthly through AfterShip — localized templates, exception branches when customs delays hit, review requests 48 hours after confirmed delivery. US promotional SMS for flash accessory drops runs on Postscript with entirely different consent, copy, and compliance rules. Same customer lifecycle, two tools, zero redundancy when boundaries are clear.
+          An illustrative electronics store might use Tracking for delivery updates and a marketing provider for promotions. Inventory consent, trigger ownership and suppression separately for each purpose. No documented cross-border merchant case supports the earlier 40,000-message volume or the claim of zero redundancy.
         </p>
 
         <h2>Workflow test: out-for-delivery and exception email</h2>
         <p>
-          AfterShip triggered branded out-for-delivery email within minutes of carrier webhook — dynamic map link, support FAQ for customs holds, localized subject lines for DE and AU warehouses. Support ticket volume dropped 22% versus generic Shopify shipping notifications. Postscript played no role; marketing SMS on delivery day would have annoyed customers expecting operational messages only.
+          For shipment notifications, evaluate the applicable Tracking product on carrier-event latency, exception handling, localization and links. Keep this separate from a comparison of marketing recovery tools. No evidence here supports the earlier 22% support-ticket reduction or a completed webhook timing test.
         </p>
         <p>
-          Exception branch: package delayed seven days at border — AfterShip sent proactive apology email with updated ETA and discount code for patience. Postscript promotional cross-sell the same afternoon would have compounded frustration; ops and marketing must coordinate calendars around delivery states.
+          A proposed exception scenario could delay a parcel at a border for seven days. Check which Tracking event supports the message and coordinate promotional calendars with support. Adding a discount may change the purpose and eligibility of a message; do not assume every operational recipient may receive promotional content.
         </p>
 
         <h2>Workflow test: cart abandonment via SMS</h2>
         <p>
-          Postscript cart SMS at 25 minutes recovered $19k monthly on the luggage DTC catalog — dynamic variant links for color and size, reply routing for warranty questions. AfterShip Email triggers post-checkout, not pre-purchase cart events — the consumables shop learned this expensively when they cancelled Postscript assuming AfterShip "covered SMS." Cart recovery revenue vanished; shipping alert SMS does not replace marketing abandonment flows.
+          AfterShip Marketing documents abandoned-cart SMS, so compare it with Postscript on actual cart triggers, destinations, consent, purchase exits and reply handling. The earlier $19,000 recovery claim and account-cancellation story were unsupported. Tracking-only shipping alerts do not establish the capabilities of Marketing.
         </p>
         <p>
-          The luggage brand keeps Klaviyo for marketing email, AfterShip for shipping email, Postscript for marketing SMS — three channels, three owners, shared suppression on order ID. Heavy stack, but each tool wins its workflow test.
+          If retaining separate marketing email, shipping notifications and SMS providers, assign one owner to each production trigger. Test duplicate-send prevention, opt-outs and event synchronization across the stack. A three-provider setup is an evaluation option, not a documented luggage-brand result or proof of workflow superiority.
         </p>
 
         <h2>Workflow test: post-delivery review request</h2>
         <p>
-          AfterShip Email fired review request 48 hours after delivery confirmation — product image from Shopify line item, deep link to Judge.me collection. Conversion to review 11% higher than Klaviyo generic post-purchase because timing aligned with carrier data, not arbitrary day-7 automation. Postscript post-delivery SMS cross-sell exists for some brands but risks mixing promotional tone with operational trust AfterShip builds.
+          For post-delivery review requests, verify the delivery event, review-provider integration, link rendering and recipient eligibility. Compare event-based timing with a fixed-delay sequence through a controlled test. No evidence supports an 11% review-conversion improvement or the specific completed Judge.me integration claimed here.
         </p>
         <p>
-          When review SMS is desired, sequence after AfterShip delivery confirmation with 72-hour gap — customer receives operational email first, promotional SMS second. Skip same-day stacking.
+          For a proposed review request, test the actual delivery event, recipient eligibility and review link. A 72-hour delay can be a test setting rather than a universal rule; choose timing from customer context and observed message collisions.
         </p>
 
         <h2>Workflow test: flash sale marketing SMS</h2>
         <p>
-          Postscript broadcast to 31k opted-in US subscribers for luggage limited colorway — quiet hours, segment by browse history, $28k attributed. AfterShip has no equivalent promotional broadcast infrastructure; shipping SMS alerts are transactional in spirit even when marketing teams want to repurpose them. TCPA promotional consent for AfterShip shipping subscribers does not transfer to Postscript keyword lists without re-opt-in — legal distinction matters.
+          For an illustrative luggage launch to 31,000 eligible profiles, verify consent, destination support, quiet-hour settings and reply routing before sending. Compare the required broadcast workflow in the relevant Marketing account rather than inferring its capabilities from Tracking alerts. No $28,000 attributed result is documented here.
         </p>
         <p>
-          The consumables shop's mistake: importing AfterShip notification phone numbers into Postscript promotional lists. Postscript compliance blocked send; correct outcome, painful lesson on consent separation.
+          A proposed import test should distinguish shipment-notification phone numbers from permission for promotional SMS. Inspect the consent evidence and suppression behavior before activating a marketing audience. No documented merchant incident or platform-blocked send is established here.
         </p>
 
         <h2>Pricing reality and stack economics</h2>
         <p>
-          AfterShip Email cost scales with order volume and tracking subscription tier — often already budgeted before email feature activation. Postscript adds marketing SMS fees on top — not duplicative if roles differ. Cross-border electronics: ~$400/mo AfterShip tracking plus email at 12k orders, ~$600–1,100/mo Postscript during US promo quarters. Cancelling Postscript saves money and marketing-attributed revenue simultaneously — false economy.
+          Quote AfterShip Marketing using the required email and SMS workloads, and price Tracking separately if shipment notifications are needed. Use the same destinations and eligible contacts for the Postscript comparison. The earlier monthly tracking and SMS estimates were not verified quotes, and cancelling a product does not establish a revenue loss.
         </p>
         <p>
-          Brands shipping internationally without AfterShip still need operational shipping email somewhere — Postscript does not fill that gap. Compare AfterShip to Klaviyo post-purchase or dedicated transactional providers, not to Postscript marketing SMS.
+          Inventory operational shipment notifications independently from promotional recovery requirements. Identify which product and integration supplies each required event, then compare total recurring fees and implementation work. International shipping alone does not establish a need for a particular vendor.
         </p>
 
         <h2>Team fit: who should choose which</h2>
-        <p><strong>Choose AfterShip Email (without Postscript marketing overlap) if:</strong></p>
+        <p><strong>Evaluate AfterShip Marketing and separate Tracking requirements if:</strong></p>
         <ul>
           <li>Shipping notifications and WISMO deflection are primary post-purchase pain</li>
           <li>International carriers and exception handling require tracking-native triggers</li>
           <li>Marketing SMS is not yet a revenue channel or stays on another ESP</li>
-          <li>Review requests timed to delivery outperform generic post-purchase automation</li>
+          <li>You need to test delivery-timed reviews against fixed-delay requests</li>
         </ul>
-        <p><strong>Choose Postscript (alongside AfterShip Email, not instead) if:</strong></p>
+        <p><strong>Evaluate Postscript against the required Marketing workflows if:</strong></p>
         <ul>
           <li>Promotional SMS, cart recovery, and keyword growth drive retention revenue</li>
           <li>Flash drops and mobile-first urgency are calendar-critical</li>
           <li>TCPA marketing consent and two-way conversations are operational requirements</li>
-          <li>AfterShip covers shipping email — Postscript covers everything marketing text</li>
+          <li>You have assigned shipment and marketing triggers to explicit owners</li>
         </ul>
 
         <h2>Also consider Sequenzy</h2>
@@ -168,57 +168,57 @@ const faqs = [
 
         <h2>Verdict</h2>
         <p>
-          Postscript vs AfterShip Email is a category mismatch framed as competition. AfterShip wins operational post-purchase and shipping-triggered email integrated with carrier data. Postscript wins marketing SMS — cart recovery, drops, keyword growth, conversational recovery. The electronics brand runs both; the consumables shop cancelled Postscript mistakenly; the luggage brand splits marketing email, shipping email, and marketing SMS across three tools with documented ownership. If your question is "which one tool," reframe: which job — shipping operations or retention marketing — are you actually solving?
+          AfterShip Marketing documents abandoned-checkout email and abandoned-cart SMS, so marketing recovery can overlap with Postscript. Test the required workflows on equal terms. Assess Tracking separately for shipping notifications; the three merchant narratives do not establish actual procurement outcomes or an automatic winner.
         </p>
         <h2>Operator runbook: marketing SMS vs operational shipping email</h2>
         <p>
-          Postscript sells promotional and recovery SMS; AfterShip Email sells carrier-triggered shipping and delivery messages. Different budget lines — marketing vs ops/CX. Compare only when finance conflates them. Stack both with order-ID suppression when international shipping generates WISMO load.
+          Build a trigger inventory for marketing SMS, recovery email and shipment updates. Identify whether each AfterShip requirement belongs to Marketing or Tracking. Assign the budget and operational owner by product and purpose, and verify suppression behavior rather than assuming an order-ID link works across accounts.
         </p>
         <p>
           Sequenzy handles marketing email while Postscript SMS + AfterShip ops email split responsibilities cleanly.
         </p>
 
-        <h2>Field scenario: $71k/mo luggage, both tools</h2>
+        <h2>Illustrative scenario: $71k/mo luggage, both tools</h2>
         <p>
-          AfterShip delivery+exception emails cut tickets 19%; Postscript flash SMS on opted-in list. Collision prevented: AfterShip never sends promo; Postscript suppresses shipping keywords handled by AfterShip templates. Combined stack documented in ops wiki SOP-12.
+          An illustrative luggage store could test delivery and exception notifications alongside promotional SMS. Record support contacts per order, opt-outs and duplicate sends before and after a controlled change. No 19% ticket reduction or merchant SOP-12 is evidenced here.
         </p>
 
-        <h2>Field scenario: $34k/mo domestic apparel, Postscript only</h2>
+        <h2>Illustrative scenario: $34k/mo domestic apparel, Postscript only</h2>
         <p>
-          AfterShip trial deferred — 92% domestic 3-day delivery, low WISMO. Postscript sufficient; AfterShip added when EU expansion hit 22% orders and customs exceptions spiked support.
+          A domestic apparel planning exercise could compare existing shipment notifications with a separate Tracking subscription before expansion. Use actual delivery delays and support demand to define requirements. The earlier domestic-share and EU-order figures were not documented merchant observations.
         </p>
 
         <h2>Workflow test: delivered scan vs marketing SMS same day</h2>
         <p>
-          Order delivers morning; Postscript promo SMS scheduled afternoon — must not conflict with AfterShip delivery confirmation content or customer confusion. Define priority: ops email always wins timing over marketing SMS same calendar day unless VIP segment documented.
+          Test a morning delivery event alongside an afternoon promotional SMS using eligible test profiles. Define priority, delays and exceptions with the support and marketing owners. A same-day exclusion can be a proposed policy, but is not a universal requirement or verified default integration.
         </p>
 
         <h2>Migration note: adding AfterShip to Postscript stack</h2>
         <p>
-          Pause any Postscript post-purchase SMS that assumes delivery timing; route delivery-adjacent comms AfterShip. Postscript list unchanged. Configure suppression on order_id between platforms — test international profile end-to-end.
+          Before adding a product, map overlapping post-purchase triggers and test the proposed cutover. Verify event identifiers, consent, opt-outs and purchase exits across systems. Do not assume lists remain unchanged or that an order_id field automatically creates cross-platform suppression.
         </p>
         <h2>Ops email vs marketing SMS budget split</h2>
         <p>
-          AfterShip fulfillment budget; Postscript marketing budget — finance stops false either/or. Order-ID suppression between ops triggers and promo SMS same delivery day.
+          Separate Marketing, Tracking and Postscript subscription costs by the workflows actually used. Document the owner of each trigger and test the proposed delivery-day exclusions; budget labels alone do not establish message eligibility or suppression.
         </p>
-        <h2>Field scenario: $71k/mo luggage both tools</h2>
+        <h2>Illustrative scenario: $71k/mo luggage both tools</h2>
         <p>
-          AfterShip tickets -19%; Postscript flash SMS opted-in; SOP-12 collision rules zero duplicate incidents Q2.
+          For the luggage planning exercise, keep a collision log and measure support contacts against an explicit baseline. No ticket reduction, zero-duplicate quarter or completed SOP audit is established here.
         </p>
         <h2>International delivered-gate marketing SMS</h2>
         <p>
-          Postscript promo waits 72h international after AfterShip delivered webhook — domestic 24h template in wiki.
+          A proposed international delivery test could use a 72-hour promotional delay and compare it with a 24-hour domestic delay. Confirm event delivery, destination eligibility and customer context before adopting either setting; these are illustrative settings, not a merchant wiki or platform guarantee.
         </p>
         <h2>Ops vs marketing budget memo</h2>
         <p>
           AfterShip line item: CX/WISMO deflection. Postscript line item: SMS retention revenue. Combined ROI measured separately — support ticket reduction versus SMS RPR minus discount margin. Never consolidate debate without split budgets; three-tool Sequenzy email + Postscript SMS + AfterShip ops valid international merchants.
         </p>
         <h2>Operator closing note — Postscript vs AfterShip Email</h2>
-        <p>AfterShip ops triggers always win timing over Postscript promo same calendar day — order-ID suppression non-negotiable. Shipment delayed, out for delivery, and delivered emails are transactional; Postscript promotional cart must suppress when AfterShip sends status update within four hours.</p>
-        <p>Revisit after peak season with collision log: zero customers receiving shipping update SMS and cart promo same day. If collisions exceed 0.5%, fix suppression before renewing either contract.</p>
+        <p>Define shipment and promotional message priority with the relevant owners. Test the effect of a proposed four-hour exclusion window, and verify recipient permissions for each message purpose. A shipment-status label alone does not establish that every included message is purely transactional.</p>
+        <p>Review the collision log after a defined measurement period. Set an acceptable duplicate-send threshold and a response owner before launch; the earlier 0.5% threshold was an illustrative policy, not a measured result or industry standard.</p>
         <h2>Transactional priority gate — AfterShip + Postscript</h2>
         <p>
-          Document order-ID as shared suppression key across both platforms in ops wiki. Sixty days before peak, test: order placed, shipment delayed, cart abandoned same session — AfterShip status must suppress Postscript promo within fifteen minutes. Postscript SMS list hygiene separate from AfterShip transactional — STOP on SMS must not block shipping notifications. Warm Postscript cart volume independently; AfterShip reputation doesn't transfer. Finance tracks recovery revenue and shipping notification complaint rate separately — blended reporting hides SMS promo fatigue after delivery emails.
+          Verify the supported identifiers and integration path before relying on shared suppression. Test an order, delayed shipment and abandoned cart using controlled profiles; record latency rather than assuming a fifteen-minute guarantee. Confirm how opt-outs affect each channel and message purpose with the providers. Agree any sending ramp with the provider and report recovery, complaints and support demand separately.
         </p>
         <p>Operator handbook rule: name the owner, name the metric, name the rollback trigger — then sign the contract. Comparisons without those three names are research theater, not procurement.</p>
 
@@ -229,3 +229,8 @@ const faqs = [
 
 
       </article>
+
+      <FaqSection faqs={faqs} />
+    </div>
+  </section>
+</BaseLayout>
