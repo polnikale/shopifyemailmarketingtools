@@ -46,7 +46,7 @@ const faqs = [
   },
   {
     question: 'Can I run two platforms during migration?',
-    answer: 'Run a bounded overlap for QA, but assign one owner to each trigger and suppression rule. Never leave both platforms able to send the same cart, welcome, or winback message.',
+    answer: 'Use test profiles before live cutover. Assign one sender per channel and journey, including Shopify Messaging and specialist apps. Inventory queued messages in the old system; pausing entry may not cancel them. Check identity, purpose-specific permission, current purchase state, suppression, and a replay-safe deduplication key before releasing recovery messages. Document queue cancellation and rollback ownership.',
   },
   {
     question: 'What does Klaviyo cost at typical Shopify list sizes?',
@@ -66,7 +66,7 @@ const faqs = [
   },
   {
     question: 'How long does a Klaviyo migration take?',
-    answer: 'Two to four weeks for a store with four active journeys: one week for consent and flow export, one for rebuild and event testing, one for a bounded parallel run, one for cutover and rollback documentation. Stores with a dozen flows, heavy custom properties, or split-stack tools should budget six weeks and prioritize revenue-bearing journeys first.',
+    answer: 'Estimate the schedule from the actual flow inventory, data export, identity mapping, permission evidence, queue handling, event tests, and rollback work. Four journeys can still depend on custom properties or specialist apps. Prioritize critical journeys and move each only when its entry, exit, suppression, and pending-message checks pass; no fixed number of weeks establishes readiness.',
   },
 ];
 ---
@@ -152,7 +152,7 @@ const faqs = [
 
       <h2>Shopify-specific checks before you commit</h2>
       <p>
-        Klaviyo’s strongest moat is event fidelity: browse, cart, checkout, refund, fulfillment, and subscription states arrive as profile events that flows check in real time. Any replacement must pass the same contract. Run ten test profiles through signup, add-to-cart, purchase, refund, and unsubscribe on the challenger; compare event timestamps and exits against what Klaviyo produced. A platform that learns about a purchase an hour late will double-send a recovery email during a flash sale — the exact scenario that made you choose a lifecycle tool in the first place.
+        Klaviyo’s strongest moat is event fidelity: browse, cart, checkout, refund, fulfillment, and subscription states arrive as profile events that flows check in real time. Any replacement must pass the same contract. Run ten test profiles through signup, add-to-cart, purchase, refund, and unsubscribe on the challenger; compare event timestamps and exits against what Klaviyo produced. Delayed purchase events can leave recovery candidates stale; they do not guarantee duplicate sends. Before dispatch, check current order and checkout state, resolve guest and customer identities, honor permission and suppression, and deduplicate retries. Test the old queue as well as new flow entry, including any native Shopify Messaging recovery automation.
       </p>
       <p>
         Consent travels too. Export Klaviyo consent records with source and timestamp, and verify the challenger honors them on import rather than re-permissioning the list. Purchaser suppression matters for margin: a recent buyer should exit browse and cart flows automatically, and gift purchasers should not trigger product-replenishment messages for the wrong SKU. If the replacement cannot express those rules, the savings on the subscription will be smaller than the discount leakage.
@@ -161,12 +161,12 @@ const faqs = [
         Catalog depth is the third silent dependency. Klaviyo renders variant-level product blocks from the Shopify catalog at send time; smaller tools sometimes render the first image or a stale price. Photograph the rendered test email for a three-variant cart before committing — a recovery email showing an out-of-stock SKU at last season’s price costs margin and trust in the same click.
       </p>
 
-      <h2>The 30-day parallel-run plan</h2>
+      <h2>A readiness-based cutover plan</h2>
       <p>
-        Days 1–5: export consent, flows, segments, and suppression; rebuild the single highest-revenue flow (usually cart) in the challenger. Days 6–12: run test profiles through the full event chain; fix gaps before any live cohort. Days 13–21: route a small cohort to the challenger while Klaviyo keeps the remainder, with shared suppression enforced so nobody receives both. Days 22–30: compare recovery rate, margin after incentives, unsubscribes, and operator hours; then decide scale, revise, or stop.
+        First export consent evidence, flows, segments, and suppression; select a critical journey from the store inventory. Next test its full event chain, including purchases during the delay, duplicate events, unsubscribe, identity merges, and queued messages. Route a bounded cohort only after those checks pass, with an explicit sender and queue owner for each journey and channel. Compare margin after incentives, unsubscribes, and operator effort using a stated observation period and attribution method before deciding whether to expand.
       </p>
       <p>
-        Keep the incumbent’s flows paused for any trigger the challenger owns — never both live. Document the rollback trigger (duplicate sends, consent crossover, unsubscribes above 0.9% weekly) before launch, not after. The <a class="link" href="/guides/implementation-plan">implementation plan</a> and the <a class="link" href="/guides/flow-collision-prevention">flow-collision guide</a> cover the boundary rules in depth.
+        Keep the incumbent’s flows paused for any trigger the challenger owns — never both live. Document the rollback trigger (duplicate sends, consent crossover, a store-specific complaint or unsubscribe threshold agreed before the pilot) before launch, not after. The <a class="link" href="/guides/implementation-plan">implementation plan</a> and the <a class="link" href="/guides/flow-collision-prevention">flow-collision guide</a> cover the boundary rules in depth.
       </p>
 
       <h2>Where Sequenzy genuinely fits — and where it does not</h2>
@@ -190,9 +190,9 @@ const faqs = [
         <li>A challenger passed the same event, suppression, and margin tests on your store</li>
       </ul>
 
-      <h2>Field notes from real exits</h2>
+      <h2>Illustrative exit decisions — not merchant results</h2>
       <p>
-        A $62k/mo candle brand left Klaviyo at 21k profiles (38% engaged) for a send-based model: bill dropped from $290/mo to under $100/mo, recovery rate held within two points, and the savings funded a part-time operator. A $28k/mo pet supplies store tried to leave for a cheaper tool, discovered its real problem was eleven competing automation triggers, cleaned up in Klaviyo instead, and cut the bill 30% by suppression rather than migration. The lesson in both: diagnose whether the platform or the operating model is the bottleneck before this shortlist becomes a purchase order.
+        Consider two hypothetical stores. A candle brand with many inactive profiles should compare written quotes at the same billable audience and send forecast, including minimum fees, SMS, migration work, currency, and contract term. A pet supplies store with eleven overlapping triggers should first inventory flow and queue ownership, then compare cleanup with migration. These examples report no observed savings or recovery results: neither a lower subscription quote nor suppression alone establishes incremental profit. For either store, estimate operator hours separately and measure outcomes before claiming the move paid for itself.
       </p>
       <p>
         A third pattern repeats across wholesale hybrids: Klaviyo consumer lifecycle stayed, but reorder and account follow-up moved to a CRM-led tool. Split-stack exits are legitimate — provided one documented boundary says which system may message which customer state, and shared suppression is enforced somewhere both tools read. The <a class="link" href="/for/b2b-wholesale">B2B wholesale guide</a> walks that boundary in detail.

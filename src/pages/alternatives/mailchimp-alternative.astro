@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     question: 'Can Mailchimp and a replacement run together?',
-    answer: 'Use a bounded overlap for QA, but assign one sender to each welcome, cart, post-purchase, and winback trigger. Shared suppression and clear rollback rules are mandatory.',
+    answer: 'Use test profiles first, then assign one sender per channel and journey, including native Shopify Messaging and specialist apps. Inventory and cancel or explicitly transfer pending messages; pausing entry may leave a queue active. Resolve customer and guest identities, verify purpose-specific permission and current purchase state, honor suppression, and deduplicate retries before dispatch. Document rollback and queue ownership.',
   },
   {
     question: 'Is Klaviyo the automatic next step from Mailchimp?',
@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     question: 'Will Mailchimp consent records transfer to a new platform?',
-    answer: 'Export consent with source and timestamp, suppressions, tags, and merge fields before disconnecting. The replacement must honor those records on import rather than re-permissioning the list. Email consent does not authorize SMS on any platform — text programs need their own documented opt-in, quiet hours, and opt-out path.',
+    answer: 'Export consent with source and timestamp, suppressions, tags, and merge fields before disconnecting. Map those records to the intended purpose and channel; an import does not itself establish permission. Confirm which records the replacement can preserve and enforce, including withdrawals. Do not infer SMS permission from an email subscription. Review the applicable jurisdiction, message purpose, quiet-hour rules, and opt-out handling before activating text campaigns.',
   },
   {
     question: 'What breaks most often in a Mailchimp-to-Shopify-platform migration?',
@@ -135,12 +135,12 @@ const faqs = [
         App costs matter too: Mailchimp’s billing separates email from SMS and surveys, and most rivals gate automation depth by plan tier. Account for popup capture (Privy, Justuno) as a separate line if the replacement is weaker at acquisition than Mailchimp, and donor-days: if a third-party app must bridge Shopify data to the new platform, price that app into the twelve-month total — integration glue is where “cheaper” platforms become expensive.
       </p>
 
-      <h2>The migration sequence that preserves revenue</h2>
+      <h2>A migration sequence with explicit readiness gates</h2>
       <p>
-        Week one: export consent, journeys, and audience state; rank flows by attributed revenue; build the challenger’s Shopify event map with staff test profiles. Week two: rebuild welcome and abandoned cart from scratch — don’t recreate Mailchimp branching quirks; run the bounded parallel with shared suppression so no customer gets both senders. Week three: move post-purchase and winback if evidence supports them; retire legacy tags. Week four: finalize domain authentication and warm-up, document the rollback trigger, and archive the Mailchimp account for reference.
+        Export consent evidence, journeys, audience state, and pending queues; rank flows using a stated attribution method rather than assuming attributed revenue is incremental. Build the Shopify event map with staff test profiles, then rebuild a critical welcome or recovery journey. Verify authentication before sending, test purchases during delays and unsubscribe propagation, and name the sender and queue owner before a bounded live cohort. Move additional journeys only when their checks pass; preserve required records and access before closing the old account. Schedule these steps around dependencies and peak trading periods rather than promising a four-week migration.
       </p>
       <p>
-        Never cut over the week before Black Friday, and pause the incumbent journey for every trigger the challenger owns. The rollback trigger should be written before launch: duplicate sends, consent crossover, or weekly unsubscribes above 0.9% revert that flow immediately.
+        Avoid a cutover during a period when the team cannot monitor and roll back safely. Disable competing entry points and deal explicitly with already queued messages, including native recovery. Write rollback criteria before launch: duplicate sends, permission failures, or complaint and unsubscribe thresholds chosen for the store should trigger investigation and suspension of affected sends; a universal percentage does not establish safety.
       </p>
 
       <h2>Where Sequenzy fits — honestly</h2>
@@ -148,9 +148,9 @@ const faqs = [
         Sequenzy’s real strengths are guided, described-outcome lifecycle playbooks with agent-assisted setup, and pay-per-email pricing with unlimited contacts — a direct answer to Mailchimp’s contact-billing bloat and journey-shallowness at once. It does not replace Mailchimp’s marketing-suite breadth (landing pages, surveys, social), and it is not the choice when the store needs deep native Shopify event modeling where Klaviyo and Drip still lead. It earns a trial when the constraint is knowing exactly what the welcome, cart, and winback should say — with an operating rhythm and a bill that tracks sends rather than stored audience.
       </p>
 
-      <h2>Field notes from Mailchimp exits</h2>
+      <h2>Illustrative Mailchimp exit decisions</h2>
       <p>
-        A $54k/mo candle brand parallel-tested Klaviyo against Mailchimp cart recovery and measured roughly 35% less recovery on the Mailchimp side — sync lag and weaker product rendering. Migration took twelve days and the increment covered the platform delta by week six. A $21k/mo podcast-merch store stayed on Mailchimp deliberately: a monthly drop newsletter is the business, automations are secondary, and migration labor wasn’t justified until engagement strategy was fixed. Diagnosis first, platform second.
+        A hypothetical candle brand could compare cart recovery in Mailchimp and a challenger using mutually exclusive eligible cohorts, matched incentives, a holdout, and an observation period chosen before launch. Track event arrival, rendering, completed purchases, margin, and operator hours separately; sync lag alone does not establish a revenue difference. A hypothetical podcast-merch store whose program is a monthly drop newsletter might instead compare cleanup with migration costs. These are evaluation proposals, not merchant case studies: no recovery lift, migration duration, or payback result is established here.
       </p>
 
       <h2>Operator checklist: stay versus switch</h2>
