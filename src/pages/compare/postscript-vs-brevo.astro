@@ -13,19 +13,19 @@ const desc = 'Postscript vs Brevo for Shopify stores — SMS-native DTC speciali
 const faqs = [
   {
     question: 'Is Postscript or Brevo better for Shopify SMS?',
-    answer: 'Postscript is SMS-native with Shopify cart triggers, keyword opt-in, two-way conversations, and TCPA-focused compliance tooling. Brevo bundles SMS with email and transactional messaging at competitive rates — strong for EU merchants and moderate SMS volume. Choose Postscript when SMS is 25%+ of DTC retention revenue. Choose Brevo SMS when budget consolidation and GDPR-friendly email-plus-SMS matter more than SMS specialization.',
+    answer: 'Evaluate Postscript and Brevo against the same Shopify SMS requirements before choosing specialization or consolidation. Include supported destinations, cart-event availability, consent evidence, reply handling, and operational ownership. If email is also part of the decision, scope its requirements separately. A percentage of retention revenue does not establish which platform fits, and geography alone does not establish legal suitability.',
   },
   {
     question: 'Can Brevo replace Postscript for a Shopify store?',
-    answer: 'For moderate SMS volume and price-sensitive merchants, Brevo can handle broadcasts and basic cart automations. Postscript wins on promotional drop execution, conversational reply routing, and US TCPA guardrails Brevo treats as one feature among many. Brevo replaces Postscript when SMS stays under ~15k promotional messages monthly and email migration to Brevo is already planned.',
+    answer: 'Brevo can be considered as a replacement only after the proposed account demonstrates every required SMS workflow and destination. Verify Shopify triggers, capture methods, reply handling, opt-out processing, and peak-volume operation rather than assuming parity from the ability to send texts. Document gaps and migration responsibilities. There is no verified monthly-message cutoff at which replacing Postscript becomes appropriate.',
   },
   {
     question: 'Should I use Brevo for email and Postscript for SMS?',
-    answer: 'Uncommon but valid when EU email compliance lives in Brevo and US SMS revenue justifies Postscript. More often merchants pick Brevo for both to save cost — then hit SMS depth ceilings during BFCM. Sync suppressions across platforms if split; single Brevo stack is simpler ops if SMS volume tolerates compromise.',
+    answer: 'A split stack should have explicit ownership for email, SMS, purchase events, and exclusions. Test whether a purchase stops the intended recovery messages in both systems, and separately test each channel opt-out. Do not assume bidirectional synchronization exists. Choose a split only if its demonstrated workflow benefits justify integration maintenance; neither a regional label nor a single login proves legal suitability.',
   },
   {
     question: 'How does Postscript vs Brevo pricing compare?',
-    answer: 'Postscript: plan plus per-message — US-centric pricing, spikes visible on invoice. Brevo: contact-based plans with SMS credits often cheaper at entry — attractive for EU stores watching EUR spend. Model BFCM SMS volume on both; Brevo looks cheaper until promotional sends exhaust credits or lack segmentation depth costs conversion.',
+    answer: 'Request current quotes using identical email volumes, SMS destinations, message lengths, and promotional schedules. Separate email allowances from SMS charges, and include carrier fees, credits, expiry, overages, minimums, and integration work where applicable. Compare normal and peak months. This page does not verify current plan prices or show that either supplier has a lower total cost at a particular volume.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Brevo or Postscript?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which is better for GDPR and EU Shopify merchants?',
-    answer: 'Brevo leads on EU data residency familiarity, double opt-in patterns, and transactional email infrastructure many EU brands already trust. Postscript is US TCPA-first — strong for American DTC with EU customers but not the default EU email home. EU-heavy brands often keep Brevo email regardless of Postscript SMS decision for US promotional text.',
+    answer: 'Assess the actual processing terms, data locations, subprocessors, transfer arrangements, deletion controls, and channel consent workflows required by your business. Ask both vendors for current documentation for the proposed service and region. An EU association or a US SMS focus does not establish GDPR compliance or legal superiority. Have the responsible privacy reviewer assess the intended configuration and merchant practices.',
   },
   {
     question: 'Which handles cart abandonment better?',
-    answer: 'Postscript SMS cart recovery wins on immediacy, dynamic Shopify links, and two-way replies for sizing questions. Brevo cart SMS and email in one automation tree simplifies suppression — shopper gets coordinated email and text without middleware. Low-margin home goods brands valued Brevo coordination; fashion DTC valued Postscript conversion on urgency sends.',
+    answer: 'Compare cart recovery with test profiles that abandon, purchase before the delay, opt out of SMS, or remain eligible for email only. Confirm which Shopify event each automation receives and whether purchase exits reach every sending system. A shared interface does not prove shared suppression. Use a controlled holdout to assess incremental recovery; vendor-attributed revenue alone cannot show which setup creates more sales.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Run keyword opt-in, cart abandonment SMS with reply, flash broadcast with quiet hours, and email-plus-SMS suppression test in same journey. Postscript wins pure SMS tests. Brevo wins if you need GDPR email migration and moderate SMS in one budget line item. If SMS revenue justifies US specialization, Postscript earns its fee regardless of Brevo email savings.',
+    answer: 'Run controlled checks for capture, cart-event delivery, reply routing, destination restrictions, and quiet hours in each proposed setup. If evaluating email and SMS together, test purchase exits and channel permissions independently. Record required integrations, operator time, and current quoted cost. Determine the winner from these requirements and a defined experiment, rather than assuming Postscript wins SMS or Brevo wins EU compliance.',
   },
 ];
 ---
@@ -61,7 +61,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Postscript vs Brevo for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Brevo optimizes for budget-conscious email-plus-SMS; Postscript optimizes for US DTC text revenue. We evaluated both through a Berlin-based skincare brand running Brevo email for GDPR and Postscript for US SMS drops, a low-margin home goods shop consolidating onto Brevo to cut Postscript fees, and a US streetwear label that tried Brevo SMS for one season before TCPA scares sent them back to Postscript.
+          Compare a combined email-and-SMS setup with a dedicated SMS setup using the same Shopify requirements. The scenarios below are proposed evaluations for a Berlin skincare business, a low-margin home goods shop and a US streetwear label; they are not documented merchant trials or legal outcomes.
         </p>
       </header>
 
@@ -99,50 +99,50 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Merchants search "Postscript vs Brevo" when Brevo's combined email-SMS pricing tempts cost cuts — or when EU operations need Brevo email but US SMS revenue demands Postscript depth. Brevo is not a Postscript peer; it is a value ESP that texts. Comparing them without separating email home market from SMS revenue geography produces wrong stacks for cross-border brands.
+          Merchants comparing these suppliers may be deciding whether to consolidate email and SMS or assign them to separate operators. Separate the email requirements, destination coverage and SMS workflows before requesting quotes. A regional label does not establish permission, legal suitability or performance.
         </p>
         <p>
-          The Berlin skincare brand sends GDPR-compliant email through Brevo to EU subscribers and runs US-only SMS drops on Postscript — geo-split by consent law and channel economics, not vendor fanboyism. Finance tracks two SMS line items but attributes US text revenue cleanly; Brevo US SMS tests never matched Postscript conversion on LA influencer code drops.
+          For a proposed Berlin skincare scenario, map email and SMS permission separately for each intended market. Confirm the contracted processing terms and destination support, then assign each journey to one sender. Test equivalent offers on mutually exclusive audiences; influencer-code attribution alone cannot establish which configuration creates additional sales.
         </p>
 
         <h2>Workflow test: coordinated cart email and SMS in Brevo</h2>
         <p>
-          The home goods shop built one Brevo automation: cart email at 2 hours, cart SMS at 4 hours, shared exit on purchase — no middleware, one suppression rule. Recovery rate improved 19% versus email-only at roughly half the Postscript stack cost. Message copy was plain; margins were thin; Brevo won on coordinated simplicity for moderate AOV baskets under $45.
+          For a proposed home goods test, configure a cart email at two hours and an SMS at four hours only where the required events and permissions are available. Use test profiles that purchase between delays, opt out of one channel or remain eligible for email only. Verify purchase exits in each sender rather than assuming one interface supplies shared suppression.
         </p>
         <p>
-          Same shop's Black Friday flash to 22k SMS subs hit Brevo credit limits and segment refresh lag — promotional revenue left on table compared to Postscript benchmarks from prior year. They renewed Brevo for email-SMS coordination daily; they regretted skipping Postscript for peak season only.
+          For the peak-season version, test projected segment sizes, credit availability, refresh latency and queued-message cancellation before launch. Record observed limits and the accountable operator. Compare normal and peak all-in costs with equivalent destinations and message segments; no recovery improvement or cost saving is established by this proposed exercise.
         </p>
 
         <h2>Workflow test: US keyword opt-in and TCPA compliance</h2>
         <p>
-          The streetwear label ran Brevo SMS keyword opt-in for one season to consolidate vendors. Promotional broadcast preflight missed documented consent gaps on 1,800 imported numbers — complaints and carrier filtering followed. Postscript's compliance dashboard blocked equivalent send until remediation; painful operationally, cheaper than legal review.
+          For a proposed streetwear import, include synthetic records with complete, missing and incompatible SMS permission evidence. Check exclusion before enqueueing and again before dispatch. Document which system owns the queue, opt-out propagation and replay deduplication; do not infer that either vendor blocks every ineligible send.
         </p>
         <p>
-          US TCPA is not GDPR — Brevo EU strengths do not automatically translate to American SMS law comfort. Postscript exists partly because email-native platforms underestimate US text risk.
+          Have the responsible reviewer assess the intended destinations, disclosures, consent evidence and configuration against applicable requirements. Neither vendor selection nor a dashboard establishes legal compliance, and this comparison reports no legal review or carrier outcome.
         </p>
 
         <h2>Workflow test: flash sale broadcast</h2>
         <p>
-          Postscript US drop to 38k opted-in subscribers: quiet hours by timezone, real-time opt-out, collection segmentation — $31k attributed in six hours. Brevo broadcast during the skincare brand's US test reached similar list size but lower CTR on short-link dynamic product blocks and no reply routing for fit questions on limited collab merch.
+          For a proposed flash-sale test, exercise time-zone handling, recent opt-outs, collection segmentation and reply routing using test profiles. Verify current account capabilities and record any integration work. Report vendor attribution separately from incremental contribution measured with a randomized no-message holdout.
         </p>
         <p>
-          Brevo wins the spreadsheet at 8k monthly SMS; Postscript wins the P&amp;L at 40k promotional SMS when conversion delta exceeds fee delta — run your math with last year's numbers, not vendor demos.
+          Compare matched all-in costs at normal and peak message volumes. Any conversion comparison needs equivalent offers and mutually exclusive audiences; a randomized no-message holdout estimates incremental lift. Attributed revenue alone does not establish incremental profit or a universal monthly-send threshold for selecting either vendor.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
         <p>
-          Brevo contact pricing stays attractive versus Klaviyo and ActiveCampaign — SMS credits add cost but bundle narrative helps finance approve one vendor. Postscript adds a visible second line item US DTC brands accept when SMS ROI is documented. Home goods at 12k contacts: Brevo all-in ~$65/mo with light SMS; Postscript addition ~$350–900/mo depending on promotional calendar — break-even when SMS-attributed revenue exceeds $4k monthly incremental.
+          Request current quotes for identical email volume, SMS destinations, message segments and promotional schedules. Include subscriptions, carrier charges, credits, expiry, minimums, overages and integration maintenance where applicable. Compare contribution after discounts, returns and fulfilment costs; attributed revenue is not incremental profit and does not establish a break-even threshold.
         </p>
         <p>
-          Cross-border brands may pay Brevo for global email plus Postscript for US SMS only — geo-fenced segments prevent double billing and compliance cross-contamination.
+          A cross-border architecture can assign email and SMS to separate providers, but geography does not establish permission. Verify destination availability, consent scope, opt-outs, purchase exits and sender ownership explicitly. Geographic segments do not by themselves prevent duplicate charges or establish compliance.
         </p>
 
         <h2>Team fit: who should choose which</h2>
         <p><strong>Choose Brevo SMS (without Postscript) if:</strong></p>
         <ul>
-          <li>SMS volume stays moderate — under 12k promotional messages monthly</li>
+          <li>The proposed SMS volume and peak calendar fit verified account limits and quoted costs</li>
           <li>Email-plus-SMS coordination in one automation tree matters more than SMS depth</li>
-          <li>EU GDPR email compliance is primary and US SMS is secondary</li>
+          <li>The intended email and SMS configuration satisfies the responsible privacy review</li>
           <li>Margins cannot support specialized SMS platform fees year-round</li>
         </ul>
         <p><strong>Choose Postscript (with Brevo or another ESP for email) if:</strong></p>
@@ -150,7 +150,7 @@ const faqs = [
           <li>US SMS drives drops and cart recovery as dedicated revenue channel</li>
           <li>TCPA compliance documentation and keyword growth are non-negotiable</li>
           <li>Two-way conversations recover high-AOV mobile carts</li>
-          <li>Brevo SMS tests underperformed during peak promotional windows</li>
+          <li>A controlled evaluation demonstrates a material workflow benefit at peak volume</li>
         </ul>
 
         <h2>Also consider Sequenzy</h2>
@@ -160,11 +160,11 @@ const faqs = [
 
         <h2>Verdict</h2>
         <p>
-          Postscript vs Brevo is budget consolidation versus US SMS specialization — often geography-dependent. Brevo wins price-sensitive merchants needing email and moderate SMS in one tool, especially EU-first operations. Postscript wins US DTC operators when text revenue and TCPA rigor justify a dedicated platform. The skincare brand splits by market; the home goods shop consolidated and accepted peak-season compromise; the streetwear label returned to Postscript after compliance pain. Model your promotional SMS volume before choosing consolidation over specialization.
+          Choose from demonstrated workflow fit, current quotes and an accountable operating plan. A combined setup must prove both channel requirements; a split setup must prove event delivery, purchase exits and channel exclusions across senders. The proposed skincare, home goods and streetwear scenarios do not establish a winner or regional legal advantage.
         </p>
         <h2>Operator runbook: SMS specialist vs EU CRM bundle SMS</h2>
         <p>
-          Brevo bundles light SMS with email and CRM; Postscript is SMS-native. Compare when Brevo SMS feels bolted-on — common at SMS &gt;15% retention revenue. Brevo wins EU transactional + inbox + modest SMS; Postscript wins US DTC SMS depth.
+          Score both proposed setups on event availability, channel permission, queue ownership, reply handling and normal and peak costs. Set requirements before the trial; no fixed share of retention revenue establishes when an SMS specialist is appropriate.
         </p>
         <p>
           Sequenzy email + Postscript SMS when leaving Brevo marketing but keeping transactional elsewhere.
@@ -177,21 +177,21 @@ const faqs = [
 
         <h2>Field scenario: $25k/mo EU home goods, Brevo retained</h2>
         <p>
-          SMS 7% revenue — Brevo bundle adequate. Postscript US-centric support timezone issue for Berlin team. Stayed Brevo until SMS share or US expansion triggers review.
+          In a proposed EU home goods scenario, check support coverage for the operating team and the destinations it actually serves. Revisit the choice when workflow requirements or costs change. Neither a low attributed SMS share nor an EU base establishes that a bundled setup is adequate.
         </p>
 
         <h2>Workflow test: quiet hours enforcement cross-border</h2>
         <p>
-          Profile in US Eastern and California — quiet hours respected. Postscript and Brevo both configured; legal picks winner. Document timezone rules in ops wiki regardless of vendor.
+          Proposed quiet-hours test: use synthetic profiles in US Eastern and California time zones, including a missing or ambiguous time zone. Check scheduled and queued messages at the relevant boundaries and record fallback behavior. Validate the proposed configuration with the responsible reviewer; neither provider is declared compliant or a winner from this unexecuted test.
         </p>
 
         <h2>Migration note: Brevo SMS → Postscript</h2>
         <p>
-          Re-permission SMS; keep Brevo email/transactional if needed. Disable Brevo SMS automations first. Export consent metadata for audit trail — legal retention seven years typical.
+          Review the source, disclosure scope and timestamp of existing SMS permission before migration; obtain new permission where the evidence or intended use requires it. Keep email and transactional configuration separate if retained. Disable old SMS journeys and cancel or drain queued messages before enabling the new sender. Reconcile channel-specific opt-outs, current purchase exits and replayed events. Set retention periods from applicable requirements and documented policy rather than a universal seven-year rule.
         </p>
         <h2>US DTC SMS depth vs EU bundle SMS</h2>
         <p>
-          Postscript US-centric compliance tooling; Brevo EU inbox+transactional+modest SMS — pick region and SMS revenue share before comparing line items.
+          Compare documented destination coverage, processing arrangements and tested workflows before choosing a regional architecture. Revenue share and supplier geography do not establish legal suitability.
         </p>
         <h2>Field scenario: $37k/mo US beauty Postscript legal pass</h2>
         <p>
@@ -199,14 +199,14 @@ const faqs = [
         </p>
         <h2>Quiet hours cross-border config</h2>
         <p>
-          Document timezone rules wiki — both platforms configured; legal picks winner independent of price.
+          Document the time-zone rules, evidence reviewed, fallback behavior and accountable queue owner. Repeat boundary tests after configuration changes. This is a proposed configuration review, not a claim that either platform has passed a legal review.
         </p>
         <h2>Operator scoring sheet — Postscript vs Brevo</h2>
         <p>
           Rate each platform 1–5 on: Shopify event usable without CSV export, suppression expressiveness on gift and wholesale edge cases, time to edit copy during mock sale window, flow-level revenue reporting finance trusts, migration risk from incumbent, and total cost at 2x projected volume including SMS if applicable. Highest sum wins only if no category scores 1 — a tool that fails suppression burns margin even when US DTC SMS compliance dashboard looks perfect in demo.
         </p>
         <p>
-          Document trial in one page: chosen tool, rejected runner-up, workflows launching week one (welcome plus cart minimum), metric proving success day thirty (recovery rate or revenue per recipient), rollback trigger if duplicate sends or unsub exceeds 0.9% weekly. Postscript wins when US DTC SMS compliance dashboard changes Monday standups. Brevo wins when EU bundle SMS secondary remains load-bearing for your org shape twelve months forward.
+          Document the proposed trial in one page: chosen setup, runner-up, welcome and cart workflows, channel and queue owners, success metric and rollback triggers. Define thresholds from the business baseline and experiment design. Stop affected journeys when duplicate sends or failed exclusions appear; no universal unsubscribe threshold establishes safety.
         </p>
 
         <h2>Field scenario: procurement committee narrow read</h2>
@@ -216,7 +216,7 @@ const faqs = [
 
         <h2>Peak season re-certification</h2>
         <p>
-          Sixty days before Black Friday, re-run suppression and deliverability checks only — not full feature re-evaluation. Verify: global promo pause while transactional continues; VIP segment excludes recent full-price buyers automatically; SMS and email share exclusion without manual export; deliverability placement stable after list sunset. Platform failing two of four stays off annual renew list regardless of Q3 product release notes. Pair-specific migration pause order in wiki — cart journey never parallel between old and new sender during cutover week.
+          Before peak season, test promotional pause separately from transactional traffic, recent-purchaser exclusions, channel opt-outs and queued-message cancellation. Verify cross-system propagation rather than assuming shared exclusions. Record failures and owners, then retest fixes before enabling affected journeys. During cutover give each journey one active sender and deduplicate replayed events.
         </p>
 
         <h2>Unit economics reminder</h2>
@@ -225,7 +225,7 @@ const faqs = [
         </p>
         <h2>Operator closing note — Postscript vs Brevo</h2>
         <p>Brevo owns transactional and EU deliverability infrastructure; Postscript owns US DTC SMS cart and compliance dashboard. Marketing lifecycle email is a third decision — Sequenzy or Omnisend, not Brevo journey presets stretched into retention strategy.</p>
-        <p>Revisit after peak season: if SMS recovery cleared 3x Postscript line item with holdout proof, renew SMS specialist. If Brevo marketing journeys never left order-confirmation territory, stop pretending one vendor covers three jobs.</p>
+        <p>Revisit after peak season using controlled incremental contribution, matched all-in costs and documented operator effort. Set renewal criteria before reviewing results; neither a revenue multiple nor vendor attribution alone establishes that the specialist pays for itself.</p>
 
 
 
