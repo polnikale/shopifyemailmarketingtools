@@ -25,7 +25,7 @@ const desc = description(site, 'apps/smsbump');
         SMSBump — now tightly coupled with Yotpo SMS — is the recognizable Shopify SMS app for cart recovery, promotional broadcasts, MMS product images, and list growth popups. It fits merchants already in Yotpo reviews or loyalty ecosystem wanting SMS without adding Postscript. Not email-first — pair with Yotpo Email, Sequenzy, or Klaviyo for lifecycle depth. SMS economics need weekly tracking during sale weeks or margins erode silently.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        We tested SMSBump on a beauty brand in Yotpo reviews suite, a standalone DTC comparing Postscript, and an apparel store with MMS-heavy cart recovery. Pricing: {app.priceDetail}.
+        Historical SMSBump context only: Yotpo announced full Email and SMS deprecation for December 31, 2025, and its current SMS product page states that the application is decommissioned. The workflows below require historical evidence; they are not current deployment recommendations or verified merchant tests. Imported pricing: {app.priceDetail}; not a current quote. This closure does not establish the status of Yotpo Reviews, Loyalty, or an individual merchant contract.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps/yotpo-email-sms">Yotpo Email & SMS review</a>
@@ -232,7 +232,7 @@ const desc = description(site, 'apps/smsbump');
       <p class="editorial-kicker">Operator depth</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">SMSBump in a mixed stack</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Assign SMSBump one job: bundled SMS cart and campaigns inside Yotpo ecosystem. Email lifecycle lives elsewhere; capture may live on Privy or Justuno.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Document four-hour stagger with email ESP in ops wiki. STOP on SMS must suppress email promotional within fifteen minutes — test quarterly.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Document four-hour stagger with email ESP in ops wiki. Process SMS STOP events promptly in the SMS suppression system and cancel queued SMS where supported. Email permission is a separate channel state; apply an explicit all-channel withdrawal across tools when requested rather than treating every SMS opt-out as an email opt-out. Verify current consent and purchase state at send time, assign one recovery owner, and test queue cancellation and replay deduplication before any replacement workflow is enabled.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">See postscript-vs-smsbump comparison before renewal if drop-day SMS exceeds twelve percent of recovery.</p>
     </div>
   </section>
