@@ -70,7 +70,7 @@ const desc = description(site, 'apps/tinyemail');
         <strong>Standout capabilities:</strong> AI copy generation for subjects and body, fast campaign creation, template library, basic automations (welcome, cart), Shopify product blocks, campaign scheduling, accessible pricing and free tier.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        <strong>Gaps:</strong> Limited segmentation — no RFM, no browse depth, no predictive anything. Automation logic shallow vs Omnisend prebuilds. No SMS. No MCP/agent workflows. Revenue reporting basic. Per-subscriber pricing can surprise as list grows from first popup.
+        <strong>Evaluation gaps:</strong> Verify the current plan against required RFM segments, browse events, predictive fields, channel support and agent integrations rather than assuming each is absent. Inspect reporting definitions and automation conditions in the account. Model the bill at projected list and send volumes before expanding capture; feature access and pricing require current vendor confirmation.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         <strong>Deliverability:</strong> Authenticate domain before scaling beyond test sends. Starter tools attract starter mistakes — importing purchased lists, no sunset policy — hurts sender reputation fast.
@@ -94,14 +94,14 @@ const desc = description(site, 'apps/tinyemail');
     </div>
 
     <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Four workflow tests on Shopify</h2>
+      <h2 class="font-serif text-4xl font-black text-slate-950">Four workflow evaluation scenarios on Shopify</h2>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">1. First sale campaign — AI draft to send in 45 minutes</h3>
       <p>
         <strong>Scenario:</strong> New candle shop; first BFCM participation; founder non-marketer. <strong>tinyEmail setup:</strong> AI prompt "20% off holiday candle sale"; product block from Shopify; manual tone edit.
       </p>
       <p>
-        <strong>Result:</strong> Campaign sent same day; 14% open rate, 3.2% click — acceptable for 800-list. Speed was entire value proposition.
+        <strong>Proposed measurement:</strong> Record time from draft to approved campaign, delivered messages and unique clicks. An 800-person list is an illustrative setup; no campaign send or 14% open / 3.2% click result is verified.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">2. Basic welcome — three emails, AI-assisted</h3>
@@ -109,7 +109,7 @@ const desc = description(site, 'apps/tinyemail');
         <strong>Scenario:</strong> Apparel side project; popup signup. <strong>tinyEmail setup:</strong> Welcome template plus AI body copy; 10% off email two.
       </p>
       <p>
-        <strong>Result:</strong> 11% welcome click rate — generic but functional. No source branching; footer vs popup treated identically.
+        <strong>Proposed measurement:</strong> Test footer and popup signups separately, inspect available source conditions and verify buyer exclusions. Record unique clicks against delivered messages. The 11% welcome click rate is not an observed result.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">3. Simple cart reminder — single email</h3>
@@ -117,7 +117,7 @@ const desc = description(site, 'apps/tinyemail');
         <strong>Scenario:</strong> 40 orders/mo candle shop; basic cart automation. <strong>tinyEmail setup:</strong> One reminder 4 hours post-abandon with cart products.
       </p>
       <p>
-        <strong>Result:</strong> 6.8% recovery — meaningful at low volume. Insufficient testing depth for optimization; fine for starter phase.
+        <strong>Proposed measurement:</strong> Confirm cart contents, consent, delay and completed-order suppression with test records. Compare eligible abandoned carts with recovered orders and a holdout where feasible; no 6.8% recovery result is established.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">4. Graduation trigger — winback attempt hits wall</h3>
@@ -215,16 +215,16 @@ const desc = description(site, 'apps/tinyemail');
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three tinyEmail deployment paths</h2>
-      <p><strong>Scenario A — $14k/mo candle shop.</strong> Cart and welcome live day three from Shopify Admin — zero migration friction. Graduated to Omnisend at 420 orders/mo when browse and winback gaps appeared. tinyEmail valid runway, not destination.</p>
-      <p><strong>Scenario B — POD merch, design bandwidth zero.</strong> tinyEmail handled sale broadcasts; cart preset sufficient at 280 orders/mo. Stayed until SKU count exceeded 150 and collection merchandising mattered for browse emails.</p>
-      <p><strong>Scenario C — Side project store.</strong> Founder sent monthly newsletter plus basic cart from Admin without second subscription for eighteen months. Trigger to upgrade: orders exceeded 350/mo and cart recovery became tracked KPI.</p>
+      <p><strong>Illustrative scenario A — $14k/mo candle shop.</strong> Connect the separate tinyEmail app and verify cart and welcome triggers with test records. Shopify Admin access does not make tinyEmail the native Shopify Messaging service. Evaluate browse and winback requirements against the current plan; 420 orders per month is not a universal migration threshold.</p>
+      <p><strong>Illustrative scenario B — POD merch, design bandwidth zero.</strong> Evaluate broadcast templates and a cart workflow before committing to a campaign calendar. A catalog with 150 SKUs and 280 monthly orders supplies test inputs, not evidence of capability or a required upgrade. Check collection merchandising and available browse events in the connected account.</p>
+      <p><strong>Illustrative scenario C — Side project store.</strong> A founder planning a monthly newsletter and cart recovery should distinguish tinyEmail billing and app access from native Shopify Messaging. Confirm the tinyEmail plan separately; no subscription-free eighteen-month deployment is documented. Reassess when a required workflow fails, using measured recovery and maintenance effort rather than a 350-order cutoff.</p>
     </div>
   </section>
   <section class="container py-12">
     <div class="ledger-card">
       <p class="editorial-kicker">Operator handbook</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">tinyEmail graduation triggers</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Document explicit upgrade trigger at install: typically 350–400 orders/mo, four-flow test failure, or need for SMS/push recovery. tinyEmail wins total simplicity under $20k/mo GMV with no retention hire.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Document required outcomes at install: welcome, cart, browse and winback timing, consent and suppression. Reassess specific workflow failures and channel requirements against current plan support. Neither 350–400 orders per month nor $20k GMV alone establishes a universal upgrade threshold; include maintenance time and migration cost in the decision.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Quarterly check: does Shopify Email native limits throttle peak broadcast? If yes, evaluate Omnisend or Sequenzy before Black Friday, not during it.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Pair with Privy for capture if list growth matters — tinyEmail doesn't replace popup infrastructure.</p>
     </div>
@@ -234,7 +234,7 @@ const desc = description(site, 'apps/tinyemail');
       <p class="editorial-kicker">Operator depth</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">tinyEmail in a mixed stack</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">At scale, tinyEmail operates as runway to Omnisend, Sequenzy, or Klaviyo — not permanent stack anchor. Assign graduation date and metric before treating Admin-native tooling as strategic platform choice.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Review quarterly: four-flow test score (welcome, cart, browse, winback). Two failures means migrate this quarter regardless of Admin familiarity.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Review quarterly: four-flow test score (welcome, cart, browse, winback). Investigate failed conditions and available fixes before deciding whether migration is justified; tinyEmail is a separate app, not native Shopify Messaging.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Migration from tinyEmail is lower friction than Mailchimp — fewer journeys to rebuild, smaller list typically — but suppression logic still needs documentation from day one.</p>
     </div>
   </section>

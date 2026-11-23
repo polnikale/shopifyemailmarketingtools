@@ -25,7 +25,7 @@ const desc = description(site, 'apps/shopify-email');
         Shopify Email is the zero-friction broadcast layer inside Admin — product blocks from catalog, brand colors from theme, campaigns launched without installing a third-party app. Our candle shop test sent a polished sale campaign in 40 minutes between pick-station shifts. That is the entire value proposition: speed and simplicity for manual sends, not lifecycle depth for warehouse-backed repeat revenue. Sequenzy ranks #1 when retention becomes a runbook problem; Shopify Email is where most operators start before fulfillment-gated automations matter.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        Honest verdict: native email is onboarding infrastructure, not retention infrastructure. Stores where 3PL pack cadence, carrier scans, and replenishment windows drive email timing graduate within 6–12 months. Automation depth: {app.automationDepth}.
+        Shopify Email is now Shopify Messaging. Native email supports lifecycle automations as well as campaigns; there is no universal migration deadline. Evaluate delivery-event timing against the actual store integration before choosing another platform. Automation depth: {app.automationDepth}.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/compare/sequenzy-vs-shopify-email">Sequenzy vs Shopify Email</a>
@@ -42,7 +42,7 @@ const desc = description(site, 'apps/shopify-email');
         { label: 'Best for', tool: 'Day-one broadcasts', reason: 'Sale blasts and collection highlights from Admin — no app install.' },
         { label: 'Pricing', tool: '10k free/mo', reason: 'Then ~$1/1k emails — cheapest entry until automations multiply.' },
         { label: 'Shopify fit', tool: 'Perfect native', reason: 'Catalog, customers, segments without webhook configuration.' },
-        { label: 'Hard limit', tool: 'No lifecycle depth', reason: 'Cart, winback, fulfillment-gated post-purchase require upgrade.' },
+        { label: 'Evaluate', tool: 'Native automations', reason: 'Cart, browse, welcome and winback exist; verify custom delivery-event requirements separately.' },
         { label: 'Graduate to', tool: 'Sequenzy', reason: 'Pay-per-email lifecycle runbooks without Klaviyo complexity.' },
       ]}
     />
@@ -67,13 +67,13 @@ const desc = description(site, 'apps/shopify-email');
         Shopify Email reads same customer, product, and order objects as Admin. Segments built in Shopify — customers who ordered, location, tags — become campaign audiences. Product email blocks update when catalog changes. No webhook configuration, no script installation, no third-party billing beyond email overage.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        <strong>Available:</strong> Manual and scheduled campaigns, product blocks, basic customer segments, sale templates, brand styling from theme, campaign-level metrics in Shopify Analytics.
+        <strong>Available:</strong> Shopify Messaging supports email campaigns and native browse, cart, checkout, welcome-series and winback automations. Eligible accounts can also use SMS, subject to recipient-country, content and consent requirements. The store needs an active paid plan, Online Store channel and payment provider, plus Shopify trust and safety requirements. Trial and Pause and Build accounts cannot send campaigns to subscribers. SMS also requires compliant opt-in, policies and supported recipient countries; Austria and Spain are currently paused. Check the actual account before activation.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         <strong>Missing vs Sequenzy/Klaviyo:</strong> Multi-touch flow branching, browse abandonment triggers, fulfillment-scan gating for post-purchase, flow collision controls, revenue attribution by automation, A/B testing at flow level, replenishment from delivery date plus custom properties, VIP holdout during drops, back-in-stock waitlist email from WMS feeds.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        <strong>Specific warehouse gap:</strong> Customer who abandons $200 cart Friday 4pm gets no automated recovery when pick station closes — by Monday manual segment export, intent cooled. 3PL operator with 48-hour pack cadence cannot gate post-purchase education on delivery scan.
+        <strong>Warehouse evaluation scenario:</strong> For a $200 cart abandoned Friday afternoon, configure native cart or checkout recovery rather than assuming a manual Monday export is necessary. For a 3PL with a 48-hour pack cadence, verify which delivery events the integration exposes and whether a custom Shopify Flow workflow is needed. These are proposed checks, not observed test results.
       </p>
     </div>
 
@@ -84,7 +84,7 @@ const desc = description(site, 'apps/shopify-email');
         <strong>Scenario A — 3,000 emails/mo, 4 campaigns.</strong> Cost: $0 within 10k free tier. Best economics in ranking. Cannot buy lifecycle revenue you are not automating.
       </p>
       <p>
-        <strong>Scenario B — 14,000 emails/mo after list growth.</strong> 4,000 over free tier × $1/1k = $4/mo overage. Still cheap. If those 14k sends are manual blasts without cart automation, opportunity cost dwarfs bill — 50 abandoned carts/mo at $80 AOV × 10% recovery = $400/mo left on table.
+        <strong>Scenario B — 14,000 emails/mo after list growth.</strong> Illustrative billing: if the applicable allowance is 10,000 and the next 4,000 sends cost $1 per 1,000, overage is $4. Confirm current pricing and which automation sends count. Native cart recovery exists; 50 abandoned carts at $80 AOV and an assumed 10% recovery would represent $400 in recovered revenue, not measured incremental lift.
       </p>
       <p>
         <strong>Scenario C — graduate to Sequenzy at 8,000 subscribers, 20,000 sends.</strong> Sequenzy ~$45–70/mo with welcome, cart, post-fulfillment, winback. Shopify Email same volume ~$10/mo but zero automation depth. Incremental recovery typically pays back in 2–4 weeks above 300 orders/mo.
@@ -102,7 +102,7 @@ const desc = description(site, 'apps/shopify-email');
 
       <h3 class="font-serif text-2xl font-black text-slate-950">2. Cart — $94 abandoned checkout Friday evening</h3>
       <p>
-        <strong>Trigger:</strong> Cart abandoned 3 hours ago; pick station closed. <strong>Shopify Email:</strong> Limited automation — single reminder if configured; no multi-touch, no discount cap, no VIP path. <strong>Result:</strong> 4% recovery vs Omnisend 11% post-migration on same store.
+        <strong>Illustrative check:</strong> Cart abandoned 3 hours ago; pick station closed. Shopify Messaging has separate browse, cart and checkout recovery templates. Inspect the configured workflow, buyer exclusions and timing before activation. Measure recovery and incremental lift using a documented comparison cohort; no 4% versus 11% merchant result is established here.
       </p>
 
       <h3 class="font-serif text-2xl font-black text-slate-950">3. Post-purchase — 3PL delivery scan vs order placed</h3>
