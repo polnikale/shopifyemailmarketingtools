@@ -8,12 +8,12 @@ import { siteFromHost } from '../../content';
 const site = siteFromHost();
 const path = '/compare/privy-vs-attentive';
 const title = 'Privy vs Attentive for Shopify: 2026 Comparison';
-const desc = 'Privy vs Attentive for Shopify stores — popup capture and basic email vs enterprise SMS-first personalization, stack architecture, and upgrade timing.';
+const desc = 'Privy vs Attentive for Shopify stores — capture, email and SMS workflow ownership, matched costs, migration and evaluation tests.';
 
 const faqs = [
   {
     question: 'Is Privy or Attentive better for a Shopify store doing $200k/mo?',
-    answer: 'They solve different problems — not either/or. Privy wins onsite capture and basic email for merchants under enterprise SMS contract economics. Attentive wins when SMS drives 25%+ of retention revenue with dedicated ownership and budget for six-figure annual contracts. At $200k/mo, Attentive is justified only if SMS ROI clearly covers contract minimums — Privy still owns capture regardless.',
+    answer: 'Revenue alone cannot decide this. Compare the capture, email and SMS workflows your team will operate, the contracted features and a matched all-in quote. Test suppression and purchase exits before evaluating attributable revenue. No universal SMS share or annual contract threshold establishes fit.',
   },
   {
     question: 'Can Attentive replace Privy for list growth?',
@@ -21,11 +21,11 @@ const faqs = [
   },
   {
     question: 'How does Privy vs Attentive pricing compare?',
-    answer: 'Privy scales on sessions plus email sends — from ~$30/mo, predictable for SMB DTC. Attentive uses enterprise contracts keyed to list size, message volume, and feature package — often $1,500+/mo minimum for meaningful deployment. Privy is the economic default below $500k annual revenue unless SMS ROI clearly covers Attentive\'s floor.',
+    answer: 'Privy lists email pricing by mailable contacts and a separate displays-only option by page views. Attentive pricing needs a scoped quote. Compare the same contacts, traffic, email and SMS volume, destination mix, credits, overages, onboarding, integrations and operator time; do not assume a minimum or revenue-based adoption rule.',
   },
   {
     question: 'Should I use Privy and Attentive together?',
-    answer: 'Yes, at enterprise SMS scale. Privy captures email and SMS opt-in at popup. Attentive owns personalized text journeys — drop alerts, conversational recovery, AI-assisted segmentation. Critical: sync suppression across Privy capture, email ESP, and Attentive SMS. Enterprise stacks fail on duplicate messaging, not vendor count.',
+    answer: 'Only where the split solves a tested need. Assign one capture surface per placement, one sender per journey and a named reply owner. Verify permission transfer and current suppression before activation. Reconcile queued messages and deduplicate repeated event delivery so a split stack does not send two welcome or recovery messages.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Privy or Attentive?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which has better TCPA compliance tooling?',
-    answer: 'Attentive leads — keyword management, legal review workflows, quiet hours, and compliance dashboards are built for enterprise SMS operators. Privy SMS capture exists but compliance depth is capture-oriented. If legal counsel reviews SMS programs quarterly and SMS is a primary revenue channel, Attentive\'s guardrails justify consideration over Privy SMS basics.',
+    answer: 'Do not rank legal compliance from a feature label. Ask each supplier to demonstrate permission records, opt-out propagation, quiet-hour configuration and exports in the proposed account and regions. Have the responsible reviewer assess the configured program; tooling alone is not legal approval.',
   },
   {
     question: 'Which handles cart abandonment better?',
-    answer: 'Depends on channel and scale. Privy email cart recovery is adequate for early-stage stores. Attentive SMS cart recovery wins on immediacy and personalization for mobile-first flash drops at enterprise volume — athletic wear, limited releases. Best results combine Privy capture, email ESP cart flows, and Attentive SMS — not Privy email alone at $200k/mo.',
+    answer: 'Test the actual cart and order events for the proposed email and SMS journeys. Before each send, recheck channel permission, suppression and purchase state; cancel obsolete queued recovery after an order. Route replies to a named operator. Compare matched cohorts or a planned holdout rather than treating attributed recovery as incremental lift.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'If evaluating capture: run Privy popup A/B — Attentive is not in that race. If evaluating enterprise SMS: run keyword opt-in, conversational cart recovery, drop alerts with holdout testing, and BFCM broadcast with legal review. Attentive should win SMS-specific tests at scale. Privy remains capture owner regardless of Attentive adoption timing.',
+    answer: 'Run matched capture placements with the same offer and audience, then test welcome, cart, purchase, opt-out and replayed events. Both products belong in the capture evaluation. Record timing, missed exclusions, duplicate sends, reply handling and all-in costs. Define success and rollback criteria before the trial; no merchant results are claimed here.',
   },
 ];
 ---
@@ -61,7 +61,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Privy vs Attentive for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          SMB capture infrastructure versus enterprise SMS personalization. Privy lives on your storefront — popups, spin wheels, and basic automations for merchants turning sessions into subscribers. Attentive lives in enterprise text programs — AI-assisted segmentation, legal review workflows, and drop alerts for brands where SMS is a primary revenue channel. We evaluated both through a $210k/mo athletic wear label on Privy capture plus Klaviyo email plus Attentive SMS, a $165k/mo beauty brand that evaluated Attentive before capture was solved, and a $88k/mo home fitness equipment shop correctly deferring Attentive until SMS revenue crossed internal thresholds.
+          Privy and Attentive overlap in capture, email and SMS, so compare the jobs your store needs rather than assuming opposite ends of a funnel. Attentive documents sign-up units including exit intent and spin-to-win, plus email collection and sending. The athletic wear, beauty and home fitness examples below are proposed evaluation scenarios, not observed merchant tests. Current account entitlements and implementation timing need verification.
         </p>
       </header>
 
@@ -69,7 +69,7 @@ const faqs = [
         <TldrBox
           picks={[
             { label: 'Popup capture', tool: 'Privy', reason: 'Exit intent, gamification, and session-to-subscriber at SMB scale.' },
-            { label: 'Enterprise SMS', tool: 'Attentive', reason: 'Personalization, compliance, and scale for text-first brands.' },
+            { label: 'Enterprise SMS', tool: 'Attentive', reason: 'Evaluate the configured SMS journeys and operating scope.' },
             { label: 'Early-stage email', tool: 'Privy', reason: 'Basic welcome and cart before ESP graduation.' },
             { label: 'SMS revenue focus', tool: 'Attentive', reason: 'Built for operators who treat text as a primary channel.' },
             { label: 'Also consider', tool: 'Sequenzy', reason: 'Email playbooks paired with Postscript for SMS without enterprise minimums.' },
@@ -85,12 +85,12 @@ const faqs = [
           </thead>
           <tbody>
             <tr><td>Best for</td><td>Capture + basic email</td><td>Enterprise SMS-first</td></tr>
-            <tr><td>Starting price</td><td>Free tier; paid from ~$30/mo</td><td>Enterprise contracts</td></tr>
-            <tr><td>Billing model</td><td>Sessions + email sends</td><td>Contract + usage tiers</td></tr>
-            <tr><td>Popups & capture</td><td>Core strength</td><td>Not primary — pair required</td></tr>
-            <tr><td>Email automation</td><td>Basic welcome, cart</td><td>Secondary — pair required</td></tr>
-            <tr><td>SMS depth</td><td>Capture-tied basics</td><td>Best-in-class at scale</td></tr>
-            <tr><td>Compliance</td><td>Capture-oriented</td><td>Enterprise-grade</td></tr>
+            <tr><td>Starting price</td><td>Scope current email and displays pricing</td><td>Enterprise contracts</td></tr>
+            <tr><td>Billing model</td><td>Email: mailable contacts; displays-only: page views</td><td>Contract + usage tiers</td></tr>
+            <tr><td>Popups & capture</td><td>Core strength</td><td>Sign-up units including exit intent and gamification</td></tr>
+            <tr><td>Email automation</td><td>Basic welcome, cart</td><td>Email available; verify account scope</td></tr>
+            <tr><td>SMS depth</td><td>Capture-tied basics</td><td>Test the proposed SMS journeys</td></tr>
+            <tr><td>Compliance</td><td>Capture-oriented</td><td>Verify configured controls</td></tr>
             <tr><td>Typical role</td><td>Top-of-funnel capture</td><td>SMS layer in combined stack</td></tr>
           </tbody>
         </table>
@@ -99,23 +99,23 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Merchants search "Privy vs Attentive" when enterprise peers name-drop Attentive at conferences or when SMS revenue crosses 20% of attributable retention. The comparison is a category mismatch — Privy solves capture at SMB economics; Attentive solves SMS personalization at enterprise economics. Treating Attentive as a Privy replacement or Privy as an Attentive alternative wastes evaluation time both vendors would admit in honest sales calls.
+          A store evaluating capture and messaging should establish which platform owns each placement, welcome series and recovery queue. Attentive can be evaluated as a capture replacement; whether consolidation is useful depends on verified integrations, permission records and operational costs. There is no universal retention-revenue share that determines adoption.
         </p>
         <p>
-          The athletic wear label at $210k/mo treated SMS as 34% of attributable retention revenue. Attentive's drop alerts, holdout testing, and conversational cart recovery justified dedicated SMS ownership alongside Klaviyo email. Privy still owned capture — gamified popups during limited drops converted 5.1% of sessions. Removing Privy to fund Attentive would have shrunk the top of funnel Attentive's SMS program depended on.
+          For a proposed athletic wear release, compare the same offer, mobile audience and eligible traffic in Privy and Attentive. Measure completed channel opt-ins separately from displayed forms. Then follow those subscribers into the intended welcome and drop journeys. Higher capture alone does not establish greater profit or justify retaining another tool.
         </p>
 
         <h2>Merchant scenario: athletic wear enterprise stack</h2>
         <p>
-          Privy captured email and SMS opt-in with compliant dual consent during hyped releases. Klaviyo owned email welcome, browse abandonment, and post-purchase. Attentive owned text drop alerts firing 90 minutes before public sale with personalized product recommendations from browse history. Legal reviewed Attentive keyword campaigns quarterly — workflow Privy's capture-oriented SMS never supported.
+          In the athletic wear test, assign email welcome and post-purchase to the selected email sender and drop alerts to the selected SMS sender. Store permission purpose, channel, source and timestamp separately. Test a visitor who grants email permission but declines SMS, then a subscriber who purchases before a scheduled alert. Do not infer approval to send from the presence of a phone number or browse history.
         </p>
         <p>
-          Suppression sync across three tools required documented rules and a dedicated retention ops contractor. Enterprise stack success is architecture and ownership — not vendor count alone.
+          Document the integration owner, delay and failure handling for suppression updates. Name a person responsible for inbound replies and a backup during a release. Before enabling journeys, reconcile queued sends, cancel stale recovery and ensure replayed events cannot enqueue duplicate messages.
         </p>
 
         <h2>Merchant scenario: beauty brand evaluating Attentive too early</h2>
         <p>
-          At $165k/mo this brand received an Attentive enterprise pitch after a peer recommendation. Capture rate was 1.4% — binding constraint was sessions-to-subscribers, not SMS personalization depth. Attentive demo impressed; contract minimum did not pass CFO review when capture remained unsolved.
+          For a proposed beauty-brand evaluation, first identify the binding constraint: eligible traffic, offer, form completion or downstream conversion. A low capture percentage alone does not prove the need for a particular vendor. Test comparable placements and consent friction before adding another contract; obtain a quote for the actual feature scope.
         </p>
         <p>
           They invested in Privy popup optimization first — capture rose to 3.2% over eight weeks. Attentive re-entered evaluation when SMS revenue crossed 18% six months later. Sequenzy replaced Klaviyo email in parallel — reducing stack cost to fund Attentive contract. Sequence mattered: capture before enterprise SMS.
@@ -123,41 +123,41 @@ const faqs = [
 
         <h2>Merchant scenario: home fitness deferring Attentive</h2>
         <p>
-          At $88k/mo this equipment brand ran Privy-only with adequate email cart recovery. SMS drove 9% of retention revenue — below their 15% threshold for Attentive or Postscript addition. They modeled Attentive contract floor at $1,800/mo against current SMS-attributed revenue of $7,900/mo — 23% of channel revenue consumed by platform minimum before message fees.
+          For a proposed home fitness equipment store, model subscription, messages and operator effort against expected contribution margin. Use a scoped supplier quote rather than an assumed Attentive floor. Separate platform-attributed sales from a forecast of causal lift and include discount, returns and service costs.
         </p>
         <p>
-          Decision: optimize Privy capture during New Year resolution traffic, add Postscript if SMS crossed 12%, defer Attentive until $150k/mo revenue with 20%+ SMS share. Discipline over conference FOMO.
+          An equipment-store decision can begin with one capture placement and one recovery journey. Expand only after permission, purchase cancellation and reply routing pass. Choose the evaluation budget and revisit criteria from the store forecast; revenue bands and SMS share are not universal adoption gates.
         </p>
 
         <h2>Workflow test: popup capture with SMS opt-in</h2>
         <p>
-          Privy dual opt-in popup during the athletic wear label's spring drop — email plus SMS with compliant checkbox — lifted combined capture 3.8% to 5.1%. Attentive consumed opt-ins Privy collected; it did not replace Privy's onsite conversion tooling. Capture tests run in Privy; SMS journey tests run in Attentive after opt-in exists.
+          Compare Privy and Attentive capture using the same eligible traffic, offer and placement. Verify separate email and SMS permission records and that declining SMS does not silently subscribe the visitor. Check known subscribers, rejected permission and opt-out paths. Measure completed opt-ins and downstream unsubscribes; no capture lift has been observed for these examples.
         </p>
 
         <h2>Workflow test: abandoned cart via SMS at enterprise scale</h2>
         <p>
-          Privy email cart recovery recovered 8% of abandoned carts for home fitness at $340 AOV — acceptable for early stage. Attentive SMS cart recovery on the athletic wear label added conversational replies and dynamic product recommendations — incremental 6% recovery on mobile abandoners email missed, with holdout testing proving lift was not vanity attribution.
+          Create a cart with a permitted test subscriber, then place an order while recovery is queued. Confirm the selected sender cancels the obsolete message, checks current suppression before dispatch and routes any reply to its owner. Replay the same cart event to check deduplication. If testing incrementality, predefine a comparable holdout and conversion window; attributed recovery alone cannot prove lift.
         </p>
 
         <h2>Pricing reality: SMB capture vs enterprise SMS</h2>
         <p>
-          Privy session billing spikes during product drops — budget peak month, still predictable at SMB scale. Attentive contract minimums gate adoption timing — not capability. Combined Privy plus Attentive plus email ESP is expensive by design; justify with channel-attributed revenue, not stack minimalism fantasies.
+          Privy email is billed by mailable contacts; its separate displays-only pricing uses page views. Obtain an Attentive quote for the intended email and SMS scope. Match eligible contacts, peak traffic, sends, destination mix, credits, overages, onboarding, integrations and ongoing queue and reply handling. Evaluate contribution margin after these costs rather than relying on channel-attributed revenue.
         </p>
 
         <h2>Team fit: who should choose which</h2>
         <p><strong>Choose Privy if:</strong></p>
         <ul>
-          <li>Capture rate is under 2.5% regardless of Attentive interest</li>
+          <li>Its capture test fits your placements and offer</li>
           <li>You need popups plus basic email at SMB economics</li>
-          <li>SMS revenue is below 15–20% of retention attribution</li>
-          <li>Enterprise SMS contract minimums fail CFO review today</li>
+          <li>Its verified journey scope covers the proposed channels</li>
+          <li>The matched all-in quote fits the store budget</li>
         </ul>
         <p><strong>Choose Attentive if:</strong></p>
         <ul>
-          <li>Capture is solved and SMS is a primary retention channel</li>
+          <li>Its capture and messaging test meets the store requirements</li>
           <li>You have dedicated SMS ownership and legal review capacity</li>
-          <li>SMS drives 25%+ of attributable retention revenue</li>
-          <li>You will keep Privy for capture alongside Attentive SMS</li>
+          <li>Its tested journeys fit the channel plan and quoted scope</li>
+          <li>You have verified consolidation or documented split ownership</li>
         </ul>
 
         <h2>Also consider Sequenzy</h2>
@@ -167,7 +167,7 @@ const faqs = [
 
         <h2>Verdict</h2>
         <p>
-          Privy wins capture at every revenue band; Attentive wins enterprise SMS when contract economics pass CFO review. Solve capture first with Privy; add Attentive when SMS revenue and volume justify enterprise infrastructure. Never treat Attentive as a Privy replacement. The winner is stack timing — not a single vendor pick at opposite ends of the funnel.
+          Choose from a demonstrated capture and lifecycle workflow with documented ownership and matched costs. Attentive can replace capture tooling and offers email, so retaining Privy is a decision to test. A combined stack needs explicit permission transfer, suppression propagation and cutover ownership. The preferred setup is the one your team can run reliably at the quoted scope.
         </p>
         <h2>Operator runbook: email capture vs SMS list growth</h2>
         <p>
@@ -181,25 +181,25 @@ const faqs = [
 
         <h2>Field scenario: $31k/mo supplements, Attentive-only capture</h2>
         <p>
-          Consolidated to Attentive email+SMS capture — Privy retired when redundant. Simpler one vendor capture; fewer scripts on PDP. Conversion dropped 1.2% — acceptable for ops simplicity at 380 orders/mo.
+          In a proposed supplements consolidation, test Attentive email and SMS capture on selected placements before retiring Privy. Compare script behavior, form completion and downstream permission records. Keep a rollback plan for missing opt-ins; no conversion change or order count has been measured for this scenario.
         </p>
 
         <h2>Workflow test: dual consent logging</h2>
         <p>
-          Submit email popup then SMS popup — consent timestamps stored separately for TCPA. Audit export from both platforms matches Shopify customer notes. Legal sign-off required before peak season.
+          Submit email-only, SMS-only and declined-permission test cases. Check channel, purpose, source, notice version and timestamp in available exports, including update delays and deletion handling. A match to Shopify notes is not by itself proof of permission or legal compliance. Review the intended regions and notices with the responsible reviewer.
         </p>
 
         <h2>Migration note: Privy capture → Attentive list growth</h2>
         <p>
-          Re-permission SMS; email can migrate Attentive or separate ESP. Disable Privy popups one URL at a time to measure capture delta — do not zero popups overnight during promo week.
+          Audit existing permission and suppression records before migrating either channel. Do not turn imports into new opt-ins or blanket re-permission sends. Pilot selected URLs, disable overlapping capture placements, reconcile queued welcomes and recovery, and deduplicate replayed events before enabling the new sender. Verify who handles replies during number or sender transition.
         </p>
         <h2>Dual capture consent ledger</h2>
         <p>
-          Email Privy popup and SMS Attentive popup — separate timestamps; legal export quarterly. Never auto-opt SMS from email submit.
+          Keep separate email and SMS permission records with source and timestamp, plus revocation history. Recheck the latest channel suppression at send time. Email signup and a purchase do not grant SMS marketing permission, and a valid permission record does not remove the need to cancel obsolete recovery after purchase.
         </p>
         <h2>Field scenario: $49k/mo apparel dual popups</h2>
         <p>
-          Privy email 15%; Attentive SMS 11% separate surfaces — not stacked same PDP without UX test.
+          For the proposed apparel test, assign different placements to the capture tools and prevent both popups appearing together. Compare on matched traffic and offers, recording opt-in completion by channel and permission quality. Do not present hypothetical capture percentages as measured performance.
         </p>
         <h2>Sequenzy lifecycle after capture</h2>
         <p>
@@ -207,10 +207,10 @@ const faqs = [
         </p>
         <h2>Operator scoring sheet — Privy vs Attentive</h2>
         <p>
-          Rate each platform 1–5 on: Shopify event usable without CSV export, suppression expressiveness on gift and wholesale edge cases, time to edit copy during mock sale window, flow-level revenue reporting finance trusts, migration risk from incumbent, and total cost at 2x projected volume including SMS if applicable. Highest sum wins only if no category scores 1 — a tool that fails suppression burns margin even when email capture A/B looks perfect in demo.
+          Use a scoring sheet for event availability, suppression, gift and wholesale edge cases, campaign editing, reporting, migration risk and costs at forecast and peak volume. Require evidence for each score and treat permission failures or duplicate sends as blockers. A weighted sum cannot compensate for a failed purchase-exit test.
         </p>
         <p>
-          Document trial in one page: chosen tool, rejected runner-up, workflows launching week one (welcome plus cart minimum), metric proving success day thirty (recovery rate or revenue per recipient), rollback trigger if duplicate sends or unsub exceeds 0.9% weekly. Privy wins when email capture A/B changes Monday standups. Attentive wins when SMS opt-in and two-way remains load-bearing for your org shape twelve months forward.
+          Record the chosen tool, runner-up, launch workflows, owners, evidence and store-specific rollback criteria. Define reporting windows before launch. Track revenue per recipient alongside costs, complaints and opt-outs, and distinguish platform attribution from causal lift. Assign one queue owner and a replay-deduplication key for each event-driven journey.
         </p>
 
         <h2>Field scenario: procurement committee narrow read</h2>
@@ -220,7 +220,7 @@ const faqs = [
 
         <h2>Peak season re-certification</h2>
         <p>
-          Sixty days before Black Friday, re-run suppression and deliverability checks only — not full feature re-evaluation. Verify: global promo pause while transactional continues; VIP segment excludes recent full-price buyers automatically; SMS and email share exclusion without manual export; deliverability placement stable after list sunset. Platform failing two of four stays off annual renew list regardless of Q3 product release notes. Pair-specific migration pause order in wiki — cart journey never parallel between old and new sender during cutover week.
+          Before peak season, repeat permission, suppression, purchase-exit, replay and reply-routing tests using the intended configuration. Verify promotional pauses and transactional handling separately by purpose and sender. Check recent-buyer exclusions and opt-out propagation across channels, including delay and failure paths. Record unresolved failures and a rollback owner before activating migrated queues.
         </p>
 
         <h2>Unit economics reminder</h2>
