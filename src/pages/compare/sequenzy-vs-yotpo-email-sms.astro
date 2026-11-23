@@ -99,6 +99,10 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
+          Availability update: Yotpo scheduled full deprecation of its native Email and SMS products for December 31, 2025. Its <a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">official migration notice</a> gives that date; the <a class="link" href="https://www.yotpo.com/blog/new-chapter/">company announcement</a> distinguishes the continuing Reviews and Loyalty products. Treat native Email/SMS workflows below as historical context, not a current purchasing option. Verify replacement integrations and present contract terms separately.
+        </p>
+
+        <p>
           Yotpo Email & SMS enters evaluation when Reviews module is already live — finance asks whether adding Email is cheaper than a second ESP. Sequenzy enters when the bottleneck is not UGC infrastructure but knowing what marketing email to send after the review is collected. Both integrate with Shopify. The divergence is philosophy: Yotpo assumes reviews and loyalty data should trigger and enrich every email. Sequenzy assumes most stores under $500k/mo annual revenue fail on sequencing discipline — when to educate, when to discount, when to suppress recent purchasers — not on lacking UGC merge tags.
         </p>
         <p>
@@ -126,7 +130,7 @@ const faqs = [
           Yotpo fired review request 10 days post-delivery with product image and one-click form — 18% review conversion on hero SKUs. Sequenzy post-purchase playbook focused on education and cross-sell; review collection stayed in Yotpo. Attempting both review asks from both platforms duplicated the home goods failure mode.
         </p>
         <p>
-          Clear ownership: Yotpo owns review timing; Sequenzy owns marketing follow-up after review window closes.
+          For a replacement stack, assign review collection to one owner and marketing follow-up to another documented workflow. A review-window delay is only scheduling: it does not establish marketing permission. Check purpose and channel eligibility, current suppression, delivery and purchase state immediately before each send; cancel or drain conflicting queues and record which sender owns each step. Deduplicate replayed delivery and order events with stable event identifiers plus workflow-step identity.
         </p>
 
         <h2>Workflow test: abandoned cart with social proof</h2>
@@ -134,7 +138,7 @@ const faqs = [
           Yotpo cart email two pulled review snippets dynamically for cart SKUs — credible social proof without weekly creative updates. Sequenzy cart playbook fired at 45 minutes and 18 hours with product blocks, discount cap under $80, and winback suppression — configured via defaults, not logic trees. UGC-heavy catalogs favor Yotpo cart creative; strategy-heavy catalogs favor Sequenzy suppression and sequencing discipline.
         </p>
         <p>
-          A/B on supplement catalog: UGC blocks won cold traffic; education-first cart step two won loyalty members — segmentation required regardless of platform.
+          Proposed supplement-catalog experiment: compare UGC blocks with education-first cart content within eligible cold-traffic and loyalty cohorts. Keep timing and offers comparable, exclude current purchasers and active subscriptions where appropriate, and define margin, unsubscribe rate, and repeat-purchase measures before assignment. No observed winner is established here; a randomized holdout is needed to estimate incremental orders rather than credit every attributed purchase to the message.
         </p>
 
         <h2>Workflow test: winback and replenishment</h2>
@@ -189,7 +193,7 @@ const faqs = [
           Pricing math belongs in the same worksheet. Model contacts, sends, SMS volume, and profile growth at six and twelve months — not today's list size. Sequenzy and Yotpo Email & SMS often look close on entry tiers and diverge once automations multiply or Black Friday volume spikes. Include operator time: a cheaper tool that requires three hours of list hygiene per campaign loses to a slightly pricier tool your team can edit safely during a sale window.
         </p>
         <p>
-          Stack boundaries matter as much as the winner. Capture tools, SMS specialists, reviews, and loyalty modules should have explicit handoffs and shared suppression rules. The comparison winner should become the lifecycle source of truth for consent state and send history — not another silo that duplicates welcome or cart messages because two apps both think they own recovery.
+          Stack boundaries require explicit handoffs among capture tools, SMS specialists, reviews, and loyalty modules. Keep permission provenance by purpose and channel, including source, timestamp, and withdrawal; an order ID links an event but does not grant consent. Name the authority for eligibility, synchronize current suppressions, recheck purchases before dispatch, and inventory queued messages in every sender. During migration, pause the old trigger, cancel or drain its queue, reconcile a final suppression delta, then enable each replacement step once. A rollback must also clear replacement queues before restoring the former owner; retain a replay ledger to prevent repeated webhook events from creating duplicate sends.
         </p>
         <h2>Monday metrics after you choose</h2>
         <p>
