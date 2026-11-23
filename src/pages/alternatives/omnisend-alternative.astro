@@ -30,7 +30,7 @@ const faqs = [
   },
   {
     question: 'How do we avoid duplicate cart emails during Omnisend migration?',
-    answer: 'Pause Omnisend cart automation after destination cart flow passes test checkout. Run fourteen-day overlap on campaigns only, not recovery flows. Tag customers who received Omnisend cart email in last seven days and suppress in new platform.',
+    answer: 'Assign one sender per channel and recovery journey across Omnisend, native Shopify Messaging, and specialist apps. Test destination triggers without live duplicate sends; decide how queued messages are cancelled or transferred before activation. Match guest and customer identities without treating an account match as marketing permission. Recheck current purchase state, channel permission, suppressions, and send history before delivery; deduplicate retried events and replayed imports. Set the observation window from actual workflow delays and event latency rather than a fixed overlap period.',
   },
   {
     question: 'Should we keep Omnisend for SMS while moving email?',

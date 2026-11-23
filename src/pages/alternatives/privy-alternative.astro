@@ -22,7 +22,7 @@ const faqs = [
   { question: 'Can I export Privy subscribers?', answer: 'Yes — export with consent source and date. Re-import to new platform and reconnect popup integrations to new list IDs.' },
   { question: 'Does leaving Privy mean losing popups?', answer: 'No — keep Privy for capture only, or switch capture to Justuno. Leaving Privy email sends, not necessarily Privy onsite tools.' },
   { question: 'Privy vs Justuno when leaving?', answer: 'Justuno for advanced quizzes and onsite targeting; Privy for simpler spin-to-win. Both feed external lifecycle platforms.' },
-  { question: 'Migration steps from Privy email?', answer: 'Pause Privy automations, rebuild welcome/cart in new platform, point popups to new list, run 14-day suppression overlap watch.' },
+  { question: 'Migration steps from Privy email?', answer: 'Inventory Privy capture, email, SMS, native Shopify Messaging, and other recovery apps; assign one sender per channel and journey. Build and test the destination before live cutover, then explicitly cancel or transfer queued sends and reconnect capture. Match guest and customer records without confusing identity with channel permission. Recheck purchase state, permission, suppression, and send history before delivery; test deduplication of retried events and replayed imports. Choose monitoring duration from workflow delays and integration latency, not a fixed fourteen days.' },
   { question: 'When to keep Privy?', answer: 'Keep when capture converts well and a dedicated platform handles lifecycle — the stack most scaling DTC brands run.' },
 ];
 ---
@@ -42,7 +42,7 @@ const faqs = [
         <p class="editorial-kicker">Lifecycle graduation</p>
         <h1 class="hero-title mt-5">Best Privy alternatives for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Privy is excellent at the job it was hired for — turning traffic into subscribers before a drop. Merchants look for "Privy alternatives" when they misidentified the problem: they needed lifecycle revenue, not better popups. Privy's email automation tops out at simple welcome and cart reminders. When winback, replenishment, browse abandonment, and VIP segmentation become weekly ops, Privy is the capture layer, not the platform you leave capture for.
+          Privy is excellent at the job it was hired for — turning traffic into subscribers before a drop. Merchants look for "Privy alternatives" when they misidentified the problem: they needed lifecycle revenue, not better popups. Privy offers email marketing as well as capture. Its <a class="link" href="https://www.privy.com/features/email-marketing">email product page</a> describes winback, VIP, post-purchase, segmentation, and revenue reporting. Evaluate the exact branch, event, and reporting requirements for your store rather than assuming that every lifecycle journey requires replacement. Keep capture and sender decisions separate when comparing plans.
         </p>
         <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
           This guide covers two exit paths: replace Privy entirely (capture + email), or keep Privy capture and add a lifecycle platform — the pattern we recommend most. Sequenzy ranks first for the lifecycle upgrade; Justuno ranks when onsite capture outgrew Privy too.
