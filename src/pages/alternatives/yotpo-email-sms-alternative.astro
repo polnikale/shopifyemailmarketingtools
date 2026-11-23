@@ -10,7 +10,7 @@ import { appBySlug } from '../../data/apps';
 const site = siteFromHost();
 const path = '/alternatives/yotpo-email-sms-alternative';
 const title = 'Best Yotpo Email & SMS Alternatives for Shopify (2026)';
-const desc = 'Why merchants leave Yotpo Email — suite sprawl, modular bills, email depth gaps — plus eight ranked alternatives and migration checklist.';
+const desc = 'Yotpo Email and SMS replacement planning after the announced December 31, 2025 deprecation, including records, consent, and separate Reviews or Loyalty dependencies.';
 
 const altSlugs = ['sequenzy', 'klaviyo', 'omnisend', 'marsello', 'sendlane', 'privy', 'drip', 'mailchimp'];
 const alternatives = altSlugs.map((s) => appBySlug(s)!);
@@ -20,10 +20,10 @@ const faqs = [
   { question: 'Does leaving Yotpo break loyalty points in email?', answer: 'If loyalty runs on Yotpo, migrating email requires reconnecting loyalty triggers in the new platform or keeping Yotpo Loyalty while email moves — document which module owns which automations before switching.' },
   { question: 'Is Yotpo Email cheaper than Klaviyo?', answer: 'Modular Yotpo pricing varies by active products. Stores paying for Reviews + Loyalty + Email + SMS often exceed Klaviyo or Sequenzy totals without matching email depth — audit line items before assuming suite = savings.' },
   { question: 'Best Yotpo alternative for reviews-heavy brands?', answer: 'Klaviyo for maximum email depth with review UGC via integrations. Sequenzy for lifecycle strategy with pay-per-email economics. Marsello if POS loyalty is central.' },
-  { question: 'Can I export Yotpo segments?', answer: 'Export contacts and segment membership via Yotpo dashboard or API. Rebuild behavioral segments in new platform using Shopify events rather than static imports when possible.' },
+  { question: 'Can I export Yotpo segments?', answer: 'Do not assume the retired dashboard or API still supports exports. Inventory exports and consent records already retained, then confirm any remaining retrieval options with the provider. Rebuild behavioral segments from verified Shopify events and suppression rules; a static membership file does not recreate the original segment logic.' },
   { question: 'Should I leave SMSBump when leaving Yotpo Email?', answer: 'SMSBump is Yotpo SMS — evaluate Postscript or Omnisend SMS separately if moving email off Yotpo. SMS compliance records need explicit export.' },
   { question: 'Migration timeline from Yotpo?', answer: '2–4 weeks: map module dependencies, rebuild welcome/cart, migrate review-request timing to new post-purchase flow, then winback and replenishment.' },
-  { question: 'When to stay on Yotpo Email?', answer: 'Stay when you actively use Reviews, Loyalty, Email, and SMS modules together and total cost beats best-of-breed stack. Leave when email is the weak module you subsidize for reviews.' },
+  { question: 'When to stay on Yotpo Email?', answer: 'Yotpo announced full Email and SMS deprecation for December 31, 2025, so those services are not a current stay option. Review continuing Reviews or Loyalty dependencies separately. Confirm available records and account obligations before choosing a replacement; do not assume that every Yotpo product or contract ended.' },
 ];
 ---
 
