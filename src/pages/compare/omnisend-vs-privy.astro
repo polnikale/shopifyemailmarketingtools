@@ -13,19 +13,19 @@ const desc = 'Omnisend vs Privy for Shopify stores — multichannel lifecycle vs
 const faqs = [
   {
     question: 'Is Omnisend or Privy better for a new Shopify store?',
-    answer: 'Privy wins when traffic is high but capture is under 2% — popups and spin wheels come first. Omnisend wins once you have 800+ subscribers and need cart recovery, welcome series, and SMS in one lifecycle tool. Many stores start Privy for capture and graduate to Omnisend for retention — or run both with clear ownership.',
+    answer: 'Start with the actual bottleneck: form conversion, consent quality or follow-up automation. Test the required capture and lifecycle workflows in both selected plans. Subscriber counts and a universal capture-rate threshold do not determine when a new store should change providers.',
   },
   {
     question: 'Can Privy replace Omnisend for email automation?',
-    answer: 'Rarely past 500 orders/month. Privy handles basic welcome and cart saver campaigns. Omnisend offers prebuilt multichannel journeys, push notifications, stronger flow logic, and better revenue reporting. Stores outgrow Privy email when post-purchase and winback complexity arrives.',
+    answer: 'Test welcome, cart, post-purchase and winback requirements in the current Privy and Omnisend plans. Include branching, purchase exits, reporting and operator effort. Monthly order count alone does not establish that Privy must be replaced or that Omnisend is the better fit.',
   },
   {
     question: 'How does Omnisend vs Privy pricing compare?',
-    answer: 'Privy scales by contacts and pageviews from ~$30/mo. Omnisend Standard from ~$16/mo scales by contacts and message volume. Privy costs rise with traffic even before list grows. Combined stack is common: Privy capture plus Omnisend lifecycle. Model TCO together if running both.',
+    answer: 'Privy separates its product pricing: email pricing uses mailable contacts, while display pricing can use monthly page views. Do not apply a page-view billing rule to every Privy product. Compare the exact products and limits in current quotes with the Omnisend plan, contact tier and messaging usage required. Include both subscriptions if capture and lifecycle sending remain split.',
   },
   {
     question: 'Should I use Privy and Omnisend together?',
-    answer: 'Yes, often. Privy owns onsite capture; Omnisend owns welcome-through-winback with email, SMS, and push. Pass signup source metadata so Omnisend welcome branches correctly. Graduate off Privy-only email when lifecycle metrics plateau — capture solved is not retention solved.',
+    answer: 'A split stack can make sense if a capture trial and lifecycle trial justify separate providers. Pass source and consent metadata, match the promised offer and prevent duplicate welcome messages. Compare that operating cost with one provider before retaining both subscriptions.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Omnisend or Privy?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which has better popup tools?',
-    answer: 'Privy decisively. Exit intent, gamification, cart saver bars, and popup A/B tests are Privy\'s core. Omnisend offers signup forms but they are secondary. If popup conversion is the KPI, Privy or Justuno belongs in the stack regardless of Omnisend.',
+    answer: 'Compare the forms you actually need: mobile layouts, targeting, offer tests, accessibility and consent capture. Measure qualified signups and downstream behavior in a controlled trial. No documented test here establishes a categorical popup winner.',
   },
   {
     question: 'Does Omnisend push matter vs Privy?',
-    answer: 'Push is an Omnisend differentiator Privy lacks — useful for browse and cart recovery on mobile web without SMS cost. Irrelevant if you will not use push. Privy focuses on onsite capture, not post-capture push channels.',
+    answer: 'Verify current push availability, browser support and permission requirements before treating it as a differentiator. If the store will use it, test incremental recovery separately from email and SMS. If push is outside the brief, give it no weight in the decision.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Measure session-to-subscriber rate first. Under 2%: Privy. Above 2% with weak cart recovery: Omnisend. Run welcome, cart, post-purchase, and winback in Omnisend — Privy only wins if capture remains the binding constraint.',
+    answer: 'Test form exposure through signup, offer delivery, welcome, cart and purchase exits. Track eligible sessions, qualified subscribers, duplicate sends and subsequent purchases using an agreed window. Choose based on the measured bottleneck and operating cost; a universal 2% rule is not supported.',
   },
 ];
 ---
@@ -61,7 +61,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Omnisend vs Privy for Shopify email</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Omnisend is a multichannel lifecycle platform. Privy is capture infrastructure that sends basic email. We tested both on a $35k/mo accessories brand converting 1.2% of traffic, a food DTC shop running Privy-only past its ceiling, and a skincare label pairing Privy popups with Omnisend journeys — mapping when merchants should buy one, both, or graduate.
+          Compare capture and lifecycle requirements using proposed briefs for an accessories store improving signup quality, a food store evaluating reorder messages and a skincare store considering a split stack. These are illustrative evaluation scenarios; no merchant experiment or migration result is documented here.
         </p>
       </header>
 
@@ -71,7 +71,7 @@ const faqs = [
             { label: 'Post-capture lifecycle', tool: 'Omnisend', reason: 'Prebuilt cart, welcome, SMS, and push journeys.' },
             { label: 'List capture', tool: 'Privy', reason: 'Popups, spin wheels, and onsite conversion.' },
             { label: 'Multichannel', tool: 'Omnisend', reason: 'Email + SMS + push in one builder.' },
-            { label: 'Fast top-of-funnel', tool: 'Privy', reason: 'Capture live in days with minimal setup.' },
+            { label: 'Fast top-of-funnel', tool: 'Privy', reason: 'Evaluate capture setup and operator effort.' },
             { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks after Privy solves capture.' },
           ]}
         />
@@ -85,8 +85,8 @@ const faqs = [
           </thead>
           <tbody>
             <tr><td>Best for</td><td>SMB multichannel automation</td><td>Capture and basic email</td></tr>
-            <tr><td>Starting price</td><td>Free tier; Standard ~$16/mo</td><td>Free tier; paid from ~$30/mo</td></tr>
-            <tr><td>Billing model</td><td>Contacts + message volume</td><td>Contacts + pageviews</td></tr>
+            <tr><td>Starting price</td><td>Request current plan quote</td><td>Request product-specific quote</td></tr>
+            <tr><td>Billing model</td><td>Contacts + message volume</td><td>Product-specific: mailable contacts for email; page views for display</td></tr>
             <tr><td>Popups & capture</td><td>Basic forms</td><td>Core strength</td></tr>
             <tr><td>Automation depth</td><td>Solid prebuilt journeys</td><td>Basic automations</td></tr>
             <tr><td>Push notifications</td><td>Built-in</td><td>Not available</td></tr>
@@ -99,58 +99,58 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          SMB merchants conflate Omnisend and Privy because both appear in "email marketing" searches and both install in one click. They solve adjacent problems. Privy answers "how do we get subscribers from traffic?" Omnisend answers "how do we monetize subscribers across email, SMS, and push?" Choosing only Privy for the second question leaves cart and winback revenue on the table. Choosing only Omnisend when capture is 1% leaves journeys starved.
+          Evaluate capture and lifecycle requirements separately, then compare the exact Privy and Omnisend products that address them. Privy should not be treated as capture-only merely because forms are a prominent use case. Test welcome, cart and winback requirements in the selected plan before deciding whether a second tool is needed.
         </p>
         <p>
-          The accessories brand had strong creative and weak capture — Omnisend automations were fine but received 400 new profiles monthly against 35k sessions. Privy exit-intent and mobile-specific popups tripled signups in four weeks. Omnisend welcome and cart flows then had fuel.
+          An accessories-store trial could start with an illustrative 35,000 monthly sessions and 400 new profiles. Compare form exposure, mobile usability, consent quality and downstream purchase behavior. Those figures are test inputs; the earlier claim that Privy tripled signups in four weeks is not a documented merchant result.
         </p>
 
         <h2>Workflow test: welcome series</h2>
         <p>
-          Privy deployed coupon-driven welcome in an afternoon — fast, linear, effective for first purchase push. Omnisend's prebuilt welcome allowed branching by channel opt-in (email vs SMS vs push) and product-interest segments with dynamic blocks. Privy welcome stops at "here is your code." Omnisend welcome starts a multichannel relationship.
+          For welcome automation, test coupon delivery, channel consent, purchase exits and product-interest branches in both products. Define the desired second and third messages before evaluating templates. Do not assume Privy ends at coupon delivery or that Omnisend automatically delivers a more valuable relationship.
         </p>
         <p>
-          The food DTC shop used Privy welcome for nine months. Repeat purchase rate among welcome cohort flatlined because emails never referenced category affinity or order timing. Omnisend post-purchase and replenishment templates — live in two days after migration — lifted 90-day repeat rate 14%.
+          A food-store trial could compare category-aware post-purchase messages and reorder timing with a simpler welcome sequence. Define the repeat-purchase cohort and observation window before testing. No evidence supports the previously stated two-day migration or 14% lift in 90-day repeat purchases.
         </p>
 
         <h2>Workflow test: abandoned cart</h2>
         <p>
-          Privy's cart saver bar recovers onsite before email — valuable and absent from Omnisend. Omnisend's three-step cart series with SMS and optional push at step two recovered more total revenue for multi-SKU carts in our skincare test. Privy cart email worked for single-product stores; Omnisend scaled better with variant imagery.
+          For cart recovery, distinguish onsite capture or cart interventions from follow-up messaging. Use single-product and multi-variant carts, verify links and images, and test separately eligible email and SMS profiles. This review has no skincare-store experiment proving that either provider recovers more revenue.
         </p>
         <p>
-          Cross-flow suppression mattered: shoppers in active welcome should not receive cart discount escalation. Omnisend handled this with workflow rules after configuration. Privy required manual list tags — workable at small scale, brittle during BFCM.
+          Test cross-flow suppression with a profile enrolled in welcome that later abandons a cart. Decide whether discount escalation is permitted and inspect both workflow logs after a purchase. Verify the configuration available in each plan rather than assuming Privy requires brittle manual tags.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
         <p>
-          Privy bills pageviews and contacts — high-traffic low-conversion stores pay for capture infrastructure before lists grow. Omnisend bills contacts and sends — better aligned to post-capture scale. At 12k contacts: Omnisend ~$100–160/mo, Privy ~$70–110/mo depending on traffic. Combined: $170–270/mo — justified when both funnel stages are optimized.
+          Privy pricing is product-specific: email can use mailable contacts while display pricing can use page views. At 12,000 contacts, obtain quotes for the exact products and required messaging usage. Do not add unverified monthly ranges or assume traffic pricing applies to every Privy subscription.
         </p>
         <p>
-          The costly mistake is Privy-only email at 10k+ contacts with 600+ monthly orders. You are paying capture-tool pricing for lifecycle work Omnisend does better at similar or lower total cost once capture is solved.
+          Compare a single-provider setup with a capture-and-lifecycle stack using actual requirements, implementation effort and current quotes. Contact count and monthly order volume alone do not establish that a Privy-only configuration is a costly mistake. Include suppression synchronization and duplicate-send prevention in the operating cost.
         </p>
 
         <h2>Shopify data depth in production</h2>
         <p>
-          Omnisend syncs core Shopify events — orders, carts, products — with prebuilt segmentation for ecommerce. Not Klaviyo-depth predictive analytics, but sufficient for SMB cart, post-purchase, and winback. Privy does not mine browse history or build replenishment logic — it is not trying to.
+          Map required Shopify order, cart, product and customer data to the selected plans and integrations. Verify browse-event and replenishment requirements directly before claiming either is unavailable. Catalog size or a broad SMB label does not establish whether a workflow fits.
         </p>
         <p>
-          Omnisend push notifications recovered mobile browse intent for the skincare label without SMS per-message costs — a channel Privy cannot offer. If mobile web traffic is high and push is acceptable to your audience, Omnisend widens the post-capture toolkit beyond Privy's scope.
+          If push is part of the brief, verify availability and subscriber permission handling before adding it to the channel plan. Compare incremental value through a controlled trial and include operational costs. The previously described skincare-label recovery was not a verified merchant outcome.
         </p>
 
         <h2>Team fit: who should choose which</h2>
         <p><strong>Choose Omnisend if:</strong></p>
         <ul>
-          <li>Capture is above 2% or handled by another popup tool</li>
-          <li>You need cart, post-purchase, and winback live within two weeks</li>
+          <li>Capture requirements are already met and lifecycle workflows need evaluation</li>
+          <li>You need cart, post-purchase and winback workflows that pass a scoped trial</li>
           <li>One marketer owns email, SMS, and optionally push</li>
           <li>You are graduating from Shopify Email or Privy-only email</li>
         </ul>
         <p><strong>Choose Privy if:</strong></p>
         <ul>
           <li>Session-to-subscriber conversion is the binding bottleneck</li>
-          <li>You need gamified popups and cart bars this week</li>
-          <li>Orders are under 350/month and basic email suffices temporarily</li>
-          <li>You will add Omnisend or similar for lifecycle within six months</li>
+          <li>Your brief requires popup and onsite-offer experiments</li>
+          <li>The selected email plan meets your tested automation requirements</li>
+          <li>A documented lifecycle requirement justifies evaluating a second provider</li>
         </ul>
 
         <h2>Also consider Sequenzy</h2>
@@ -160,29 +160,29 @@ const faqs = [
 
         <h2>Verdict</h2>
         <p>
-          Privy wins top-of-funnel. Omnisend wins post-opt-in multichannel retention. The wrong choice is treating them as interchangeable ESPs. Diagnose capture rate first; if low, Privy before Omnisend. If capture is healthy and lifecycle metrics are flat, migrate off Privy-only email to Omnisend regardless of popup satisfaction. The winner matches whichever constraint is choking growth this quarter.
+          Choose after testing capture and follow-up requirements in the selected plans. A split stack adds consent and suppression coordination; one provider still needs to pass the full workflow brief. Neither low capture nor weak retention alone proves which vendor will fix the problem.
         </p>
         <h2>Operator runbook: capture tool vs lifecycle platform</h2>
         <p>
-          Privy converts; Omnisend retains. Compare when Privy email "works" but cart recovery weak — Privy is not final lifecycle home. Architecture: Privy popups → Omnisend welcome through winback. Omnisend alone if Privy capture redundant with Shopify forms.
+          Evaluate capture and retention as separate requirements. If considering Privy forms with Omnisend messaging, test source and consent transfer, offer delivery and purchase exits. Keep one provider if it satisfies both briefs at an acceptable operating cost.
         </p>
         <p>
           Sequenzy replaces Omnisend email when presets generic; Privy stays capture if converting.
         </p>
 
-        <h2>Field scenario: $33k/mo accessories, Privy + Omnisend</h2>
+        <h2>Proposed accessories-store split-stack trial</h2>
         <p>
-          Privy 16% popup conversion; Omnisend lifecycle after submit. Privy email tier cancelled saved $79/mo. Cart recovery Omnisend 2.4x Privy email parallel test — clear role split.
+          For an illustrative accessories-store trial, measure qualified signup conversion and cart recovery using an agreed attribution window. Check whether retiring an email subscription actually saves money under current quotes. The earlier 16% capture, $79 savings and 2.4x recovery claims are unverified.
         </p>
 
-        <h2>Field scenario: $26k/mo candles, Omnisend-only</h2>
+        <h2>Proposed candle-store consolidation trial</h2>
         <p>
-          Privy trial redundant with Omnisend forms — consolidated capture and lifecycle. Simpler stack one vendor; popup A/B less fancy but sufficient at 350 orders/mo.
+          For a proposed candle-store evaluation, compare the required forms and lifecycle workflows in one provider with a split stack. Record offer-test capability, operator effort and current costs. No completed 350-order merchant trial is documented.
         </p>
 
         <h2>Workflow test: popup submit to welcome T+60m</h2>
         <p>
-          Privy/Omnisend integration must trigger welcome within hour with offer match popup promise. Source tag preserved. Privy-only email fails lifecycle depth — document as upgrade trigger.
+          Set an offer-delivery target for the actual signup promise and test source metadata, consent and coupon matching from form submission to welcome delivery. Record latency in the selected integration. A one-hour target is a proposed requirement, not an observed result or proof of insufficient lifecycle depth.
         </p>
 
         <h2>Migration note: Privy email → Omnisend</h2>
@@ -191,15 +191,15 @@ const faqs = [
         </p>
         <h2>Privy capture Omnisend lifecycle split</h2>
         <p>
-          Privy email tier cancel when Omnisend welcome+cart live — capture stays Privy if converting; never dual welcome first email.
+          Before retiring a subscription, verify that the replacement welcome and cart workflows are live for eligible profiles and that other required messages have an owner. Pause overlapping journeys and retain a rollback plan. Capture can remain with the existing provider if its tested value justifies the cost.
         </p>
-        <h2>Field scenario: $33k/mo accessories 2.4x cart lift</h2>
+        <h2>Proposed accessories-store capture and cart trial</h2>
         <p>
-          Privy 16% capture; Omnisend lifecycle; Privy email cancelled saved $79/mo; should have split day one architecture.
+          For an illustrative accessories-store trial, measure qualified signup conversion and cart recovery using an agreed attribution window. Check whether retiring an email subscription actually saves money under current quotes. The earlier 16% capture, $79 savings and 2.4x recovery claims are unverified.
         </p>
         <h2>Popup to welcome 60m SLA</h2>
         <p>
-          Offer code match and source tag preserved — automated test profile before peak season.
+          Verify offer-code matching and source metadata with eligible test profiles before peak season. Set the delivery target from the signup promise and investigate delayed or duplicate welcome events.
         </p>
         <h2>Sequenzy replaces Omnisend email</h2>
         <p>
@@ -207,10 +207,10 @@ const faqs = [
         </p>
         <h2>Operator scoring sheet — Omnisend vs Privy</h2>
         <p>
-          Rate each platform 1–5 on: Shopify event usable without CSV export, suppression expressiveness on gift and wholesale edge cases, time to edit copy during mock sale window, flow-level revenue reporting finance trusts, migration risk from incumbent, and total cost at 2x projected volume including SMS if applicable. Highest sum wins only if no category scores 1 — a tool that fails suppression burns margin even when lifecycle after popup submit looks perfect in demo.
+          Score each platform on usable Shopify events, gift and wholesale suppression, copy-edit effort during a mock sale, explainable attribution, migration risk and cost at twice the projected volume. Agree weights and mandatory requirements before testing. A high total must not compensate for failed purchase exits or consent handling.
         </p>
         <p>
-          Document trial in one page: chosen tool, rejected runner-up, workflows launching week one (welcome plus cart minimum), metric proving success day thirty (recovery rate or revenue per recipient), rollback trigger if duplicate sends or unsub exceeds 0.9% weekly. Omnisend wins when lifecycle after popup submit changes Monday standups. Privy wins when capture rate and offer A/B remains load-bearing for your org shape twelve months forward.
+          Record the chosen tool, runner-up, launch workflows, measurement window and rollback owner. Set duplicate-send, unsubscribe and recovery criteria using the store baseline and audience. No universal weekly unsubscribe cutoff or thirty-day revenue result is established by this review.
         </p>
 
         <h2>Field scenario: procurement committee narrow read</h2>
@@ -220,7 +220,7 @@ const faqs = [
 
         <h2>Peak season re-certification</h2>
         <p>
-          Sixty days before Black Friday, re-run suppression and deliverability checks only — not full feature re-evaluation. Verify: global promo pause while transactional continues; VIP segment excludes recent full-price buyers automatically; SMS and email share exclusion without manual export; deliverability placement stable after list sunset. Platform failing two of four stays off annual renew list regardless of Q3 product release notes. Pair-specific migration pause order in wiki — cart journey never parallel between old and new sender during cutover week.
+          Before peak season, test promotional pause controls, required transactional continuity, recent-buyer exclusions and opt-out propagation. Review deliverability signals and retest changed integrations. Record failures and fixes against business requirements; an arbitrary two-of-four rule does not decide renewal.
         </p>
 
         <h2>Unit economics reminder</h2>
@@ -228,11 +228,15 @@ const faqs = [
           Cheaper contact tier loses when operator maintenance exceeds saved subscription dollars — common when visual canvas or CDP fields unused. Model engaged ratio not total list before assuming incumbent cheaper. Sequenzy pay-per-email wins list bloat; Klaviyo wins weekly predictive audits; Omnisend and Drip win when their specific UX matches operator behavior under sale pressure — not when comparison checkbox count highest.
         </p>
         <h2>Operator closing note — Omnisend vs Privy</h2>
-        <p>Privy email tier off day one when Omnisend lifecycle live — capture-only Privy is the architecture most stores need. Paying for Privy email plus Omnisend duplicates welcome and cart with worse suppression than either alone.</p>
-        <p>Revisit after peak season: if Privy popup drives thirty-plus percent of list growth, keep capture; if Privy email tier still enabled, you're double-paying for redundant journeys.</p>
+        <p>
+          Before disabling Privy email, inventory every active workflow and verify the replacement covers eligible recipients and purchase exits. Two subscriptions do not inherently cause duplicates; overlapping enrollment and missing suppression must be tested directly.
+        </p>
+        <p>
+          Revisit after peak season using channel attribution, qualified signup cohorts, operator effort and actual invoices. Treat overlapping attribution cautiously and change the stack only when the documented requirements and costs justify it.
+        </p>
         <h2>Capture-to-lifecycle handoff — Omnisend + Privy</h2>
         <p>
-          Privy tag must sync to Omnisend welcome branch within forty-five minutes — test after every popup copy change. Sixty days before peak, audit Omnisend segments for Privy-sourced profiles with no purchase in ninety days — popup-acquired lists decay faster than organic. Disable Privy email automations before Omnisend welcome goes live; parallel welcome is P1. Sunset Omnisend unengaged before Black Friday; Privy billing is impression-based but dead emails still hurt domain reputation if Privy sends backup campaigns.
+          Set a source-tag delivery target from the signup promise and test after form or integration changes. Audit consent, opt-outs and recent-purchase exclusions for Privy-sourced profiles. Pause overlapping welcome workflows during migration. Use product-specific billing quotes rather than assuming Privy email is impression-based; do not infer faster list decay from acquisition source alone.
         </p>
 
 
@@ -241,3 +245,8 @@ const faqs = [
 
 
       </article>
+
+      <FaqSection faqs={faqs} />
+    </div>
+  </section>
+</BaseLayout>
