@@ -61,7 +61,7 @@ const faqs = [
         <p class="editorial-kicker">Operator handbook · Graduation test</p>
         <h1 class="hero-title mt-5">Sequenzy vs Shopify Email</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Every Shopify store starts with Shopify Email — free sends inside Admin, product blocks from catalog, zero new vendor login. The graduation question is when native campaigns stop being cheap convenience and start being expensive in lost repeat revenue. We bench-tested three operators — a 210-order/mo cold-chain meal kit on 3PL dispatch, a 940-order/mo industrial consumables warehouse, and a 95-order/mo hobby side project — through identical retention scenarios to define the crossover point for email marketing tools.
+          Compare the native email workflows with the journeys your store actually needs. A cold-chain meal kit at 210 orders/month, an industrial consumables warehouse at 940 orders/month and a hobby store at 95 orders/month are illustrative planning scenarios here, not documented operator trials. Inspect welcome, recovery, fulfillment and replenishment requirements without treating order volume as a universal graduation threshold.
         </p>
       </header>
 
@@ -88,10 +88,10 @@ const faqs = [
             <tr><td>Starting price</td><td>From ~$19/mo; 2,500 emails free</td><td>10,000 free emails/mo; then ~$1/1k</td></tr>
             <tr><td>Billing model</td><td>Pay per email sent, unlimited contacts</td><td>Per email sent via Shopify bill</td></tr>
             <tr><td>Shopify depth</td><td>Orders, carts, fulfillment events, products</td><td>Native catalog and customer lists</td></tr>
-            <tr><td>Email automation</td><td>Advanced — flows, sequences, playbooks</td><td>Minimal — manual campaigns only</td></tr>
-            <tr><td>Segmentation</td><td>Behavioral, lifecycle, engagement</td><td>Basic customer lists</td></tr>
-            <tr><td>Cart recovery email</td><td>Multi-touch playbooks with suppression</td><td>Not a core capability</td></tr>
-            <tr><td>Post-fulfillment triggers</td><td>Fulfilled Order gating supported</td><td>Manual batch sends only</td></tr>
+            <tr><td>Email automation</td><td>Advanced — flows, sequences, playbooks</td><td>Native marketing automations; inspect required workflow</td></tr>
+            <tr><td>Segmentation</td><td>Behavioral, lifecycle, engagement</td><td>Customer segments; verify required conditions</td></tr>
+            <tr><td>Cart recovery email</td><td>Multi-touch playbooks with suppression</td><td>Cart and checkout recovery automations</td></tr>
+            <tr><td>Post-fulfillment triggers</td><td>Fulfilled Order gating supported</td><td>Inspect event requirements and Shopify Flow</td></tr>
             <tr><td>Learning curve</td><td>Low–moderate with agent-first setup</td><td>Very low</td></tr>
           </tbody>
         </table>
@@ -103,7 +103,7 @@ const faqs = [
           Shopify Email is not a traditional competitor to Sequenzy — it is the on-ramp. Built into Admin, it removes excuses for not emailing customers. Product blocks pull from catalog. Brand colors sync from theme. For a store sending monthly sale announcements and launch updates during slow pick season, it is genuinely sufficient and genuinely cheap at modest volume.
         </p>
         <p>
-          The fracture appears when repeat revenue becomes an ops goal. Shopify Email was not designed as a retention platform. It lacks abandoned cart sequences with purchase suppression, post-purchase education gated on fulfillment scan, replenishment keyed to consumption metafields, winback with engagement sunsetting, and collision controls between flows. Stores staying on Shopify Email past graduation leave cart recovery and replenishment revenue on the table while operators manually export lists every week.
+          Shopify documents welcome, abandoned cart and checkout, and post-purchase automations in Shopify Messaging, the current home for its native email tools. Start with those supported templates and inspect the exact triggers and conditions available to your store. Custom workflows can use Shopify Flow. Verify fulfillment state, product data, purchase exits and overlapping sends rather than assuming native email is manual-only.
         </p>
         <p>
           Sequenzy is the first meaningful step up for email marketing: lifecycle playbooks, agent-first flow creation, pay-per-email economics. Not Klaviyo enterprise depth — but far beyond Admin campaigns for fulfillment-aware DTC.
@@ -119,7 +119,7 @@ const faqs = [
 
         <h2>Field scenario: industrial consumables, 940 orders/mo</h2>
         <p>
-          This warehouse had outgrown Shopify Email eight months earlier but delayed migration — "email works fine" meant manual Tuesday blasts to buyer lists exported from Admin. Abandoned carts, post-purchase safety data sheets after delivery, ninety-day replenishment for filter SKUs — none existed. Email-attributed revenue 4%; category benchmark 12–18%.
+          Consider an illustrative consumables warehouse with 940 orders/month that currently sends manual campaigns. Inventory whether welcome, recovery, safety information after delivery and ninety-day filter replenishment are configured. An unconfigured workflow does not demonstrate a platform limitation; no merchant revenue share or category benchmark is established here.
         </p>
         <p>
           Sequenzy deployment over eighteen days: welcome for trade-show capture, cart recovery, post-fulfillment gated on carrier scan, replenishment from line-item metafield intervals, winback at 120 days inactive. Email-attributed revenue 12% in ninety days without increasing broadcast frequency. Shopify Email retained for BFCM one-off Admin blast only. Operator quote worth documenting: "We were paying zero for email and leaving four figures on the pick line."
@@ -132,7 +132,7 @@ const faqs = [
 
         <h2>Workflow test: welcome email series</h2>
         <p>
-          Shopify Email cannot run triggered welcome series — only manual sends to selected lists. You can schedule weekly exports of new subscribers and blast welcome copy. That fails the workflow test immediately for any store capturing footer or popup opt-ins.
+          Shopify supports welcome email automations. Propose a subscriber journey and check the available trigger, signup-source conditions, timing, current email eligibility and exit rules in your store. Do not substitute weekly CSV sends before evaluating the native automation.
         </p>
         <p>
           Sequenzy welcome playbook: trigger on list join, branch by signup source, email one within minutes with brand story, email two day three with social proof, email three day seven with soft CTA, suppress recent purchasers throughout. Live in hours. For capture-driven growth, this alone justifies graduation from Admin-only email.
@@ -140,7 +140,7 @@ const faqs = [
 
         <h2>Workflow test: abandoned cart email</h2>
         <p>
-          Clearest graduation trigger. Shopify Email has no cart abandonment automation — operators sometimes export abandoned checkouts and blast manually, violating timing psychology and failing purchase suppression when checkout completes during send batch.
+          Shopify supports abandoned cart and checkout recovery automations. Test the exact eligibility and trigger requirements, dynamic cart content, purchase exits and queued messages. A cart event alone does not establish marketing permission. Check current subscription and suppression state at send time and avoid duplicate enrollment from replayed events.
         </p>
         <p>
           Sequenzy cart playbook: trigger at 45 minutes, dynamic variant blocks, suppress on purchase within fifteen minutes, optional second touch at eighteen hours, discount cap by cart value, gift-order exclusion via line-item logic. Meal kit operator recovered eleven carts first month. Shopify Email scores zero by design — not a bug, a scope boundary.
@@ -148,7 +148,7 @@ const faqs = [
 
         <h2>Workflow test: post-fulfillment and replenishment email</h2>
         <p>
-          Post-fulfillment education builds repeat purchase before winback becomes necessary. Shopify Email requires manual campaign creation after each fulfillment batch — not scalable past 200 orders/month with variable dispatch timing.
+          For fulfillment education, distinguish order placement, fulfillment and actual delivery. Inspect native templates and Shopify Flow against the required event and product data. Test partial fulfillments, gift exclusions, reordered products and delayed carrier events before choosing a workflow; a fixed order-count threshold does not establish a limitation.
         </p>
         <p>
           Sequenzy post-fulfillment playbook: trigger on Fulfilled Order, exclude gift orders, usage tips before cross-sell, review request day fourteen. Replenishment for consumables: trigger at SKU consumption window from metafield, suppress if reorder placed. Industrial consumables replenishment drove 24% of repeat revenue by month three — impossible in Shopify Email without daily manual exports from fulfillment reports.
@@ -214,7 +214,7 @@ const faqs = [
           Replenishment email separates consumables operators from announcement-only stores. Filter cartridges, coffee bags, meal kits, supplement tubs — repeat revenue lives on timing keyed to product usage or fulfillment date, not founder memory to send Tuesday blast. Shopify Email cannot express consumption-window logic without perpetual manual exports from fulfillment reports. Sequenzy metafield-aware replenishment is the graduation feature consumables operators feel in month-two repeat rate, not month-one cart recovery alone.
         </p>
         <p>
-          Benchmark: if replenishable SKUs exceed 40% of catalog and repeat purchase interval is under 120 days, Shopify Email is almost certainly leaving money in warehouse. Run holdout — fifty percent of eligible replenishment cohort on automation, fifty percent on status quo — before arguing about platform line item cost.
+          For replenishable products, propose a product-specific consumption interval and check whether the required data can drive the workflow. If feasible, use a suitably designed holdout with consistent eligibility and attribution windows to estimate incremental contribution. Neither a forty-percent catalog share nor a fixed fifty-fifty split establishes the right design for every store.
         </p>
         <p>
           Finance framing that ends debate: Shopify Email line item is near zero; Sequenzy line item is visible. Compare both against incremental email-attributed gross margin after discounts and pick-pack cost — not against each other in isolation. Operators who model only software cost keep Admin email past the point where one replenishment flow would fund Sequenzy for a year. Operators who model margin graduate earlier and keep Shopify Email only for tactical Admin sends they genuinely prefer.
