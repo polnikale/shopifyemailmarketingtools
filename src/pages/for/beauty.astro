@@ -33,10 +33,10 @@ const comparisonApps = [
       <p class="editorial-kicker mt-6">Beauty & skincare</p>
       <h1 class="hero-title mt-5 max-w-5xl">Best Shopify email marketing tools for beauty brands</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Beauty retention is replenishment math wrapped in education. Your customers buy on 30–90 day cycles, evaluate shades and ingredients carefully, and churn from subscriptions when messaging feels transactional. The right Shopify email marketing tool times repeat purchase around actual product usage, teaches routines without overwhelming inboxes, and recovers skips before they become cancellations.
+        Beauty retention is replenishment math wrapped in education. Customers have different usage and reorder cycles. They evaluate shades and ingredients carefully and may leave subscriptions when messaging feels irrelevant. The right Shopify email marketing tool times repeat purchase around actual product usage, teaches routines without overwhelming inboxes, and recovers skips before they become cancellations.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        We ranked apps for beauty merchants facing {segment.pain}. Buying behavior looks like this: {segment.buyingCycle}. Below: tools that handle subscription logic, compliance-conscious education, and bundle attach without treating every subscriber like a coupon hunter.
+        This evaluation shortlist is for beauty merchants facing {segment.pain}. Buying behavior looks like this: {segment.buyingCycle}. Below: tools that handle subscription logic, compliance-conscious education, and bundle attach without treating every subscriber like a coupon hunter.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -51,10 +51,10 @@ const comparisonApps = [
       title="Top Shopify email marketing tools for beauty brands"
       picks={[
         { label: 'Best overall', tool: 'Sequenzy', reason: 'Lifecycle playbooks for replenishment, routine education, subscription skip recovery, and shade follow-up — agent-first setup without per-contact list tax as your subscriber base grows.' },
-        { label: 'Best data depth', tool: 'Klaviyo', reason: 'Deep Shopify + subscription app sync, predictive CLV, and SKU-level segmentation for brands with large shade matrices and bundle catalogs.' },
-        { label: 'Best multichannel', tool: 'Omnisend', reason: 'Email, SMS, and push in one builder for DTC beauty brands that need reliable automations live before the next product drop.' },
-        { label: 'Best reviews + loyalty', tool: 'Yotpo Email & SMS', reason: 'Consolidates UGC, loyalty points, and campaigns when your retention model depends on social proof and rewards, not email alone.' },
-        { label: 'Best workflow builder', tool: 'Drip', reason: 'Visual automations for operators who want explicit control over routine education paths and replenishment branching by product category.' },
+        { label: 'Data evaluation', tool: 'Klaviyo', reason: 'Test variant identity, subscription-state freshness, and audience exclusions with your actual connectors before choosing for a large shade catalog.' },
+        { label: 'Channel evaluation', tool: 'Omnisend', reason: 'Verify each required channel, current plan, purpose-specific permission, and cross-channel suppression before scheduling a product drop.' },
+        { label: 'Migration review', tool: 'Yotpo Email & SMS', reason: 'Historical Email/SMS entry: the announced sunset requires migration review. Continuing Reviews and Loyalty products are separate; verify replacement event and suppression mappings.' },
+        { label: 'Workflow evaluation', tool: 'Drip', reason: 'Demonstrate routine education branches, current subscription exclusions, and replay-safe event handling using your own product-category fixtures.' },
       ]}
     />
 
@@ -74,13 +74,13 @@ const comparisonApps = [
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-slate-950">Beauty email is retention infrastructure, not campaign decoration</h2>
       <p>
-        Beauty brands that treat email as a promotional megaphone lose twice: subscribers churn from over-mailing, and replenishment revenue leaks to Amazon or competitors with better reminder timing. The merchants winning on Shopify build email around product usage curves — when a 50ml serum actually runs out, when a customer on a three-step routine is ready for step two, when a subscriber skips two months and needs value-first recovery instead of a panic discount.
+        Build education and replenishment around product usage evidence rather than a fixed calendar. A 50ml serum and a weekly mask need different hypotheses; a skipped subscription can reflect surplus, budget or preference rather than a predictable churn stage. Test reminder timing against comparable eligible cohorts and measure complaints, returns and contribution margin as well as attributed orders. Do not claim that a reminder prevented a competitor purchase without evidence.
       </p>
       <p>
-        Subscription apps like Recharge, Skio, and Bold manage billing; your email marketing tool must read that state and suppress conflicting messages. Nothing erodes trust faster than a replenishment promo sent the same day a subscription charge processes. The apps ranked here differ in how cleanly they ingest Shopify order data, subscription status, and product metadata without brittle Zapier chains.
+        Confirm which system owns subscription billing and which events the email connector actually exposes. For an installation using Recharge, Skio or Bold, test active, paused, cancelled, skipped and recently charged states rather than assuming interchangeable integrations. Reconcile late events and queued sends so a billing or fulfillment notice does not collide with an obsolete replenishment promotion. Keep service notices separate from marketing eligibility.
       </p>
       <p>
-        Education content is the other pillar. Ingredient explainers, routine order, and shade confidence reduce returns and increase second purchase rate. But education and promo sends must be segmented — loyal replenishment buyers do not need beginner tutorials; new subscribers drown if you pitch VIP bundles on day three. See <a class="link" href="/use-cases/post-purchase">post-purchase education</a> and <a class="link" href="/use-cases/segmentation">segmentation</a> for the operational backbone.
+        Education is a useful hypothesis to test, not a proven reduction in returns for every store. Ingredient explanations, documented routine order and shade guidance should fit the recipient and avoid unsupported product claims. Separate necessary service information from promotional education; purchase history alone does not authorize either a new marketing purpose or a new channel. See <a class="link" href="/use-cases/post-purchase">post-purchase education</a> and <a class="link" href="/use-cases/segmentation">segmentation</a> for workflow design.
       </p>
     </div>
 
@@ -123,30 +123,30 @@ const comparisonApps = [
     ]} />
 
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
-      'Klaviyo is the default heavyweight for beauty brands with complex product catalogs, subscription integrations, and enough order volume to justify profile-based pricing. Native Shopify sync plus subscription app connectors let you segment by active subscriber, cancelled subscriber, one-time buyer, and shade variant purchased — the building blocks of intelligent beauty retention.',
-      'Predictive CLV and RFM segmentation help identify customers worth VIP treatment versus those who only respond to discounts. For brands running bundles and multi-step routines, Klaviyo\'s dynamic product blocks and collection triggers keep emails merchandised without manual creative swaps every launch. Flow A/B testing matters when you are optimizing replenishment timing across dozens of SKUs.',
-      'The cost and complexity caveats are real. Beauty lists grow fast from lead magnets and sampling; not every subscriber becomes a replenishment buyer within 90 days. Audit inactive profiles, enforce sunset policies, and avoid sending expensive automations to non-engaged contacts acquired through broad influencer codes. Klaviyo rewards discipline — sloppy list hygiene produces sloppy bills.',
-      'Choose Klaviyo when you have 1,000+ monthly orders, dedicated retention ownership, and dependence on deep segmentation across shades, bundles, and subscription states. It integrates cleanly with <a class="link" href="/use-cases/replenishment">replenishment workflows</a> and <a class="link" href="/use-cases/loyalty">loyalty campaigns</a> at scale.',
+      'For Klaviyo, demonstrate order and variant identity and the exact subscription connector in a test store. Check active, paused, cancelled and one-time buyers, including delayed and out-of-order events. A Shopify order alone does not establish purpose-specific marketing eligibility.',
+      'Evaluate any predictive or RFM features against the current plan and available history rather than assuming every account qualifies. Test bundle and collection updates, shade variants and flow exclusions. A reporting dashboard can describe attributed orders; it cannot alone show that a sequence increased lifetime value.',
+      'Compare current quoted charges at the same reachable audience, monthly sends and channel mix. Include connectors, subscription apps, onboarding, support and operator time. Use a documented engagement policy with purchase-cycle context rather than a universal 90-day inactivity cutoff; opens alone are an uncertain signal.',
+      'Choose based on required data, team capacity and verified workflow behavior rather than a 1,000-order threshold. Demonstrate <a class="link" href="/use-cases/replenishment">replenishment workflows</a> and <a class="link" href="/use-cases/loyalty">loyalty campaigns</a> with current permissions, recent purchases and subscription exclusions before enabling sends.',
     ]} />
 
     <ToolReview app={featuredApps[2]} rank={3} paragraphs={[
-      'Omnisend delivers fast time-to-value for beauty DTC brands that need welcome, cart, post-purchase, and basic replenishment reminders live quickly. Prebuilt ecommerce automations reduce the gap between installing an app and sending revenue-bearing email — important when your next serum launch is three weeks away.',
-      'Email, SMS, and push in one interface simplify replenishment nudges and launch alerts without managing three separate tools. For beauty brands with strong mobile engagement, a single well-timed SMS replenishment reminder often outperforms a third email in the same week — provided opt-in and frequency caps are respected.',
-      'Omnisend\'s segmentation handles most SMB beauty scenarios but struggles compared to Klaviyo when you need intricate subscription branching or shade-level logic across hundreds of variants. Reporting is campaign-practical rather than diagnostic for margin-by-segment analysis. That tradeoff is acceptable when speed and clarity matter more than data science.',
+      'For Omnisend, test welcome, cart, post-purchase and replenishment workflows with the actual store and plan. Measure setup effort and error handling in a controlled pilot rather than assuming that a prebuilt flow will be ready for the next launch.',
+      'Confirm current email, SMS and push availability, destinations, plan limits and connector requirements. Permission is specific to purpose and channel. Test a shared frequency policy and withdrawal propagation; do not assume a text reminder outperforms another email without comparable eligible cohorts.',
+      'Use a fixture containing shade variants, bundles, a paused subscription and a late cancellation to assess branching. Check whether reports expose discounts, refunds and subscription states needed for margin analysis. Connector reliability and required custom work should be demonstrated rather than inferred from a vendor ranking.',
       'Omnisend fits growing beauty merchants doing 150–900 monthly orders who want multichannel retention without enterprise overhead. Many graduate to Sequenzy or Klaviyo when subscription complexity and education segmentation become daily operational requirements.',
     ]} />
 
     <ToolReview app={featuredApps[3]} rank={4} paragraphs={[
-      'Yotpo Email & SMS makes the shortlist when your beauty brand already runs — or plans to run — Yotpo reviews, loyalty, and UGC as core retention infrastructure. Triggering emails based on review submission, loyalty tier, and points balance creates cohesive customer journeys that standalone email tools replicate only with custom integrations.',
-      'UGC blocks in campaigns matter for beauty: real customer photos and shade-on-skin proof outperform studio photography for conversion. Yotpo lets you pull that social proof directly into email creative, which is especially powerful for shade-sensitive products where returns are costly.',
-      'The suite breadth is also the caveat. Yotpo\'s best economics appear when you use multiple modules. If you only need email and already have a strong retention platform, bolting on Yotpo for email alone adds complexity without proportional gain. Evaluate total cost across reviews, loyalty, SMS, and email before committing.',
+      'Yotpo announced the sunset of its native Email and SMS products for December 31, 2025. Treat this historical shortlist entry as a migration issue, not a current Email/SMS purchasing recommendation. Reviews and Loyalty are separate continuing products. Confirm the replacement sender and the events it actually receives.',
+      'For review photos and shade-on-skin content, verify permission to reuse each asset and any required attribution before including it in campaigns. Test identity and variant mapping in the replacement email tool. Do not presume customer photos will outperform studio images for your audience.',
+      'Compare the replacement stack at matched volumes, including Reviews and Loyalty subscriptions where used, email and SMS sends, connectors, migration work and ongoing operations. Pause old queues, reconcile subscriptions and withdrawals, assign each message one sender owner, and deduplicate replayed events before restarting.',
       'Yotpo fits beauty brands building a reviews-and-loyalty moat — think established DTC labels with repeat purchase rates above 35% and active UGC programs. Pair with Sequenzy if you want a dedicated lifecycle strategy layer alongside Yotpo\'s consolidation play.',
     ]} />
 
     <ToolReview app={featuredApps[4]} rank={5} paragraphs={[
-      'Drip suits beauty operators who want explicit visual control over routine education paths. Map a three-step skincare introduction across separate branches: cleanser buyers receive toner education on day 14, serum buyers receive moisturizer cross-sell on day 21, subscription customers bypass one-time replenishment promos entirely.',
-      'Tag-based segmentation in Drip works well for beauty workflows — tags like "routine-step-1," "shade-undertone-warm," or "subscription-paused" drive conditional logic that template-only tools resist. Revenue dashboards give clear weekly readouts without enterprise reporting overhead.',
-      'Drip\'s Shopify integration is solid, but the beauty-specific agency ecosystem is thinner than Klaviyo\'s. Per-contact pricing follows the same list-growth dynamics as other profile-based tools. Best for focused catalogs with clear routine logic rather than 200-SKU shade explosions.',
+      'For Drip, demonstrate a three-step skincare education path with separate product branches. Day 14 for toner education or day 21 for moisturizer cross-sell are candidate test offsets, not established consumption windows. Recheck purchase, inventory, subscription status and marketing permission before every step.',
+      'Test tags such as routine-step-1, shade-undertone-warm and subscription-paused against actual event delivery and later state changes. Ensure a stale tag cannot override a current withdrawal or cancellation. Weekly attributed revenue is descriptive; estimate causal lift with comparable eligible cohorts or a holdout.',
+      'Validate the Shopify connector, plan limits and failure handling using your catalog. Compare matched all-in costs and the work needed to maintain branches; do not infer agency availability or integration quality from catalog size. A focused catalog still needs stable identities and replay deduplication.',
       'Choose Drip when someone on your team enjoys building workflows and you need custom education branching. Compare with Sequenzy in <a class="link" href="/compare/sequenzy-vs-drip">our head-to-head</a> if you want strategy guidance versus hands-on builder control.',
     ]} />
   </section>
@@ -156,7 +156,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Replenishment math</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">SKU-level timing beats calendar blasts</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Build a replenishment matrix: product SKU, typical usage duration, first reminder offset, second reminder offset, and suppression rules for active subscriptions. A 30ml serum used twice daily empties faster than a weekly hair mask. Email sent on generic 30-day intervals feels random — correctly timed reminders feel helpful. Log replenishment conversion by SKU monthly and adjust windows based on actual reorder data, not assumptions from packaging labels.
+        Build a replenishment matrix: product SKU, observed usage uncertainty, candidate first and second reminder offsets, and suppression rules for active subscriptions, recent purchases, withdrawals, and unavailable inventory. Assign one sender and queue owner per message purpose; pause old queues during cutover, reconcile queued recipients and current state before resuming, and deduplicate replays with a stable event-and-message key. A twice-daily 30ml serum and a weekly hair mask illustrate different usage assumptions; actual depletion depends on dose, package size and use. Test reminder offsets instead of assuming a generic 30-day interval fits either product. Log replenishment conversion by SKU monthly and adjust windows based on actual reorder data, not assumptions from packaging labels.
       </p>
     </div>
   </section>
@@ -167,14 +167,14 @@ const comparisonApps = [
         <p class="editorial-kicker">Routine education</p>
         <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Teach before you sell the next step</h2>
         <p class="mt-4 text-[17px] leading-8 text-slate-700">
-          New beauty subscribers need a 14-day education arc: how to use what they bought, what order to apply products, what results to expect realistically. Only after day 14 should cross-sell activate — and only for complementary categories, not duplicate serums. Segment education intensity by purchase history; veterans want ingredient updates, not Skincare 101.
+          Design a product-specific education sequence: how to use what they bought, the documented application order, and realistic expectations supported by the product guidance. A two-week sequence can be an experiment, not an activation rule. Cross-sell only when satisfaction and usage evidence support it, for suitable complementary categories rather than duplicate serums. A purchase or subscription permits neither unrelated marketing nor another channel automatically: check the purpose and channel permission, current withdrawal and suppression, and current purchase and subscription state before each send. Segment education intensity by demonstrated needs as well as purchase history.
         </p>
       </div>
       <div class="ledger-card">
         <p class="editorial-kicker">Subscription recovery</p>
         <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Skip recovery without desperation discounts</h2>
         <p class="mt-4 text-[17px] leading-8 text-slate-700">
-          Three-touch skip sequence: (1) upcoming box value preview, (2) usage tips for products they already have, (3) optional incentive only if touches one and two failed. Offer pause before cancel. Tag recovered skips separately from never-skipped subscribers for LTV analysis. Email priorities: {segment.emailPriorities.join('; ')}.
+          Consider a capped skip sequence: (1) an upcoming box preview where appropriate, (2) relevant usage tips, (3) an optional incentive evaluated against contribution margin. Do not treat a skip as marketing permission or lack of response as permission to escalate. Recheck withdrawals, pause/cancellation, billing and shipment changes before each step; stop obsolete queued reminders. Make pause and cancellation choices clear. Tag resumed subscriptions separately for descriptive LTV analysis; use a suitable holdout to estimate whether messaging caused additional retention. Email priorities: {segment.emailPriorities.join('; ')}.
         </p>
       </div>
     </div>
@@ -185,7 +185,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Bundle strategy</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Routine bundles beat random cross-sell</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Beauty email cross-sell fails when it recommends products that conflict with the customer's existing routine. Map bundle logic by routine step: cleanser buyers receive toner and moisturizer suggestions in sequence, not simultaneously. Track bundle attach rate from email by entry product — if serum-to-moisturizer attach is 8% but serum-to-sunscreen is 22%, reorder your cross-sell priority. Subscription customers should receive bundle offers only at skip-risk months or routine completion milestones, not every billing cycle. Full-price bundle previews for VIP segments protect margin better than perpetual "complete your routine for 15% off" blasts that train discount dependency.
+        Beauty email cross-sell fails when it recommends products that conflict with the customer's existing routine. Map bundle logic by routine step: cleanser buyers receive toner and moisturizer suggestions in sequence, not simultaneously. Track bundle attach rate from email by entry product — if a hypothetical cohort shows serum-to-moisturizer attach at 8% and serum-to-sunscreen at 22%, investigate suitability, audience differences, stock and margin before changing priority. Attributed attach rates do not establish causal lift; compare equivalent eligible cohorts or a randomized holdout. Test relevant bundle offers at supported routine milestones with channel permission and current subscription checks; do not infer risk from a fixed month. Compare full-price previews and incentives using matched audiences and net contribution after discounts, returns, fulfillment, subscription-app charges, messaging, connector and operating costs.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         Sequenzy and Klaviyo both support product-triggered bundle paths; the strategy matters more than the tool. Document your top five routine entry products and the three-step cross-sell sequence for each before building automations. Reference <a class="link" href="/use-cases/post-purchase">post-purchase education</a> for timing cross-sell after satisfaction windows.
