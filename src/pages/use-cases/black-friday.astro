@@ -18,7 +18,7 @@ const featuredApps = featuredSlugs.map((s) => appBySlug(s)!).filter(Boolean);
 
 const comparisonApps = [
   'sequenzy', 'klaviyo', 'omnisend', 'privy', 'postscript', 'drip',
-  'yotpo-email-sms', 'sendlane', 'firepush', 'attentive',
+  'mailchimp', 'sendlane', 'firepush', 'attentive',
 ].map((s) => appBySlug(s)!).filter(Boolean);
 
 ---
@@ -32,10 +32,10 @@ const comparisonApps = [
       <p class="editorial-kicker mt-6">Black Friday</p>
       <h1 class="hero-title mt-5 max-w-5xl">Best Shopify email marketing tools for Black Friday campaigns</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Black Friday email is a deliverability stress test disguised as a revenue opportunity. Merchants who daily-blast the full file for two weeks enter December in spam folders with 0.4% complaint rates and hollow January revenue. Winners segment aggressively — VIP early access, engaged-only teasers, recent purchaser suppression — and treat post-BFCM recovery as part of the campaign, not an afterthought.
+        Black Friday email is a deliverability stress test disguised as a revenue opportunity. Daily sends to the full list can increase complaints and hurt later delivery; there is no universal complaint rate or January revenue outcome. Winners segment aggressively — VIP early access, engaged-only teasers, recent purchaser suppression — and treat post-BFCM recovery as part of the campaign, not an afterthought.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This playbook ranks Shopify email marketing tools for {uc.job}. We modeled peak volume suppression, VIP gating, multichannel coordination, and post-peak sunset recovery from merchants who burned lists in 2023 and recovered in 2024. November revenue means nothing if December complaints land you in spam folders. Teams that pre-build November send calendars in September consistently outperform merchants who improvise creative the week before Thanksgiving.
+        This playbook ranks Shopify email marketing tools for {uc.job}. The examples below propose checks for peak volume suppression, VIP gating, multichannel coordination, and post-peak recovery; they do not report observed merchant tests. November revenue means nothing if December complaints land you in spam folders. Preparing send calendars in September gives teams time to rehearse exclusions, capacity limits, and rollback before Thanksgiving.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -63,10 +63,10 @@ const comparisonApps = [
         <strong>Scenario A — Fashion DTC, 2023 list burn recovery.</strong> Sequenzy BFCM 2024: sunset unengaged in October, VIP 48h early access, max one promo email per day per segment. Complaint rate 0.19% versus 0.44% prior year; January revenue up 12% versus 2023 post-burn hangover.
       </p>
       <p>
-        <strong>Scenario B — Electronics accessories, Klaviyo at scale.</strong> Holdout test on teaser creative; VIP segment 22% of BFCM revenue from 8% of list. Recent purchaser suppression reduced support tickets 28%.
+        <strong>Scenario B — Electronics accessories, Klaviyo at scale.</strong> Illustrative plan: randomize eligible subscribers into teaser and holdout groups before sending. Track VIP revenue share descriptively and compare support contacts for recent purchasers; no lift or ticket reduction is assumed.
       </p>
       <p>
-        <strong>Scenario C — Home goods SMB, Omnisend plus Privy.</strong> Privy November list growth 19%; Omnisend three-touch sale to engaged only. Firepush for cart during sale week. Post-sale 7-day promotional pause stabilized engagement metrics.
+        <strong>Scenario C — Home goods SMB, Omnisend plus Privy.</strong> Illustrative plan: measure permissioned November signups, then trial a three-touch sale to currently eligible engaged subscribers. Assign one owner for cart messages across apps; cancel queued recovery after purchase. Evaluate a post-sale promotional pause against complaints and delivery signals rather than assuming recovery.
       </p>
     </div>
 
@@ -181,10 +181,10 @@ const comparisonApps = [
       <p class="editorial-kicker">Cyber Week cadence</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Segment-specific frequency caps</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        VIP engaged: max one email per day during peak, SMS optional second touch. General engaged: every other day. Lapsed reactivation during BFCM only if they opted into sale list — not resurrection of sunset contacts for one last blast. Document caps in team war room doc; Klaviyo segment send limits enforce technically.
+        VIP engaged: max one email per day during peak, SMS optional second touch. General engaged: every other day. Lapsed reactivation during BFCM only if they opted into sale list — not resurrection of sunset contacts for one last blast. Document caps in team war room doc; Verify each sender’s actual cap behavior, including queued and cross-channel sends; a segment definition alone does not enforce a global cap.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        <a class="link" href="/for/fashion">Fashion</a> and <a class="link" href="/for/home-goods">home goods</a> with deep catalogs: category-specific sale emails beat repeated same hero offer — reduces fatigue.
+        <a class="link" href="/for/fashion">Fashion</a> and <a class="link" href="/for/home-goods">home goods</a> with deep catalogs: test category-specific sale emails against repeated hero offers; compare complaints, unsubscribes and net contribution without assuming reduced fatigue.
       </p>
     </div>
   </section>
@@ -194,7 +194,7 @@ const comparisonApps = [
       <p class="editorial-kicker">January hangover</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Post-BFCM revenue cliff is optional</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Merchants who over-discount November train January silence. January content: new arrivals, education, loyalty enrollment — not deeper clearance immediately. Measure January reactivation rate in <a class="link" href="/use-cases/analytics">analytics</a>; below prior year signals list damage from BFCM discipline failure.
+        Merchants who over-discount November train January silence. January content: new arrivals, education, loyalty enrollment — not deeper clearance immediately. Measure January reactivation rate in <a class="link" href="/use-cases/analytics">analytics</a>; a year-over-year decline is a diagnostic signal, not proof of list damage: compare assortment, acquisition mix, stock, pricing and seasonality.
       </p>
     </div>
   </section>
@@ -203,7 +203,7 @@ const comparisonApps = [
     <div class="prose-shopify">
       <h2 class="font-serif text-3xl font-black text-slate-950">Quarterly BFCM retrospective</h2>
       <p>Compare year-over-year: revenue per send, complaint rate peak, January revenue, full-price order share in December. Honest post-mortem names over-mail decisions — not just creative winners.</p>
-      <p>Document VIP early access sell-through versus public — if VIP did not outperform, VIP definition or offer was weak. Archive suppression rules that worked for reuse.</p>
+      <p>Document VIP early access sell-through versus public — a difference may reflect selection, stock, timing or offer exposure; it does not by itself establish a weak VIP definition. Use a randomized eligible holdout to estimate incremental lift and report sample size and uncertainty. Archive suppression rules that worked for reuse.</p>
       <p>Plan October hygiene in January while pain fresh — sunset policy updates, engaged segment refresh, domain authentication check. Teams that defer prep repeat list burns.</p>
       <p>Cyber Monday is not permission to reset frequency caps — treat as continuation of Black Friday discipline with purchaser suppression updated for Friday buyers. Document which segments received which offer to prevent Tuesday stack confusion.</p>
     </div>
@@ -221,9 +221,9 @@ const comparisonApps = [
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three Black Friday war-room scenarios</h2>
-      <p><strong>Scenario A — Apparel brand, 180k list.</strong> Global promo pause toggled Thursday 11pm — cart and browse journeys paused, transactional and VIP early-access continued. Sale broadcast queued for 6am Friday; collision matrix verified no welcome enrollee received both welcome email two and thirty-percent flash within twelve hours. Complaint rate stayed under 0.06% despite 4x send volume.</p>
-      <p><strong>Scenario B — Electronics, discount treadmill recovery.</strong> Prior year sent escalating codes daily November 22–30; margin collapsed while revenue looked strong. Year two: three sends max, VIP early access Tuesday, general list Thursday and Saturday only. Full-price purchasers last ninety days excluded from additional codes. Revenue flat, margin up eleven points.</p>
-      <p><strong>Scenario C — Home goods, deliverability near-miss.</strong> Skipped pre-peak sunset — Gmail throttled domain Monday of Cyber Week. Emergency: paused winback and browse, continued cart and transactional only, sunset 14k unengaged over five days, placement recovered Thursday. Now sixty-day pre-peak hygiene is mandatory in ops wiki regardless of platform.</p>
+      <p><strong>Scenario A — Apparel brand, 180k list.</strong> Illustrative rehearsal: toggle the global promotional pause Thursday at 11pm, including cart and browse promotions; permit only explicitly approved VIP sends and necessary transactional messages. Before the proposed 6am broadcast, verify the collision matrix against welcome email two and a thirty-percent flash offer within twelve hours. Record complaints without inventing a passing rate.</p>
+      <p><strong>Scenario B — Electronics, discount treadmill recovery.</strong> Illustrative discount test: compare a proposed three-send schedule (VIP Tuesday, general list Thursday and Saturday) with a matched eligible control, instead of escalating codes daily November 22–30. Trial a ninety-day full-price purchaser exclusion. Compare net contribution after refunds, product costs, platform fees and delivery costs; subtract discounts only once when using already-discounted order revenue.</p>
+      <p><strong>Scenario C — Home goods, deliverability near-miss.</strong> Illustrative incident drill: investigate throttling using provider responses and complaint signals. Pause nonessential promotions, including cart recovery if affected; isolate necessary transactional delivery. Review stale audiences without assuming that removing a fixed number of contacts restores placement on a deadline. Schedule the next hygiene review sixty days before peak.</p>
     </div>
   </section>
   <section class="container py-12">
@@ -240,8 +240,8 @@ const comparisonApps = [
       <p class="editorial-kicker">Execution checklist</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Ship Black Friday without list burnout</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Build send calendar with audience, offer depth, and exclusion rules per send — not one blast to full list. Wire global promo pause before first sale send. Test VIP and full-price buyer exclusions with staff accounts. Pre-write rollback plan if complaint rate exceeds 0.12% or unsub doubles daily average.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Cap promotional sends during peak — three to five total for general list beats daily escalating codes that train waiting behavior and destroy margin.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Keep cart and transactional live unless deliverability crisis forces triage — recovery revenue during peak often exceeds broadcast revenue for Shopify stores.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Trial a cap such as three to five promotional sends for the general list, adjusted for permission, engagement and complaints. Compare net contribution with uncertainty rather than declaring that cadence universally superior.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Evaluate cart promotions separately from necessary transactional messages. Recheck purpose-specific channel permission, withdrawal, suppression and purchase state immediately before dispatch. Name one queue owner, cancel stale jobs across senders, and deduplicate event replays; attributed recovery revenue does not establish causal lift.</p>
     </div>
   </section>
   <section class="container py-12">

@@ -54,10 +54,10 @@ const desc = description(site, 'use-cases');
         Email marketing tools market "welcome," "cart," and "winback" as interchangeable tiles. In production, each job has different intent decay, discount sensitivity, and suppression requirements tied to fulfillment reality. Abandoned cart recovery for a $134 meal-kit box with ice-pack constraints is not the same job as browse abandonment for a $2,400 standing desk configurator viewed four times over eleven days. Treating them as template swaps produces overlapping offers, WMS inventory mismatches in dynamic blocks, and attribution noise ops cannot explain in Monday standup.
       </p>
       <p>
-        These runbooks treat each use case as a retention consulting brief written for the person who also owns pick-line exceptions: what triggers the flow, when messages fire relative to carrier events, who must be excluded, which metrics prove incremental revenue, which field scenarios we have seen work, and which email marketing tools implement the logic cleanly against Shopify order and catalog sync. Creative comes after the operational contract — same discipline as a fulfillment SOP.
+        These runbooks treat each use case as a retention consulting brief written for the person who also owns pick-line exceptions: what triggers the flow, when messages fire relative to carrier events, who must be excluded, which metrics describe attributed revenue, which illustrative scenarios can guide a rehearsal, and which email marketing tools implement the logic cleanly against Shopify order and catalog sync. Creative comes after the operational contract — same discipline as a fulfillment SOP.
       </p>
       <p>
-        Recommended deployment order for most stores: post-purchase gated on delivery scan, welcome for non-buyers with source branching, browse and cart with documented collision matrix, vertical retention (replenishment, VIP, back-in-stock), winback, seasonal peaks. Read below in that sequence or jump to the broken workflow — most operators discover the gap when a customer emails "why did I get three discounts in one hour."
+        An illustrative deployment order to adapt to your data and staffing: post-purchase gated on delivery scan, welcome for non-buyers with source branching, browse and cart with documented collision matrix, vertical retention (replenishment, VIP, back-in-stock), winback, seasonal peaks. Read below in that sequence or jump to the broken workflow — most operators discover the gap when a customer emails "why did I get three discounts in one hour."
       </p>
     </div>
   </section>
@@ -65,7 +65,7 @@ const desc = description(site, 'use-cases');
   <section class="container py-14">
     <p class="editorial-kicker">All 18 runbooks</p>
     <h2 class="mt-3 font-serif text-4xl font-black text-slate-950">Choose your workflow</h2>
-    <p class="mt-4 max-w-3xl text-lg text-slate-700">Each link is a standalone operator handbook with 2,000+ words — not keyword-swapped templates from another property.</p>
+    <p class="mt-4 max-w-3xl text-lg text-slate-700">Each link opens a workflow-specific operator handbook. Review its current assumptions and publication limitations before implementation.</p>
 
     <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
       {USE_CASES.map((uc) => (
@@ -153,7 +153,7 @@ const desc = description(site, 'use-cases');
       <p class="editorial-kicker">Rollout order</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Recommended deployment sequence</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Week 1–2: <a class="link" href="/use-cases/post-purchase">post-purchase</a> gated on fulfillment scan plus <a class="link" href="/use-cases/deliverability">deliverability</a> audit. Week 3–4: <a class="link" href="/use-cases/welcome-series">welcome</a> with source branching. Week 5–6: <a class="link" href="/use-cases/abandoned-cart">cart</a> and <a class="link" href="/use-cases/browse-abandonment">browse</a> with collision matrix. Week 7–8: vertical retention — <a class="link" href="/use-cases/replenishment">replenishment</a>, <a class="link" href="/use-cases/vip-segments">VIP</a>, or <a class="link" href="/use-cases/back-in-stock">back-in-stock</a>. Week 9+: <a class="link" href="/use-cases/winback">winback</a> and seasonal peaks. Skipping sequence produces promos without foundation.
+        Week 1–2: <a class="link" href="/use-cases/post-purchase">post-purchase</a> gated on fulfillment scan plus <a class="link" href="/use-cases/deliverability">deliverability</a> audit. Week 3–4: <a class="link" href="/use-cases/welcome-series">welcome</a> with source branching. Week 5–6: <a class="link" href="/use-cases/abandoned-cart">cart</a> and <a class="link" href="/use-cases/browse-abandonment">browse</a> with collision matrix. Week 7–8: vertical retention — <a class="link" href="/use-cases/replenishment">replenishment</a>, <a class="link" href="/use-cases/vip-segments">VIP</a>, or <a class="link" href="/use-cases/back-in-stock">back-in-stock</a>. Week 9+: <a class="link" href="/use-cases/winback">winback</a> and seasonal peaks. Adapt this proposed sequence to readiness. Fulfillment or delivery events do not grant marketing permission: distinguish necessary service messages from promotions and recheck purpose-specific channel permission, withdrawal, suppression and current purchase state at dispatch. Assign one owner across senders, cancel stale queued jobs and deduplicate replayed events. Use randomized eligible holdouts with sample sizes and uncertainty for causal lift; compare matched all-in costs and avoid counting discounts twice.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         Sequenzy teams often compress timeline via agent-first setup; Klaviyo teams need longer for data hygiene and segment build. Do not start <a class="link" href="/use-cases/black-friday">BFCM</a> flows in October if welcome and cart still produce double-discount tickets.
@@ -169,7 +169,7 @@ const desc = description(site, 'use-cases');
         Runbook deployment bottleneck → Sequenzy. Shopify data maximum → Klaviyo. Fast multichannel → Omnisend. SMS recovery channel → Postscript plus email platform. Reviews central → Yotpo. POS loyalty → Marsello. CRM overlap → ActiveCampaign. Match lowest-scoring workflow from your internal audit, then read that runbook before <a class="link" href="/apps">full app reviews</a>.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Eighteen runbooks totaling 35,000+ words of workflow-specific research. Each page names five primary tools with four-paragraph ToolReviews, ten-app comparison tables, execution contracts with field scenarios, and nine FAQs. Cross-read <a class="link" href="/for">store-type guides</a> when vertical buying cycle changes rankings — cold-chain replenishment timing differs from jewelry gift nurture, but welcome collision rules are universal.
+        The runbooks combine workflow guidance, tool comparisons and execution contracts. Coverage and FAQ availability vary by page; merchant scenarios are illustrative unless independently documented. Cross-read <a class="link" href="/for">store-type guides</a> when vertical buying cycle changes rankings — cold-chain replenishment timing differs from jewelry gift nurture, but welcome collision rules must still reflect each sender and queue.
       </p>
     </div>
   </section>
