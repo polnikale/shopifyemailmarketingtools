@@ -35,7 +35,7 @@ const comparisonApps = [
         Loyalty email is the habit reinforcement layer — points earned notifications, tier upgrades, expiration warnings, and redemption nudges that turn second-time buyers into third-time buyers without another 20% code. When loyalty emails duplicate weekend promos, you train members to ignore both. The right Shopify email marketing tool syncs points balance, tier status, and redemption deadlines into lifecycle sends with promotional collision control.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This playbook ranks apps for {uc.job}. We evaluated loyalty platform integration, enrollment timing, points expiration automation, and omnichannel tier sync for POS-plus-Shopify retailers. Loyalty email should feel like recognition, not another promotional slot in the calendar. Programs that email tier milestones without purchase context read like spam even when the subscriber has thousands of points.
+        This playbook ranks apps for {uc.job}. Evaluate loyalty platform integration, enrollment timing, points expiration automation, and omnichannel tier sync for POS-plus-Shopify retailers; this is a proposed assessment, not a report of observed testing. Loyalty email should feel like recognition, not another promotional slot in the calendar. Programs that email tier milestones without purchase context read like spam even when the subscriber has thousands of points.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -63,10 +63,10 @@ const comparisonApps = [
         <strong>Scenario A — Coffee roaster, replenishment plus loyalty.</strong> Sequenzy replenishment email included points balance and earn-double on reorder — 23% higher reorder rate than discount reminder for enrolled members.
       </p>
       <p>
-        <strong>Scenario B — Omnichannel home retailer, Marsello tiers.</strong> POS and online purchases unified; tier upgrade email fired immediately with exclusive early access perk. Email collision rule suppressed promo same day. Repeat purchase frequency up 16%.
+        <strong>Scenario B — Omnichannel home retailer, Marsello tiers.</strong> Illustrative plan: reconcile POS and online purchases, then test a tier upgrade email with an exclusive early access perk. Confirm that a shared collision rule suppresses the same-day promo; measure repeat purchase frequency with uncertainty rather than assume a lift.
       </p>
       <p>
-        <strong>Scenario C — Beauty brand, Yotpo loyalty.</strong> Points expiration 30-day warning recovered 31% of at-risk points value. Review submission earned bonus points email drove UGC loop per <a class="link" href="/use-cases/reviews-and-ugc">reviews guide</a>.
+        <strong>Scenario C — Beauty brand, Yotpo loyalty.</strong> Illustrative plan: test a 30-day points expiration warning and measure redemption against a randomized eligible holdout. Verify current loyalty and review integration separately from email availability before offering review bonus points, per <a class="link" href="/use-cases/reviews-and-ugc">reviews guide</a>.
       </p>
     </div>
 
@@ -181,7 +181,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Points liability</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Finance and loyalty email alignment</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Points are deferred revenue — expiration emails affect liability accounting. Warn finance before aggressive expiration campaigns. Double-points promos need margin approval. Marsello and Yotpo report points outstanding; email cadence should not spike redemptions beyond inventory planning.
+        Points may create accounting obligations depending on program terms and applicable standards; finance must determine the treatment rather than assume all points are deferred revenue. Warn finance before aggressive expiration campaigns. Double-points promos need margin approval. Marsello and Yotpo report points outstanding; email cadence should not spike redemptions beyond inventory planning.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         Tier downgrade communications matter as much as upgrade — silent demotion erodes trust. Email when customer approaches tier boundary with clear path to retain status.
@@ -194,7 +194,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Referral tie-in</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Loyalty members as acquisition channel</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Enrolled members with high NPS receive referral email after positive <a class="link" href="/use-cases/reviews-and-ugc">review</a> submission — warm moment for ask. Referral bonus points beat discount for referrer and referee on margin. Track referral revenue separately in <a class="link" href="/use-cases/analytics">analytics</a>.
+        Enrolled members with high NPS receive referral email after positive <a class="link" href="/use-cases/reviews-and-ugc">review</a> submission — warm moment for ask. Compare referral bonus points with discounts using expected redemption, contribution margin and program costs; neither is inherently cheaper. Track referral revenue separately in <a class="link" href="/use-cases/analytics">analytics</a>.
       </p>
     </div>
   </section>
@@ -221,17 +221,17 @@ const comparisonApps = [
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three loyalty email scenarios</h2>
-      <p><strong>Scenario A — Points expiry nudge.</strong> Marsello tier members within thirty days of points expiry received Klaviyo segment email — twenty-two percent redeemed before burn versus eight percent control.</p>
+      <p><strong>Scenario A — Points expiry nudge.</strong> Illustrative experiment: eligible members within thirty days of points expiry could receive a segment email. Randomize a holdout, define the redemption window in advance and report uncertainty; no observed redemption rates are supplied here.</p>
       <p><strong>Scenario B — Non-loyalty VIP tag.</strong> Store without formal program used Sequenzy LTV quartile tag for early access — no points liability, same perceived exclusivity.</p>
-      <p><strong>Scenario C — Collision with winback.</strong> Lapsed loyalty member got winback fifteen and points-balance email same week — merged into single branch checking points greater than zero before incentive.</p>
+      <p><strong>Scenario C — Collision with winback.</strong> Illustrative collision: a lapsed loyalty member could qualify for winback fifteen and a points-balance email in the same week. Test a single branch checking current points, purchases and redemption state before any incentive.</p>
     </div>
   </section>
   <section class="container py-12">
     <div class="ledger-card">
       <p class="editorial-kicker">Operator handbook</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Loyalty flow ownership</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Decide whether loyalty platform or ESP sends tier emails — duplicate birthday rewards from Marsello and Klaviyo is a support ticket factory.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Sync point balance as profile property at send time, not enrollment — stale balances erode trust faster than no email.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Assign one sender and queue owner for each tier or birthday email. Cancel stale jobs in the other system, deduplicate replayed events with a stable member/event identifier, and log delivery ownership before enabling the flow.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Recheck current points, tier, expiry, redemption, refunds and purchase state before sending; cancel or branch stale queued jobs. Enrolment in a loyalty program does not establish marketing permission: check purpose-specific channel permission, current withdrawal and suppression state at dispatch.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Measure repeat purchase lift with holdout on loyalty nudges — points emails often credit revenue that would have happened anyway.</p>
     </div>
   </section>
@@ -241,7 +241,7 @@ const comparisonApps = [
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Ship loyalty without collision bugs</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Define trigger, audience, timing, exclusions, offer logic, and success metric before opening the builder. Points-adjacent emails fail when welcome and winback lack suppression against active redemption windows.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Test with staff accounts: enroll, earn, redeem, refund, tier downgrade — each should stop or branch correctly.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Log platform version when testing — Marsello and Yotpo webhook delays vary by plan.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Log platform version, plan, integration and observed event latency when testing; verify current vendor capabilities before publication rather than assume a plan-specific delay.</p>
     </div>
   </section>
   <section class="container py-12">
