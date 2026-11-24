@@ -33,10 +33,10 @@ const comparisonApps = [
       <p class="editorial-kicker mt-6">Fashion & apparel</p>
       <h1 class="hero-title mt-5 max-w-5xl">Best Shopify email marketing tools for fashion stores</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Fashion Shopify stores do not have a list problem — they have a timing problem. Inventory turns by season, sizes sell out by variant, drops create artificial urgency, and return rates punish sloppy post-purchase messaging. The right email marketing tool reads collection context, variant availability, and browse depth — then helps you sell full price before clearance becomes the only story left.
+        Fashion stores need to coordinate audience eligibility with inventory and timing. Sizes can sell out independently, and returns can change which follow-up is useful. Evaluate whether the actual integration exposes collection, variant, browse and return data before designing messages around it. Access to a customer record or a waitlist does not establish permission for every marketing purpose or channel.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This guide ranks Shopify email marketing tools for apparel merchants doing {segment.buyingCycle}. The pain points are real: {segment.pain}. We evaluated tools on drop orchestration, variant-level triggers, seasonal winback, and whether a lean team can keep flows current when the catalog changes every six weeks.
+        This guide presents tools to investigate for apparel merchants doing {segment.buyingCycle}. Planning concerns include {segment.pain}. Use drop orchestration, variant-level triggers and seasonal winback as acceptance tests for your own catalog. The ordering is editorial, rather than evidence of measured superiority or a completed integration test.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -64,30 +64,30 @@ const comparisonApps = [
         <strong>Illustrative scenario A — DTC streetwear, weekly drops.</strong> Use a Sequenzy waitlist-to-drop sequence with VIP early access, and use Privy for pre-drop capture. Measure full-price sell-through and incremental list growth against a documented baseline; these are planning hypotheses, not reported benchmarks.
       </p>
       <p>
-        <strong>Illustrative scenario B — Sustainable apparel, high return rate.</strong> Send fit education before cross-sell and use Klaviyo variant-level back-in-stock for size-specific waitlists. Compare size-related returns and recovered orders with a holdout, and define the attribution window before calling the workflow successful.
+        <strong>Illustrative scenario B — Sustainable apparel, high return rate.</strong> Propose a fit-education test before cross-sell. For a Klaviyo evaluation, verify that the installed integration supports the required variant and size waitlist events. Compare size-related returns and net orders with an eligible holdout; define the observation window and account for return lag before interpreting results.
       </p>
       <p>
-        <strong>Illustrative scenario C — Boutique womenswear.</strong> Use Omnisend for a seasonal launch when speed and multichannel reach are the priority; reassess the stack as order volume and seasonal winback complexity grow. Compare setup time, contribution margin, suppression quality, and operator workload before migrating to another tool.
+        <strong>Illustrative scenario C — Boutique womenswear.</strong> Evaluate Omnisend with a seasonal-launch rehearsal using test recipients. Check the channels actually available to the store, their separate permissions, setup effort, suppression quality and operator workload. Compare net contribution under a defined experiment before treating a migration as an improvement.
       </p>
     </div>
 
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-slate-950">Why fashion email is a different discipline</h2>
       <p>
-        A generic ecommerce welcome series fails apparel brands within the first season. Fashion customers browse across multiple collections, save sizes mentally, wait for drops, and often buy once during a sale window never to return at full price. Your email stack must understand that a customer who viewed the linen capsule three times is not the same as a customer who bought matching sets from last fall's collection and has not opened an email in ninety days.
+        A useful apparel welcome series should account for the collection and size interests customers actually provide. Treat a linen-capsule browser and a previous matching-set buyer as separate hypotheses to test, rather than assuming either will respond. Confirm how anonymous browsing becomes an identified event, which customer or buyer owns it, and whether that identity has permission for the proposed channel and purpose.
       </p>
       <p>
         The merchants we see winning on Shopify treat email as inventory-aware merchandising, not broadcast marketing. They segment by collection affinity, suppress sold-out variants in the customer's size, time winback before markdowns begin, and use post-purchase flows to reduce fit-related returns before pitching the next drop. That requires an app with real Shopify catalog depth — or a strategy layer like Sequenzy that helps you decide what to build before you drown in flow-builder complexity.
       </p>
       <p>
-        Fashion also punishes discount addiction faster than most verticals. If every email trains shoppers to wait for 20% off, full-price drops underperform and margin collapses. The apps ranked here differ in how well they support suppression logic, VIP treatment, and education-first sequences that protect price integrity. See our <a class="link" href="/use-cases/discount-strategy">discount strategy guide</a> and <a class="link" href="/use-cases/segmentation">segmentation playbook</a> for the operational detail behind these picks.
+        Repeated discounts may change purchase timing, but the effect needs measurement. Test education-first messages against discount offers with comparable eligible groups, inventory and observation windows. Track net contribution after discounts, returns, messaging costs and operator time; attributed revenue alone does not establish causal incremental sales. See our <a class="link" href="/use-cases/discount-strategy">discount strategy guide</a> and <a class="link" href="/use-cases/segmentation">segmentation playbook</a> for the operational detail behind these picks.
       </p>
     </div>
 
     <div class="ledger-card mb-12 overflow-x-auto">
       <p class="editorial-kicker">Comparison table</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">17 Shopify email marketing tools for fashion stores</h2>
-      <p class="mt-4 text-slate-700">Ranked by lifecycle fit for apparel — not feature count. <a class="link" href="/apps">See full reviews →</a></p>
+      <p class="mt-4 text-slate-700">Editorial shortlist for apparel evaluation. Shared feature and pricing fields require current verification; native Yotpo Email/SMS is a historical migration entry, distinct from continuing Reviews and Loyalty. <a class="link" href="/apps">See full reviews →</a></p>
       <table class="mt-8 w-full min-w-[720px] text-left text-sm">
         <thead>
           <tr class="border-b border-cyan-900/15 text-xs font-black uppercase tracking-wider text-cyan-800">
@@ -135,9 +135,9 @@ const comparisonApps = [
       app={featuredApps[1]}
       rank={2}
       paragraphs={[
-        'Klaviyo remains the benchmark for fashion brands with complex catalogs and enough order volume to justify profile-based pricing. The native Shopify integration pulls variant-level product data, collection membership, and browse events into segments that actually reflect how people shop apparel — not just whether they opened an email last Tuesday.',
-        'For fashion specifically, Klaviyo shines on back-in-stock by variant (critical when size runs sell out asymmetrically), predictive CLV for identifying full-price loyalists versus discount responders, and flow A/B testing when you are optimizing drop sequences under time pressure. Brands running multiple collections per season — workwear, weekend, accessories — can build RFM segments that keep messaging relevant without manual list splits.',
-        'The cost curve is the honest caveat. Fashion lists balloon from lead-gen popups and influencer codes long before repeat purchase rate catches up. Klaviyo\'s active profile pricing can sting when you are acquiring subscribers at $8 CPA but only 12% convert to first purchase within 60 days. Audit profile hygiene quarterly: suppress non-engaged contacts, merge duplicates from guest checkout, and exclude one-time discount buyers from expensive automations if they show no browse activity.',
+        'For Klaviyo, verify the actual Shopify integration against a sample catalog with multiple collections and size variants. Record which product, order and identified browse fields arrive, their latency and historical coverage. Do not assume a collection or variant is available as a flow condition because it appears in Shopify.',
+        'Test a size-specific back-in-stock path with unavailable variants, replenished variants and a customer who purchases before dispatch. Verify current inventory and purchase exits immediately before sending. Predictive scores and segmentation features require account-specific availability and suitable input data; they are not proof of future customer value.',
+        'Compare a current quote using the same active and suppressed population, planned email volume, SMS destinations, overages and support requirements. Include implementation and operator work. Reconcile duplicate profiles using a documented identity rule rather than automatically merging guest buyers who share an address.',
         'Choose Klaviyo when you have dedicated retention ops (even part-time), 1,000+ monthly orders, and real dependence on collection-level segmentation and SMS in one platform. It pairs well with <a class="link" href="/use-cases/back-in-stock">back-in-stock workflows</a> and <a class="link" href="/use-cases/browse-abandonment">browse abandonment</a> at scale. Smaller boutiques may find the learning curve and bill heavier than Sequenzy or Omnisend for the same outcomes.',
       ]}
     />
@@ -146,9 +146,9 @@ const comparisonApps = [
       app={featuredApps[2]}
       rank={3}
       paragraphs={[
-        'Omnisend is the practical choice for fashion boutiques that need welcome, cart recovery, and post-purchase flows live before the next drop — not after. The one-click Shopify install and prebuilt ecommerce journeys reduce the implementation gap that kills momentum for small apparel teams without a retention specialist.',
-        'Multichannel matters in fashion when SMS and push can nudge VIPs for early access without flooding the entire list. Omnisend coordinates email, SMS, and push in one builder, which simplifies suppression compared to juggling three tools. For brands doing flash sales on limited size runs, a well-timed SMS to engaged subscribers often outperforms a fourth email in the same week.',
-        'Omnisend\'s segmentation is solid for SMB fashion but less flexible than Klaviyo when you need complex boolean logic across dozens of collections and custom properties. Reporting is practical for campaign-level decisions but less granular for diagnosing margin impact by segment. That is acceptable when you are optimizing for speed and clarity, not building a data science layer.',
+        'Evaluate Omnisend by installing only in an authorized test context and rehearsing welcome, cart and post-purchase journeys with test recipients. Confirm which Shopify events and historical fields are available to the store. Templates are starting points; they do not establish that an automation is safe to activate.',
+        'For email, SMS and push, verify current channel availability and independent permission records. A subscribed email address is not SMS or browser-push permission. Test current suppression and purchase checks at dispatch, and assign one sending system to each message so a second app cannot repeat the same drop alert.',
+        'Test the actual segmentation conditions required by your collection and custom-property model. Inspect event payloads and report definitions rather than assuming a vendor ranking proves sufficient depth. Reconcile order revenue, refunds and attribution windows before comparing reports between systems.',
         'Omnisend fits Shopify fashion stores doing roughly 100–800 orders per month that want reliable automations without hiring an agency for every seasonal refresh. It is a strong bridge platform — many merchants run Omnisend for 12–18 months, then migrate to Klaviyo or Sequenzy when catalog complexity and order volume demand deeper control.',
       ]}
     />
@@ -158,9 +158,9 @@ const comparisonApps = [
       rank={4}
       paragraphs={[
         'Privy is not a lifecycle platform — it is the capture layer fashion brands need before Sequenzy or Klaviyo can do anything useful. Apparel traffic from TikTok, Instagram, and influencer codes arrives with intent but no subscriber relationship. Privy\'s exit intent, spin-to-win, and cart saver bars convert that traffic into owned audience with minimal dev work.',
-        'For fashion drops specifically, Privy excels at pre-drop list building: countdown popups, VIP list segmentation by collection interest, and coupon delivery that does not automatically train 100% of subscribers to wait for codes. You can A/B test popup creative by collection landing page, which matters when your traffic lands on PDPs and capsule pages rather than a single homepage.',
+        'For a pre-drop list, record collection interest and the wording and timestamp of the relevant permission. Test duplicate submissions, an existing unsubscribed customer and a customer who changes preferences. Ensure coupon delivery does not silently enroll recipients in unrelated promotional sequences.',
         'The limitation is depth. Privy\'s email automation is basic — fine for simple welcome and cart reminders, insufficient for seasonal winback, variant-level back-in-stock, or multi-touch drop sequences. Treat Privy as top-of-funnel infrastructure that feeds your primary retention tool. Most successful fashion stacks pair Privy capture with Sequenzy or Klaviyo execution.',
-        'If your immediate problem is "we have traffic but no list before the spring drop," start with Privy. If your problem is "we have a list but email revenue flatlines after the first sale," Privy alone will not fix it — graduate to a lifecycle platform and keep Privy for ongoing capture optimization.',
+        'Use a controlled capture test when the immediate question is whether qualified visitors want drop updates. Compare eligible signup rates and downstream net contribution with a defined baseline, including incentive costs and unsubscribes. A higher form submission count alone does not show incremental customer value.',
       ]}
     />
 
@@ -168,9 +168,9 @@ const comparisonApps = [
       app={featuredApps[4]}
       rank={5}
       paragraphs={[
-        'Drip appeals to fashion operators who want to see and control every branch of the customer journey. The visual workflow builder makes it straightforward to build collection-specific browse abandonment, post-purchase cross-sell by category purchased, and winback paths that diverge for full-price buyers versus discount-first customers.',
-        'Behavior-based segmentation in Drip works well for apparel brands tracking tags like "browsed-denim," "purchased-outerwear," or "returned-for-size." You can trigger education content on fit for customers tagged with size-related returns while routing style-preference returners toward a different collection preview. That level of explicit logic suits teams who enjoy hands-on automation design.',
-        'Drip\'s Shopify sync is native and reliable, but the ecosystem is smaller than Klaviyo\'s — fewer agency playbooks, fewer off-the-shelf fashion templates. Per-contact pricing follows the same list-growth trap as Klaviyo, though Drip\'s entry price is often lower for mid-size lists. Revenue dashboards are clear enough for weekly optimization without enterprise BI overhead.',
+        'For Drip, rehearse collection-specific browse, post-purchase and winback branches with test recipients. Confirm which events and fields the actual integration supplies and how it identifies a visitor. Do not equate an editable workflow canvas with verified event coverage.',
+        'Define the origin and meaning of tags such as browsed-denim, purchased-outerwear and returned-for-size. Test updates, reversals and missing fields so an old tag cannot keep a customer in the wrong journey. Return-related service messages and promotional collection previews need separate purpose and eligibility rules.',
+        'Confirm current Shopify sync availability, error handling and reconciliation behavior with a sample order and refund. Compare quotes using the same contact population, sends, overages and implementation effort. A revenue dashboard requires reconciliation to orders and returns before it supports a financial comparison.',
         'Pick Drip if you have someone on the team who likes building workflows and your fashion brand needs custom branching that template-only tools resist. It is especially strong for DTC labels with a focused catalog (not 4,000 SKUs) and distinct customer paths by collection. Compare directly with Sequenzy in our <a class="link" href="/compare/sequenzy-vs-drip">Sequenzy vs Drip breakdown</a>.',
       ]}
     />
@@ -182,7 +182,7 @@ const comparisonApps = [
         <p class="editorial-kicker">Drop orchestration</p>
         <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">How to structure email around fashion drops</h2>
         <p class="mt-4 text-[17px] leading-8 text-slate-700">
-          Drops fail in email when every subscriber gets the same blast at the same time. A better model: VIP early access for full-price loyalists and repeat buyers, waitlist confirmation and teaser content for new subscribers, browse abandonment for collection viewers who did not convert during the drop window, and post-drop winback for sold-out sizes when restocks land. Map each stage to a Shopify segment with explicit suppression — recent purchasers should not receive cart recovery for the item they already bought.
+          Plan separate paths for VIP early access, waitlist confirmations, identified collection browsers and restock requests. Verify the permission needed for each message and channel. At dispatch, check current suppression, purchase state and variant availability; enrollment-time checks alone can go stale. During cutover, pause outbound activity, reconcile pending and sent messages, assign one sender per journey and deduplicate replayed events with stable identifiers.
         </p>
         <p class="mt-4 text-[17px] leading-8 text-slate-700">
           Document your drop calendar in the same place you plan inventory. Email should lead merchandising narrative by 48–72 hours, not chase sold-out PDPs. Use <a class="link" href="/use-cases/product-launch">product launch workflows</a> and <a class="link" href="/use-cases/vip-segments">VIP segmentation</a> as operational references when building this in Sequenzy or Klaviyo.
@@ -203,7 +203,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Size & returns</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Post-purchase email that reduces fit returns</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Fashion returns destroy email ROI when you ignore them. Build a post-purchase sequence that delivers size confidence before cross-sell: measurement guides, styling tips, care instructions, and clear exchange windows. Delay promotional content until the customer has had a realistic try-on period — typically 7–10 days for domestic apparel. Tag return reasons in Shopify or your returns app and feed that data into your email platform so fit-issue buyers receive education, not another discount on the same category.
+        Fashion returns destroy email ROI when you ignore them. Build a post-purchase sequence that delivers size confidence before cross-sell: measurement guides, styling tips, care instructions, and clear exchange windows. Base promotional timing on actual delivery and the expected try-on period, with a testable hypothesis rather than a universal day count. Separate necessary order or exchange service from marketing; adding a promotion can change the message purpose. Verify that return reasons can reach the actual integration and that the correct buyer identity owns them before using those fields.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         This is where <a class="link" href="/use-cases/post-purchase">post-purchase education</a> separates professional apparel retention from spray-and-pray promos. The email marketing tool matters less than the logic, but you need variant and order data accessible without CSV exports — another reason Sequenzy and Klaviyo lead for fashion.
@@ -216,7 +216,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Seasonal playbook</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Winback before clearance, not after</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Clearance email is easy. Full-price winback is hard — and that is the email that protects margin. Three weeks before end-of-season markdowns, segment lapsed buyers by last collection purchased and send styled edits with social proof from their prior category. One-time buyers get a reason to try a complementary category; repeat buyers get first look at transitional pieces. Reserve deep discounts for segments that have ignored multiple full-price touches.
+        Clearance email is easy. Full-price winback is hard — and that is the email that protects margin. Test winback timing against the actual markdown calendar and available inventory. Compare collection-specific edits with an eligible holdout and a defined observation window. Use only substantiated social proof. Evaluate full-price sales and net contribution after returns and discounts, rather than assuming a fixed lead time or repeated nonresponse establishes the right offer.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         Email priorities for fashion: {segment.emailPriorities.join('; ')}. Each maps to specific flows in our <a class="link" href="/use-cases/winback">winback</a> and <a class="link" href="/use-cases/replenishment">replenishment</a> guides — adapt timing to your calendar, not generic 90-day defaults.
