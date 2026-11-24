@@ -35,7 +35,7 @@ const comparisonApps = [
         Email design for Shopify is product merchandising in a 600px column — not a miniature landing page. Dynamic product blocks must pull live price and inventory, CTAs must survive thumb reach on iPhone Mail, and editorial prose must render when images are blocked. The right app pairs Shopify catalog sync with templates that default mobile-first, not desktop mockups shrunk after the fact.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This playbook ranks apps for {uc.job}. We evaluated dynamic product rendering, mobile QA workflows, accessibility defaults, and whether design systems survive lifecycle volume — not drag-drop novelty.
+        This playbook ranks apps for {uc.job}. Use dynamic product rendering, mobile QA workflows, accessibility defaults, and maintainability at lifecycle volume as evaluation criteria. No observed platform test is documented here.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -60,7 +60,7 @@ const comparisonApps = [
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-slate-950">Three email design merchant scenarios</h2>
       <p>
-        <strong>Scenario A — Fashion DTC, variant imagery.</strong> Klaviyo dynamic blocks pulled size-specific images in cart recovery — mobile click rate up 27% versus static generic product shot. Single-column template enforced across all flows.
+        <strong>Scenario A — Fashion DTC, variant imagery.</strong> Illustrative test: compare verified variant imagery with a generic product shot in cart recovery using a single-column template. Randomize eligible recipients and report click and conversion uncertainty; no observed 27% lift is established here.
       </p>
       <p>
         <strong>Scenario B — Supplement brand, compliance copy.</strong> Sequenzy post-purchase template with fixed education block above single product CTA — legal review once, reused across SKUs via metafield insert. Complaint rate on design clutter dropped.
@@ -123,7 +123,7 @@ const comparisonApps = [
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Klaviyo design power is dynamic product infrastructure — variant images, collection grids, price drop callouts from live catalog.',
       'Template library and agency marketplace accelerate seasonal redesigns — fashion and beauty benefit most.',
-      'Flow-level template testing isolates design impact on revenue per recipient — not just click vanity.',
+      'Randomized template testing can estimate design impact on revenue per eligible recipient when timing, audience and offers match; platform attribution alone does not establish causal lift.',
       'Learning curve steep for non-designers — powerful blocks require training to avoid mobile-broken grids.',
     ]} />
 
@@ -181,10 +181,10 @@ const comparisonApps = [
       <p class="editorial-kicker">Accessibility</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Design for image-off and screen readers</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Meaningful alt text on product images — "Blue linen blazer, size M" not "product image." Semantic heading order in HTML templates. Sufficient contrast on CTA buttons. Link text descriptive — "Shop the blazer" not "click here." Accessibility reduces complaints and expands reachable audience; also improves rendering when images blocked.
+        Meaningful alt text on product images — "Blue linen blazer, size M" not "product image." Semantic heading order in HTML templates. Sufficient contrast on CTA buttons. Link text descriptive — "Shop the blazer" not "click here." These checks support access when images are blocked; complaint-rate improvements require measurement rather than assumption.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Plain-text version manually edited for key campaigns — auto-generated plain text often strips product names. <a class="link" href="/use-cases/deliverability">Deliverability</a> benefits from balanced text-to-image ratio.
+        Plain-text version manually edited for key campaigns — auto-generated plain text often strips product names. <a class="link" href="/use-cases/deliverability">Deliverability</a> depends on permission, reputation and message practices; no universal text-to-image ratio guarantees inbox placement.
       </p>
     </div>
   </section>
@@ -204,7 +204,7 @@ const comparisonApps = [
       <h2 class="font-serif text-3xl font-black text-slate-950">Quarterly design system review</h2>
       <p>Mobile click rate by template family — single-product versus grid promo. Retire underperforming layouts. Dark mode spot check on top three templates after iOS updates.</p>
       <p>Brand consistency audit across flows — header, footer, CTA match. New team members should not invent cart template from scratch.</p>
-      <p>Accessibility pass on hero campaigns before <a class="link" href="/use-cases/black-friday">BFCM</a> — alt text and contrast failures spike complaints under volume.</p>
+      <p>Accessibility pass on hero campaigns before <a class="link" href="/use-cases/black-friday">BFCM</a> — check alt text and contrast under expected campaign conditions without assuming a measured complaint effect.</p>
       <p>Dark mode logos need dedicated asset variants — test every major template refresh on iOS dark mode before peak send. Broken logo on dark background reads as phishing to trained customers.</p>
     </div>
   </section>
@@ -221,9 +221,9 @@ const comparisonApps = [
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three email design execution scenarios</h2>
-      <p><strong>Scenario A — Image-off fallback.</strong> Cart template relied on hero PNG; forty-one percent mobile opens image-off. Added live text price and CTA above fold — recovered clicks without redesigning brand system.</p>
-      <p><strong>Scenario B — Module reuse gone wrong.</strong> Promo header module pasted into post-purchase education flow — customers got sale banner after buying full price. Module library now tags lifecycle-safe versus promo-only blocks.</p>
-      <p><strong>Scenario C — Dark mode breakage.</strong> Navy background logo invisible in Apple Mail dark mode — swapped to transparent PNG plus light border; complaint rate on branded templates dropped.</p>
+      <p><strong>Scenario A — Image-off fallback.</strong> Illustrative QA case: a cart template relies on a hero PNG. Test with images blocked and add live text price and CTA where needed; measure clicks with a randomized comparison rather than invent an image-off share or recovery result.</p>
+      <p><strong>Scenario B — Module reuse gone wrong.</strong> Illustrative failure: a promo header pasted into post-purchase education could show a sale banner after a full-price purchase. Tag library modules as lifecycle-safe or promo-only and test the rendered branch before enabling it.</p>
+      <p><strong>Scenario C — Dark mode breakage.</strong> Illustrative QA case: test a navy logo in Apple Mail dark mode and compare a transparent PNG with a light border across supported clients. Verify legibility; no complaint-rate reduction is documented.</p>
     </div>
   </section>
   <section class="container py-12">
@@ -239,7 +239,7 @@ const comparisonApps = [
     <div class="card">
       <p class="editorial-kicker">Execution checklist</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Ship email design without collision bugs</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Define template owner, module versions, and approval path before scaling beyond three flows. Product-led layouts fail when promo modules leak into transactional paths.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Define template owner, module versions, and approval path before scaling beyond three flows. Keep promo modules out of transactional paths. Recheck current purpose-specific channel permission, withdrawal, suppression and purchase state at dispatch; a template change cannot authorize a marketing send. Assign queue ownership, cancel stale jobs and deduplicate replayed events before enabling revised flows.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Send test to Gmail, Yahoo, and Outlook seed accounts on real devices — seed tools miss font rendering quirks.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Archive HTML export when major template changes — rollback faster than rebuilding from builder history.</p>
     </div>
