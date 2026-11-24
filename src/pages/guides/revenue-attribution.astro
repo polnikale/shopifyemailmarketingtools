@@ -41,25 +41,19 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
     <TldrBox
       title="Attribution hierarchy"
       picks={[
-        { label: 'Gold', tool: 'Holdout tests', reason: '5–10% random exclusion from flow — true incrementality signal.' },
-        { label: 'Silver', tool: 'Margin-adjusted revenue', reason: 'Attributed orders minus discount depth and COGS — finance-aligned.' },
+        { label: 'Gold', tool: 'Holdout tests', reason: 'Randomized assignment with a predefined outcome, sample plan and uncertainty estimate.' },
+        { label: 'Silver', tool: 'Margin-adjusted revenue', reason: 'Net revenue less COGS and matched all-in costs; do not subtract discounts twice.' },
         { label: 'Bronze', tool: 'UTM + flow comparison', reason: 'Relative performance welcome vs cart — not absolute ROI claims.' },
-        { label: 'Avoid', tool: 'Default 5-day last-click', reason: 'Over-credits recovery flows and post-purchase cross-sell.' },
+        { label: 'Avoid', tool: 'Undocumented credit windows', reason: 'Declare attribution rules and distinguish credit from causal lift.' },
         { label: 'Best reporting', tool: 'Klaviyo + discipline', reason: 'Deep flow analytics when paired with holdout and margin review — Sequenzy for lean per-flow revenue tracking.' },
       ]}
     />
 
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-slate-950">Three attribution illusions — corrected</h2>
-      <p>
-        <strong>Illusion A — Cart recovery $180k quarterly attributed.</strong> Holdout test: 8% random cart abandoners excluded from flow. Excluded cohort converted 11.2% within 7 days; sent cohort 13.8%. True incremental lift 2.6 points, not 13.8% gross. Adjusted incremental revenue roughly $34k — still valuable, not $180k story.
-      </p>
-      <p>
-        <strong>Illusion B — Winback banner quarter.</strong> Attributed $92k from lapsed segment. 41% of orders used stacked discount; average margin 8% below full-price baseline. 22% of attributed orders were subscription renewals that would have auto-charged. Finance-adjusted contribution roughly half dashboard number.
-      </p>
-      <p>
-        <strong>Illusion C — Post-purchase cross-sell hero.</strong> Email two product recommendation credited $48k. 68% of clickers had browsed recommended SKU before order — email accelerated timing, not demand creation. Holdout showed modest incrementality; kept flow for CX value, stopped reporting as growth lever.
-      </p>
+      <p><strong>Illusion A — Illustrative cart recovery arithmetic.</strong> If randomized treatment and control groups convert at 13.8% and 11.2%, the observed difference is 2.6 percentage points. This alone cannot establish $34k incremental revenue: cohort sizes, revenue per assigned customer, refunds, uncertainty and the observation window are missing. These figures are an illustration, not a field test.</p>
+      <p><strong>Illusion B — Illustrative winback audit.</strong> A dashboard total can include discounted orders and automatic subscription renewals. Reconcile stable order IDs, net refunds and apply a declared treatment of renewals. Discounted contribution and causal lift require separate calculations; no merchant outcome is established here.</p>
+      <p><strong>Illusion C — Illustrative post-purchase audit.</strong> Prior browsing and later purchase do not show whether an email created demand or accelerated timing. Predefine the business outcome and randomized comparison before claiming growth. Customer-experience value can be assessed separately from revenue incrementality.</p>
     </div>
 
     <div class="ledger-card mb-12">
@@ -67,12 +61,12 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">What retention lead sends finance</h2>
       <ul class="mt-6 space-y-3">
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">→</span>Per-flow attributed revenue (ESP default) — labeled "directional"</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">→</span>Per-flow margin-adjusted revenue — discount and COGS applied</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">→</span>Per-flow margin-adjusted revenue — net discounts/refunds once, then COGS and matched all-in costs</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">→</span>Revenue per send and per recipient — efficiency metric</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">→</span>Holdout test results if running — incremental lift %</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">→</span>Holdout test results if running — assigned cohort denominators, effect estimates and uncertainty</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">→</span>Full-price order rate trend among repeat buyers</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">→</span>Unsubscribe and complaint rate per flow — list health cost</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">→</span>Platform cost — ESP, SMS, capture tools — for net contribution</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">→</span>All-in cost — ESP, SMS segments/carrier fees, capture tools, add-ons, migration and operator time — for net contribution</li>
       </ul>
     </div>
 
@@ -105,11 +99,11 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
     <ToolReview
       app={featuredApps[1]}
       rank={2}
-      badge="Best analytics depth"
+      badge="Validate reporting scope"
       paragraphs={[
-        'Klaviyo benchmark reporting, flow comparison, segment revenue, predictive CLV integration — deepest native Shopify attribution. Still last-click biased — holdout tests still required for incrementality claims.',
-        'Shopify plus Klaviyo attributed revenue in Admin when integration complete — useful cross-check, same methodology limits.',
-        'Flow A/B revenue comparison mature — use for optimization within flow, not platform ROI proof alone.',
+        'For Klaviyo, verify current plan reporting, attribution settings, exports and required order fields. A platform ranking or dashboard credit does not establish causal lift.',
+        'Reconcile Klaviyo exports with Shopify order IDs and documented revenue definitions; verify integration coverage rather than assuming matching dashboards.',
+        'A randomized flow variant comparison answers the declared variant question; it does not by itself estimate the value of sending versus not sending.',
       ]}
     />
 
@@ -117,7 +111,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
       app={featuredApps[2]}
       rank={3}
       paragraphs={[
-        'Drip revenue dashboard clear per workflow — good for visual flow shops tracking branch performance. Export CSV for margin adjustment in spreadsheet.',
+        'For Drip, verify workflow-level export fields and attribution settings using representative orders, including partial refunds and branch changes. Confirm the current plan supports the required reconciliation.',
       ]}
     />
 
@@ -125,7 +119,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
       app={featuredApps[3]}
       rank={4}
       paragraphs={[
-        'Omnisend revenue per message adequate for SMB. Less granular segment attribution than Klaviyo — acceptable when flow count under ten.',
+        'For Omnisend, verify message and segment reporting against required export fields. Flow count alone cannot establish reporting adequacy or relative depth.',
       ]}
     />
 
@@ -133,7 +127,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
       app={featuredApps[4]}
       rank={5}
       paragraphs={[
-        'Yotpo attribution spans email, SMS, reviews, loyalty — consolidation value when multiple modules active. Complexity increases double-count risk across touchpoints — define primary credit rules.',
+        'Treat legacy Yotpo Email/SMS records as a migration and historical reconciliation checkpoint following the announced December 31, 2025 deprecation. Continuing Reviews and Loyalty products are separate; verify their current export scope and avoid double-counting orders across retained systems.',
       ]}
     />
   </section>
@@ -146,7 +140,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
         <li><strong>Dashboard to board.</strong> ESP attributed revenue as finance KPI without margin adjustment.</li>
         <li><strong>No holdout ever.</strong> Years of flows, zero incrementality tests — optimization on noise.</li>
         <li><strong>Subscription in winback.</strong> Renewal orders inflate winback credit.</li>
-        <li><strong>Channel double-count.</strong> Email and SMS both claim same order without UTM dedup.</li>
+        <li><strong>Channel double-count.</strong> Email and SMS both claim the same order; UTMs alone cannot deduplicate it. Reconcile stable order IDs under declared credit rules.</li>
         <li><strong>Window gaming.</strong> Extending attribution window to 14 days to inflate quarterly numbers.</li>
       </ul>
     </div>
@@ -154,34 +148,22 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
 
   <section class="container py-12">
     <div class="prose-shopify">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Flow-specific attribution windows — conservative defaults</h2>
-      <p>
-        Default ESP windows over-credit long consideration cycles. Use shorter windows for high-intent flows, longer only where justified. <strong>Cart recovery:</strong> 24–48 hour click window — customer was mid-purchase. <strong>Welcome:</strong> 7 days for first purchase attribution; exclude if customer purchased from paid social same session. <strong>Post-purchase cross-sell:</strong> 14 days but tag orders where recommended SKU was already in browse history — directional only. <strong>Winback:</strong> 7 days; exclude subscription renewals and wholesale reorders by tag. <strong>Replenishment:</strong> 3 days — timing-sensitive consumable logic.
-      </p>
-      <p>
-        Document windows in ops wiki alongside flow logic. When finance asks why Q3 winback attributed revenue dropped after window change, you have an answer that is methodology, not performance collapse. A home fragrance brand shortened cart window from 7 days to 48 hours — attributed cart revenue fell 31% but incremental holdout lift unchanged. They were reporting timing credit, not causation.
-      </p>
+      <h2 class="font-serif text-4xl font-black text-slate-950">Flow-specific attribution windows — declared assumptions</h2>
+      <p>Choose and document credit windows for each flow before comparing periods. Cart, welcome, cross-sell, winback and replenishment can have different purchase cycles; justify windows from the decision being measured and inspect sensitivity to alternatives. Declare treatment of subscription renewals, wholesale orders and overlapping channels. No universal 24-hour, 7-day or 14-day window establishes causal impact.</p>
+      <p>Document window and model changes alongside flow logic. An illustrative shortening of a cart credit window can lower attributed revenue without changing orders or causal impact. Report the methodology break separately from performance; no observed home-fragrance merchant result is supplied here.</p>
 
       <h2 class="font-serif text-4xl font-black text-slate-950">Shopify order tag reconciliation</h2>
-      <p>
-        ESP attributed revenue should reconcile to Shopify orders with matching UTM or ESP order tags. Weekly export: ESP attributed orders, Shopify orders with utm_source matching ESP, intersection count, delta explanation. Common deltas: guest checkout attribution lag, phone orders without UTM, subscription renewals tagged incorrectly, wholesale orders in DTC flows, partial refunds not netted in ESP dashboard.
-      </p>
+      <p>Reconcile ESP exports to Shopify using stable order IDs, currency, refund state and a declared revenue definition. UTMs and order tags supply context but may be absent or inconsistent. Record unmatched orders and delta explanations, including guest checkout, phone orders, renewals, wholesale purchases and partial refunds.</p>
       <p>
         Tag every flow link consistently — Klaviyo auto-UTM plus manual verification on button blocks; Sequenzy campaign slugs mirrored in Shopify analytics. Finance spreadsheet columns: order ID, gross revenue, discount amount, COGS if available, ESP attributed Y/N, channel (email/SMS), flow name. Monthly review with retention lead and finance — 30 minutes prevents board-level attribution arguments.
       </p>
 
       <h2 class="font-serif text-4xl font-black text-slate-950">Multi-touch deduplication rules</h2>
-      <p>
-        When email and SMS both run cart recovery, define primary credit: first click within window wins; if SMS and email click same session, credit channel of first open. Postscript and Klaviyo do not deduplicate automatically — spreadsheet rules or BI layer required. Same for Yotpo loyalty email plus Klaviyo promotional — loyalty redemption orders should not credit winback flow because customer clicked winback email then used points.
-      </p>
-      <p>
-        Subscription renewals are the silent attribution inflator. Exclude Recharge/ Skio active subscribers from winback and replenishment attribution exports. Tag renewal orders in Shopify; filter ESP reports before monthly leadership review. One skincare brand discovered 19% of winback attributed revenue was auto-renewals — board presentation corrected overnight.
-      </p>
+      <p>Define one reporting credit rule when email and SMS overlap, then deduplicate orders by stable order ID. First click or another declared model allocates credit; it does not prove causation. Opens are unreliable identity and timing signals. Verify each integration rather than assuming automatic cross-vendor deduplication. Keep loyalty redemption and promotional touchpoints visible without counting the same order twice.</p>
+      <p>Identify automatic renewal orders and current subscription state before interpreting winback results. Exclude or report renewals separately according to the declared outcome; do not remove every subscriber or all of their genuinely new purchases indiscriminately. This is a proposed reconciliation procedure, not a reported skincare-brand finding.</p>
 
       <h2 class="font-serif text-4xl font-black text-slate-950">Profit per send — the metric finance actually wants</h2>
-      <p>
-        Revenue per send is directionally useful; profit per send is decision-grade. Formula: (attributed revenue − discounts − COGS − allocated ESP/SMS cost) ÷ sends. Cart recovery with 22% attributed revenue and 18% average discount on $45 AOV may be negative profit per send at scale. Welcome with no discount and higher first-purchase rate may beat cart on profit despite lower gross attribution.
-      </p>
+      <p>Define attributed contribution per send as (net attributed revenue after discounts and refunds once − COGS − allocated all-in costs) ÷ actual sends. Include SMS segments/carrier fees, add-ons, migration and operator time on the same period and allocation basis. For example, $40 already net of discount less $25 COGS and $3 allocated costs yields $12 contribution, not another discount subtraction. This remains attributed contribution, not causal profit. For an incrementality test compare net contribution per randomized eligible customer across assigned groups, including non-buyers.</p>
       <p>
         Rank flows by profit per send quarterly; reallocate creative and ops hours to positive-contribution flows. Kill or redesign flows negative three consecutive months unless strategic (e.g., post-purchase education for CX). Sequenzy pay-per-email makes send cost visible; Klaviyo requires plan cost allocation by send volume estimate.
       </p>
@@ -190,7 +172,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
 
   <section class="container py-12">
     <div class="prose-shopify">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Holdout test playbook — 30-day minimum</h2>
+      <h2 class="font-serif text-4xl font-black text-slate-950">Holdout test playbook — design before duration</h2>
       <p>
         Pick one flow with stable volume — cart recovery ideal. Create random 8% holdout segment in Klaviyo or Sequenzy. Exclude from flow sends 30 days. Track orders within 7-day window both cohorts. Incremental lift = sent conversion minus holdout conversion. Run quarterly rotating across welcome, cart, winback. Document results in ops wiki; adjust flow investment by true lift not gross attribution.
       </p>

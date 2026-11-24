@@ -24,7 +24,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'sendlane', 'omnisend', 'brevo'].ma
       <p class="editorial-kicker mt-6">Migration playbook</p>
       <h1 class="hero-title mt-5 max-w-5xl">Migrate Shopify email platforms without burning the list</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        ESP migration is the highest-risk moment in a Shopify retention program. Lists import wrong, warmup gets skipped, suppression logic does not translate, and six weeks later open rates are half what they were. This playbook covers phased cutover, hygiene before export, parallel flow testing, warmup discipline, and acceptance criteria — the operational work vendors gloss over in "one-click Shopify sync" marketing.
+        ESP migration can disrupt a Shopify retention program when consent, queued work, sender ownership or suppression logic does not translate. This playbook covers phased cutover, hygiene before export, parallel flow testing, warmup discipline, and acceptance criteria — the operational work vendors gloss over in "one-click Shopify sync" marketing.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Sequenzy migrations often motivated by pay-per-email economics from Klaviyo profile bloat. Klaviyo migrations often from Mailchimp or Shopify Email hitting automation ceilings. Omnisend migrations usually from collision complexity at scale. Direction matters — each path has different taxonomy and suppression rebuild work.
@@ -42,23 +42,23 @@ const featuredApps = ['sequenzy', 'klaviyo', 'sendlane', 'omnisend', 'brevo'].ma
       title="Migration phases"
       picks={[
         { label: 'Phase 0', tool: 'Hygiene + export', reason: 'Clean list, document flows, export performance baseline — before new platform sees data.' },
-        { label: 'Phase 1', tool: 'Transactional + post-purchase', reason: 'Lowest collision risk, highest order protection — first flows on new ESP.' },
-        { label: 'Phase 2', tool: 'Parallel promotional', reason: 'Welcome and cart run dual-stack two weeks — compare suppression behavior.' },
-        { label: 'Phase 3', tool: 'Cutover + sunset', reason: 'Disable incumbent automations, keep read-only 30 days for attribution comparison.' },
+        { label: 'Phase 1', tool: 'Transactional + post-purchase', reason: 'Confirm order-notification ownership and separate service messages from promotional post-purchase sends.' },
+        { label: 'Phase 2', tool: 'Paused promotional cutover', reason: 'Test without live dual-stack sending; reconcile queued work, then transfer one flow owner at a time.' },
+        { label: 'Phase 3', tool: 'Cutover + sunset', reason: 'Disable incumbent senders and reconcile retries; retain read-only evidence under the retention policy.' },
         { label: 'Best economics move', tool: 'Sequenzy', reason: 'Pay-per-email migration from profile-priced Klaviyo when engaged ratio is low.' },
       ]}
     />
 
     <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Three migration outcomes — good, bad, recoverable</h2>
+      <h2 class="font-serif text-4xl font-black text-slate-950">Three migration scenarios — illustrative, not observed results</h2>
       <p>
         <strong>Good — Coffee subscription, Mailchimp to Sequenzy, Q2 migration.</strong> Hygiene removed 38% inactive profiles before import. Post-purchase live week two on Sequenzy; Mailchimp winback paused. Welcome parallel-tested week four. Warmup on subdomain over 18 days. Open rates within 3% of baseline at cutover. Profile economics dropped 52% at equivalent send volume.
       </p>
       <p>
-        <strong>Bad — Beauty brand, Klaviyo to Omnisend, October migration.</strong> Full list import including non-openers. All automations enabled day one. BFCM blast week three on cold subdomain. Gmail promotions tab spike; spam complaints 0.08%. Took eleven weeks to recover — cost exceeded two years of Omnisend savings versus staying on Klaviyo through Q4.
+        <strong>Bad — Beauty brand, Klaviyo to Omnisend, October migration.</strong> Illustrative failure: importing everyone as marketable and enabling every automation during peak trading can create duplicate sends and permission errors. A Promotions-tab placement is not evidence of spam placement. Pause affected work and investigate receiver signals, queue history and eligibility; no recovery duration or savings outcome is established here.
       </p>
       <p>
-        <strong>Recoverable — Home goods, Klaviyo to Klaviyo agency rebuild.</strong> Same platform but flow spaghetti unmaintainable. Export segments, rebuild ten core flows on clean architecture with collision matrix. Parallel run six weeks. Revenue stable — migration type is logic reset, not vendor change. Deliverability unaffected.
+        <strong>Recoverable — Home goods, Klaviyo to Klaviyo agency rebuild.</strong> Illustrative logic reset: export segment definitions and rebuild ten core flows with a collision matrix. Exercise test identities while live ownership stays with one sender. Pause, reconcile scheduled sends and retries, then enable the replacement. Revenue and deliverability outcomes require measurement.
       </p>
     </div>
 
@@ -68,8 +68,8 @@ const featuredApps = ['sequenzy', 'klaviyo', 'sendlane', 'omnisend', 'brevo'].ma
       <ul class="mt-6 space-y-3">
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Inventory all live automations with screenshots of trigger and exclusion logic</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Export 90-day flow revenue CSV from incumbent</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Define engaged segment: opened or purchased last 90 days minimum for initial warmup</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Remove hard bounces, complainers, 12-month non-openers from export file</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Define an eligible initial cohort using current purpose/channel permission and reliable recent activity; opens alone are not permission or reliable engagement</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Export suppression and consent evidence separately from sendable contacts; preserve withdrawals, complaints and hard bounces so imports cannot reactivate them</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Map tag taxonomy — old tag name to new segment definition table</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Confirm migration window not Q4 peak</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Dedicated sending domain configured on new platform</li>
@@ -79,14 +79,14 @@ const featuredApps = ['sequenzy', 'klaviyo', 'sendlane', 'omnisend', 'brevo'].ma
     </div>
 
     <div class="ledger-card mb-12">
-      <p class="editorial-kicker">14-day warmup schedule</p>
+      <p class="editorial-kicker">Readiness-based ramp</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">New domain ramp</h2>
       <div class="mt-6 space-y-4 text-[17px] leading-8 text-slate-700">
-        <p><strong>Days 1–3:</strong> Transactional only — order confirmation paths if applicable, post-purchase email one to purchasers last 7 days. Volume cap 500/day engaged profiles.</p>
-        <p><strong>Days 4–7:</strong> Add post-purchase full sequence. Expand to purchasers last 30 days. Volume cap 2,000/day. Monitor Gmail Postmaster and Microsoft SNDS daily.</p>
-        <p><strong>Days 8–10:</strong> Welcome series to new subscribers only — not full list blast. No promotional campaigns yet.</p>
-        <p><strong>Days 11–14:</strong> Cart recovery to engaged abandoners. Compare placement to incumbent parallel sends. Spam complaint rate must stay below 0.03%.</p>
-        <p><strong>Day 15+:</strong> Gradual promotional ramp. Full cutover when open rate within 5% of baseline for three consecutive sends.</p>
+        <p><strong>Ownership:</strong> Identify Shopify and app senders for order notifications before moving anything. Keep service-message eligibility separate from promotional post-purchase permission; confirm authentication and test identities first.</p>
+        <p><strong>Initial cohort:</strong> Start with an eligible, recently active cohort and volumes appropriate to established sending history and receiver guidance. Monitor available receiver reputation and complaint signals; no universal daily cap proves safety.</p>
+        <p><strong>Welcome:</strong> Verify purpose-specific opt-in evidence, current withdrawal state and recent-purchase exclusions at dispatch. Test delayed events and retries without sending duplicate live messages.</p>
+        <p><strong>Cart:</strong> Pause the old recovery sender, reconcile queued messages, then enable the destination only after current purchase/refund/subscription/inventory and permission checks pass. Deduplicate replayed events using stable event and order identities.</p>
+        <p><strong>Expansion:</strong> Expand only when receiver signals, suppression tests and operational rollback checks support it. Open-rate similarity is not acceptance evidence. Record queue/sender ownership and stop conditions for each flow.</p>
       </div>
     </div>
   </section>
@@ -111,7 +111,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'sendlane', 'omnisend', 'brevo'].ma
       app={featuredApps[1]}
       rank={2}
       paragraphs={[
-        'Klaviyo migration target when leaving Mailchimp, Shopify Email, or Brevo for data depth. Shopify native sync is migration advantage — orders and catalog populate automatically. Segment rebuild is migration cost: plan two weeks taxonomy design.',
+        'For a Klaviyo migration, validate required Shopify order and catalog fields, historical backfill and segment definitions against the current connector. Estimate taxonomy work from the actual mappings rather than a fixed two-week promise.',
         'Import Mailchimp tags as Klaviyo custom properties — do not assume group names become usable segments without transformation rules. Historical engagement does not always map; default to Shopify order data as source of truth.',
         'Klaviyo migration from another Klaviyo instance — agency handoff scenario — requires flow audit export. Disable duplicate flows before enable new; double sends destroy trust faster than migration delay.',
       ]}
@@ -121,7 +121,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'sendlane', 'omnisend', 'brevo'].ma
       app={featuredApps[2]}
       rank={3}
       paragraphs={[
-        'Sendlane migration support fits brands with 8,000+ orders/month and internal team too small for self-serve cutover. Guided migration includes flow recreation and warmup coaching — premium priced but avoids bad October migration outcome.',
+        'For Sendlane, obtain written migration scope, ownership, exclusions and support response commitments. Test the required flow recreation and event mappings; order volume alone does not establish fit or a guaranteed outcome.',
         'Evaluate Sendlane when migration complexity exceeds team capacity and Sequenzy self-serve rebuild is not realistic timeline. Not for sub-2,000 order stores — economics do not justify guided package.',
       ]}
     />
@@ -130,8 +130,8 @@ const featuredApps = ['sequenzy', 'klaviyo', 'sendlane', 'omnisend', 'brevo'].ma
       app={featuredApps[3]}
       rank={4}
       paragraphs={[
-        'Omnisend migration from Shopify Email or Privy is lowest friction — similar SMB automation model, prebuilt templates map roughly. Migration risk low for stores under 3,000 orders/month.',
-        'Omnisend migration from Klaviyo at scale is downgrade path — accept segmentation simplification. Export only segments you can express in Omnisend builder; archive complex Klaviyo RFM models as read-only reference.',
+        'For Omnisend, compare actual source triggers, exclusions and templates with the destination before estimating migration effort. A smaller order count does not remove permission, queue or duplicate-send risk.',
+        'For a Klaviyo-to-Omnisend evaluation, test each required segment against current plan capabilities and representative data. Preserve source definitions and document any unsupported logic before deciding whether the tradeoff is acceptable.',
       ]}
     />
 
@@ -139,8 +139,8 @@ const featuredApps = ['sequenzy', 'klaviyo', 'sendlane', 'omnisend', 'brevo'].ma
       app={featuredApps[4]}
       rank={5}
       paragraphs={[
-        'Brevo migration path for cost-sensitive merchants leaving expensive incumbents with light automation needs. Shopify depth is thinner — migration acceptance criteria should lower lifecycle complexity expectations.',
-        'Good for broadcast-heavy stores migrating from Mailchimp with minimal flow count. Not recommended migration target when cart collision and replenishment logic is revenue-critical.',
+        'For Brevo, validate Shopify event coverage, historical imports, required exclusions and current plan limits. Keep the same business acceptance requirements when comparing vendors; document gaps instead of lowering the criteria.',
+        'For a broadcast-heavy migration, compare equivalent contact and send volumes alongside SMS segments, carrier fees, add-ons, migration work and operator time. Validate cart collision and replenishment requirements explicitly if those flows matter.',
       ]}
     />
   </section>
@@ -150,11 +150,11 @@ const featuredApps = ['sequenzy', 'klaviyo', 'sendlane', 'omnisend', 'brevo'].ma
       <p class="editorial-kicker">Common mistakes</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Migration failures</h2>
       <ul class="mt-6 space-y-4 text-[17px] leading-8 text-slate-700">
-        <li><strong>Big-bang cutover.</strong> Disabling all incumbent flows Friday, enabling all new flows Monday. Collision and double-send incidents guaranteed.</li>
+        <li><strong>Big-bang cutover.</strong> Disabling all incumbent flows Friday, enabling all new flows Monday. This can leave queued work and retries active on both platforms.</li>
         <li><strong>Dirty list import.</strong> "Import everyone to hit tier minimum" poisons reputation. Engaged-first warmup exists for a reason.</li>
         <li><strong>Suppression amnesia.</strong> Rebuilding welcome and cart without collision matrix. Week-one migration sends three discounts to same customer.</li>
-        <li><strong>Q4 migration.</strong> No warmup window during peak promotional calendar. Eleven-week recovery per our beauty brand scenario.</li>
-        <li><strong>Cancel before compare.</strong> Terminating incumbent before 30-day parallel attribution comparison. Cannot prove migration success or failure with data.</li>
+        <li><strong>Q4 migration.</strong> No warmup window during peak promotional calendar. The illustrative beauty scenario establishes no observed recovery period.</li>
+        <li><strong>Cancel before compare.</strong> Terminating the incumbent before retaining historical evidence and reconciling its queue removes useful audit context. Attribution comparisons alone cannot prove causal migration lift.</li>
       </ul>
     </div>
   </section>
@@ -163,7 +163,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'sendlane', 'omnisend', 'brevo'].ma
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-slate-950">Acceptance criteria — migration is done when</h2>
       <p>
-        Post-purchase and cart flows match or exceed incumbent revenue per send at day 30. Open rate within 5% of baseline. Spam complaints below 0.03%. Zero collision incidents in staff testing and first 1,000 live sends. Suppression logic documented in Notion or ops wiki. Incumbent account read-only sunset, not deleted — historical export retained.
+        Accept the cutover against documented test cases: permission and suppression evidence survives import; current state is checked at dispatch; scheduled work and retries have one owner; replayed events cannot duplicate sends; and rollback is rehearsed. Monitor receiver-specific requirements and investigate complaints. Retain historical exports under a defined retention policy. Compare revenue using declared attribution and matched all-in costs; a calendar date or open-rate threshold cannot certify success.
       </p>
       <p>
         Read <a class="link" href="/guides/implementation-plan">implementation plan</a> for post-migration rollout of remaining flows. Read <a class="link" href="/guides/consent-compliance">consent compliance</a> if re-permission campaign included in hygiene phase.
@@ -182,27 +182,27 @@ const featuredApps = ['sequenzy', 'klaviyo', 'sendlane', 'omnisend', 'brevo'].ma
   <section class="container py-12">
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
-      <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three migration cutovers that stuck</h2>
-      <p><strong>Scenario A — Mailchimp to Klaviyo, $54k/mo candles.</strong> Sunset forty-one percent inactive before import; journeys rebuilt from scratch — no Customer Journey import. Parallel cart test ran ten days; Mailchimp hard-paused before Klaviyo cart enabled. Browse abandonment added month three — incremental recovery covered Klaviyo premium by week six.</p>
+      <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three illustrative cutover planning cases</h2>
+      <p><strong>Scenario A — Mailchimp to Klaviyo, candles.</strong> Proposed exercise: preserve suppression evidence, map journey triggers and rebuild only supported logic. Test cart events with non-sending identities; hard-pause Mailchimp and reconcile its queue before enabling Klaviyo. Measure any subsequent recovery with a declared method; this is not an observed merchant result.</p>
       <p><strong>Scenario B — Klaviyo to Sequenzy, lean team.</strong> Predictive dashboards unused sixty days; profile bill $286/mo at 18k profiles. Sequenzy playbooks live in nine days for welcome, cart, winback — pay-per-email cut send cost forty percent with matched recovery rate in parallel test.</p>
-      <p><strong>Scenario C — Botched warmup, coffee subscription.</strong> Skipped warmup, imported full list including forty percent inactive. Gmail throttled domain; fourteen-day recovery protocol with fifty-percent volume and daily complaint watch restored placement over three weeks. Now warmup SOP mandatory regardless of platform.</p>
+      <p><strong>Scenario C — Botched warmup, coffee subscription.</strong> Proposed incident exercise: identify an unexpectedly broad import, pause affected promotional sends and audit eligibility and receiver responses. Resume only with a documented ramp and stop conditions. No fixed volume reduction or three-week recovery is established.</p>
     </div>
   </section>
   <section class="container py-12">
     <div class="ledger-card">
       <p class="editorial-kicker">Operator handbook</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Migration week zero through four</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Week zero: export consent timestamps, document live automations, sunset unengaged, name implementation owner and rollback trigger. Week one: welcome live on destination with recent purchaser suppression. Week two: cart with purchase webhook suppression verified under five minutes. Week three: browse or winback if applicable. Week four: parallel campaign cycle, compare complaint rate and revenue per recipient against holdout.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Use weeks as planning placeholders, not permission to launch. Export purpose/channel consent and suppression evidence, document automations, and name the implementation owner and rollback trigger. Validate welcome and cart eligibility against current state, including delayed purchase events. Reconcile source queues before each transfer; define fail-closed behavior when state is stale. Compare attributed revenue separately from a properly designed randomized incrementality test.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Hard-pause source platform cart before destination cart enables — parallel recovery is P1 in operator handbook. Saving one week subscription isn't worth duplicate discount margin leak.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Finance signs off on week-four flow-level revenue, not migration completion checkbox.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Finance reviews matched all-in costs and clearly defined revenue measures; operations signs off on ownership, suppression and rollback evidence.</p>
     </div>
   </section>
   <section class="container py-12">
     <div class="ledger-card">
       <p class="editorial-kicker">Implementation discipline</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Guide-to-production handoff</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Migration guide without owner name and day-thirty metric is research theater. Paste cutover checklist into Notion with last-reviewed date before starting export.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Consent export format varies by platform — verify GDPR and CAN-SPAM timestamps survive import, not just email addresses.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">A migration plan needs a named owner, a declared measurement window and explicit operational acceptance criteria. Paste cutover checklist into Notion with last-reviewed date before starting export.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Consent export format varies by platform. Preserve purpose, channel, source, timestamps and withdrawal evidence; a timestamp alone does not establish compliance or current permission.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Do not migrate email and SMS same week unless dedicated ops owner — stack changes fail when spread across already-busy marketer.</p>
     </div>
   </section>
