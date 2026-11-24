@@ -35,7 +35,7 @@ const comparisonApps = [
         Product launches fail in email when everyone gets the same blast at the same second. Streetwear drops need VIP early access and waitlist priority. Beauty launches need shade-level inventory accuracy. Supplement launches need compliance-safe claims in teaser sequence. Launch orchestration is segmentation choreography tied to Shopify inventory — not a single hero image broadcast.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This playbook ranks Shopify email marketing tools for {uc.job}. We stress-tested VIP gating, waitlist order, variant OOS handling, and post-drop winback against merchants running 4–12 launches per year. Launch email is inventory choreography — creative is secondary to who gets access when. Drops that email the full list on day one routinely sell out hero SKUs before VIP segments ever see the link.
+        This playbook ranks Shopify email marketing tools for {uc.job}. Use the proposed checks below for VIP gating, waitlist order, variant OOS handling, and post-drop winback; no merchant tests or measured outcomes are documented here. Launch email is inventory choreography — creative is secondary to who gets access when. Sending the full list first can exhaust limited inventory before VIP access; model allocations before scheduling.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -63,10 +63,10 @@ const comparisonApps = [
         <strong>Scenario A — Streetwear weekly drop.</strong> Privy waitlist captured 8,200 signups. Sequenzy VIP email 24h early to repeat buyers; waitlist at public launch; SMS via Postscript to VIP only. 73% sell-through in 48h at full price.
       </p>
       <p>
-        <strong>Scenario B — Beauty brand, 12-shade foundation launch.</strong> Klaviyo shade-specific waitlist from quiz data; launch emails suppressed OOS shades per subscriber profile. Waitlist conversion 41%; false OOS sends zero due to inventory sync at send.
+        <strong>Scenario B — Beauty brand, 12-shade foundation launch.</strong> Illustrative Klaviyo test: collect shade interest with purpose-specific permission, then check inventory for the requested shade at dispatch. Measure waitlist conversion and stale-stock sends; no conversion result or zero-error outcome is established.
       </p>
       <p>
-        <strong>Scenario C — Outdoor gear, seasonal jacket.</strong> Omnisend teaser week, VIP early access, general launch, last-chance at 72h without deeper discount. Firepush for browse abandoners during launch window only.
+        <strong>Scenario C — Outdoor gear, seasonal jacket.</strong> Proposed Omnisend sequence: teaser week, VIP early access, general launch, and an optional 72h reminder if the dated offer and stock remain valid. Evaluate Firepush separately for permitted browse reminders during the launch window.
       </p>
     </div>
 
@@ -123,8 +123,8 @@ const comparisonApps = [
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Klaviyo launch at scale: holdout tests on teaser creative, variant-level dynamic blocks, predictive VIP identification from CLV.',
       'Real-time inventory in email critical for size-run drops — sync at send not enroll.',
-      'Revenue reporting splits VIP, waitlist, general list — proves early access ROI to finance.',
-      'Complexity and cost justified at 1,000+ monthly orders and frequent launches.',
+      'Separate VIP, waitlist, and general-list attributed revenue; this describes allocation, not causal early-access ROI. Randomize eligible recipients where feasible and report uncertainty and inventory spillover.',
+      'Evaluate complexity against actual launch frequency, required rules, and available operator time; order count alone does not establish value.',
     ]} />
 
     <ToolReview app={featuredApps[2]} rank={3} paragraphs={[
@@ -137,7 +137,7 @@ const comparisonApps = [
     <ToolReview app={featuredApps[3]} rank={4} paragraphs={[
       'Omnisend launch journeys bundle email, SMS, push for flash sales — one suppression graph.',
       'Prebuilt sale templates accelerate teaser week — customize VIP branch before enable.',
-      'Push nudge during launch window recovers mobile browsers without SMS cost.',
+      'Push is a separate permissioned channel with its own platform and operating costs; compare incremental margin rather than treating it as free recovery.',
       'SMB drops under 500 SKUs with straightforward VIP rules.',
     ]} />
 
@@ -181,7 +181,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Inventory allocation</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Email promises inventory cannot keep</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        VIP early access email volume must match allocated units — promising 2,000 VIPs first access on 400 units creates backlash. Merchandising and email must share allocation spreadsheet before send. Waitlist queue length informs reorder quantity; Klaviyo waitlist depth reports help buying team.
+        Access does not reserve stock: an illustrative allocation of 400 units for 2,000 VIP invitees must disclose limited availability rather than promise every invitee a unit. Merchandising and email must share allocation spreadsheet before send. Waitlist queue length informs reorder quantity; Klaviyo waitlist depth reports help buying team.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         <a class="link" href="/for/print-on-demand">POD merchants</a> launching trending designs: shorter launch window, faster sell-through, immediate pivot to <a class="link" href="/use-cases/back-in-stock">waitlist</a> when print capacity caps inventory.
@@ -220,10 +220,10 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
-      <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three product launch sequences from operator logs</h2>
-      <p><strong>Scenario A — Streetwear drop, 800 units.</strong> VIP early-access email Tuesday 6pm; general waitlist Thursday 10am; cart abandonment with size-specific blocks. Inventory check suppressed send when customer's size sold out — routed to back-in-stock instead of false urgency. Sell-through hit ninety-four percent without post-drop discount cascade.</p>
-      <p><strong>Scenario B — Skincare line extension.</strong> Teaser to engaged segment only — opened in last forty-five days, purchased core line — not full list. Launch day email branched by prior purchase: upsell bundle for existing customers, intro offer for never-purchased. Broad blast to 40k would have trained wait-for-sale behavior on day two.</p>
-      <p><strong>Scenario C — B2B hybrid launch misfire.</strong> Consumer launch promo fired on wholesale-tagged accounts until exclusion added. Rep follow-up workflow ran parallel for B2B — separate creative, no consumer code. Estimated $3,100 margin leak prevented in first forty-eight hours after fix.</p>
+      <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three illustrative product launch sequence tests</h2>
+      <p><strong>Scenario A — Streetwear drop, 800 units.</strong> VIP early-access email Tuesday 6pm; general waitlist Thursday 10am; cart abandonment with size-specific blocks. Test suppression when the requested size sells out and route only eligible subscribers to back-in-stock. Track sell-through without claiming a measured ninety-four percent result.</p>
+      <p><strong>Scenario B — Skincare line extension.</strong> Teaser to engaged segment only — opened in last forty-five days, purchased core line — not full list. Launch day email branched by prior purchase: upsell bundle for existing customers, intro offer for never-purchased. Compare eligible audience strategies over subsequent purchases; a hypothetical 40k broadcast does not establish future discount dependency.</p>
+      <p><strong>Scenario C — B2B hybrid launch misfire.</strong> Test whether wholesale-tagged accounts are excluded from consumer promotions. Give B2B rep follow-up separate creative and no consumer code; record overlap failures without inventing prevented margin.</p>
     </div>
   </section>
   <section class="container py-12">
@@ -231,7 +231,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Operator handbook</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Launch week coordination</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">T-14 days: freeze flow structure, build launch calendar with segment, offer, and exclusion per send. T-7 days: VIP and waitlist segments verified against inventory. T-0: global promo pause on lifecycle journeys or explicit collision matrix — launch emails must not stack with welcome email two or active cart recovery.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Post-launch: measure sell-through and margin, not only email revenue. Deep launch discount that clears inventory but destroys repeat purchase economics is a failure dressed as success.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Post-launch: measure sell-through and margin, not only email revenue. Match observation windows and include platform, channel, integration, operator and return costs; subtract each discount once, using net revenue if it already includes the reduction. Deep launch discount that clears inventory but destroys repeat purchase economics is a failure dressed as success.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Hand off sold-out SKUs to back-in-stock waitlist same day — launch momentum dies when interested buyers hit dead PDP with no capture.</p>
     </div>
   </section>
@@ -239,7 +239,7 @@ const comparisonApps = [
     <div class="card">
       <p class="editorial-kicker">Execution checklist</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Ship product launch without collision bugs</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Define launch segments: VIP early access, engaged waitlist, general announcement, post-sellout back-in-stock. Wire inventory-aware suppression before first send. Exclude wholesale, recent full-price buyers, and active cart recovery from launch discount if margin protection required.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Define launch segments: VIP early access, engaged waitlist, general announcement, post-sellout back-in-stock. Name the sender and queue owner for each touch. At dispatch check current purpose-specific channel permission, withdrawal, suppression, purchase, inventory and offer state; cancel stale queued jobs and deduplicate replayed events by recipient, launch and touch. Wire inventory-aware suppression before first send. Exclude wholesale, recent full-price buyers, and active cart recovery from launch discount if margin protection required.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Test staff account through: waitlist signup, VIP access, purchase, size sellout, refund — each state branches correctly.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Cap launch sends to three touchpoints for general list — teaser, launch, last-call beats daily discount escalation.</p>
     </div>

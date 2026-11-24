@@ -35,7 +35,7 @@ const comparisonApps = [
         Segmentation is the routing logic for your retention warehouse — which customers enter which flow, in what priority, with what exclusion. Without documented segment priority, the same person receives welcome discount, cart recovery, and winback in one afternoon because three boolean definitions all evaluated true. Ops that treats segments as marketing labels instead of operational routes gets collision tickets instead of incremental revenue — same chaos as unprioritized rush orders on a single pick line.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This runbook ranks Shopify email marketing tools for {uc.job}. We evaluated behavioral event depth, overlap visibility, priority suppression, segment freshness workflows, and whether lean teams can maintain definitions without a dedicated data engineer.
+        This runbook ranks Shopify email marketing tools for {uc.job}. Use this proposed evaluation of behavioral event depth, overlap visibility, priority suppression, segment freshness workflows, and whether lean teams can maintain definitions without a dedicated data engineer; no observed platform tests are documented here.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -63,10 +63,10 @@ const comparisonApps = [
         <strong>Scenario A — Meal kit operator, six active flows.</strong> Sequenzy priority matrix documented: cart > welcome > replenishment > browse > winback > promotional. Overlap audit found 11% of list in conflicting segments — pruned stale booleans, added suppression flags. Collision tickets dropped from 9/week to zero. Engaged segment defined: opened 90 days OR purchased 120 days — synced with deliverability sunset policy.
       </p>
       <p>
-        <strong>Scenario B — Workwear brand, RFM quarterly refresh.</strong> Klaviyo Champions, Loyal, At Risk, Lost segments drive winback and VIP creative. Per-SKU buyer tags for replenishment-ineligible durable goods. Discount-sensitive segment isolated — full-price loyalists excluded from promotional blasts. Segment freshness score tracked: any segment not used in 90 days flagged for prune review.
+        <strong>Scenario B — Workwear brand, RFM quarterly refresh.</strong> Illustrative Klaviyo design to validate: map Champions, Loyal, At Risk and Lost segments to winback and VIP creative. Per-SKU buyer tags for replenishment-ineligible durable goods. Discount-sensitive segment isolated — full-price loyalists excluded from promotional blasts. Segment freshness score tracked: any segment not used in 90 days flagged for prune review.
       </p>
       <p>
-        <strong>Scenario C — Hybrid B2B/DTC, sales pipeline overlap.</strong> ActiveCampaign ecommerce segments synced with deal stage — wholesale accounts excluded from DTC promotional. Drip used for DTC lifecycle after CRM complexity split. Migration lesson: tag-based segments without behavioral backing drifted within 60 days — rebuilt on order events.
+        <strong>Scenario C — Hybrid B2B/DTC, sales pipeline overlap.</strong> Proposed ActiveCampaign test: reconcile ecommerce segments with deal stage and exclude wholesale accounts from DTC promotions. If evaluating Drip for a separate DTC lifecycle, verify shared suppression and sender ownership. Compare tags with order events during migration; no observed 60-day drift or merchant migration is documented.
       </p>
       <p>
         Starter segment set every store needs before exotic definitions: buyers/non-buyers, recency bands, engaged/unengaged, discount-sensitive/full-price, VIP threshold, active-in-flow flags. Each row in wiki: segment name, definition, owning flow, last audit date, priority rank.
@@ -126,7 +126,7 @@ const comparisonApps = [
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Klaviyo segmentation depth is industry reference — real-time events, predictive metrics, RFM, custom properties from any integrated tool.',
       'Power enables segment sprawl — quarterly prune mandatory. Fifty stale segments worse than ten maintained ones.',
-      'Overlap analysis via segment intersection reports — ops should run monthly at 500+ orders.',
+      'Verify available overlap exports or intersection methods, then set an audit cadence based on flow changes and risk; 500 monthly orders is not a validated threshold.',
       'Choose when data maximum is binding constraint and someone audits segments weekly.',
     ]} />
 
@@ -146,7 +146,7 @@ const comparisonApps = [
     <ToolReview app={featuredApps[4]} rank={5} paragraphs={[
       'Omnisend core segments deploy fast — buyers, cart abandoners, engaged — sufficient for SMB.',
       'Complex boolean trees and predictive segments not strength.',
-      'Graduate when active segments exceed fifteen or overlap audit shows conflict.',
+      'Reconsider the platform when required definitions or collision controls cannot be maintained reliably; fifteen segments alone is not a migration threshold.',
     ]} />
   </section>
 
@@ -155,7 +155,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Priority matrix template</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Flow collision documentation</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Rank flows 1–6: cart recovery, welcome (offer emails), replenishment, browse, winback, promotional campaign. Higher rank suppresses lower when customer matches both. Replicate as platform suppression flags. Review quarterly and after any new flow launch. Post in retention wiki next to <a class="link" href="/use-cases/abandoned-cart">cart</a> and <a class="link" href="/use-cases/welcome-series">welcome</a> runbooks.
+        Rank flows 1–6: cart recovery, welcome (offer emails), replenishment, browse, winback, promotional campaign. This is an illustrative priority order, not a universal policy. A written rank does not cancel already queued jobs. Name the sender and queue owner for each flow, implement dispatch arbitration, cancel stale lower-priority jobs, and deduplicate event replays by recipient, flow, cycle and touch. At dispatch recheck current purpose-specific channel permission, withdrawal, suppression, purchase and offer state; segment membership is not permission. Replicate only verified controls as platform suppression flags. Review quarterly and after any new flow launch. Post in retention wiki next to <a class="link" href="/use-cases/abandoned-cart">cart</a> and <a class="link" href="/use-cases/welcome-series">welcome</a> runbooks.
       </p>
     </div>
   </section>
@@ -165,7 +165,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Segment hygiene</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Quarterly prune SOP</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Export segment list with last send date and attached flow. Flag: no send 90 days, no attached flow, overlaps >15% with higher-priority segment. Prune or merge. Rebuild from scratch after platform migration or catalog restructure. Pair with <a class="link" href="/use-cases/deliverability">deliverability</a> review if engagement metrics dropped during drift.
+        Export segment list with last send date and attached flow. Flag: no send 90 days, no attached flow, overlaps >15% with higher-priority segment. Treat these thresholds as review prompts, not automatic deletion criteria. Retain legal and suppression records; preserve definitions and reconcile membership before rebuilding after platform migration or catalog restructure. Pair with <a class="link" href="/use-cases/deliverability">deliverability</a> review if engagement metrics dropped during drift.
       </p>
     </div>
   </section>
@@ -174,7 +174,7 @@ const comparisonApps = [
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-slate-950">Segments power every other runbook</h2>
       <p><a class="link" href="/use-cases/replenishment">Replenishment</a> requires per-SKU buyer segments. <a class="link" href="/use-cases/vip-segments">VIP</a> requires RFM or LTV threshold. <a class="link" href="/use-cases/holiday-gifting">Holiday gifting</a> requires gift-intent versus self-purchase. <a class="link" href="/use-cases/deliverability">Deliverability</a> requires engaged definition. Build foundation segments before deploying downstream flows — same sequencing as warehouse slot assignment before pick season.</p>
-      <p>Ad audience export optional — separate from lifecycle segments. Email suppression rules must override ad retargeting logic; never re-import sunset list to ads without consent review.</p>
+      <p>Ad audience export optional — separate from lifecycle segments. Email and ad purposes need separate eligibility checks; an email sunset flag alone neither grants nor determines ad permission. Respect withdrawals and applicable restrictions before any audience export or re-import.</p>
     </div>
   </section>
 
@@ -186,16 +186,16 @@ const comparisonApps = [
         Every new retention hire should receive one wiki page listing: segment name, SQL-plain definition, attached flow, priority rank, last audit date, owner. Screenshot from Sequenzy or Klaviyo segment builder attached. Without this, contractor rebuilds "VIP" with different threshold six months later and collision returns. Segment documentation is as mandatory as warehouse slot map for seasonal temp workers.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Score platform 1–5 on segment maintainability quarterly: can current owner explain every active segment in under 30 minutes? Below three triggers prune sprint or platform evaluation via <a class="link" href="/compare">comparison hub</a>.
+        Score platform 1–5 on segment maintainability quarterly: can current owner explain every active segment in under 30 minutes? Use the score as an internal discussion prompt, not a validated cutoff for a prune sprint or platform evaluation via <a class="link" href="/compare">comparison hub</a>.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Behavioral segments beat static tags because tags drift — ops applies VIP manually, forgets removal after chargeback, customer receives VIP early access inappropriately. Event-based definitions from Shopify order and engagement data self-update when sync healthy. Tags supplement for capture source, not replace recency or LTV logic.
+        Behavioral segments beat static tags because tags drift — ops applies VIP manually, forgets removal after chargeback, customer receives VIP early access inappropriately. Event-based definitions require verified sync latency, event ordering, refund handling and dispatch refresh; delayed data can leave stale eligibility. Prefer clicks and purchases over opens alone, which can be distorted by privacy features. Tags supplement for capture source, not replace recency or LTV logic.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Active-in-flow flags are segments too: in_cart_recovery, in_welcome_offer, in_replenishment_timer — used for suppression, not sends. Missing active-flow flags cause collision more often than missing VIP definition.
+        Active-in-flow flags are segments too: in_cart_recovery, in_welcome_offer, in_replenishment_timer — used for suppression, not sends. Verify flag creation, expiry and cancellation under duplicate and out-of-order events; flags alone cannot enforce a cross-sender cap.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Export segment definitions to JSON or CSV during platform migration — rebuild from documentation, not memory, when contractor turnover hits mid-year. Segment wiki is living document, not onboarding PDF from 2023. Review monthly with retention lead and document all changes.
+        Export segment definitions to JSON or CSV during platform migration — rebuild from documentation, not memory, when contractor turnover hits mid-year. Segment wiki is living document, not onboarding PDF from 2023. Review monthly with retention lead and document all changes. Compare segment-attributed revenue separately from causal incremental margin: randomize eligible holdouts where feasible, report uncertainty, and match observation windows and all platform, channel, integration and operator costs. Count discounts once, using net revenue where already deducted.
       </p>
     </div>
   </section>
