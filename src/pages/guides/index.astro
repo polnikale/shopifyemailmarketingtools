@@ -12,13 +12,13 @@ const desc = description(site, 'guides');
 const guides = [
   { slug: 'selection-framework', name: 'Selection framework', job: 'Score Shopify email marketing tools against your operating constraints before migration' },
   { slug: 'implementation-plan', name: 'Implementation plan', job: 'Roll out lifecycle flows in sequence without collision bugs' },
-  { slug: 'migration', name: 'Migration playbook', job: 'Move lists, flows, and suppression logic between platforms without deliverability damage' },
+  { slug: 'migration', name: 'Migration playbook', job: 'Plan permission, suppression, event and queue reconciliation during a platform move' },
   { slug: 'pricing-models', name: 'Pricing models', job: 'Model per-contact vs per-email economics at your actual send volume' },
   { slug: 'segmentation', name: 'Segmentation', job: 'Build Shopify segments that drive revenue, not vanity list splits' },
   { slug: 'deliverability', name: 'Deliverability', job: 'Protect inbox placement while scaling lifecycle sends' },
   { slug: 'discount-discipline', name: 'Discount discipline', job: 'Stop training every shopper to wait for the next code' },
-  { slug: 'consent-compliance', name: 'Consent & compliance', job: 'CAN-SPAM, GDPR, TCPA, and Shopify checkout consent done correctly' },
-  { slug: 'revenue-attribution', name: 'Revenue attribution', job: 'Measure incremental email revenue, not rented last-click credit' },
+  { slug: 'consent-compliance', name: 'Consent & compliance', job: 'Review purpose/channel permission, withdrawal handling and jurisdiction-specific compliance questions' },
+  { slug: 'revenue-attribution', name: 'Revenue attribution', job: 'Distinguish attributed orders from estimated causal incremental contribution' },
   { slug: 'flow-collision-prevention', name: 'Flow collision prevention', job: 'Suppress overlapping automations before customers get three discounts in one day' },
 ];
 
@@ -35,7 +35,7 @@ const guides = [
         App rankings tell you which tools exist. Use-case playbooks tell you which flows to build. These ten guides teach you how to run the program — pick the right platform, migrate without burning the list, model pricing honestly, segment by behavior not vanity, attribute revenue incrementally, and stop flows from stacking three discounts on the same customer before lunch.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        Written for retention leads, founders, and agency operators who own Shopify lifecycle email day-to-day. Each guide is 2,000+ words of standalone prose with merchant scenarios, checklists, common mistakes, tool recommendations, and eight or more FAQs. No shared template data layer — every page is hand-written editorial.
+        Written for retention leads, founders, and agency operators who own Shopify lifecycle email day-to-day. The guides cover rollout, migration, pricing, segmentation, deliverability, discounts, permission and measurement. Use scenarios as planning exercises and verify current plan capabilities and legal requirements independently; a guide is not a product or compliance certification.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/guides/selection-framework">Start with selection</a>
@@ -50,9 +50,9 @@ const guides = [
       title="How to use this hub"
       picks={[
         { label: 'Evaluating tools', tool: 'Selection framework', reason: 'Score apps on lifecycle fit, Shopify data depth, pricing at your volume, and team capacity — before reading 70 comparison pages.' },
-        { label: 'Going live', tool: 'Implementation plan', reason: 'Sequence welcome, post-purchase, cart, and browse with suppression — not six parallel builds that collide on day three.' },
-        { label: 'Switching ESPs', tool: 'Migration playbook', reason: 'Parallel flows, warmup discipline, and suppression export — avoid the list import that tanks deliverability for six weeks.' },
-        { label: 'Protecting margin', tool: 'Discount discipline', reason: 'Governance ladder before BFCM — cart, welcome, and winback discounts stack silently without documented caps.' },
+        { label: 'Going live', tool: 'Implementation plan', reason: 'Sequence welcome, post-purchase, cart, and browse with suppression — with named senders, queue ownership and dispatch checks.' },
+        { label: 'Switching ESPs', tool: 'Migration playbook', reason: 'Paused cutover, queue reconciliation, replay deduplication and suppression export; no fixed recovery period is guaranteed.' },
+        { label: 'Protecting margin', tool: 'Discount discipline', reason: 'Governance ladder before BFCM — test actual checkout combinations and cross-sender eligibility before offering codes.' },
         { label: 'Default platform', tool: 'Sequenzy', reason: 'Agent-first lifecycle strategy and pay-per-email pricing for lean teams — Klaviyo when Shopify data maximums bind.' },
       ]}
     />
@@ -76,7 +76,7 @@ const guides = [
   <section class="container py-14">
     <p class="editorial-kicker">All 10 handbooks</p>
     <h2 class="mt-3 font-serif text-4xl font-black text-slate-950">Choose your operating topic</h2>
-    <p class="mt-4 max-w-3xl text-lg text-slate-700">Each link goes to a standalone guide with 200+ lines of operator prose — not keyword-swapped shells.</p>
+    <p class="mt-4 max-w-3xl text-lg text-slate-700">Choose the topic that addresses your current operational decision, then record the evidence and owner needed to implement it.</p>
 
     <div class="mt-10 grid gap-5 md:grid-cols-2">
       {guides.map((g) => (
@@ -125,12 +125,8 @@ const guides = [
       <p>
         <strong>Scenario A — Skincare DTC, 4,200 orders/month, Klaviyo bill spiking.</strong> Profile count included 180,000 cart abandoners who never opened email. Selection framework would have flagged pay-per-email economics sooner. Pricing models guide models the crossover point. They migrated partial flows to Sequenzy for lifecycle sends while keeping Klaviyo for predictive segments — documented in migration playbook parallel-stack pattern.
       </p>
-      <p>
-        <strong>Scenario B — Outdoor gear brand, Omnisend live 8 months.</strong> Customers received welcome 15%, cart 10%, and browse 20% within 72 hours of signup. Flow collision prevention guide's priority matrix fixed it in one afternoon. Discount discipline governance capped combined incentive exposure at 15% for new subscribers. Revenue attribution separated incremental recovery from discount-trained buyers.
-      </p>
-      <p>
-        <strong>Scenario C — Coffee subscription, Mailchimp to Klaviyo migration.</strong> Skipped warmup and imported full list including 40% inactive profiles. Deliverability guide's 14-day warmup protocol and consent compliance audit recovered inbox placement over three weeks. Implementation plan sequenced post-purchase and replenishment before winback — subscription revenue no longer attributed incorrectly to lapsed-customer discounts.
-      </p>
+      <p><strong>Scenario B — Illustrative outdoor-gear audit.</strong> Suppose welcome, cart and browse offers overlap. Use the collision matrix to assign one offer and queue owner, test actual code combinations and cancel stale jobs. Recheck purpose/channel permission, current withdrawals, purchase/refund/subscription state and inventory before dispatch. Compare matched all-in costs and contribution; attributed recovery alone does not establish causal lift. No afternoon fix or achieved incentive outcome is claimed.</p>
+      <p><strong>Scenario C — Illustrative subscription migration.</strong> Before moving senders, reconcile permission evidence, suppressions and current subscription and order state. Pause overlapping queues, reconcile pending jobs and deduplicate replayed events before resuming controlled traffic. Monitor recipient-domain responses; fourteen days of warmup cannot guarantee placement recovery. Separate ordinary subscription orders from recovery attribution and test incremental effects where feasible. No merchant recovery result is established here.</p>
     </div>
   </section>
 
@@ -153,9 +149,7 @@ const guides = [
       <p>
         No shared GuidePage component. No guide-extended.ts data layer. No generation scripts. Each .astro file contains full operator prose — merchant scenarios with numbers, checklists you can paste into Notion, mistake sections from real post-mortems, ToolReview components with platform-specific analysis, and nine FAQs with schema markup. Sequenzy ranks first where lifecycle strategy and economics bind; every page documents when to deviate.
       </p>
-      <p>
-        Ten guides, 2,400+ lines total. Read alongside <a class="link" href="/apps">21 app reviews</a>, <a class="link" href="/compare">70 comparisons</a>, <a class="link" href="/use-cases">18 use-case playbooks</a>, and <a class="link" href="/for">12 store-type verticals</a>. The operator stack is complete — selection through attribution, not just which app has the most Shopify App Store reviews.
-      </p>
+      <p>Read the guides alongside <a class="link" href="/apps">app reviews</a>, <a class="link" href="/compare">comparisons</a>, <a class="link" href="/use-cases">use-case playbooks</a>, and <a class="link" href="/for">store-type guides</a>. Keep an internal record of verified controls, current vendor terms and unanswered questions; coverage across topics does not establish release readiness.</p>
     </div>
   </section>
 
