@@ -24,7 +24,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'postscript', 'omnisend', 'privy'].
       <p class="editorial-kicker mt-6">Consent & compliance</p>
       <h1 class="hero-title mt-5 max-w-5xl">Shopify email consent — collect it right, sync it everywhere</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Consent failures are legal risk and deliverability risk simultaneously. EU customer emailed without documented basis, SMS sent from email opt-in alone, popup pre-checked by default, Shopify checkout marketing consent not syncing to Klaviyo — each produces complaints, fines exposure, and Gmail throttling. This playbook maps capture points, sync verification, SMS TCPA requirements, unsubscribe architecture, and re-permission protocols for Shopify merchants operating across US and international customers.
+        Use this playbook to document capture points, permission scope, withdrawals, sync tests and queue ownership. A purchase, account or service-message eligibility does not authorize marketing, and email permission does not establish SMS permission. Jurisdiction-specific legal requirements and mailbox-provider enforcement claims require current official verification and qualified review before publication; the operational checks here do not certify compliance.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Postscript leads SMS compliance tooling. Sequenzy and Klaviyo handle email consent properties when Shopify sync configured correctly. Privy is the highest-risk capture layer — incentives obscure consent language if templates not audited.
@@ -43,22 +43,22 @@ const featuredApps = ['sequenzy', 'klaviyo', 'postscript', 'omnisend', 'privy'].
       picks={[
         { label: 'Capture', tool: 'Unchecked checkboxes', reason: 'Popup, checkout, SMS — separate consent per channel.' },
         { label: 'Sync', tool: 'Shopify → ESP', reason: 'Verify marketing_consent property with timestamp in Sequenzy/Klaviyo.' },
-        { label: 'SMS', tool: 'Postscript TCPA', reason: 'Written consent before marketing text — not email opt-in.' },
-        { label: 'Opt-out', tool: 'One-click unsubscribe', reason: 'RFC 8058; honor within 48h; sync Shopify customer record.' },
-        { label: 'Documentation', tool: 'Consent log', reason: 'Source URL, timestamp, IP where available — GDPR proof.' },
+        { label: 'SMS', tool: 'Channel permission', reason: 'Verify permission for the purpose and channel before marketing texts; review local requirements.' },
+        { label: 'Opt-out', tool: 'Withdrawal propagation', reason: 'Stop relevant queued marketing and verify propagation to every sender before resuming.' },
+        { label: 'Documentation', tool: 'Permission record', reason: 'Record notice version, purpose, channel, source and time; review data minimization and retention.' },
       ]}
     />
 
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-slate-950">Three consent failures — real exposure</h2>
       <p>
-        <strong>Failure A — Giveaway popup, US + EU traffic.</strong> Email required for entry, no separate marketing consent checkbox, pre-checked "send me promos" in footer fine print. EU complaint to supervisory authority; merchant received inquiry letter. Fix: unchecked marketing opt-in, double opt-in for EU geo, giveaway entry separated from marketing list unless explicit consent.
+        <strong>Illustrative failure A — Giveaway popup, US + EU traffic.</strong> Hypothetical: an entry form bundles marketing with a giveaway. Audit the notice and affirmative choice separately from entry eligibility. Hold marketing until purpose and channel permission and the applicable requirements are established; no inquiry or merchant outcome is reported here.
       </p>
       <p>
-        <strong>Failure B — Skincare brand SMS.</strong> Klaviyo email subscribers imported to Postscript without SMS consent capture. TCPA exposure from 12,000 messages. Fix: SMS consent only from checkout SMS checkbox and keyword opt-in; email list not SMS list. Postscript compliance audit flagged historical sends; settlement avoided by immediate stop and consent rebuild.
+        <strong>Illustrative failure B — Skincare brand SMS.</strong> Hypothetical: an email list is imported into an SMS sender. Pause the queue and require independently established SMS marketing permission before any activation. Test withdrawals and sender ownership on fixtures; this is not a reported audit, settlement or message-volume result.
       </p>
       <p>
-        <strong>Failure C — Migration list import.</strong> Mailchimp export included unsubscribed profiles marked "active" in CSV error. 400 marketing sends to unsubscribed users week one. Complaint rate spike. Fix: migration checklist excludes unsubscribed, cleaned, and complaint profiles; parallel test on staff accounts before cutover.
+        <strong>Illustrative failure C — Migration list import.</strong> Hypothetical: a CSV incorrectly maps withdrawn profiles as subscribed. Preserve suppression records, pause both sender queues, reconcile current withdrawals and purchase state, deduplicate replayed events and test on controlled fixtures before resuming. This is a proposed prevention procedure, not an observed incident.
       </p>
     </div>
 
@@ -69,9 +69,9 @@ const featuredApps = ['sequenzy', 'klaviyo', 'postscript', 'omnisend', 'privy'].
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Shopify checkout marketing checkbox unchecked default, label clear</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Shopify SMS checkbox separate if collecting phone for marketing</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Privy/Justuno popup: marketing consent not bundled with discount claim without checkbox</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Footer newsletter: single opt-in acceptable US; double opt-in EU segment</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Footer newsletter: verify capture method and applicable requirements for each purpose, channel and market</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>ESP receives consent source tag and timestamp</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Physical mailing address in email footer — CAN-SPAM</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Verify sender identification, contact details and applicable footer requirements</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Privacy policy linked at capture with email/SMS data use explained</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Unsubscribe sync tested: ESP unsub → Shopify customer marketing opt-out</li>
       </ul>
@@ -81,10 +81,10 @@ const featuredApps = ['sequenzy', 'klaviyo', 'postscript', 'omnisend', 'privy'].
       <p class="editorial-kicker">SMS TCPA quick reference</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Before first marketing text</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Express written consent required — checkbox at checkout with SMS-specific language, or keyword opt-in with confirmation message. Consent log: phone, timestamp, source, message type agreed. Quiet hours configured — typically 8am–9pm recipient local. STOP keyword honored immediately. Cart transactional texts versus marketing texts — different consent paths on some interpretations; Postscript templates distinguish.
+        Before a marketing text, document permission for its purpose and channel, review the exact disclosure and capture mechanism, and test current withdrawals and suppression. Have qualified reviewers verify applicable quiet hours, revocation handling and message classification from current official requirements. A cart event or a template name does not establish service-message eligibility. No universal hours or legal rule is established here.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Never SMS purchased customers who only consented email. Never SMS EU numbers without documented SMS consent equivalent to marketing permission.
+        Do not activate SMS marketing from an email-only permission record or from a purchase alone. Unknown or conflicting permission states stay suppressed pending review.
       </p>
     </div>
   </section>
@@ -107,19 +107,19 @@ const featuredApps = ['sequenzy', 'klaviyo', 'postscript', 'omnisend', 'privy'].
       app={featuredApps[1]}
       rank={2}
       paragraphs={[
-        'Klaviyo Shopify integration pulls email marketing consent and SMS consent separately — audit integration settings after every Shopify theme change affecting checkout.',
-        'List suppression global excludes unsubscribed automatically when configured — migration imports must not reactivate unsubscribed profiles.',
-        'GDPR deletion requests: Klaviyo profile deletion workflow plus Shopify customer record alignment.',
+        'For Klaviyo, verify current connector fields, channel scope, update delay and plan requirements with controlled capture and withdrawal tests. Repeat before activating changed checkout or theme flows.',
+        'Test suppression across campaigns, automations, imports and replayed events. Do not assume a global setting covers every queue; record the authoritative withdrawal state and the responsible sender.',
+        'Review access, deletion, retention and suppression-record handling across the ESP, Shopify and connected processors; verify current workflows and legal obligations separately.',
       ]}
     />
 
     <ToolReview
       app={featuredApps[2]}
       rank={3}
-      badge="Best SMS compliance"
+      badge="SMS evaluation"
       paragraphs={[
-        'Postscript built for TCPA — consent logging, quiet hours, two-way opt-out, Shopify checkout SMS integration. Selection as SMS layer when compliance rigor is non-negotiable.',
-        'Compliance audit available for brands scaling SMS — worth running before first drop week blast.',
+        'Evaluate Postscript against documented permission logging, withdrawal propagation, scheduling and checkout requirements. Verify current plan and market availability with actual fixtures; software selection is not a compliance certification.',
+        'Confirm the scope and availability of any vendor review service before relying on it. Retain responsibility for qualified legal review and end-to-end tests before launch.',
         'Pair with Sequenzy or Klaviyo email — consent databases remain separate per channel law.',
       ]}
     />
@@ -128,7 +128,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'postscript', 'omnisend', 'privy'].
       app={featuredApps[3]}
       rank={4}
       paragraphs={[
-        'Omnisend bundles email and SMS — verify separate SMS consent capture before enabling SMS automations. Prebuilt SMS cart flows should not fire to email-only consented profiles.',
+        'For Omnisend, verify current email and SMS availability and separate permission handling before enabling automations. Test that cart flows remain suppressed for email-only records, withdrawn permissions and conflicting imports.',
       ]}
     />
 
@@ -136,7 +136,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'postscript', 'omnisend', 'privy'].
       app={featuredApps[4]}
       rank={5}
       paragraphs={[
-        'Privy popup templates often prioritize conversion over consent clarity — audit every active popup quarterly. Spin-to-win and giveaway entries need explicit marketing checkbox not buried in rules.',
+        'Evaluate each active Privy form and incentive with its actual notice and downstream mapping. Do not infer marketing permission from a giveaway entry or discount request; review requirements before activation.',
         'Pass consent metadata to downstream ESP — source=privy-popup-product-page, timestamp, incentive type.',
       ]}
     />
@@ -147,10 +147,10 @@ const featuredApps = ['sequenzy', 'klaviyo', 'postscript', 'omnisend', 'privy'].
       <p class="editorial-kicker">Common mistakes</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Compliance violations we see</h2>
       <ul class="mt-6 space-y-4 text-[17px] leading-8 text-slate-700">
-        <li><strong>Pre-checked boxes.</strong> EU unlawful; US deliverability risk when users did not actively choose.</li>
-        <li><strong>Email list → SMS.</strong> TCPA violation pattern — separate consent always.</li>
+        <li><strong>Pre-checked boxes.</strong> Review the applicable capture requirements; test that the recorded choice matches what the user actually selected.</li>
+        <li><strong>Email list → SMS.</strong> Do not infer SMS marketing permission from an email list; review purpose, channel and applicable rules.</li>
         <li><strong>Migration reactivation.</strong> Importing unsubscribed as subscribed — complaint spike.</li>
-        <li><strong>Delayed unsubscribe sync.</strong> 72+ hour lag — CAN-SPAM and user trust failure.</li>
+        <li><strong>Delayed unsubscribe sync.</strong> Pause relevant queues while withdrawals are unresolved; verify current applicable deadlines separately.</li>
         <li><strong>Giveaway blur.</strong> Entry email treated as marketing consent without checkbox.</li>
       </ul>
     </div>
@@ -180,9 +180,9 @@ const featuredApps = ['sequenzy', 'klaviyo', 'postscript', 'omnisend', 'privy'].
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three consent compliance audit outcomes</h2>
-      <p><strong>Scenario A — EU expansion surprise.</strong> US-only consent copy on popup blocked DE checkout ads; GDPR audit added granular email versus SMS checkboxes before Klaviyo sync.</p>
-      <p><strong>Scenario B — Shopify checkout extensibility.</strong> Post-checkout marketing opt-in defaulted on in legacy theme; compliance guide checklist caught implied consent before fine season.</p>
-      <p><strong>Scenario C — List import rejection.</strong> Klaviyo flagged forty-percent purchased list without opt-in proof — re-permission campaign retained thirty-one percent, saved domain reputation versus blast-and-pray.</p>
+      <p><strong>Scenario A — EU expansion surprise.</strong> Hypothetical: expansion into another market requires fresh review of notices, purpose, channels and connector mappings before marketing activation. No ad-blocking or audit outcome is asserted.</p>
+      <p><strong>Scenario B — Shopify checkout extensibility.</strong> Hypothetical: a theme change alters a capture control. Test the actual recorded choice and withdrawal path before restoring live queues; no fine or historical incident is reported.</p>
+      <p><strong>Scenario C — List import rejection.</strong> Hypothetical: an import lacks permission evidence. Quarantine it; do not send a re-permission campaign unless that communication has an independently reviewed basis. No retention or reputation result is claimed.</p>
     </div>
   </section>
   <section class="container py-12">
@@ -190,7 +190,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'postscript', 'omnisend', 'privy'].
       <p class="editorial-kicker">Operator handbook</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Consent audit cadence</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Quarterly: every capture surface — popup, footer, checkout, SMS keyword, POS — with screenshot and consent language version number.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">After theme change or app install: re-run audit within seven days — developers copy old forms without legal review constantly.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">After a theme change or app install, repeat capture and withdrawal tests before activating affected sends. Record the reviewer and evidence rather than assuming developer behavior.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Store consent timestamp and source on profile where ESP allows — migration and deliverability disputes require provable opt-in.</p>
     </div>
   </section>
@@ -198,8 +198,8 @@ const featuredApps = ['sequenzy', 'klaviyo', 'postscript', 'omnisend', 'privy'].
     <div class="ledger-card">
       <p class="editorial-kicker">Implementation discipline</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Guide-to-production handoff</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Assign compliance checklist owner separate from campaign owner — same person optimizes conversion and loosens consent copy otherwise.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Pair with deliverability guide before any list import over five thousand profiles.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Assign accountable review and campaign owners, document approval boundaries and resolve conflicts before launch.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Review permission evidence and deliverability before every import, regardless of its size; preserve withdrawals and replay deduplication.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Document deviations: B2B rep-entered contacts, event iPad signups, retail slip — each needs lawful basis note in ops wiki.</p>
     </div>
   </section>
@@ -208,7 +208,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'postscript', 'omnisend', 'privy'].
       <p class="editorial-kicker">Cross-links</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Read next in this site</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Migration guide at /guides/migration/ for import hygiene. Deliverability guide for warmup after consent cleanup. Segmentation guide for engaged-only definitions.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">SMS consent rules differ — cross-read Postscript and Attentive app pages before enabling cart SMS branches.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Review current official SMS requirements and verified platform behavior before enabling cart SMS branches; app reviews are not legal authority.</p>
     </div>
   </section>
 </BaseLayout>
