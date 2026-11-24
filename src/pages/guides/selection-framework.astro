@@ -51,7 +51,7 @@ const apps = slugs.map((slug) => appBySlug(slug)!).filter(Boolean);
     <div class="card mt-10 overflow-x-auto"><h2 class="px-5 py-4 font-serif text-2xl font-black">Match the tool to the operating constraint</h2><table class="data-table"><thead><tr><th>Constraint</th><th>Start with</th><th>Watch closely</th></tr></thead><tbody>
       <tr><td>Simple campaigns and low setup capacity</td><td>Shopify Email, tinyEmail</td><td>Automation depth and reporting</td></tr>
       <tr><td>Deep behavioral commerce segmentation</td><td>Klaviyo, Drip</td><td>Profile pricing and owner time</td></tr>
-      <tr><td>Fast email plus SMS rollout</td><td>Omnisend, Yotpo Email &amp; SMS</td><td>Message credits and collision rules</td></tr>
+      <tr><td>Fast email plus SMS rollout</td><td>Omnisend; treat legacy Yotpo Email &amp; SMS as a migration checkpoint</td><td>Message credits, collision rules, and current service availability; Yotpo Reviews/Loyalty are separate products</td></tr>
       <tr><td>Capture before lifecycle</td><td>Privy, Justuno</td><td>Consent source and downstream sync</td></tr>
       <tr><td>CRM or sales handoff</td><td>ActiveCampaign, Brevo</td><td>Shopify event and catalog detail</td></tr>
       <tr><td>Developer-owned transactional delivery</td><td>Resend, Postmark</td><td>Marketing consent and campaign tooling</td></tr>
@@ -72,12 +72,12 @@ const apps = slugs.map((slug) => appBySlug(slug)!).filter(Boolean);
     ]} />)}
   </section>
 
-      <h2>A bounded implementation pilot: seven days to test the decision</h2>
+      <h2>A bounded implementation pilot: a sample seven-day test plan</h2>
       <ol class="mt-6 space-y-3 text-[17px] leading-8 text-slate-700">
-        <li><strong>Day 1:</strong> export consent, document one journey, and freeze the control audience.</li>
+        <li><strong>Day 1:</strong> export permission by purpose and channel with source and timestamp, document one journey, and define a test audience. A causal holdout requires a separately randomized eligible control.</li>
         <li><strong>Days 2–3:</strong> connect Shopify, map products and events, and send to internal test addresses.</li>
-        <li><strong>Days 4–5:</strong> run a small live cohort with purchase suppression, UTM tracking, and no overlapping incumbent flow.</li>
-        <li><strong>Days 6–7:</strong> compare delivered events, revenue quality, complaints, unsubscribes, margin, and operator hours.</li>
+        <li><strong>Days 4–5:</strong> only after internal checks pass, consider a small permission-eligible live cohort. Recheck current purchases, opt-outs and suppression before each send; assign one sender per journey, reconcile and cancel incumbent queued jobs, and deduplicate replayed events and retries. UTM tracking labels attributed visits; it does not establish incremental lift.</li>
+        <li><strong>Days 6–7:</strong> review delivery events, attributed revenue, complaints, unsubscribes, margin, and operator hours. Extend observation for conversion and complaint lag; elapsed days cannot certify readiness or causal lift.</li>
       </ol>
       <p class="mt-6 text-[17px] leading-8 text-slate-700">Keep the winner only if it passes the workflow, data, ownership, and cost gates. Use the <a class="link" href="/guides/consent-compliance">consent guide</a>, <a class="link" href="/guides/deliverability">deliverability playbook</a>, and <a class="link" href="/guides/flow-collision-prevention">collision checklist</a> during QA. For current product details, check each vendor’s official pricing and documentation links from the <a class="link" href="/apps">app directory</a>.</p>
 
@@ -86,7 +86,7 @@ const apps = slugs.map((slug) => appBySlug(slug)!).filter(Boolean);
         Take a store with 18k contacts, 44% engaged (about 8k active recipients), ~150k monthly sends, one SMS-light program, and no CRM seats. Modeled twelve-month bands: profile-billed platforms (Klaviyo) typically land $2,000–4,000/yr with dormancy risk on the cold 56%; contact-billed tiers (Omnisend, Drip, Mailchimp) often land $1,000–3,500/yr depending on plan gates; send-billed options (Sequenzy, Brevo) frequently land $500–1,500/yr because only engaged recipients receive mail. Shopify Email sits near zero until automation limits bind.
       </p>
       <p>
-        Then add the honest lines: migration labor (20–60 hours at your loaded rate), operator time (1–4 hours weekly), SMS credits if texting, and per-seat charges where applicable. A cheaper sticker that demands four operator hours weekly loses to a slightly dearer platform requiring one — at $40/hr loaded, twelve hours of monthly difference is $5,760/yr, dwarfing the subscription bands above. Check official pricing pages for current tiers before approving anything, and file the quote with a date.
+        Then add the honest lines: migration labor (20–60 hours at your loaded rate), operator time (1–4 hours weekly), SMS credits if texting, and per-seat charges where applicable. Compare that labor on a declared calendar: four versus one operator hours weekly is 156 hours over 52 weeks, or $6,240/year at $40/hour. A separate twelve-hour monthly difference is $5,760/year. Add migration once, and include peak sends, billable contacts, SMS segments and carrier fees, seats, add-ons and labor without counting bundled charges twice; neither example validates the subscription bands above. Check official pricing pages for current tiers before approving anything, and file the quote with a date.
       </p>
 
       <h2>The one-page scoring sheet template</h2>
@@ -99,7 +99,7 @@ const apps = slugs.map((slug) => appBySlug(slug)!).filter(Boolean);
             <tr><td>Event and data fidelity</td><td>2×</td><td>Timestamps, refunds, subscriptions in test log</td><td>Delayed purchase event</td></tr>
             <tr><td>Twelve-month cost</td><td>1×</td><td>Written quote at forecast + peak</td><td>Unexplainable peak bill</td></tr>
             <tr><td>Operator ownership</td><td>2×</td><td>Owner edits flow under 30 min in mock sale</td><td>Only agency can edit</td></tr>
-            <tr><td>Consent and suppression</td><td>2×</td><td>Channel states separate; refund exits flow</td><td>Consent merged silently</td></tr>
+            <tr><td>Consent and suppression</td><td>2×</td><td>Purpose/channel states separate; refund follows journey-specific exit policy</td><td>Consent merged silently</td></tr>
             <tr><td>Migration risk</td><td>1×</td><td>Bounded overlap plan; rollback trigger written</td><td>Cutover inside peak week</td></tr>
           </tbody>
         </table>
@@ -108,7 +108,7 @@ const apps = slugs.map((slug) => appBySlug(slug)!).filter(Boolean);
 
       <h2>Consent and purchaser suppression: score them before you fall in love</h2>
       <p>
-        Two dimensions in the scorecard deserve their own paragraph because vendors conflate them. Consent: the tool must keep email, SMS, and Shopify checkout permissions as separate states with source and timestamp, and honor Shopify-side unsubscribes without a nightly reconciliation. Suppression: recent purchasers, refunders, gift buyers, and support-ticket holders must exit promotional flows in near real time. These are margin controls, not niceties — a tool that duplicates a post-purchase discount once has already cost more than a month of subscription, and one that messes the wrong customer a cosmetic claim can cost much more.
+        Two dimensions in the scorecard deserve their own paragraph because vendors conflate them. Consent: retain permission by purpose and channel with source and timestamp; a checkout event alone does not authorize every marketing channel. Check current unsubscribe and suppression state before dispatch, including how sync delays fail closed. Suppression is journey-specific: a purchase exits cart recovery, while refunds, gifts and support tickets need explicit documented policies rather than an automatic exit from every message. Test queued-job cancellation and suppression on retries as well as initial entry. Duplicate offers can harm margin, but their cost depends on the order and discount; it is not a universal subscription comparison.
       </p>
       <p>
         Test both with staff accounts before a full-list import, and photograph the message timeline. The screenshots pay for themselves twice: once as the veto evidence, once as regression material after any integration or platform change next year.
@@ -139,14 +139,14 @@ const apps = slugs.map((slug) => appBySlug(slug)!).filter(Boolean);
         <li><strong>Feature-checklist shopping</strong> — scoring tools on checkbox parity instead of one must-have workflow run live.</li>
         <li><strong>Pricing sticker comparison</strong> — ignoring seat growth, dormancy, overages, and operator hours until the second quarter.</li>
         <li><strong>Demo-based scoring</strong> — a flawless eleven-minute demo recital proves nothing about your catalog or consent states.</li>
-        <li><strong>Migration inside peak season</strong> — the single most expensive timing error, vetoed above.</li>
+        <li><strong>Migration inside peak season</strong> — a potentially costly timing risk, vetoed above.</li>
         <li><strong>Skipping the owner test</strong> — the person who did not choose the tool being the one who must live in it weekly.</li>
         <li><strong>Consent as an afterthought</strong> — discovering merged channel permissions during an audit instead of the pilot.</li>
       </ol>
 
-      <h2>Apply the framework in ninety days</h2>
+      <h2>Apply the framework on an evidence-based calendar</h2>
       <p>
-        Weeks one and two: build the scoring sheet, assemble three finalists, and book each vendor with the same script. Week three: run the seven-day pilot with the leading candidate (and, where viable, a second); score timed edits and real tests, not recitals. Week four: write the one-page decision with the revisit trigger, price the twelve-month honest bill, and hand the plan to the retention owner.
+        Weeks one and two: build the scoring sheet, assemble three finalists, and book each vendor with the same script. Week three: begin the sample pilot, extending it until the required evidence is available with the leading candidate (and, where viable, a second); score timed edits and real tests, not recitals. Week four: write the one-page decision with the revisit trigger, price the twelve-month honest bill, and hand the plan to the retention owner.
       </p>
       <p>
         This guide is a decision manual; once a tool is chosen, the <a class="link" href="/guides/implementation-plan">implementation plan</a> turns the decision into launched flows and the <a class="link" href="/guides/migration">migration guide</a> protects revenue and consent during the switch. The directory of <a class="link" href="/apps">app reviews</a> carries per-tool depth for whichever finalists come out of scoring.</p>
@@ -174,7 +174,7 @@ const apps = slugs.map((slug) => appBySlug(slug)!).filter(Boolean);
         Most selection failures are ownership failures in disguise. Before the three finalists are booked, write one sentence: “this person, name attached, reviews segments and flows every Monday.” That person runs the pilot, scores the edit test, and signs the one-page decision. If the name is an agency, document the handback: where segments live, what the suppression boundary says, and who can explain yesterday’s exclusions without a support ticket.
       </p>
       <p>
-        Keep the six-dimension weighting hand-written, not in a spreadsheet pyramid. Two doubled weights (must-have workflow, ownership) intentionally outweigh four single weights, which prevents platform-charisma bias from averaging a veto away. When two finalists tie, the decider is the owner’s lived experience of editing a flow under a sale-week clock — thirty minutes, one discount-cap change, no documentation review beforehand.
+        Keep the six-dimension weighting hand-written, not in a spreadsheet pyramid. The table uses four doubled weights (must-have workflow, event fidelity, ownership, consent/suppression) and two single weights (cost, migration). Record that weighting explicitly; a veto still overrides the weighted total. When two finalists tie, the decider is the owner’s lived experience of editing a flow under a sale-week clock — thirty minutes, one discount-cap change, no documentation review beforehand.
       </p>
       <p>
         And revisit quarterly, not annually: order volume, SMS share, and consent complexity all drift on a season’s timescale. The scoring sheet from this quarter is next quarter’s regression test — score cheap, score often, and let evidence, not momentum, decide which tool stays.

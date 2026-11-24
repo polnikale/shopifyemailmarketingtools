@@ -51,7 +51,7 @@ const featuredApps = comparisonApps.slice(0, 5);
     />
 
     <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Three pricing surprises — real merchant math</h2>
+      <h2 class="font-serif text-4xl font-black text-slate-950">Three pricing surprises — examples and held comparisons</h2>
       <p>
         <strong>Scenario A — Supplement DTC, Klaviyo.</strong> 6,200 orders/month. 198,000 profiles after enabling browse and cart sync. 41,000 opened email last 90 days. Klaviyo bill $1,840/month. Sequenzy modeled at same send volume: $890/month. Engaged ratio 0.21 — per-email won decisively. Kept Klaviyo read-only three months for segment comparison, then cutover.
       </p>
@@ -59,7 +59,7 @@ const featuredApps = comparisonApps.slice(0, 5);
         <strong>Scenario B — Beauty brand, Klaviyo.</strong> 3,400 orders/month. 28,000 profiles, 19,000 engaged. Ratio 0.68. Predictive CLV and variant segments used weekly. Klaviyo $420/month — justified by data depth. Sequenzy crossover not reached; profile pricing efficient when most profiles receive personalized automations.
       </p>
       <p>
-        <strong>Scenario C — Flash sale apparel, Omnisend + Postscript.</strong> Omnisend $85/month email tier reasonable. Postscript SMS during drop week: 124,000 messages, $1,960 overage. Total stack $2,100 one month — 24x baseline. Pricing model failure was SMS not modeled as variable cost center. Now SMS capped by segment and cart floor.
+        <strong>Scenario C — Flash sale apparel, Omnisend + Postscript.</strong> Illustrative inputs, not an observed merchant result or current quote: $85 email subscription plus $1,960 SMS usage equals $2,045, about 24.1 times the $85 email-only baseline. Assume 124,000 billed SMS units for this exercise; verify segments, destination rates, carrier fees, credits and any base fee rather than treating message count as a price quote. Model sale-week variability and test caps by eligible segment and cart floor.
       </p>
     </div>
 
@@ -77,7 +77,7 @@ const featuredApps = comparisonApps.slice(0, 5);
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">→</span>Ancillary tools: Privy, Justuno, Yotpo module costs</li>
       </ul>
       <p class="mt-8 text-[17px] leading-8 text-slate-700">
-        <strong>Engaged ratio</strong> = engaged last 90 days ÷ total profiles. Below 0.35: investigate per-email platforms. Above 0.55: profile pricing likely efficient if you segment aggressively.
+        <strong>Engaged ratio</strong> = engaged last 90 days ÷ total profiles. This is an audience diagnostic, not a universal pricing crossover. Compare each written quote at the same eligible recipients, cadence, peak sends and features; opens alone can be distorted by privacy mechanisms.
       </p>
     </div>
 
@@ -130,8 +130,8 @@ const featuredApps = comparisonApps.slice(0, 5);
       rank={2}
       paragraphs={[
         'Klaviyo profile pricing is efficient when most profiles enter personalized automations — high engaged ratio, heavy use of predictive segments, variant-level personalization across catalog.',
-        'Profile creep is the documented failure mode: Shopify sync adds every checkout email, every browse session identity, every wholesale contact. Without suppression and hygiene, tier jumps feel sudden.',
-        'SMS credits bill separately — model BFCM week as 5–10x normal SMS month. Klaviyo bundled SMS convenience has real cost visibility problem.',
+        'Check the configured Shopify sync and contractual billable-profile definition: identifiable checkout, browse and wholesale records can affect counts differently. Not every session creates a billable contact. Preserve required suppression records and follow retention policy rather than deleting indiscriminately to reduce fees.',
+        'Model SMS separately using forecast billable segments, destination rates, carrier fees and included credits. Use store-specific normal and peak cases rather than assuming a universal sale-week multiplier; confirm current bundling and overage terms.',
         'Negotiate annual at 100k+ profiles with competitive Sequenzy quote in hand — retention teams report 15–25% discounts when engaged ratio data shows profile bloat.',
       ]}
     />
@@ -157,7 +157,7 @@ const featuredApps = comparisonApps.slice(0, 5);
       app={featuredApps[4]}
       rank={5}
       paragraphs={[
-        'Mailchimp contact pricing with Shopify depth limitations — economic trap when you outgrow automation but stay for sunk familiarity cost. Migration labor is one-time; profile tier creep is perpetual.',
+        'Compare the current Mailchimp contact definition and Shopify field coverage against the actual workflows. Model migration labor as a one-time cost, ongoing maintenance separately, and projected subscription tiers; familiarity alone does not establish economic fit.',
       ]}
     />
 
@@ -167,7 +167,7 @@ const featuredApps = comparisonApps.slice(0, 5);
       badge="Best volume-value alternative"
       paragraphs={[
         'Brevo is the cleanest low-cost test when send volume is the main variable and Shopify-native merchandising is secondary. Its per-email economics resemble Sequenzy, but the Shopify integration is lighter: validate product recommendations and event payloads before promising a personalized catalog journey.',
-        'The tradeoff is reporting depth. Brevo can run a welcome or cart pilot cheaply, yet a merchant should not assume its revenue view will explain the same flow-level incrementality as Klaviyo. Keep the pilot KPI to delivered revenue, clicks, and unsubscribes until attribution is proven.',
+        'Validate reporting with a proposed welcome or cart pilot. Compare delivery events, attributed orders, clicks and unsubscribes on the same window and deduplicated order basis. A vendor revenue dashboard or UTM match does not prove causal incrementality; estimate that separately with a suitably designed randomized holdout.',
       ]}
     />
 
@@ -177,7 +177,7 @@ const featuredApps = comparisonApps.slice(0, 5);
       badge="Best capture-led pilot"
       paragraphs={[
         'Privy earns its cost when the bottleneck is subscriber acquisition rather than lifecycle orchestration. Its popup, exit-intent, and coupon tooling can pay back before a full ESP migration, especially for stores with traffic but a thin owned audience.',
-        'Do not price Privy as a Klaviyo replacement. Its automation is intentionally shallower, so model the capture subscription alongside the ESP it feeds. A two-week popup holdout is a better proof than a generic email open-rate comparison.',
+        'Do not price Privy as a Klaviyo replacement. Its automation is intentionally shallower, so model the capture subscription alongside the ESP it feeds. For a causal capture test, randomize eligible traffic between popup treatment and an unexposed control; observe downstream margin and consent quality over a justified window. Two elapsed weeks alone do not establish a reliable result.',
       ]}
     />
 
@@ -194,10 +194,10 @@ const featuredApps = comparisonApps.slice(0, 5);
     <ToolReview
       app={comparisonApps[9]}
       rank={9}
-      badge="Best retention-suite bundle"
+      badge="Legacy messaging migration checkpoint"
       paragraphs={[
-        'Yotpo Email & SMS makes economic sense when reviews, loyalty, UGC, and messaging already share a budget. The modular bill can be efficient for a multi-product retention stack, but expensive if the store only needs email and has no plan to activate the adjacent Yotpo products.',
-        'Measure review-request completion and loyalty-triggered repeat purchase separately from campaign revenue. That prevents a suite discount from hiding an underused email module.',
+        'Treat legacy Yotpo Email & SMS as a migration checkpoint following the announced messaging deprecation, not as a new messaging shortlist candidate. Inventory exports, queued jobs, consent and successor ownership. Reviews and Loyalty are separate products; assess their current contracts independently.',
+        'Measure review-request completion, loyalty-associated repeat purchases and successor messaging attribution separately, without counting the same order twice. Compare written successor quotes and continuing suite charges on the same scope; attributed repeat purchases do not by themselves establish lift.',
       ]}
     />
 
@@ -207,7 +207,7 @@ const featuredApps = comparisonApps.slice(0, 5);
       badge="Best enterprise SMS test"
       paragraphs={[
         'Attentive is an enterprise-priced decision: its acquisition, managed services, and SMS orchestration need enough mobile traffic to cover the commitment. Request a written message-rate schedule and implementation scope; a headline custom quote is not a usable forecast.',
-        'The right pilot is a controlled SMS acquisition or cart cohort with consent, quiet hours, and contribution margin reporting. Smaller stores should compare the same cohort against Postscript before accepting a $500-plus monthly floor.',
+        'The right pilot is a controlled SMS acquisition or cart cohort with consent, quiet hours, and contribution margin reporting. Compare equivalent eligible cohorts and current written minimum commitments against Postscript; do not infer a universal monthly floor.',
       ]}
     />
 
@@ -217,7 +217,7 @@ const featuredApps = comparisonApps.slice(0, 5);
       badge="Best CRM-overlap fit"
       paragraphs={[
         'ActiveCampaign earns its contact-tier cost when Shopify retention overlaps with wholesale leads, sales follow-up, or high-consideration products. Its conditional automation and CRM are valuable in that blended motion, but overbuilt for a straightforward DTC cart and welcome program.',
-        'Price the CRM seats, contact tier, and implementation hours together. A seven-day pilot should prove one handoff from Shopify behavior to sales task; without that handoff, a Shopify-native platform is usually the cheaper fit.',
+        'Price the CRM seats, contact tier, and implementation hours together. A proposed pilot should test one permission-appropriate handoff from Shopify behavior to a sales task, including ownership, suppression and retries. Extend it until evidence is adequate; seven days alone prove neither readiness nor which platform is cheaper.',
       ]}
     />
 
@@ -235,7 +235,7 @@ const featuredApps = comparisonApps.slice(0, 5);
   <section class="container pb-12">
     <div class="ledger-card">
       <p class="editorial-kicker">Pilot before purchase</p>
-      <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">A 14-day pricing and workflow pilot</h2>
+      <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">A sample 14-day pricing and workflow test plan</h2>
       <p class="mt-4 max-w-3xl text-[17px] leading-8 text-slate-700">Do not trial every feature. Give each finalist the same small production-shaped test, then compare the billable unit and the operator time required.</p>
       <div class="mt-6 overflow-x-auto">
         <table class="w-full min-w-[720px] text-left text-sm">
@@ -243,12 +243,12 @@ const featuredApps = comparisonApps.slice(0, 5);
           <tbody class="text-slate-700">
             <tr class="border-b border-cyan-900/8"><td class="py-3 pr-4 font-bold text-slate-950">1–2</td><td class="py-3 pr-4">Connect Shopify sandbox or limited event scope</td><td class="py-3 pr-4">Profiles, events, sync delay</td><td class="py-3">No unexpected profile import or consent loss</td></tr>
             <tr class="border-b border-cyan-900/8"><td class="py-3 pr-4 font-bold text-slate-950">3–6</td><td class="py-3 pr-4">Build welcome, cart, and post-purchase flows</td><td class="py-3 pr-4">Hours, branches, suppression rules</td><td class="py-3">Internal owner can edit without vendor help</td></tr>
-            <tr class="border-b border-cyan-900/8"><td class="py-3 pr-4 font-bold text-slate-950">7–10</td><td class="py-3 pr-4">Send to a small consented holdout</td><td class="py-3 pr-4">Delivery, clicks, margin, unsubscribes</td><td class="py-3">No deliverability or attribution surprise</td></tr>
-            <tr><td class="py-3 pr-4 font-bold text-slate-950">11–14</td><td class="py-3 pr-4">Project 12-month bill from real usage</td><td class="py-3 pr-4">Profiles, sends, SMS, add-ons</td><td class="py-3">Finance can explain the worst-month cost</td></tr>
+            <tr class="border-b border-cyan-900/8"><td class="py-3 pr-4 font-bold text-slate-950">7–10</td><td class="py-3 pr-4">After internal checks, test a small permission-eligible treatment cohort; keep any randomized holdout unmessaged</td><td class="py-3 pr-4">Delivery, clicks, margin, unsubscribes</td><td class="py-3">Current purpose/channel permission, purchase and suppression checks pass; one sender owns the journey, incumbent jobs are reconciled/cancelled, and retries/replays deduplicate</td></tr>
+            <tr><td class="py-3 pr-4 font-bold text-slate-950">11–14</td><td class="py-3 pr-4">Project 12-month bill from real usage</td><td class="py-3 pr-4">Billable profiles, sends, SMS segments/carrier fees, seats, add-ons, migration and operator labor; avoid double-counting included charges</td><td class="py-3">Finance can explain the worst-month cost</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="mt-6 text-[17px] leading-8 text-slate-700"><strong>Exit rule:</strong> choose the lowest-cost finalist that passes the workflow and consent tests. If two pass, keep the one with the clearer billable unit and the lower operator time — not the one with the longest feature list.</p>
+      <p class="mt-6 text-[17px] leading-8 text-slate-700"><strong>Exit rule:</strong> choose on matched all-in cost only after workflow, current-state consent, queue and ownership checks pass. Extend the sample schedule for event, conversion and complaint lag; it is not readiness certification. If two pass, keep the one with the clearer billable unit and the lower operator time — not the one with the longest feature list.</p>
     </div>
   </section>
 
@@ -288,17 +288,17 @@ const featuredApps = comparisonApps.slice(0, 5);
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three pricing model crossover moments</h2>
       <p><strong>Scenario A — Profile bloat.</strong> Klaviyo bill hit $890/mo at 48k profiles but only 11k received email in ninety days — pay-per-send crossover math in this guide triggered partial migration to Sequenzy for lifecycle.</p>
-      <p><strong>Scenario B — SMS meter surprise.</strong> Omnisend looked cheap on email until SMS cart branch added $340/mo at peak — total stack comparison beat headline email tier price.</p>
-      <p><strong>Scenario C — Send volume spike.</strong> Flash sale quadrupled sends without adding profiles — per-contact ESP penalized broadcast frequency; per-email pricing stayed linear.</p>
+      <p><strong>Scenario B — SMS meter surprise.</strong> Illustrative arithmetic, not an observed result or current quote: assume an SMS cart branch adds $340 in a peak month. Add it to the declared email baseline and any other non-bundled costs before comparing equivalent stacks.</p>
+      <p><strong>Scenario C — Send volume spike.</strong> Illustrative sensitivity test: quadruple sends while holding billable contacts fixed. A contact-priced plan may keep its base fee within a send allowance; send caps or overages can still apply. A send-priced plan charges more usage and may cross tiers. Calculate both contractual schedules rather than assuming contact billing penalizes frequency.</p>
     </div>
   </section>
   <section class="container py-12">
     <div class="ledger-card">
       <p class="editorial-kicker">Operator handbook</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Monthly pricing review ritual</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">First Monday: export bill breakdown — profiles, sends, SMS segments, add-ons. Model next quarter at plus twenty-five percent order growth.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">First Monday: export bill breakdown — profiles, sends, SMS segments, add-ons. Use a declared scenario, such as twenty-five percent order growth, alongside base and downside cases; it is an assumption, not a forecast guarantee.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Separate capture tools from ESP in spreadsheet — Justuno plus Klaviyo plus Postscript totals matter more than any single invoice.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Re-run crossover calculator after list hygiene — sunset campaigns often cut profile count more than switching ESP.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Re-run crossover calculator after list hygiene — check which records remain billable after suppression and retention actions. Do not erase suppression history or retain personal data solely to preserve a winback audience.</p>
     </div>
   </section>
   <section class="container py-12">
