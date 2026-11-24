@@ -35,7 +35,7 @@ const comparisonApps = [
         Browse abandonment is the informed follow-up — not a cart recovery email wearing a fake mustache. A facilities manager comparing flame-resistant coverall spec sheets for eleven minutes is evaluating compliance and durability, not waiting for 15% off. A pet owner reading ingredient panels on three kibble PDPs needs sourcing transparency, not checkout urgency. The right email marketing tool respects research intent and escalates incentives only when behavioral data warrants it.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This runbook ranks Shopify email marketing tools for {uc.job}. We evaluated view event fidelity, collection-level branching, discount delay discipline, and collision rules with <a class="link" href="/use-cases/abandoned-cart">cart recovery</a> — where most browse programs break in production.
+        This runbook ranks Shopify email marketing tools for {uc.job}. Evaluate view event fidelity, collection-level branching, discount delay discipline, and collision rules with <a class="link" href="/use-cases/abandoned-cart">cart recovery</a> — where most browse programs break in production.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -63,10 +63,10 @@ const comparisonApps = [
         <strong>Scenario A — Workwear brand, FR coverall spec-sheet readers.</strong> Sequenzy browse trigger: 90+ seconds on PDP or 2+ views in 48 hours. Email one at 6 hours: compliance FAQ and field-test summary — no discount. Email two at 48 hours: customer photo grid from trade vertical. Browse-to-cart rate 9.2% at full price; zero cart-intent training from premature coupons.
       </p>
       <p>
-        <strong>Scenario B — Pet food DTC, ingredient-panel browsers.</strong> Klaviyo collection-level browse for grain-free line — dynamic block pulled exact kibble viewed. Excluded recent purchasers of same formula. Email three at 96 hours tested 5% only for 4+ PDP views without add-to-cart. Yotpo review snippets in email two lifted click-to-cart 18%.
+        <strong>Scenario B — Pet food DTC, ingredient-panel browsers.</strong> Illustrative plan: verify collection-level tracking for the grain-free line and render the exact product only when event data supports it. Exclude recent purchasers of the same formula. Test a third email at 96 hours with a 5% offer only for eligible repeat viewers; compare review snippets against a randomized control. No observed click-to-cart lift is claimed.
       </p>
       <p>
-        <strong>Scenario C — Standing desk configurator, high-AOV research.</strong> Drip required 3+ product views in configurator collection before enrollment — low-threshold browse disabled after list fatigue spike. Education arc over 5 days before soft financing mention. Customer added to cart day 4 — browse flow exited, cart recovery took priority per documented matrix.
+        <strong>Scenario C — Standing desk configurator, high-AOV research.</strong> Illustrative plan: require 3+ configurator product views, then test a five-day education arc before a financing mention. If the customer adds to cart on day four, cancel pending browse jobs and apply documented cart priority. These are proposed thresholds and transitions, not observed merchant results.
       </p>
       <p>
         Fatal error: identical creative and discount ladder as cart recovery. Researchers learn to add-to-cart for better offer. Cart recovery margin collapses; browse metrics look healthy on inflated clicks. Separate runbooks, separate incentive architecture.
@@ -157,7 +157,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Threshold tuning</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Browse enrollment gates</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Start conservative: 2+ views or 60+ seconds. Review enrolled volume weekly — if browse emails exceed 15% of total sends, tighten thresholds. High-AOV: add collection-specific minimum view count. Log threshold changes in retention wiki with enrollment volume before/after.
+        Start with an illustrative threshold of 2+ views or 60+ seconds, using only tracking permitted for the purpose. Identity resolution and browsing activity do not create email permission. Recheck channel permission, withdrawal, suppression and current purchase/cart state before each send. Review enrolled volume weekly — if browse emails exceed 15% of total sends, tighten thresholds. High-AOV: add collection-specific minimum view count. Log threshold changes in retention wiki with enrollment volume before/after.
       </p>
     </div>
   </section>
@@ -176,7 +176,7 @@ const comparisonApps = [
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-slate-950">Browse content architecture</h2>
       <p>Email one: education matching browse context — spec summary, sourcing, compliance, sizing guide link. Email two: social proof — reviews, UGC, expert quote. Email three: soft CTA — complementary collection, financing FAQ, optional incentive for deep browsers only. Never product grid with six SKUs on mobile — see <a class="link" href="/use-cases/email-design">email design runbook</a>.</p>
-      <p>Cart priority documented: add-to-cart event exits browse within 15 minutes, suppresses pending browse touches containing offers. Test with staff account monthly alongside cart collision QA.</p>
+      <p>Document one sender and queue owner: add-to-cart cancels stale browse jobs before cart recovery can send. Recheck state immediately before dispatch; deduplicate event replays by recipient/journey/event key. A 15-minute audit interval is not a guarantee that an already queued message can be recalled. Test with staff account monthly alongside cart collision QA.</p>
     </div>
   </section>
 
@@ -185,10 +185,10 @@ const comparisonApps = [
       <p class="editorial-kicker">Weekly ops review</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Browse program health metrics</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Track weekly: browse emails sent as percent of total volume, browse-to-cart rate, full-price browse conversion, discount redemption on touch three only. If touch three discount redemption exceeds 40% of browse conversions, threshold is too loose — researchers are gaming the browse ladder. If browse-to-cart flatlines below 4% for four weeks, review creative education match to PDP context — generic bestseller grid on spec-sheet browse is common failure.
+        Track weekly: browse emails sent as percent of total volume, browse-to-cart rate, full-price browse conversion, discount redemption on touch three only. A high touch-three discount share is a diagnostic signal, not proof that researchers are gaming the ladder. Define thresholds from the store baseline, inspect audience and creative, and use randomized eligible-recipient holdouts to estimate incremental purchases and contribution margin. Browse-to-cart and attributed revenue alone do not establish causal lift.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Logged-in browse recovers at higher rate — incentivize account creation in <a class="link" href="/use-cases/post-purchase">post-purchase</a> without blocking guest research. Identity stitching via Klaviyo pixel improves browse enrollment accuracy for returning guests.
+        Compare logged-in and guest cohorts without assuming login causes recovery; offer optional account creation in <a class="link" href="/use-cases/post-purchase">post-purchase</a> without blocking guest research. Identity stitching via Klaviyo pixel improves browse enrollment accuracy for returning guests.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         B2B spec-sheet traffic: exclude from consumer browse discount paths entirely. Fleet and contractor accounts browsing SKU pages need rep follow-up or quote workflow — not DTC nurture with consumer incentives.         Tag B2B session or company domain at capture.

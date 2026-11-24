@@ -32,10 +32,10 @@ const comparisonApps = [
       <p class="editorial-kicker mt-6">Deliverability · SOP 00</p>
       <h1 class="hero-title mt-5 max-w-5xl">Best Shopify email marketing tools for deliverability</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Deliverability is inbox placement infrastructure — not a setting you check once after DNS setup. When ops runs six lifecycle flows plus weekly campaigns from a domain sharing reputation with order confirmations and password resets, Gmail watches engagement, complaints, and authentication as one signal. Blast the entire 40k file before BFCM without sunset and your cart recovery emails land in spam during peak pick week — revenue loss ops attributes to "email not working" when the problem is list hygiene.
+        Deliverability is inbox placement infrastructure — not a setting you check once after DNS setup. When ops runs six lifecycle flows plus weekly campaigns from a domain sharing reputation with order confirmations and password resets, mailbox providers evaluate multiple signals, including authentication and recipient responses; shared infrastructure can expose both streams to reputation problems. Blast the entire 40k file before BFCM without sunset and your cart recovery emails risk landing in spam during peak pick week — revenue loss ops attributes to "email not working" when the problem is list hygiene.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This runbook ranks Shopify email marketing tools for {uc.job}. We evaluated unified versus split sending, engagement segmentation, complaint reporting, and sunset workflow support — the foundation every other retention runbook depends on.
+        This runbook ranks Shopify email marketing tools for {uc.job}. Evaluate unified versus split sending, engagement segmentation, complaint reporting, and sunset workflow support — the foundation every other retention runbook depends on.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -63,7 +63,7 @@ const comparisonApps = [
         <strong>Scenario A — Meal kit operator, post-migration reputation dip.</strong> Cutover from Mailchimp to Sequenzy: sunset 8,400 unengaged before enabling lifecycle flows. SPF/DKIM/DMARC verified; transactional and marketing unified under authenticated domain. Complaint rate dropped from 0.41% to 0.12% in 60 days. Cart recovery inbox placement recovered — attributed revenue +$14k/month not "ESP magic" but list hygiene.
       </p>
       <p>
-        <strong>Scenario B — Workwear brand, pre-BFCM volume plan.</strong> Klaviyo engaged-only segment defined: opened or clicked 90 days OR purchased 120 days. Unengaged sunset completed 28 days before peak. Send volume ramped 20% weekly for three weeks — no single-day 6× spike. Post-BFCM complaint 0.18%; January winback inbox placement stable.
+        <strong>Scenario B — Workwear brand, pre-BFCM volume plan.</strong> Illustrative plan: define an eligible engaged segment using reliable clicks and recent purchases as context, with current marketing permission checked separately. Complete sunset before peak; test gradual volume changes and monitor provider-specific signals. A 20% weekly ramp is a planning example, not a safe universal schedule, and no complaint or inbox-placement outcome is claimed.
       </p>
       <p>
         <strong>Scenario C — Supplement shop, giveaway list import hangover.</strong> 22k popup imports with 3% historical open rate bloating Klaviyo profile count. Re-engagement campaign one; sunset non-openers; suppressed from promotional sends. Migrated high-intent segment to Sequenzy pay-per-send — cost dropped 44% while engaged revenue held flat. DNS audit caught stale DKIM key after agency handoff.
@@ -157,7 +157,7 @@ const comparisonApps = [
       <p class="editorial-kicker">DNS audit SOP</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Monthly authentication check</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Verify SPF includes current ESP only — remove stale agency entries. DKIM keys active and matching platform. DMARC record published with reporting address ops actually reads. Document current records in deliverability runbook. Re-audit after domain migration, ESP change, or contractor handoff. SPF flattening breaks silently — same class of failure as WMS sync drift.
+        Inventory all authorized senders before changing SPF; retain legitimate transactional, support and marketing services and remove only confirmed stale entries. Verify received-message authentication and alignment, rather than assuming a DNS record alone proves delivery. DKIM keys active and matching platform. DMARC record published with reporting address ops actually reads. Document current records in deliverability runbook. Re-audit after domain migration, ESP change, or contractor handoff. SPF flattening breaks silently — same class of failure as WMS sync drift.
       </p>
     </div>
   </section>
@@ -167,7 +167,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Sunset policy</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Engaged definition and suppression</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Engaged: opened or clicked any email in 90 days, OR purchased in 120 days — tune per send frequency. Day 90: re-engagement campaign one. Day 120–180: suppress from promotional and winback; transactional continues. Document on same page as <a class="link" href="/use-cases/segmentation">segmentation</a> engaged segment. Team mismatch on definition causes accidental full-list BFCM blasts to dead weight.
+        An illustrative engagement window is 90 days for reliable clicks and 120 days for purchases; tune to cadence and recognize that automated opens are weak evidence. Neither purchase nor engagement replaces purpose-specific channel permission. Re-engagement is marketing and requires eligibility; honor current withdrawal and suppression before any send. Keep a minimal suppression record when sunsetting contacts. Send necessary transactional messages only for their service purpose, without promotional additions. Document on same page as <a class="link" href="/use-cases/segmentation">segmentation</a> engaged segment. Team mismatch on definition causes accidental full-list BFCM blasts to dead weight.
       </p>
     </div>
   </section>
@@ -177,7 +177,7 @@ const comparisonApps = [
       <h2 class="font-serif text-4xl font-black text-slate-950">Deliverability and lifecycle collision</h2>
       <p>Six active flows plus weekly campaigns from unauthenticated domain or bloated list = cart recovery spam-foldered during peak revenue window. Deploy <a class="link" href="/use-cases/deliverability">deliverability audit</a> before <a class="link" href="/use-cases/welcome-series">welcome</a> and <a class="link" href="/use-cases/abandoned-cart">cart</a> — not after complaint spike.</p>
       <p>Gmail Postmaster Tools and Microsoft SNDS: check weekly during Q4, monthly otherwise. Inbox placement test before BFCM send to engaged segment sample. Complaint pause procedure documented: who pauses, who investigates segment, who approves resume.</p>
-      <p>Double opt-in tradeoff: confirmed subscribers engage higher — recommended for EU and post-reputation-hit recovery. US single opt-in brands need stricter sunset instead.</p>
+      <p>Confirmation can help document address control and signup intent, but neither a confirmation mechanism nor sunset alone establishes compliance. Determine applicable channel and jurisdiction requirements before publication; do not infer marketing permission from geography or purchase.</p>
     </div>
   </section>
 
@@ -192,7 +192,7 @@ const comparisonApps = [
         Never migrate mid-BFCM. Never import sunset list to new platform without consent review. Document cutover in retention wiki — same rigor as 3PL migration runbook.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Transactional email volume (order confirm, ship notice) affects reputation alongside marketing. If transactional complaint rate spikes, investigate template rendering and phishing lookalike issues before blaming promotional segments. Unified domain operators monitor both streams in one weekly standup.
+        Transactional email volume (order confirm, ship notice) affects reputation alongside marketing. If transactional complaint rate spikes, investigate template rendering and phishing lookalike issues before blaming promotional segments. Monitor both streams separately by purpose and sender as well as together. Assign a queue owner to cancel stale marketing jobs on withdrawal and deduplicate replayed events; transactional routing must not bypass marketing suppression for promotional content.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         List hygiene is not one-time project — new popup sources and giveaway imports reintroduce low-quality contacts monthly. Deliverability runbook cadence: weekly complaint check, monthly DNS audit, quarterly full sunset, pre-peak engaged-only enforcement.

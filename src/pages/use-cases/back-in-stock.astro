@@ -32,10 +32,10 @@ const comparisonApps = [
       <p class="editorial-kicker mt-6">Back-in-stock · SOP 07</p>
       <h1 class="hero-title mt-5 max-w-5xl">Best Shopify email marketing tools for back-in-stock alerts</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Back-in-stock is demand fulfillment from the waitlist queue — not a broadcast sale announcement when the pallet hits the dock. Workwear ops restocking size 32 FR pants owe an alert to size 32 waitlisters only, sent after WMS confirms pickable quantity, expiring in 48 hours before the next pick wave clears the bin. Email the full list and you train everyone to ignore real urgency; email the wrong variant and you train waitlisters that your inventory sync is fiction.
+        Back-in-stock is demand fulfillment from the waitlist queue — not a broadcast sale announcement when the pallet hits the dock. Workwear ops restocking size 32 FR pants owe an alert to size 32 waitlisters only, sent after WMS confirms pickable quantity, with a 48-hour deadline only when a real reservation or offer expires then. Email the full list and you train everyone to ignore real urgency; email the wrong variant and you train waitlisters that your inventory sync is fiction.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This runbook ranks Shopify email marketing tools for {uc.job}. We stress-tested variant accuracy, send-time inventory verification, waitlist priority order, and collision with <a class="link" href="/use-cases/abandoned-cart">cart recovery</a> — not generic "product available" blasts.
+        This runbook ranks Shopify email marketing tools for {uc.job}. Evaluate variant accuracy, send-time inventory verification, waitlist priority order, and collision with <a class="link" href="/use-cases/abandoned-cart">cart recovery</a> — not generic "product available" blasts.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -63,10 +63,10 @@ const comparisonApps = [
         <strong>Scenario A — Workwear brand, size-run restock from factory PO.</strong> WMS received 400 units size 32, 120 size 34. Sequenzy fired variant-accurate alerts to waitlists in signup order — batch one 200 size 32 waitlisters, 48-hour expiry. Inventory buffer of 10 units held back from alert pool for pick accuracy. Conversion 38% in 24 hours; sell-through 91% in 72 hours.
       </p>
       <p>
-        <strong>Scenario B — Streetwear drop, limited collab SKU.</strong> Klaviyo waitlist capped at 500 per variant — "waitlist full" messaging when manufacturing quantity fixed. Privy captured PDP signups when inventory hit zero. False alert rate 0.4% after implementing send-time check — down from 3.2% when alerting on PO expected date instead of WMS received.
+        <strong>Scenario B — Streetwear drop, limited collab SKU.</strong> Illustrative plan: cap the waitlist at 500 per variant only if that matches confirmed production capacity; show "waitlist full" when appropriate. Test whether the chosen capture tool records variant and market at zero inventory. Compare false alerts before and after a send-time check using a defined denominator; no measured reduction is claimed.
       </p>
       <p>
-        <strong>Scenario C — Home goods, multi-location inventory.</strong> Shopify Markets: US restock alerted US waitlist only; EU waitlist suppressed until EU warehouse received transfer. Omnisend market property on waitlist signup. Cart recovery suppressed for active waitlisters on same variant — collision tickets eliminated.
+        <strong>Scenario C — Home goods, multi-location inventory.</strong> Illustrative plan: alert US waitlisters only when US stock is pickable; keep EU alerts queued until EU stock is received. Verify market data capture in the selected integration. Choose and document priority between waitlist alerts and cart recovery for the same variant; measure collisions rather than claiming they are eliminated.
       </p>
       <p>
         Ops rule: alert on confirmed pickable inventory, not on purchase order ETA. Customers who click through to OOS PDP generate support load exceeding any conversion gain from "early" alert.
@@ -157,7 +157,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Waitlist queue discipline</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Priority order and batch sizing</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        First signup, first alert when inventory cannot fulfill entire waitlist. Batch size = pickable qty minus buffer. Remaining waitlist stays queued for next restock — honest messaging beats year-long false hope. Cap waitlist when manufacturing quantity fixed.
+        First signup, first alert when inventory cannot fulfill entire waitlist. For a conservative one-unit-per-recipient wave, cap invitations at pickable quantity minus buffer and existing reservations. An invitation does not reserve stock; recalculate available-to-promise inventory between waves. Remaining waitlist stays queued for next restock — honest messaging beats year-long false hope. Cap waitlist when manufacturing quantity fixed.
       </p>
     </div>
   </section>
@@ -167,7 +167,7 @@ const comparisonApps = [
       <p class="editorial-kicker">False alert prevention</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Send-time inventory check SOP</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Query inventory at send, not at flow enrollment. Buffer threshold accounts for concurrent cart checkouts during pick wave. False alert rate above 2% → pause alerts, audit WMS sync latency, resume after fix. Log same as pick-line short investigation.
+        Query inventory at send, not only at flow enrollment. Recheck purpose-specific channel permission, withdrawal, suppression and purchase state. Assign one sender and queue owner per variant/restock/recipient; cancel stale jobs after purchase, withdrawal or stock loss and deduplicate replays with a stable event key. Buffer threshold accounts for concurrent cart checkouts during pick wave. False alert rate above 2% → pause alerts, audit WMS sync latency, resume after fix. Log same as pick-line short investigation.
       </p>
     </div>
   </section>
@@ -175,7 +175,7 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-slate-950">Back-in-stock versus launch versus cart</h2>
-      <p>Launch runbook: net-new product, VIP early access, broad orchestration. Back-in-stock: existing SKU, waitlist only, 48-hour urgency. Cart recovery: checkout intent, different exclusion matrix. Customer on waitlist for variant X suppresses cart recovery for variant X — not entire cart. Document three-way priority in retention wiki.</p>
+      <p>Launch runbook: net-new product, VIP early access, broad orchestration. Back-in-stock: existing SKU, eligible waitlisters only; use a 48-hour deadline only if a real offer or reservation expires then. Cart recovery: checkout intent, different exclusion matrix. Customer on waitlist for variant X suppresses cart recovery for variant X — not entire cart. Document three-way priority in retention wiki.</p>
       <p>Discontinued product with successor SKU: migration email to waitlist explaining replacement — not silent redirect. Trust preserved for next waitlist signup wave.</p>
     </div>
   </section>
@@ -191,7 +191,7 @@ const comparisonApps = [
         Streetwear and limited collab operators: cap waitlist honestly when run size is fixed. "Waitlist full — next production run Q2" preserves trust versus silent queue of 2,000 never fulfilled. Document cap logic in PDP waitlist widget and email confirmation copy identically.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        After alert expiry at 48 hours, move non-purchasers to secondary nurture — not immediate re-alert when inventory still available. Three alerts same week trains waitlist to ignore first touch.         Queue position transparency in email footer reduces "did my signup work?" support tickets.
+        After a genuine alert expiry, close that alert job. Move non-purchasers to secondary nurture only with separate valid marketing permission; a one-item alert request does not authorize ongoing nurture. Do not immediately re-alert while the same stock remains available. Three alerts same week trains waitlist to ignore first touch.         Queue position transparency in email footer reduces "did my signup work?" support tickets.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         Ops should run post-alert retrospective within 72 hours: conversion rate, sell-through hours, false alert count, support tickets mentioning availability. Feed results into next PO quantity decision — email is demand signal, not just marketing conversion.

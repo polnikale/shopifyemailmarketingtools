@@ -35,7 +35,7 @@ const comparisonApps = [
         Email analytics for Shopify is not open rate theater — it is incrementality, margin after discounts, and revenue per recipient by flow. A cart recovery series showing $40k attributed means nothing if 60% would have purchased anyway and every recovery used 15% off. The right app surfaces flow-level economics, supports holdout discipline, and connects to Shopify order reality without spreadsheet exports every Monday.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This playbook ranks apps for {uc.job}. We evaluated attribution granularity, cohort tooling, holdout support, and whether dashboards drive decisions — not chart quantity. Finance should see margin-adjusted flow ROI monthly, not a screenshot of Klaviyo attributed revenue alone.
+        This playbook ranks apps for {uc.job}. Evaluate attribution granularity, cohort tooling, holdout support, and whether dashboards drive decisions — not chart quantity. Finance should see margin-adjusted flow ROI monthly, not a screenshot of Klaviyo attributed revenue alone.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -63,10 +63,10 @@ const comparisonApps = [
         <strong>Scenario A — Apparel brand, discount-heavy cart flow.</strong> Klaviyo revenue looked strong; margin analysis revealed 34% contribution after codes. Sequenzy migration plus discount ladder audit improved margin 21% while attributed revenue dipped 8% — net profit up.
       </p>
       <p>
-        <strong>Scenario B — Supplement DTC, holdout testing.</strong> Quarterly 10% holdout on winback proved 41% of "reactivated" revenue was organic. Reduced winback discount depth; true incrementality improved efficiency.
+        <strong>Scenario B — Supplement DTC, holdout testing.</strong> Illustrative test: randomly assign eligible winback recipients to treatment and a 10% no-winback holdout before enrollment. Compare outcomes over the same window with uncertainty; choose sample size from baseline and detectable effect. No organic-revenue share or efficiency gain has been observed here.
       </p>
       <p>
-        <strong>Scenario C — Growing home goods, Drip workflows.</strong> Branch-level revenue showed education-first post-purchase beat cross-sell-first by 2.1× second-order rate — creative decision from data, not intuition.
+        <strong>Scenario C — Growing home goods, Drip workflows.</strong> Illustrative test: randomize eligible post-purchase recipients between education-first and cross-sell-first sequences; compare second-order rate and contribution per assigned recipient over the same window. Branch attribution alone cannot establish that creative caused a difference.
       </p>
     </div>
 
@@ -164,7 +164,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Holdout protocol</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Quarterly incrementality test</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Pick one high-volume flow. Exclude 10% from send. Run 30 days. Compare purchase rate. Document result in flow changelog. Adjust discount or pause if incrementality negative.
+        Pick one high-volume flow and predefine the outcome, horizon and detectable effect. Randomize eligible recipients before enrollment, using stable assignment and a holdout share supported by sample-size planning; 10% and 30 days are examples, not adequacy guarantees. Keep assignment through replays, cancel stale treatment jobs after purchase or withdrawal, and recheck current channel permission and suppression at dispatch. One queue owner prevents control leakage and duplicate sends across tools. Compare purchase rate and contribution per assigned recipient with uncertainty; record concurrent campaigns and contamination before deciding whether to change the flow.
       </p>
     </div>
   </section>
@@ -184,7 +184,7 @@ const comparisonApps = [
         Export weekly: flow name, sends, attributed revenue, discount codes redeemed, unsubscribes. Join to Shopify order export on customer email for margin calculation. Sequenzy and Drip users often run this bridge until finance trusts platform numbers. Klaviyo native reporting reduces export need but margin still needs spreadsheet for COGS. The goal is one source of truth the team argues from — not three dashboards that disagree.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        <strong>Subscription brands:</strong> subtract subscription revenue from winback attribution — recurring charges inflate winback credit. <strong>B2B wholesale:</strong> segment account orders separately; blended B2C+B2B attribution misleads. See <a class="link" href="/for/subscription-boxes">subscription boxes</a> and <a class="link" href="/for/b2b-wholesale">B2B wholesale</a> guides for segment separation.
+        <strong>Subscription brands:</strong> separate scheduled renewals from discretionary returning purchases; automatic renewals are not evidence of winback lift. Predefine whether renewal retention is an outcome and estimate its causal effect with an appropriate randomized design. <strong>B2B wholesale:</strong> segment account orders separately; blended B2C+B2B attribution misleads. See <a class="link" href="/for/subscription-boxes">subscription boxes</a> and <a class="link" href="/for/b2b-wholesale">B2B wholesale</a> guides for segment separation.
       </p>
     </div>
   </section>
@@ -194,7 +194,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Failure signals</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">When to kill or rebuild a flow</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Revenue per recipient declining three months straight while discount depth increased — kill discount branch and rebuild proof-first. Unsubscribe rate above 0.5% per send on automation — audit frequency and targeting. Attributed revenue up but Shopify total flat — attribution inflation; run holdout. Post-<a class="link" href="/use-cases/product-launch">launch</a> flows with zero incrementality — wrong audience or wrong timing, not wrong subject line.
+        Revenue per recipient declining three months straight while discount depth increased — kill discount branch and rebuild proof-first. Unsubscribe rate above 0.5% per send on automation — audit frequency and targeting. Attributed revenue up but Shopify total flat warrants an attribution-window and audience audit plus a holdout; it does not by itself prove inflation. Post-<a class="link" href="/use-cases/product-launch">launch</a> flows with zero incrementality — wrong audience or wrong timing, not wrong subject line.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         Monthly analytics standup: top three flows by revenue, bottom three by RPR, one holdout result, one sunset metric, margin note from finance. Fifteen minutes with decisions logged in flow changelog.
@@ -206,7 +206,7 @@ const comparisonApps = [
     <div class="prose-shopify">
       <h2 class="font-serif text-3xl font-black text-slate-950">Building an analytics culture</h2>
       <p>One owner presents email metrics weekly — even fifteen minutes. Rotate flow deep dive monthly. Celebrate margin improvements not just attributed revenue spikes from deeper discounts.</p>
-      <p>Connect <a class="link" href="/use-cases/segmentation">segmentation</a> experiments to reporting — segment-level RPR variance proves segmentation worth maintaining.</p>
+      <p>Connect <a class="link" href="/use-cases/segmentation">segmentation</a> experiments to reporting — segment-level RPR variance suggests hypotheses; randomized comparisons are needed to estimate the value of maintaining a segment.</p>
       <p>Export discipline: same spreadsheet format weekly so trends visible. Klaviyo API or Sequenzy exports automate; consistency matters more than tool.</p>
       <p>Benchmarks from Klaviyo or industry reports provide context but your holdout results outweigh benchmarks — your list, your offer history, your margin structure differ from every benchmark cohort cited in conference talks.</p>
     </div>
@@ -224,8 +224,8 @@ const comparisonApps = [
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three analytics discipline scenarios</h2>
-      <p><strong>Scenario A — Holdout proves cart lift.</strong> Five percent no-email cart cohort ran twelve weeks — incremental recovery cleared margin threshold; platform attribution had overstated by twenty-three percent because discounts trained wait behavior.</p>
-      <p><strong>Scenario B — Flow-level revenue finance trusts.</strong> Switched Monday standup from campaign open rates to Klaviyo flow revenue by segment — welcome and cart justified headcount; newsletter blasts with high opens but low revenue deprioritized.</p>
+      <p><strong>Scenario A — Holdout proves cart lift.</strong> Illustrative plan: size a randomized no-cart-email cohort and choose an observation window before launch. Compare net contribution and purchase rate with uncertainty; do not claim a twenty-three-percent attribution overstatement or infer learned waiting without evidence.</p>
+      <p><strong>Scenario B — Flow-level revenue finance trusts.</strong> Illustrative plan: replace open-rate-only standups with flow revenue by segment, reconciled to unique Shopify order IDs, refunds and returns. Use incremental contribution and staff costs to evaluate headcount; attributed revenue alone cannot justify it.</p>
       <p><strong>Scenario C — Blended attribution trap.</strong> Yotpo bundle reported email plus reviews uplift combined — marketing email underperformed Sequenzy parallel test but looked fine in blended dashboard. Unbundled reporting exposed gap; partial migration month six.</p>
     </div>
   </section>
@@ -233,8 +233,8 @@ const comparisonApps = [
     <div class="ledger-card">
       <p class="editorial-kicker">Operator handbook</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Analytics ops rhythm</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Monday: flow-level revenue by journey — welcome, cart, browse, winback, replenishment. Wednesday: margin on discounted recovery versus full-price recovery. Friday: engaged ratio for finance — total list size excluded from billing conversation.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Holdout cohort minimum five percent on any flow where discount depth changed — platform attribution overstates when customers wait for code.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Monday: flow-level revenue by journey — welcome, cart, browse, winback, replenishment. Wednesday: margin on discounted recovery versus full-price recovery. Friday: report engaged ratio alongside actual billable contacts, sends and contractual tiers. Compare matched all-in costs over the same audience, cadence and period: platform, SMS usage, integrations and labor. Calculate contribution from net sales after discounts, refunds, COGS and fulfillment, then subtract incremental channel costs once; do not deduct discounts again if already reflected in net sales.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Size holdouts for the detectable effect and baseline whenever discount depth changes; five percent is not a universal minimum. Attribution can include purchases that would happen without the message, but the size and cause of overstatement require evidence.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Document metric definitions in ops wiki: recovery rate formula, incremental lift methodology, rollback trigger if unsub exceeds 0.9% weekly.</p>
     </div>
   </section>
