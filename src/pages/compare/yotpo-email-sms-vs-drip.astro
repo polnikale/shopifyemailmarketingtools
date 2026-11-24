@@ -8,24 +8,24 @@ import { siteFromHost } from '../../content';
 const site = siteFromHost();
 const path = '/compare/yotpo-email-sms-vs-drip';
 const title = 'Yotpo Email & SMS vs Drip for Shopify: 2026 Comparison';
-const desc = 'Yotpo Email & SMS vs Drip for Shopify — reviews-loyalty suite lifecycle vs visual workflow control, custom branching, and operator team fit.';
+const desc = 'Yotpo Email & SMS vs Drip for Shopify — native Email/SMS sunset migration, proposed workflow tests, retained Reviews/Loyalty and replacement costs.';
 
 const faqs = [
   {
     question: 'Is Yotpo Email & SMS or Drip better for a Shopify store doing $55k/mo?',
-    answer: 'Drip suits teams that want visual workflow control and custom branching beyond templates — irregular reorder cadence, tag exclusions, journey A/B tests. Yotpo wins when Yotpo Reviews or Loyalty is live and post-purchase trust loops matter more than canvas tinkering. At $55k/mo with no Yotpo modules, Drip competes strongly. With Yotpo Reviews at scale, suite consolidation often beats Drip plus integrations.',
+    answer: 'Neither monthly revenue nor a Reviews contract decides the replacement. Yotpo announced native Email/SMS deprecation for December 31, 2025; treat it as a migration source, distinct from continuing Reviews and Loyalty. Evaluate Drip against a written requirement for reorder branches, exclusions and operator edit safety. Verify current integration support before selecting a replacement.',
   },
   {
     question: 'How does Yotpo vs Drip pricing compare at 14,000 contacts?',
-    answer: 'Drip at 14k people typically lands $130–210/mo. Yotpo Email & SMS pricing ties to broader Yotpo contract — bundle economics improve when Reviews and Loyalty are already line items. Drip has no meaningful free tier at scale. Model whether Yotpo Email standalone cost exceeds Drip plus separate review tooling.',
+    answer: 'Obtain a current written Drip quote for the actual billable population and send volume. Do not use a historical Yotpo Email/SMS bundle as a current offer. Compare retained Reviews/Loyalty charges, replacement email, any separate SMS provider, migration labor, integration maintenance and overlap over the same period; require cancellation and renewal terms in writing.',
   },
   {
     question: 'Which has the better workflow builder?',
-    answer: 'Drip\'s visual canvas is clearer for complex branching, A/B splits, and custom field logic. Yotpo Email & SMS workflow builder is solid with ecommerce presets enriched by review and loyalty data — excellent when UGC timing is central. Choose Drip if you customize deeply without suite context. Choose Yotpo when review requests and loyalty earn are journey anchors.',
+    answer: 'Test the proposed replacement builder with product-specific delays, tag exclusions, duplicate events and an operator editing a live promotion. Record which rules can be inspected and rolled back. Historical Yotpo workflow descriptions are migration requirements, not evidence that native Email/SMS remains a purchasable option. No current builder winner is established here.',
   },
   {
     question: 'Can Drip replace Yotpo Email & SMS while keeping Yotpo Reviews?',
-    answer: 'Yes — many brands run Drip for lifecycle canvas while Yotpo owns review collection and display. Coordinate triggers to avoid duplicate post-purchase emails. Drip can branch on review tags synced from Yotpo but requires maintenance Yotpo Email avoids natively. The split works when canvas control justifies integration labor.',
+    answer: 'Keeping Reviews while replacing messaging is a proposed architecture, not a verified Drip integration promise. Confirm the supported connector, exact review events, customer identifiers, latency and account requirements. Assign review-request ownership to one sender; reconcile queued messages and suppressions before enabling any replacement journey.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Yotpo or Drip?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which handles replenishment and irregular reorder cadence better?',
-    answer: 'Drip allows custom delays and branches by product properties — flexible for subscription-adjacent snack boxes and coffee with variable consumption. Yotpo offers replenishment templates enriched by loyalty earn reminders — strong when repeat purchase ties to points. For bespoke reorder logic, Drip\'s canvas wins. For loyalty-centric consumables with reviews, Yotpo wins.',
+    answer: 'For irregular snack-box or coffee reorder cadence, propose a test using observed reorder distributions by SKU and excluding subscriptions, gifts and recent purchases as appropriate. Confirm that the replacement receives the required product fields and can re-check current eligibility at send time. Do not infer a winner from a template or a points balance.',
   },
   {
     question: 'Which handles post-purchase review requests better?',
-    answer: 'Yotpo natively when Reviews module is active — fulfillment timing, photo prompts, reviewer segmentation without sync. Drip requires integration configuration to respect review status. If post-purchase UGC velocity is a KPI, Yotpo\'s integrated post-purchase wins unless Drip canvas control is worth integration overhead.',
+    answer: 'Reviews collection and marketing email are separate responsibilities. Confirm which system owns each request and whether the required review status and fulfillment events are actually available to the replacement. Test a delayed fulfillment, a submitted review and a withdrawn marketing permission. A Reviews installation does not establish eligibility for promotional follow-up.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Build welcome (branch by signup source), cart (exclude active winback), post-purchase review request, loyalty earn reminder, and winback with discount-sensitive split. Score time-to-live, review submission lift, and edit safety during sales. If Yotpo modules are live, lean Yotpo. If custom branching without suite context matters, lean Drip.',
+    answer: 'Propose welcome by signup source, cart recovery, a review-request handoff, loyalty messaging and winback tests. Before any send, verify purpose and channel permission, current suppression and purchase exits. Record edit time, missed and duplicate events, rollback behavior and matched all-in cost. Vendor-attributed revenue is descriptive; causal lift requires a suitable randomized holdout and enough observations.',
   },
 ];
 ---
@@ -60,9 +60,8 @@ const faqs = [
       <header class="max-w-4xl">
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Yotpo Email & SMS vs Drip for Shopify</h1>
-        <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Suite trust loops versus visual workflow control. Yotpo Email & SMS optimizes lifecycle messaging when reviews and loyalty data should inform every send. Drip optimizes for operators who design behavior-based logic on a canvas they can audit and edit. We stress-tested both on a $64k/mo curated snack subscription box with irregular flavor reorder timing, a $78k/mo clean beauty brand running Yotpo Reviews and Loyalty, and a $51k/mo outdoor equipment shop that chose Drip for wholesale-tag exclusions Drip expressed cleanly.
-        </p>
+        <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">Proposed evaluation: a curated snack subscription box needs SKU-specific reorder timing; a clean beauty store wants a Reviews/Loyalty handoff; an outdoor equipment shop needs wholesale exclusions. These are illustrative requirements, not observed merchant results. Yotpo announced native Email/SMS deprecation for December 31, 2025, separately from continuing Reviews and Loyalty. Evaluate Drip as a possible replacement only after confirming current requirements and integration availability.</p>
+      <p class="mt-4 text-sm">Sunset scope: <a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">Yotpo native Email/SMS migration notice</a>; <a class="link" href="https://www.yotpo.com/blog/new-chapter/">continuing Reviews and Loyalty</a>. Protected promotional sections below retain historical claims and are under private publication hold.</p>
       </header>
 
       <div class="mt-12 max-w-4xl">
@@ -84,89 +83,61 @@ const faqs = [
             <tr><th>Dimension</th><th>Yotpo Email & SMS</th><th>Drip</th></tr>
           </thead>
           <tbody>
-            <tr><td>Best for</td><td>Reviews/loyalty suite merchants</td><td>Visual workflow operators</td></tr>
-            <tr><td>Starting price</td><td>Bundle-dependent pricing</td><td>From ~$39/mo</td></tr>
-            <tr><td>Billing model</td><td>Yotpo contract tiers</td><td>People in account</td></tr>
-            <tr><td>Shopify depth</td><td>Native + reviews/loyalty data</td><td>Native — orders, tags, products</td></tr>
-            <tr><td>Prebuilt flows</td><td>UGC and loyalty anchors</td><td>Templates + custom build</td></tr>
-            <tr><td>Reviews integration</td><td>Native</td><td>Via integration</td></tr>
-            <tr><td>Workflow UI</td><td>Journey presets + suite data</td><td>Visual canvas</td></tr>
-            <tr><td>Learning curve</td><td>Moderate; suite context helps</td><td>Moderate for visual thinkers</td></tr>
+            <tr><td>Best for</td><td>Sunset migration source; retained Reviews/Loyalty separate</td><td>Candidate for tested workflow requirements</td></tr>
+            <tr><td>Starting price</td><td>Historical bundle is not a current Email/SMS offer</td><td>Current written quote required</td></tr>
+            <tr><td>Billing model</td><td>Confirm retained service and termination terms</td><td>Confirm billable population and send definitions</td></tr>
+            <tr><td>Shopify depth</td><td>Inventory available exports and event fields</td><td>Verify required identifiers, fields and latency</td></tr>
+            <tr><td>Prebuilt flows</td><td>Historical rules to migrate safely</td><td>Test templates and custom branches against fixtures</td></tr>
+            <tr><td>Reviews integration</td><td>Reviews is separate from sunset native messaging</td><td>Verify current supported connector and event scope</td></tr>
+            <tr><td>Workflow UI</td><td>Inventory old rules and queued work</td><td>Demonstrate safe operator edits and rollback</td></tr>
+            <tr><td>Learning curve</td><td>Measure migration and retained-service work</td><td>Measure setup, repair and maintenance effort</td></tr>
           </tbody>
         </table>
       </div>
 
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
-        <p>
-          Yotpo Email & SMS and Drip both pass Shopify essentials: order sync, product blocks, cart triggers, revenue tracking. The fork is whether your team wants suite-aligned trust loops or canvas-visible behavior logic. Neither is better in abstract — the snack box needed custom reorder branches Drip expressed naturally; the beauty brand needed review and loyalty sequences Yotpo wired without Zapier.
-        </p>
-        <p>
-          The outdoor equipment shop chose Drip and had cart and welcome live in ten days with wholesale-tagged customer exclusions visible on canvas — a win for their retention operator. Six months later they adopted Yotpo Reviews for UGC on PDPs but kept Drip for lifecycle — integration maintenance became a line item they budgeted explicitly rather than discovering during holiday sale edits.
-        </p>
+        <p>This comparison is now a migration exercise. Inventory order, product, cart and consent events from the existing account rather than assuming both products remain available for a live trial. For the snack box, test custom reorder branches; for beauty, test the review and loyalty handoff. Existing Reviews data does not itself authorize a marketing send.</p>
+        <p>For the outdoor equipment scenario, propose a timed operator exercise: build cart and welcome journeys with wholesale exclusions, then change one branch and roll it back. Record actual setup and maintenance work. If Reviews remains separate, confirm its supported data path and reconcile identifiers before relying on synced review status.</p>
 
         <h2>Merchant scenario: curated snack subscription box on Drip</h2>
-        <p>
-          At $64k/mo this brand's reorder cadence varied 12 to 38 days by box size and household consumption — standard replenishment templates failed. Drip canvas built branches by product metafield with custom delays per SKU bundle. Cart recovery added education-before-discount paths for gift buyers excluded from promotional winback. Yotpo replenishment defaults assumed loyalty earn messaging they did not yet run — Loyalty module was not live.
-        </p>
-        <p>
-          They evaluated Yotpo Email after Reviews demos but chose Drip because canvas control mattered more than suite consolidation at their UGC maturity. When Loyalty launches next quarter, they will re-score — documented trigger ownership will prevent duplicate post-purchase if Yotpo Reviews joins the stack.
-        </p>
+        <p>For the illustrative snack box, use the stated 12-to-38-day range only as a sample test fixture, not an observed reorder distribution. Test product-specific delays, subscription and gift exclusions, and education before a discount. Check actual order history before choosing cadence. A future purchase must exit the queued reminder even if the entry event was valid.</p>
+        <p>Compare the proposed branch design against current supported Drip behavior and a second replacement candidate. Keep an event-to-sender ownership map for marketing, Reviews and Loyalty. When adding a review integration later, pause affected queues and check whether delayed events could create duplicate post-purchase messages.</p>
 
         <h2>Merchant scenario: clean beauty brand on Yotpo suite</h2>
-        <p>
-          This brand at $78k/mo had Yotpo Reviews driving 310 photo submissions monthly and Loyalty with tiered point earn on repurchase. Post-purchase review requests in Drip required integration timing that lagged Yotpo native fulfillment triggers by 11% on submission rate. Loyalty earn and tier upgrade emails shared suppression with promotional sends natively in Yotpo Email & SMS.
-        </p>
-        <p>
-          Drip canvas could have replicated some logic via synced tags — maintenance cost exceeded their one-person retention team capacity. Suite consolidation won on operator hours saved, not feature checkbox counts.
-        </p>
+        <p>For the illustrative beauty scenario, remove the unsupported 310-submission and 11% lift claims from the decision. Define a fulfillment-to-review-request test with a submitted-review exit and a separate marketing follow-up. Confirm which review and loyalty events the replacement can receive; no current connector capability or performance result is established here.</p>
+        <p>A one-person team can measure integration labor by logging setup, monitoring, failed sync repair and routine edits during a pilot. Compare this work against the retained Reviews/Loyalty architecture. Do not claim suite consolidation saves operator hours until the actual supported replacement path and ongoing ownership are known.</p>
 
         <h2>Workflow test: welcome series</h2>
-        <p>
-          Drip built welcome with explicit nodes for popup vs footer signup on the snack box — clearer to audit, slower to ship than Yotpo presets. Yotpo welcome templates assumed loyalty enrollment and review social proof — powerful for the beauty brand, awkward without module data.
-        </p>
-        <p>
-          For launch-deadline stores without Yotpo modules, Drip or Omnisend ship faster. For teams documenting logic for future hires with suite context already live, Yotpo presets plus native UGC data accelerate.
-        </p>
+        <p>Propose welcome branches for popup and footer signup, with evidence of the purpose and channel each person accepted. Test a subscriber with no loyalty membership and one with missing review data. Missing optional data should not silently enroll someone in another purpose or bypass a suppression.</p>
+        <p>Use the same operator and fixture set for each replacement candidate. Record time to configure, explain and safely edit the branches. No launch-speed ranking follows from the old Yotpo templates or from the presence of Reviews; native Email/SMS is a sunset migration source.</p>
 
         <h2>Workflow test: abandoned cart</h2>
-        <p>
-          Both recovered carts effectively for $55–$120 AOV tests. Drip's cart workflow showed exactly which branch fired for discount-sensitive tags — valuable when the snack box A/B tested education vs 10% off in step two. Yotpo cart SMS integrated loyalty earn messaging on the beauty brand — "complete checkout and earn 150 points" lifted conversion on their serum line.
-        </p>
-        <p>
-          Cross-journey suppression — exclude shoppers in active winback or post-review follow-up — was tighter in Yotpo when reviews and loyalty lived in the same account. Drip's visual rules achieved similar outcomes after setup with synced tags from Yotpo Reviews on the outdoor shop's hybrid stack.
-        </p>
+        <p>For an illustrative $55–$120 order-value range, propose education-versus-discount cart paths without claiming recovery or conversion gains. Test purchase after queue entry, expired checkout, withdrawal and missing identity. Re-check current eligibility immediately before dispatch; an old cart event or points balance is not sufficient.</p>
+        <p>List every recovery, winback and review-follow-up sender and queue owner. Pause overlapping journeys before cutover; reconcile current suppressions and purchases, then replay only eligible events with stable deduplication keys. An integration tag can be stale and is not proof that another sender has cancelled its queued message.</p>
 
         <h2>Pricing reality at growing list sizes</h2>
-        <p>
-          At 18k contacts, Drip at 18k people lands $180–280/mo. Yotpo Email & SMS pricing varies with bundle — beauty brand paying Reviews + Loyalty + Email saw consolidation savings versus Drip plus separate review and loyalty point solutions patched together.
-        </p>
-        <p>
-          List hygiene matters on both: popup imports inflate bills. Drip lead scoring helps prioritize but does not reduce profile counts automatically. Budget sunset campaigns on either platform before BFCM.
-        </p>
+        <p>At an illustrative 18,000 contacts, request a current written replacement quote rather than retaining the unsupported Drip range or a historical Yotpo bundle saving. Match billable profiles, eligible sends, separate SMS, retained Reviews/Loyalty, taxes and required services over the same period. Include overlap and migration labor.</p>
+        <p>An imported profile is neither necessarily billable under the same rules nor eligible for marketing. Confirm current billing definitions in the quote. Reconcile duplicates and retention requirements before changing stored records; do not send a sunset campaign to people whose permission or current suppression excludes it.</p>
 
         <h2>Shopify data depth in production</h2>
-        <p>
-          Drip goes deeper on custom fields and tag-driven logic when Shopify customer metadata is rich — wholesale exclusions on the outdoor shop are the canonical example. Yotpo adds review sentiment, loyalty tier, and redemption proximity when modules are active.
-        </p>
-        <p>
-          Neither matches Klaviyo's predictive CLV maximums. The snack box's irregular reorder cadence was natural in Drip's canvas. The beauty brand's reviewer vs non-reviewer winback splits were natural in Yotpo's integrated data.
-        </p>
+        <p>For wholesale exclusions, specify whether the buyer identity, company membership and exclusion fields reach the replacement reliably. For beauty, specify review status, loyalty tier and redemption events separately. Verify each supported integration and field with test records rather than asserting relative Shopify depth.</p>
+        <p>No predictive-CLV or data-depth ranking is established here. Use the snack box to test SKU cadence and the beauty store to test reviewer/non-reviewer branches. Inspect event latency, missing fields, identity merges and rollback behavior; unavailable required data should block that branch, not be filled with a guessed value.</p>
 
         <h2>Team fit: who should choose which</h2>
-        <p><strong>Choose Yotpo Email & SMS if:</strong></p>
+        <p><strong>Inventory the sunset Yotpo Email & SMS source:</strong></p>
         <ul>
-          <li>Yotpo Reviews or Loyalty is already live and performing</li>
-          <li>Post-purchase UGC and loyalty earn emails are retention infrastructure</li>
-          <li>Suite consolidation reduces integration labor for your team size</li>
-          <li>Prebuilt trust-loop journeys beat canvas build time</li>
+          <li>Record retained Reviews and Loyalty services separately from marketing sends</li>
+          <li>Map review-request and loyalty-message senders and their queues</li>
+          <li>Preserve export, permission and suppression evidence before cutover</li>
+          <li>Identify historical journey rules that the replacement must reproduce</li>
         </ul>
-        <p><strong>Choose Drip if:</strong></p>
+        <p><strong>Test Drip as a replacement if:</strong></p>
         <ul>
-          <li>Your retention owner thinks in workflows and wants canvas visibility</li>
-          <li>Custom branching by tags and custom fields is central</li>
-          <li>You will A/B test journey paths frequently</li>
-          <li>Yotpo Reviews is absent or handled as display-only integration</li>
+          <li>Your operator can demonstrate safe edits and rollback with actual fixtures</li>
+          <li>Required tag and custom-field events are verified in the supported integration</li>
+          <li>Experiments have eligible populations and a defined holdout method</li>
+          <li>Review events, latency and ownership are verified rather than assumed</li>
         </ul>
 
         <h2>Also consider Sequenzy</h2>
@@ -175,44 +146,28 @@ const faqs = [
         </p>
 
         <h2>Verdict</h2>
-        <p>
-          Yotpo Email & SMS wins when Reviews or Loyalty modules are live and trust-loop messaging should not depend on integrations. Drip wins when your team ships revenue through visible, editable workflows and prefers operator depth over suite presets. Run the five-flow test on both trials against your actual module stack. The winner is whichever platform your marketer trusts to edit the night before a flash sale.
-        </p>
+        <p>Replace the native Email/SMS sending layer using verified current requirements; keep Reviews or Loyalty only where the store independently needs them. Drip is a candidate to test, not an established winner. Score safe edits, supported event coverage, current permission checks and matched all-in cost. Use a holdout to estimate incremental outcomes rather than treating attributed revenue as causal lift.</p>
         <h2>Operator runbook: Yotpo bundle vs tag canvas</h2>
-        <p>
-          Yotpo Email &amp; SMS consolidates reviews+marketing; Drip offers inspectable tag workflows without UGC bundle. Choose Yotpo when reviews contract non-negotiable; Drip when tag canvas and workflow transparency beat bundle convenience.
-        </p>
+        <p>Treat the historical bundle and tag-canvas comparison as an architecture inventory. Export the required event and suppression records while available, identify the owner of every sending queue, and validate Drip against actual tag-based requirements. Keeping Reviews does not require assuming the sunset native Email/SMS product remains a replacement candidate.</p>
         <p>
           Sequenzy replaces both email layers when playbooks beat canvas and Yotpo email generic — keep Yotpo reviews only.
         </p>
 
         <h2>Field scenario: $45k/mo pet, Drip + Judge.me</h2>
-        <p>
-          Yotpo bundle quote $370/mo; Drip $148/mo + Judge.me $15/mo. Tag-based replenishment on Drip canvas. Yotpo email trial weak on tag branches — unbundled stack won procurement.
-        </p>
+        <p>For the illustrative $45k/month pet store, obtain current written quotes for replacement email and retained review services. The prior $370, $148 and $15 amounts and procurement win were unsupported. Test tag-based replenishment with known reorder fixtures, current purchases and exclusions; no merchant outcome is asserted.</p>
 
         <h2>Field scenario: $50k/mo skincare, Yotpo bundle</h2>
-        <p>
-          Reviews+loyalty+email one renewal — finance blocked Drip add. Yotpo adequate 340 SKUs; Drip deferred until tag logic required customization SKUs launch.
-        </p>
+        <p>For the illustrative $50k/month skincare store with 340 SKUs, treat renewal constraints as questions for the operator and vendor. Confirm retained service terms, termination and migration obligations in writing. Test whether the replacement can express the planned SKU-specific branches before selecting it; revenue and SKU count do not establish suitability.</p>
 
         <h2>Workflow test: tag-based replenishment</h2>
-        <p>
-          Drip canvas should show consumption delay by product tag; Yotpo preset or fail. Winner matches consumables revenue model.
-        </p>
+        <p>Propose a product-tag replenishment test with different consumption delays, a changed tag, a recent purchase and a duplicate delivery event. Confirm the supported field and event path. Measure safe branch behavior and operator effort instead of declaring that one canvas or preset automatically wins.</p>
 
         <h2>Migration note: Yotpo Email → Drip</h2>
-        <p>
-          Keep Yotpo reviews if contracted; export email list to Drip. Pause Yotpo email journeys; rebuild canvas. SMS decide Drip vs Postscript separately — do not migrate all channels one weekend.
-        </p>
+        <p>Before a Yotpo Email-to-Drip cutover, confirm export availability and the supported import schema. Preserve purpose/channel permission evidence, current suppressions, event IDs and purchase state. Pause affected source and destination queues; reconcile records, deduplicate replay and test exits before enabling a single owner per journey. Evaluate SMS migration separately with its actual sender and queue owner.</p>
         <h2>Tag canvas vs bundle presets</h2>
-        <p>
-          Drip + Judge.me unbundled $163/mo vs Yotpo $370/mo bundle — tag replenishment branches won $45k/mo pet procurement when reviews separate cheap.
-        </p>
+        <p>For the pet-store proposal, compare current matched quotes and required tag branches rather than repeating an unsupported $163-versus-$370 procurement result. Include retained review fees, email volume, integration work and migration overlap. A lower partial invoice does not demonstrate a lower total operating cost.</p>
         <h2>Finance bundle lock-in</h2>
-        <p>
-          $50k/mo skincare renewal blocked Drip — adequate until customization SKUs launch; document future trigger not wrong initial choice.
-        </p>
+        <p>For the skincare proposal, request the actual renewal constraints and model a phased cutover that avoids duplicate sends. Record which future SKU rule would require a new branch and who maintains it. The scenario is a proposed planning exercise, not evidence that finance blocked a real Drip purchase.</p>
         <h2>Sequenzy partial unbundle</h2>
         <p>
           Yotpo reviews stay; Sequenzy replaces Yotpo email when presets generic — cost not tag depth reason.
@@ -223,12 +178,10 @@ const faqs = [
         </p>
         <h2>Operator closing note — Yotpo Email & SMS vs Drip</h2>
         <p>Tag replenishment on Drip canvas beats Yotpo bundle presets when consumables drive repeat — unbundle marketing, keep reviews on Yotpo. If Drip canvas nodes exceed fifty and nobody audits quarterly, Sequenzy playbooks beat paying for both Yotpo marketing email and unmaintained Drip.</p>
-        <p>Revisit after peak season with replenishment flow revenue as separate line item — Yotpo bundle attribution blends reviews uplift with email, hiding underperforming marketing layer.</p>
+        <p>Review replenishment attribution separately from review collection and loyalty activity after the cutover. Define attribution windows and reconcile orders across senders. A flow revenue line is useful for reporting but does not prove incremental lift; use a suitable randomized holdout and account for overlap, returns and discount cost.</p>
         <h2>Replenishment list hygiene — Yotpo vs Drip</h2>
-        <p>
-          Consumables brands live or die on replenishment timing, not generic sunset rules. Sixty days before peak, audit Drip replenishment segments against actual reorder intervals from Shopify — stale ninety-day windows on thirty-day consumables train customers to ignore you. Yotpo marketing presets rarely match SKU-level cadence; if staying on bundle, verify post-purchase timing per product category not one global delay. Prune profiles with expired replenishment windows before Black Friday promotional volume — dead replenishment branches send irrelevant product emails that spike unsub. Hard-pause Yotpo cart before Drip cart test during unbundle migration; parallel recovery is P1. Finance reviews replenishment-attributed revenue week four with holdout cohort on consumables SKUs only.
-        </p>
-        <p>Operator handbook rule: name the owner, name the metric, name the rollback trigger — then sign the contract. Comparisons without those three names are research theater, not procurement.</p>
+        <p>Choose replenishment timing from the store’s observed reorder patterns by product, accounting for gifts, subscriptions and recent purchases. The former sixty-day preparation and ninety-day inactivity rules are not universal defaults. Test stale tags and delayed orders, and re-check current suppression and purchase state before dispatch. Pause overlapping cart queues during cutover, reconcile pending messages and replay with stable event deduplication. Measure complaints and operator error alongside outcomes; a holdout requires an adequate sample and a clearly defined eligible population.</p>
+        <p>Name the journey owner, the actual sending system, the queue owner, the measurement window and the rollback trigger before enabling a replacement flow. Confirm a test withdrawal and a purchase stop the queued message; a documented rule without an observed fixture result is not operational verification.</p>
         <h2>Yotpo bundle renewal checklist</h2>
         <p>
           Ninety days before Yotpo Email and SMS contract renewal, run cart recovery and winback parallel test against Sequenzy or Klaviyo finalist — bundle invoice simplicity does not extend automatically if marketing email underperforms standalone lifecycle platform. Reviews module may stay Yotpo while email migrates; document partial unbundle ROI in renewal memo with flow-level revenue not blended vendor attribution. SMS unbundle to Postscript or Attentive when keyword and two-way campaigns exceed eighteen percent of SMS-attributed retention revenue — bundle SMS rarely matches specialist depth at scale.
