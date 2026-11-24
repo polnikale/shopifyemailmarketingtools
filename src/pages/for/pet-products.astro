@@ -34,10 +34,10 @@ const comparisonApps = [
       <p class="editorial-kicker mt-6">Pet products</p>
       <h1 class="hero-title mt-5 max-w-5xl">Best Shopify email marketing tools for pet product stores</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Pet product retention is lifecycle math tied to another living creature. Food bags empty on predictable schedules that change as pets grow. New puppy parents need onboarding; senior pet owners need joint supplement education. Email that treats every customer identically loses to Chewy's convenience — unless your segmentation respects pet life stage, size, and consumption rate.
+        Pet product messaging should reflect verified product information and optional customer preferences. Food use varies across households, products and feeding plans; a purchase does not establish a medical need or an exact empty date. Test relevant service education and eligible reorder reminders without promising a competitive advantage or recommending supplements from age alone.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        Ranked for {segment.pain}. Buying cycle: {segment.buyingCycle}. Tools evaluated on life-stage logic, reorder accuracy, and education-to-purchase conversion — the levers that separate specialist pet brands from generic pet promos blasting Chewy-competitive discounts.
+        Planning context: {segment.pain}. Validate the shared buying-cycle description, {segment.buyingCycle}, against your store. This is an editorial evaluation list, not measured app performance. Test data mappings, reorder relevance, maintenance and matched all-in costs before selection.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -50,10 +50,10 @@ const comparisonApps = [
   <section class="container pb-12">
     <TldrBox picks={[
       { label: 'Best overall', tool: 'Sequenzy', reason: 'Pet life-stage playbooks, consumption-based reorder, breed/size segmentation, and new pet onboarding with pay-per-email economics.' },
-      { label: 'Best data depth', tool: 'Klaviyo', reason: 'Product-level segmentation and subscription sync for pet brands with large SKU catalogs and high volume.' },
-      { label: 'Best multichannel', tool: 'Omnisend', reason: 'Fast-setup email, SMS, and push for growing pet DTC needing reliable core automations.' },
-      { label: 'Best workflow control', tool: 'Drip', reason: 'Visual branching for life-stage transitions and consumption-based reorder paths.' },
-      { label: 'Best reviews + loyalty', tool: 'Yotpo Email & SMS', reason: 'UGC and loyalty integration when social proof and rewards drive pet product retention.' },
+      { label: 'Data evaluation', tool: 'Klaviyo', reason: 'Verify product and subscription events, latency and purchase exits on the proposed plan.' },
+      { label: 'Channel evaluation', tool: 'Omnisend', reason: 'Test supported channels, separate permission records and overlap control before rollout.' },
+      { label: 'Workflow evaluation', tool: 'Drip', reason: 'Prototype preference-based branches, uncertain reorder estimates and current subscription exits.' },
+      { label: 'Historical product', tool: 'Yotpo Email & SMS', reason: 'Native Email/SMS was deprecated; evaluate migration separately from continuing Reviews and Loyalty products.' },
     ]} />
 
     <div class="prose-shopify mb-12">
@@ -62,7 +62,7 @@ const comparisonApps = [
         <strong>Illustrative scenario A — Premium dog food.</strong> Life-stage transition emails around the expected puppy-to-adult change can capture the category switch before a competitor does. Sequenzy onboarding should be measured on first-month support contacts, reorder rate, and subscription retention against a comparable cohort.
       </p>
       <p>
-        <strong>Illustrative scenario B — Treat and toy brand.</strong> A breed-and-size quiz in Privy can feed Omnisend segments so treat reminders reflect consumption differences. Compare replenishment conversion by pet segment, then upgrade to Klaviyo only when SKU and segmentation complexity—not a preset volume—requires it.
+        <strong>Illustrative scenario B — Treat and toy brand.</strong> A treat-and-toy brand could test a Privy-to-Omnisend preference handoff after verifying current integration support, field mapping and permission records. Compare eligible randomized groups for reorder relevance and contribution. Include Klaviyo only when a demonstrated requirement justifies the work, not a preset volume.
       </p>
       <p>
         <strong>Illustrative scenario C — Pet supplement line.</strong> Compliance-conscious education in Sequenzy can be paired with Yotpo UGC after delivery. Compare second-SKU purchase and complaint rates for education-led and promo-led cohorts, with veterinary and health claims reviewed before publication.
@@ -72,10 +72,10 @@ const comparisonApps = [
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-slate-950">Pet email must know the pet, not just the owner</h2>
       <p>
-        Capture pet data early: species, breed size, age, dietary needs. A Great Dane puppy and a senior cat should never receive the same product recommendations. Life-stage transitions — puppy to adult, adult to senior — are revenue moments when needs change and loyalty is tested. Email that reminds customers to switch food formulas at the right time feels helpful; generic promos feel like spam.
+        Offer optional species, size and product preferences with a clear purpose, retention period and correction route. Collect only what is needed; do not infer a diagnosis, diet change or supplement need from age or breed. Product suitability and feeding transitions require current product guidance and, where appropriate, veterinary advice; hold specific medical or nutritional instructions pending that review.
       </p>
       <p>
-        Consumption math drives replenishment. Calculate days-to-empty by bag size and pet size. Treats and supplements follow different cycles than primary food. Subscription customers need suppression from one-time reorder campaigns. See <a class="link" href="/use-cases/replenishment">replenishment</a> and <a class="link" href="/use-cases/post-purchase">post-purchase education</a>.
+        Treat days-to-empty as an uncertain estimate based on declared use and actual reorder history, not bag and pet size alone. Do not calculate or recommend feeding doses from marketing data. Before sending, recheck purpose/channel permission, withdrawals, recent purchases, refunds, stock and subscription status. A purchase or requested service alert is not general marketing permission. See <a class="link" href="/use-cases/replenishment">replenishment</a> and <a class="link" href="/use-cases/post-purchase">post-purchase education</a>.
       </p>
     </div>
 
@@ -114,36 +114,36 @@ const comparisonApps = [
     ]} />
 
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
-      'Klaviyo scales for pet brands with extensive SKU catalogs across food, treats, supplements, toys, and accessories. Product-level replenishment, subscription integration, and predictive CLV identify high-value pet parents worth VIP treatment.',
-      'Custom properties for pet age, size, and species enable segmentation competitors struggle to match. Flow A/B testing optimizes onboarding and life-stage transition timing.',
-      'Profile costs from breed quiz leads who never purchase. Implement engagement sunsets and segment-specific send frequency.',
-      'Best at 800+ monthly orders with subscription and replenishment revenue share.',
+      'In a Klaviyo prototype, verify mappings for food, treats, supplements, toys and accessories. Confirm the selected plan and integrations expose current product and subscription events with adequate latency. Predicted value is uncertain and does not establish product suitability or permission.',
+      'Test optional preference fields for accurate mapping, updates and deletion. Use an eligible randomized holdout to assess messaging value; a field or A/B test does not establish a medically appropriate transition date.',
+      'Compare current quotes for the same eligible audience, volume and channels, including integration, support and operator time. Define retention and suppression from permission and observed data quality, not an arbitrary quiz-lead dormancy rule.',
+      'Order count alone cannot establish fit. Judge verified requirements, operator effort and net value from the prototype.',
     ]} />
 
     <ToolReview app={featuredApps[2]} rank={3} paragraphs={[
-      'Omnisend provides fast multichannel for pet DTC: welcome, cart, post-purchase, replenishment, and SMS reorder reminders in one builder. Prebuilt journeys reduce time-to-live for lean teams.',
+      'For an Omnisend evaluation, prototype welcome, cart, post-purchase and eligible reorder journeys. Verify current event and channel access, then measure actual setup and maintenance work instead of promising rapid deployment.',
       'Life-stage branching and consumption granularity trail Sequenzy. Strong for brands under ~600 monthly orders.',
-      'SMS reorder reminders work well with proper suppression for active subscribers.',
+      'SMS reorder reminders require current purpose/channel permission and checks for active, paused, skipped or cancelled subscriptions, recent purchases and withdrawals. Service-message eligibility alone is not promotional SMS permission.',
       'Solid growth platform with clear upgrade path to Sequenzy or Klaviyo.',
     ]} />
 
     <ToolReview app={featuredApps[3]} rank={4} paragraphs={[
-      'Drip enables visual control over pet lifecycle branches: puppy onboarding path, adult replenishment path, senior health education path — each with distinct product triggers and timing. Tags like "pet-puppy," "food-large-breed," "subscriber-active" drive logic.',
-      'Consumption-based delays configurable per product category. Revenue dashboards track reorder rate by segment clearly.',
+      'In a Drip prototype, test optional product-preference branches and verified subscription-state events. Example tags such as "food-preference" and "subscriber-active" need a documented source, timestamp and update rule. Do not trigger health recommendations solely from age or an inferred life stage.',
+      'Verify available delay controls and exit conditions on the current plan. Calculate reorder rates from order records with declared windows and distinguish dashboard attribution from causal incremental purchases.',
       'Best for operators enjoying workflow design. Compare with Sequenzy for strategy-first approach.',
       'See <a class="link" href="/compare/sequenzy-vs-drip">head-to-head comparison</a>.',
     ]} />
 
     <ToolReview app={featuredApps[4]} rank={5} paragraphs={[
-      'Yotpo fits pet brands where UGC — photos of pets using products — and loyalty points drive repeat purchase. Review request flows after delivery build social proof for treat and toy categories where visual appeal matters.',
-      'Loyalty-triggered emails reward repeat purchasers without blanket discounting. Suite value maximizes when using reviews, loyalty, and email together.',
+      'Yotpo native Email/SMS is a historical entry, not a current email-platform recommendation: inherited official evidence records its deprecation. Reviews and Loyalty are separate products; confirm their current capabilities, plans and integration with the chosen sender independently.',
+      'For a Reviews or Loyalty evaluation, verify permission to reuse customer photos and the current event handoff to an available email sender. A reward or review request does not itself grant marketing permission or prove incremental retention.',
       'Email-only depth trails Sequenzy and Klaviyo. Evaluate if UGC/loyalty are central to retention model.',
-      'Strong for established pet DTC with active community content.',
+      'Compare the current Reviews or Loyalty proposal against your actual requirements and all-in costs, separately from the deprecated Email/SMS product.',
     ]} />
 
     <ToolReview app={shopifyEmail} rank={6} badge="Native baseline" paragraphs={[
-      'Shopify Email works for pet brands sending basic product announcements and sale blasts from Admin without third-party setup. Product blocks pull from catalog for treat and food promos. Zero incremental app cost appeals to founders validating product-market fit before investing in lifecycle infrastructure.',
-      'Shopify Email cannot run consumption-based replenishment, life-stage transitions, or subscription-state suppression. Pet retention without those capabilities leaks reorder revenue to autoship competitors. Most pet brands outgrow Shopify Email between 150–400 monthly orders when replenishment becomes obvious revenue lever.',
+      'Include the current Shopify-native email option in the same product-announcement and eligible lifecycle tests. Verify current branding, plan terms, allowances and overage costs; do not assume zero incremental cost or that no setup is needed.',
+      'Test current native segmentation, event availability, subscription exits and delay controls before declaring a capability gap. No evidence here establishes a universal order-count migration threshold or competitor revenue loss.',
       'Reasonable starting point for first 90 days if combined with manual reorder reminders — not a destination platform for pet LTV optimization. Graduate to Sequenzy when pet data capture and reorder automation become weekly priorities.',
       'See <a class="link" href="/apps/shopify-email">Shopify Email review</a> and <a class="link" href="/alternatives/shopify-email-alternative">alternatives</a> when ready to upgrade.',
     ]} />
@@ -155,14 +155,14 @@ const comparisonApps = [
         <p class="editorial-kicker">Life-stage transitions</p>
         <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Puppy to adult to senior</h2>
         <p class="mt-4 text-[17px] leading-8 text-slate-700">
-          Trigger transition emails based on pet birth date captured at signup. Puppy→adult food switch at 12 months for dogs. Adult→senior at breed-appropriate age. Each transition is a cross-sell moment with education-first messaging. Metrics: {segment.metrics.join('; ')}.
+          An optional age field may help organize preferences, but is not a feeding-transition instruction. Do not automate a universal twelve-month food switch or infer senior status from a marketing tag. Hold specific nutritional transition claims until current authoritative product and veterinary guidance is verified; let customers update preferences or decline reminders. Metrics: {segment.metrics.join('; ')}.
         </p>
       </div>
       <div class="ledger-card">
         <p class="editorial-kicker">New pet onboarding</p>
         <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">First 30 days matter</h2>
         <p class="mt-4 text-[17px] leading-8 text-slate-700">
-          Day 1: thank you + usage guide. Day 7: portion education. Day 14: complementary product intro. Day 21: replenishment preview. Day 30: subscription offer if not subscribed. Email priorities: {segment.emailPriorities.join('; ')}.
+          Illustrative onboarding topics: order help, verified product-use information, optional preference updates and eligible reorder reminders. Choose timing from delivery, support needs and observed use. Keep necessary service messages separate from promotional offers; exit or reschedule after withdrawal, purchase, refund or subscription changes. Email priorities: {segment.emailPriorities.join('; ')}.
         </p>
       </div>
     </div>
@@ -174,10 +174,10 @@ const comparisonApps = [
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Monthly pet email health check</h2>
       <ul class="mt-6 space-y-4 text-[17px] leading-8 text-slate-700">
         <li><strong class="text-slate-950">Pet data completeness:</strong> What % of customers have species, size, and life-stage stored?</li>
-        <li><strong class="text-slate-950">Life-stage triggers:</strong> Puppy-to-adult and adult-to-senior emails firing on schedule?</li>
-        <li><strong class="text-slate-950">Reorder accuracy:</strong> Consumption math reflects bag size and pet size?</li>
-        <li><strong class="text-slate-950">Onboarding completion:</strong> New pet series reaching day 30 with measured second purchase?</li>
-        <li><strong class="text-slate-950">Frequency caps:</strong> No subscriber received more than 4 emails/week last month?</li>
+        <li><strong class="text-slate-950">Life-stage triggers:</strong> Are age-related messages supported by verified guidance and current voluntary preferences, without assuming a medical need?</li>
+        <li><strong class="text-slate-950">Reorder accuracy:</strong> Are reorder estimates checked against declared use, current orders and subscription state without prescribing doses?</li>
+        <li><strong class="text-slate-950">Onboarding completion:</strong> Are useful onboarding outcomes measured over a declared window against an eligible holdout?</li>
+        <li><strong class="text-slate-950">Frequency caps:</strong> Are aggregate sends within customer expectations and tested frequency limits across all owners and channels?</li>
         <li><strong class="text-slate-950">Subscription suppression:</strong> Reorder promos excluded active subscribers?</li>
       </ul>
     </div>
@@ -191,7 +191,7 @@ const comparisonApps = [
         Pet brands usually migrate when replenishment timing is manual or life-stage emails do not exist. Priority order: capture pet data via post-purchase survey, build consumption-based reorder for top 5 SKUs, add puppy/kitten onboarding, then life-stage transitions. Sequenzy accelerates playbook deployment; Klaviyo if you already have 2,000+ monthly orders and complex subscription SKUs. Keep Privy or quiz capture feeding custom properties — migration should not lose pet metadata stored in old platform custom fields.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Integrate subscription app before email migration so suppression rules work from first send. Test with internal team pet profiles before going live. One wrongly timed reorder email to active subscribers damages trust faster in pet than most categories — owners are protective and quick to switch to Chewy.
+        Before migration, verify subscription-event mapping and latency with test profiles. Pause affected sends, reconcile permission, withdrawals, purchase/refund, inventory and subscription state plus pending queues. Assign one sender and queue owner per journey, deduplicate replayed events and test exits before resuming. A switch does not justify parallel duplicate sends.
       </p>
     </div>
   </section>
@@ -201,7 +201,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Vet-adjacent claims</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Education without medical overreach</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Pet supplement and health-adjacent products face claim constraints similar to human supplements. Structure email around usage, ingredients, and general wellness support — not disease treatment. Post-purchase education on portion and transition (especially food switches) reduces support tickets and returns. Brands selling prescription-adjacent products should segment vet-recommended buyers for different education intensity than casual treat purchasers.
+        Do not assume pet and human supplement rules are interchangeable or that wellness wording guarantees compliance. Hold current jurisdiction-specific legal, disease, prescription, dosing and health-benefit claims pending official primary verification and appropriate review. Use only verified product information; do not infer a medical condition from purchases. Lower support contacts or returns are hypotheses to measure, not promised outcomes.
       </p>
     </div>
   </section>
@@ -211,7 +211,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Chewy comparison</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Competing on relationship, not logistics</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Independent pet brands cannot out-autoship Chewy on logistics alone. Email must build brand relationship: breed-specific expertise, community stories, founder narrative, and perfectly timed replenishment. Customers who feel known — right product, right time, right pet life stage — tolerate slightly higher prices and shipping costs. Generic "20% off everything" blasts signal commodity positioning. Use <a class="link" href="/use-cases/vip-segments">VIP segmentation</a> for loyal pet parents who reorder every 45 days without prompts.
+        Test useful product information, permission-cleared community stories and relevant reminders alongside your actual delivery proposition. No evidence supplied here establishes that a relationship message offsets higher prices or shipping costs, or that independent brands cannot compete operationally. Use <a class="link" href="/use-cases/vip-segments">VIP segmentation</a> for an evaluation based on observed orders rather than an assumed forty-five-day cadence.
       </p>
     </div>
   </section>
@@ -247,10 +247,10 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-3xl font-black text-slate-950">Operator notes for pet retention leads</h2>
-      <p>Pet email programs live or die on data capture quality. If post-purchase survey completion is below 40%, fix capture before optimizing reorder timing — garbage pet metadata produces garbage segmentation. Incentivize survey completion with entry to monthly treat giveaway, not discount on current order. Store pet birth date as date field, not string, so life-stage automations fire reliably.</p>
-      <p>Subscription and one-time buyers need separate monthly reporting. Blended metrics hide whether reorder emails work for non-subscribers while subscribers carry headline retention. Present board with subscriber month-4 retention and one-time reorder rate as separate KPIs.</p>
+      <p>Review data accuracy, optional collection and correction routes before automating preferences. A forty-percent survey threshold does not establish quality, and incentives need their own terms review. Collect only needed detail; a broad voluntary age range may be preferable to an exact birth date. Validate formats and updates without treating them as medical instructions.</p>
+      <p>Report subscription and one-time cohorts separately using declared observation windows, retention definitions and refunds. Descriptive reorder or retention rates do not establish email lift. Where feasible, use randomized eligible holdouts and contribution after matched all-in costs.</p>
       <p>When evaluating Sequenzy versus Klaviyo for pet, the decision hinge is team capacity: Sequenzy when you want playbooks and weekly iteration without dedicated data person; Klaviyo when you have someone who enjoys segment architecture and 1,000+ orders monthly. Omnisend remains valid under 500 orders if multichannel preview matters more than life-stage branching depth.</p>
-      <p>Finally, resist promotional frequency creep. Pet parents tolerate education and replenishment; they reject daily promos. Cap promo sends at two per month for most segments. Use VIP tier for early access instead of site-wide codes that train Chewy comparison shopping.</p>
+      <p>Test promotional frequency against complaints, withdrawals, contribution and customer expectations across all sending queues. Neither two messages per month nor daily sending is universally appropriate. Recheck eligibility before each send and keep early access claims and deadlines truthful.</p>
     </div>
   </section>
 
@@ -266,7 +266,7 @@ const comparisonApps = [
     <div class="prose-shopify">
       <h2 class="font-serif text-3xl font-black text-slate-950">Bottom line for pet product stores</h2>
       <p>Pet metadata quality determines email ROI. Sequenzy for life-stage playbooks and economics, Klaviyo at scale, Omnisend for fast start, Drip for workflow control, Yotpo when UGC and loyalty central. Capture species, size, and birth date before optimizing creative — segmentation without data is guessing.</p>
-      <p>Compete on relationship and timing, not logistics alone. Perfect reorder email to the right pet life stage feels like care; generic promo feels like noise. Pet parents reward brands that remember their dog is no longer a puppy and needs different food — email should remember too.</p>
+      <p>Evaluate useful content, delivery reliability and reminder relevance together. A preference-based reminder should acknowledge uncertainty and allow updates or withdrawal. Do not tell an owner that a pet needs a different food merely because a stored date crosses an automated threshold.</p>
     </div>
   </section>
 
