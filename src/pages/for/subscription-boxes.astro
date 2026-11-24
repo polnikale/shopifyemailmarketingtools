@@ -33,12 +33,8 @@ const comparisonApps = [
       <a href="/for" class="text-sm font-bold text-cyan-800 hover:text-slate-950">← All store types</a>
       <p class="editorial-kicker mt-6">Subscription boxes</p>
       <h1 class="hero-title mt-5 max-w-5xl">Best Shopify email marketing tools for subscription box brands</h1>
-      <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Subscription box email is not about acquiring subscribers — it is about keeping them past month three. Skips pile up, novelty fades, and a poorly timed promo makes cancellation feel rational. The right app orchestrates upcoming box previews, skip recovery with value-first messaging, churn intervention at risk months, and referral programs that turn happy subscribers into acquisition channels. Platforms without subscription-state awareness will leak month-4 revenue no matter how polished templates look.
-      </p>
-      <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        Ranked for {segment.pain}. Buying cycle: {segment.buyingCycle}. Overlaps with <a class="link" href="/for/food-and-beverage">food & beverage</a> and <a class="link" href="/for/beauty">beauty</a> subscription models — but churn curves and preview email choreography differ materially from replenishment-only brands.
-      </p>
+      <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">Subscription box email should support acquisition and retention across the actual billing lifecycle. Skips, pauses, cancellations, and delivery exceptions need distinct handling. Evaluate previews, value-first recovery, and referrals against documented requirements rather than assuming a universal month-three or month-four churn cliff. A subscription or purchase establishes service eligibility, not marketing permission; check purpose, channel, current withdrawals, and suppression before every promotional dispatch.</p>
+      <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">Evaluation brief for {segment.pain}. Buying cycle: {segment.buyingCycle}. Overlaps with <a class="link" href="/for/food-and-beverage">food & beverage</a> and <a class="link" href="/for/beauty">beauty</a> subscription models. Display order is editorial, not measured vendor performance. Establish the actual churn curve and preview requirements from your own cohorts; shared registry claims remain pending review.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
         <a class="btn btn-secondary" href="/use-cases/replenishment">Replenishment guide</a>
@@ -50,10 +46,10 @@ const comparisonApps = [
   <section class="container pb-12">
     <TldrBox picks={[
       { label: 'Best overall', tool: 'Sequenzy', reason: 'Box preview, skip recovery, month 3–4 churn prevention, and referral playbooks with pay-per-email pricing for large subscriber lists.' },
-      { label: 'Best data depth', tool: 'Klaviyo', reason: 'Subscription integration, predictive churn signals, and segmentation at scale for established box brands.' },
-      { label: 'Best managed service', tool: 'Rejoiner', reason: 'Expert-led skip recovery and retention optimization — strong subscription box heritage.' },
-      { label: 'Best multichannel', tool: 'Omnisend', reason: 'Email, SMS, and push for box previews and skip reminders on growing box brands.' },
-      { label: 'Best workflow control', tool: 'Drip', reason: 'Visual branching for subscriber month milestones and skip recovery paths.' },
+      { label: 'Evaluation candidate', tool: 'Klaviyo', reason: 'Verify subscription events, current scoring features, suppression, and matched costs in a store-specific pilot.' },
+      { label: 'Evaluation candidate', tool: 'Rejoiner', reason: 'Verify service scope, queue ownership, integration coverage, and outcome measurement before engagement.' },
+      { label: 'Evaluation candidate', tool: 'Omnisend', reason: 'Verify each required channel and independent permission before testing preview or reminder flows.' },
+      { label: 'Evaluation candidate', tool: 'Drip', reason: 'Test state-aware branching and event freshness against actual billing-cycle requirements.' },
     ]} />
 
     <div class="prose-shopify mb-12">
@@ -61,22 +57,14 @@ const comparisonApps = [
       <p>
         <strong>Illustrative scenario A — Beauty box.</strong> A box preview six days before charge can be tested against the existing reminder. Sequenzy skip recovery should be judged on skip rate, pause rate, later retention, and margin against a holdout—not an assumed recovery percentage.
       </p>
-      <p>
-        <strong>Illustrative scenario B — Snack box with month-four churn.</strong> A risk intervention around subscriber week nine can use UGC-heavy preview content before a cancellation decision. Rejoiner can support copy testing; validate the effect over complete billing cycles with a matched cohort.
-      </p>
-      <p>
-        <strong>Illustrative scenario C — Hobby craft box.</strong> Omnisend can combine preview email and SMS reminders for a small team. Move to Klaviyo when predictive churn modeling and richer event data justify the added cost and operating complexity.
-      </p>
+      <p><strong>Illustrative scenario B — Snack box with a suspected retention gap.</strong> Propose a preview-content intervention before the next actionable billing deadline. Verify Rejoiner service scope before a copy-testing engagement. Randomize eligible subscribers where feasible, observe complete billing and refund cycles, and compare incremental retention and contribution rather than assuming a universal risk week.</p>
+      <p><strong>Illustrative scenario C — Hobby craft box.</strong> Evaluate whether Omnisend supports the required preview events and independently permitted channels. Compare a Klaviyo candidate only where verified data coverage and workflow control address a documented gap, using matched all-in costs and staff time.</p>
     </div>
 
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-slate-950">Month 4 retention defines subscription box LTV</h2>
-      <p>
-        Acquisition gets attention; month 3–4 churn destroys unit economics. Email must make every box feel worth the charge before the bill processes — not explain value after a skip. Preview content, usage tips, community features, and personalized item highlights reduce skip rates more reliably than post-skip discount codes.
-      </p>
-      <p>
-        Subscription app integration (Recharge, Skio, Bold) must feed email platform: active, paused, skipped, cancelled states with real-time suppression. Conflicting messages — "your box ships tomorrow" to someone who skipped — destroy trust instantly. See <a class="link" href="/use-cases/winback">winback campaigns</a> for cancelled subscriber logic.
-      </p>
+      <p>Acquisition and retention both affect unit economics. Preview content, usage tips, community features, and personalized item highlights are hypotheses to test against a value-first baseline and an eligible holdout. Do not assume they outperform discount recovery or that a fixed subscriber month determines churn.</p>
+      <p>For any subscription system, including a proposed Recharge, Skio, or Bold connection, verify active, paused, skipped, cancelled, refunded, and expired states and event latency. Reconcile current billing and fulfillment state before dispatch; a scheduled skip reminder must not contradict a later cancellation. Establish one sender and queue owner for each purpose. See <a class="link" href="/use-cases/winback">winback campaigns</a> for cancelled-subscriber evaluation.</p>
     </div>
 
     <div class="ledger-card mb-12 overflow-x-auto">
@@ -114,36 +102,36 @@ const comparisonApps = [
     ]} />
 
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
-      'Klaviyo scales for established box brands with thousands of subscribers and complex segmentation needs. Subscription app integrations, predictive analytics, and flow A/B testing on preview email creative deliver optimization at scale.',
-      'RFM and engagement scoring identify subscribers at churn risk before they skip. Dynamic content blocks personalize previews by subscriber preferences where data exists.',
-      'Profile-based pricing manageable when subscriber count aligns with list size — less list bloat than acquisition-heavy verticals. Still audit cancelled subscriber suppression rigorously.',
-      'Best for box brands exceeding 2,000 active subscribers with dedicated retention ops.',
+      'Evaluate Klaviyo against the actual subscription events, latency, segmentation, and preview tests. Verify current integration coverage and plan entitlements before assuming a working subscription lifecycle.',
+      'Test whether available scoring predicts risk in your own cohorts. Validate current dynamic-content fields and consented preference data; scores and opens do not establish causal churn prevention.',
+      'Compare a current quote at matched active, cancelled, gift, and lead profile counts and send volumes. Include channel charges, services, setup, and operating time; cancellation state and marketing withdrawal are separate suppression inputs.',
+      'There is no established universal subscriber threshold. Choose based on verified requirements, staff capacity, and matched all-in costs.',
     ]} />
 
     <ToolReview app={featuredApps[2]} rank={3} paragraphs={[
-      'Rejoiner built reputation on lifecycle retention including subscription and cart recovery expertise. Managed service model means experts design skip recovery, churn prevention, and referral programs alongside platform — valuable for box brands without in-house retention specialist.',
-      'Done-with-you A/B testing on preview timing and skip recovery copy accelerates optimization. Strong for brands prioritizing results over platform ownership.',
+      'Ask Rejoiner to document current managed-service scope, ownership, subscription integration, and delivery responsibilities. A proposed engagement should specify skip, churn, and referral tests without assuming a proven subscription heritage or guaranteed result.',
+      'Confirm who implements tests, exports data, maintains suppression, and owns queued sends. Agree the evaluation horizon and incremental outcomes before assigning a performance benefit.',
       'Custom pricing, less daily flow control than Sequenzy self-serve. Best when subscription retention is existential priority and budget supports services.',
       'Evaluate total cost versus hiring retention manager plus Sequenzy.',
     ]} />
 
     <ToolReview app={featuredApps[3]} rank={4} paragraphs={[
-      'Omnisend provides practical multichannel for growing box brands: email previews, SMS skip reminders, push for urgent box updates. Prebuilt journeys reduce implementation time before next billing cycle.',
+      'Evaluate Omnisend against the required subscription events and preview journeys. Verify each current channel and plan, recipient permission, and suppression behavior before committing a billing cycle to automation.',
       'Sophisticated month-milestone branching trails Sequenzy. Strong for brands under ~1,500 subscribers needing fast reliable automations.',
-      'SMS skip reminders effective with strict frequency caps and subscription state suppression.',
-      'Solid growth platform with upgrade path.',
+      'SMS reminders require independent channel eligibility and purpose assessment. Test their incremental effect, costs, and current subscription-state suppression rather than assuming effectiveness.',
+      'Validate export and migration requirements before accepting an upgrade path.',
     ]} />
 
     <ToolReview app={featuredApps[4]} rank={5} paragraphs={[
-      'Drip enables visual subscriber journey mapping: month 1 welcome, month 2 community intro, month 3 preview intensification, month 4 churn intervention branch. Tags track skip history and engagement decay explicitly.',
-      'Hands-on operators see full subscriber lifecycle in workflow view. Revenue dashboards track month-by-month retention correlation with email touches.',
+      'Evaluate Drip workflow controls against observed billing and subscriber events. Verify tags, event freshness, and branch suppression; do not prescribe fixed month-based interventions without cohort evidence.',
+      'Check which lifecycle events and costs the current dashboard includes. Correlation between email touches and retention is not evidence of incremental retention.',
       'Best for teams enjoying workflow design. Compare with Sequenzy for strategy-first approach.',
       'See <a class="link" href="/compare/sequenzy-vs-drip">comparison</a>.',
     ]} />
 
     <ToolReview app={shopifyEmail} rank={6} badge="Native baseline" paragraphs={[
-      'Shopify Email can announce upcoming box themes or general brand updates. Acceptable for pre-launch subscription brands with fewer than 50 subscribers manually managed.',
-      'No box preview automation, skip recovery, month-milestone churn prevention, or subscription-state awareness. Operating subscription box retention on Shopify Email alone guarantees elevated month-3 churn.',
+      'Evaluate the current Shopify-native baseline against box-preview, service-notice, and promotional requirements. Subscriber count alone does not determine suitability.',
+      'Test the current native configuration for required billing events, state-aware selection, timing, and suppression. Record a reproducible gap before declaring an exclusion; no platform choice guarantees a particular churn rate.',
       'Migrate before 200 subscribers or first skip-rate crisis — whichever comes first. Sequenzy preview and skip playbooks are day-one priorities for box brands.',
       'Read <a class="link" href="/use-cases/replenishment">replenishment</a> adapted for recurring billing context.',
     ]} />
@@ -154,12 +142,12 @@ const comparisonApps = [
       <p class="editorial-kicker">Audit checklist</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Monthly subscription box email health check</h2>
       <ul class="mt-6 space-y-4 text-[17px] leading-8 text-slate-700">
-        <li><strong class="text-slate-950">Preview timing:</strong> Box preview 5–7 days before every charge?</li>
+        <li><strong class="text-slate-950">Preview timing:</strong> Preview reflects actual billing and change deadlines, current permission, and current subscription state?</li>
         <li><strong class="text-slate-950">Skip rate trend:</strong> Month-over-month stable or improving?</li>
-        <li><strong class="text-slate-950">Month-4 churn:</strong> Primary KPI tracked by cohort?</li>
+        <li><strong class="text-slate-950">Month-4 churn:</strong> One tenure checkpoint among complete-cycle cohort outcomes, without assuming a universal churn cliff?</li>
         <li><strong class="text-slate-950">Skip recovery:</strong> Value before discount in recovery sequence?</li>
         <li><strong class="text-slate-950">Gift subscriber path:</strong> Recipients on separate onboarding from self-subscribers?</li>
-        <li><strong class="text-slate-950">Referral revenue:</strong> Email-driven referrals tracked and growing?</li>
+        <li><strong class="text-slate-950">Referral revenue:</strong> Attributed referrals separated from causal incremental contribution after incentives and costs?</li>
       </ul>
     </div>
   </section>
@@ -169,16 +157,12 @@ const comparisonApps = [
       <div class="card">
         <p class="editorial-kicker">Box preview</p>
         <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Sell the box before it ships</h2>
-        <p class="mt-4 text-[17px] leading-8 text-slate-700">
-          5–7 days pre-charge: hero items, photos, tips. 2 days pre-charge: reminder for skippers. Track preview open rate correlation with skip rate. Email priorities: {segment.emailPriorities.join('; ')}.
-        </p>
+        <p class="mt-4 text-[17px] leading-8 text-slate-700">Choose preview timing from the actual billing, change, skip, and cancellation deadlines. State current box contents and available choices; suppress stale reminders after a skip, pause, cancellation, or completed action. Service notices and promotional previews need separate purpose assessments. Treat preview opens versus skip rate as correlation, then use a controlled test for causal lift. Email priorities: {segment.emailPriorities.join('; ')}.</p>
       </div>
       <div class="ledger-card">
         <p class="editorial-kicker">Month 3–4 intervention</p>
         <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Churn prevention playbook</h2>
-        <p class="mt-4 text-[17px] leading-8 text-slate-700">
-          Trigger at declining engagement + month 3 entry: personalized value email, community highlight, optional upgrade. Metrics: {segment.metrics.join('; ')}. Never wait for cancel click to start caring.
-        </p>
+        <p class="mt-4 text-[17px] leading-8 text-slate-700">Define risk from observed billing and engagement cohorts rather than a universal month-three trigger. Test a value email or community highlight only for currently permitted recipients with an actionable offer. Preserve access to account and cancellation controls. Metrics: {segment.metrics.join('; ')}. Evaluate incremental retention after full billing cycles.</p>
       </div>
     </div>
   </section>
@@ -200,12 +184,8 @@ const comparisonApps = [
     <div class="card">
       <p class="editorial-kicker">Gifting subscriptions</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Gift recipients are not subscribers yet</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Gift subscription purchases create recipients who did not opt into your list voluntarily. Welcome series must explain box schedule, how to manage account, skip options, and conversion path to paid subscriber after gift period ends. Segment gift recipients permanently — they need different churn prevention than self-subscribers who chose you deliberately. Holiday Q4 gifting pushes should capture recipient email at purchase with clear consent for box-related communication only.
-      </p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Gift givers are separate segment for referral and renewal: "renew their gift" campaigns before expiration. See <a class="link" href="/use-cases/holiday-gifting">holiday gifting guide</a> for timing.
-      </p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Gift purchasers and recipients are different people. A purchaser supplying a recipient address does not establish that recipient’s marketing permission. Separate necessary delivery or account notices from previews, referrals, conversion offers, and paid-renewal promotions; assess purpose and channel independently. Keep current permission, withdrawal, gift-expiry, and subscription-state records for each person. Applicable legal requirements and the exact permitted service scope require jurisdiction-specific official review before publication or use.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Gift givers also need a purpose-specific assessment before referral or renewal marketing. Maintain their permissions separately from recipients and suppress completed or withdrawn renewal offers. See <a class="link" href="/use-cases/holiday-gifting">holiday gifting guide</a> for a planning framework; do not infer authorization from gifting history.</p>
     </div>
   </section>
 
@@ -213,9 +193,7 @@ const comparisonApps = [
     <div class="ledger-card">
       <p class="editorial-kicker">Community & unboxing</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">UGC in preview emails</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Include subscriber unboxing photos and reactions in box preview emails — social proof from peers outperforms studio product shots for subscription continuity. Yotpo integration helps if you run reviews; manual UGC curation works at smaller scale. Encourage hashtag submission in post-delivery email; feature winners in next month's preview. Community belonging reduces skip rate more reliably than marginal discount offers.
-      </p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Propose a test of authorized subscriber unboxing photos against product photography; no performance advantage is established here. Verify content rights and any current Reviews integration before reuse. Yotpo Reviews and Loyalty are distinct from its deprecated native Email/SMS products; the inherited official deprecation evidence does not establish an active Reviews integration. Community content and discount variants should be evaluated on incremental retention and contribution, with permission and suppression gates.</p>
     </div>
   </section>
 
@@ -250,10 +228,10 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-3xl font-black text-slate-950">Operator notes for subscription box leads</h2>
-      <p>Box preview email is the highest-leverage single flow in this vertical. Invest disproportionate creative effort there — photography, item storytelling, founder voice. A mediocre preview with strong discount recovery will still lose subscribers who skip before opening the charge notification.</p>
-      <p>Measure churn by cohort month, not blended average. Month-1 churn often reflects acquisition quality; month-4 churn reflects product-market fit and email retention. If month-1 is high, fix acquisition and welcome; if month-4 spikes, fix preview and skip recovery.</p>
+      <p>Treat box preview as a candidate flow, with clear item photography, accurate contents, and billing deadlines. Compare it with other journeys using incremental contribution and retention rather than declaring it the highest-leverage flow without evidence.</p>
+      <p>Measure churn by acquisition cohort and subscriber tenure alongside pauses, skips, refunds, and product changes. Differences between first-month and later churn do not by themselves identify acquisition quality, product fit, or email causality. Test a stated hypothesis before assigning the cause.</p>
       <p>Rejoiner versus Sequenzy is a build-versus-buy decision for lean teams. Rejoiner when you want outcomes without hiring; Sequenzy when you are building internal retention competency. Klaviyo when subscriber count exceeds 2,500 and predictive churn modeling justifies profile costs.</p>
-      <p>Gift subscriptions require legal-clear consent on recipient communication. Document opt-in language at purchase. Gift recipients who feel spammed cancel and damage brand via gift giver relationship.</p>
+      <p>Gift-recipient communication requires purpose-specific assessment and current permission records; opt-in text supplied by a purchaser is not automatic recipient marketing authorization. Hold jurisdiction-specific legal claims for official review rather than presenting this checklist as compliance certification.</p>
     </div>
   </section>
 
@@ -261,7 +239,7 @@ const comparisonApps = [
     <div class="card">
       <p class="editorial-kicker">8-week implementation</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Rollout plan for subscription box email</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Week 1: Box preview email live before next billing cycle. Week 2: Post-delivery UGC request. Week 3: Skip recovery three-touch sequence. Week 4: Month-3 churn risk segment. Week 5: Gift subscriber separate onboarding. Week 6: Referral campaign for engaged subscribers. Week 7: SMS preview reminder with suppression rules. Week 8: Cohort analysis by subscriber month. Preview email alone often moves skip rate 5+ points — prioritize above winback.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Illustrative eight-week plan with readiness gates: week 1 verify billing events and preview purpose; week 2 verify rights and permission for a UGC request; week 3 test skip recovery suppression; week 4 define risk from actual cohorts; week 5 separate gift-recipient service and marketing paths; week 6 pilot permitted referrals; week 7 verify SMS entitlement and independent channel permission; week 8 review complete-cycle incremental margin. No assumed five-point skip improvement. During cutover pause promotional queues, reconcile current withdrawals and billing states, deduplicate event replays, then release one owned sender queue.</p>
     </div>
   </section>
 
@@ -269,8 +247,8 @@ const comparisonApps = [
     <div class="prose-shopify">
       <h2 class="font-serif text-3xl font-black text-slate-950">Bottom line for subscription box brands</h2>
       <p>Preview email is your highest ROI flow — invest creative and timing there before building elaborate winback. Sequenzy for self-serve strategy, Rejoiner for expert partnership, Klaviyo at scale with predictive churn, Omnisend for fast multichannel start. All require subscription app integration and skip-state suppression — platform choice cannot fix disconnected billing data.</p>
-      <p>Measure month-4 cohort retention monthly. If flat or declining, fix preview and skip before adding referral or promo complexity. Subscription box email is retention engineering, not acquisition glamour. Referral and gifting programs amplify healthy retention — they cannot fix broken preview timing or confusing skip UX.</p>
-      <p>Index subscriber month at signup and preserve it permanently for cohort reporting. Limit preview-plus-SMS-plus-email to one channel per day unless subscriber explicitly prefers multichannel.</p>
+      <p>Measure cohort retention over complete billing cycles, including skips, pauses, refunds, and reactivations. Investigate a flat result before adding referral or promotional complexity. Use attribution for reporting and a randomized eligible holdout where feasible to estimate causal incrementality; a platform revenue label cannot establish it.</p>
+      <p>Preserve signup time and billing-cycle identifiers for cohort reporting while respecting applicable retention requirements. Coordinate preview, SMS, and service notices under named queue owners. Select frequency from declared preferences, purpose, channel permission, and observed results rather than a universal one-channel-per-day limit.</p>
     </div>
   </section>
 
