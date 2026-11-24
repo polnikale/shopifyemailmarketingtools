@@ -34,10 +34,10 @@ const comparisonApps = [
       <p class="editorial-kicker mt-6">Home goods & decor</p>
       <h1 class="hero-title mt-5 max-w-5xl">Best Shopify email marketing tools for home goods stores</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Home goods shoppers do not impulse-buy a sectional sofa from a single email. They browse room by room, compare dimensions, save inspiration, and return weeks later when the project budget clears. Your email marketing tool must segment by style and room, deliver inspiration content over promotion, and cross-sell project completion without random catalog spam.
+        Home goods purchases can involve room planning, dimension checks, inspiration and budget decisions. A low-cost accessory may follow a different path from a sectional sofa. Test room and style segments, useful planning content and complementary recommendations against your own purchase patterns rather than assuming a single buying cycle.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        Evaluated for {segment.pain}. Typical buying cycle: {segment.buyingCycle}. Rankings favor apps that handle large catalogs, delayed conversion, room-based merchandising, and inspiration content that sustains consideration without defaulting to site-wide markdowns.
+        Planning context: {segment.pain}. The shared buying-cycle description, {segment.buyingCycle}, needs store-level validation. The app order is an editorial shortlist, not measured merchant performance. Compare catalog handling, delayed conversion, room-based merchandising and content maintenance using the same test requirements.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -50,10 +50,10 @@ const comparisonApps = [
   <section class="container pb-12">
     <TldrBox picks={[
       { label: 'Best overall', tool: 'Sequenzy', reason: 'Room and style segmentation playbooks, inspiration content series, project-based cross-sell, and seasonal refresh campaigns with agent-first setup.' },
-      { label: 'Best catalog depth', tool: 'Klaviyo', reason: 'Collection-level browse abandonment and predictive segmentation for home brands with thousands of SKUs.' },
-      { label: 'Best workflow builder', tool: 'Drip', reason: 'Visual automations for room-based branching and long consideration nurture paths.' },
-      { label: 'Best familiar tool', tool: 'Mailchimp', reason: 'Acceptable for established retailers already on Mailchimp needing Shopify-connected campaigns — migration candidate for lifecycle depth.' },
-      { label: 'Best fast setup', tool: 'Omnisend', reason: 'Prebuilt ecommerce journeys for smaller home decor brands needing multichannel automations quickly.' },
+      { label: 'Catalog evaluation', tool: 'Klaviyo', reason: 'Test collection data, recommendation accuracy and exclusions against a representative catalog before selecting a plan.' },
+      { label: 'Workflow evaluation', tool: 'Drip', reason: 'Prototype room branches, purchase exits and a maintainable consideration sequence with your actual event data.' },
+      { label: 'Existing setup review', tool: 'Mailchimp', reason: 'Compare the cost of extending existing templates and journeys with the work and risk of migrating.' },
+      { label: 'Channel evaluation', tool: 'Omnisend', reason: 'Verify channel-specific permission, data availability and queue ownership before testing coordinated journeys.' },
     ]} />
 
     <div class="prose-shopify mb-12">
@@ -62,23 +62,23 @@ const comparisonApps = [
         <strong>Illustrative scenario A — Modern furniture DTC.</strong> A room-based cross-sell after a sofa purchase can be tested against a generic catalog follow-up. Sequenzy inspiration sequences should be judged on 90-day same-room completion, browse-to-purchase time, discount rate, and margin—not an assumed lift.
       </p>
       <p>
-        <strong>Illustrative scenario B — Decor marketplace.</strong> Klaviyo collection-level dynamic blocks can scale merchandising across a large catalog. During a Mailchimp migration, compare revenue per recipient, margin, template coverage, and unsubscribe rate across equivalent periods before claiming a post-migration improvement.
+        <strong>Illustrative scenario B — Decor marketplace.</strong> A decor marketplace could test collection-level recommendations in a Klaviyo prototype using its real catalog. During a Mailchimp migration, compare template coverage, unsubscribe rate and contribution after matched all-in costs. Equivalent-period attributed revenue is descriptive; use a randomized eligible holdout to estimate incremental effects.
       </p>
       <p>
-        <strong>Illustrative scenario C — Rug and textile brand.</strong> Dimension education before cross-sell is a sensible test when sizing drives returns. Track size-related returns against a holdout, and use Drip visual workflows when room-tag branching must remain maintainable for a solo operator.
+        <strong>Illustrative scenario C — Rug and textile brand.</strong> Dimension education before cross-sell is a sensible test when sizing drives returns. Track size-related returns against a randomized eligible holdout, and test whether a Drip prototype makes room-tag branching maintainable for a solo operator. This is a proposed experiment, not a reported merchant result.
       </p>
     </div>
 
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-slate-950">Home goods email sells projects, not products</h2>
       <p>
-        The mental model for home goods retention is project completion. A customer starting a living room refresh buys the sofa first, then the rug, then throw pillows, then lighting — often over 8–12 weeks. Email that pitches patio furniture to someone mid-living-room project feels irrelevant and trains ignores. Room-aware segmentation using collection purchases and browse history is non-negotiable.
+        The mental model for home goods retention is project completion. For example, a customer might buy a sofa, then a rug, pillows and lighting; another may finish with one item. Treat this as a merchandising hypothesis. Room-aware segments can use permitted browse signals and current purchase data, with explicit preferences taking priority over uncertain inferences.
       </p>
       <p>
-        Inspiration content carries more weight than discount codes in this vertical. Room reveals, customer home features, styling guides, and dimension education reduce returns on big-ticket items and keep engagement alive during long consideration windows. Promotional sends should follow inspiration sequences, not replace them.
+        Test inspiration content alongside relevant offers. Room reveals, permission-cleared customer home features, styling guides and dimension education may help consideration; lower returns or higher engagement must be measured rather than promised. Let current intent and eligibility determine whether another message is useful.
       </p>
       <p>
-        Large catalogs punish generic platforms. You need collection-level triggers, back-in-stock for high-demand pieces, and <a class="link" href="/use-cases/segmentation">segmentation</a> that respects style preferences — modern versus traditional, minimalist versus maximalist — inferred from browse and purchase behavior.
+        For a large catalog, test collection-level triggers, stock checks for requested items, and <a class="link" href="/use-cases/segmentation">segmentation</a> that respects style preferences — modern versus traditional, minimalist versus maximalist — recorded from explicit preferences or cautiously inferred from permitted browse and purchase signals. A purchase or service-alert request does not itself grant marketing permission.
       </p>
     </div>
 
@@ -117,37 +117,37 @@ const comparisonApps = [
     ]} />
 
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
-      'Klaviyo handles massive home goods catalogs with collection-level browse abandonment, dynamic product blocks by room, and predictive CLV for identifying project completers versus one-item buyers. Native Shopify sync pulls collection membership essential for room segmentation.',
-      'Flow A/B testing optimizes inspiration versus promo balance — critical when over-discounting trains customers to wait for seasonal sales on furniture. RFM segmentation separates full-price decorators from clearance-only buyers.',
-      'Profile costs grow with inspiration content subscribers who take months to convert. Sunset non-engaged contacts and avoid expensive automations on quiz leads with zero browse activity.',
-      'Best at 800+ monthly orders with large catalogs and dedicated retention ops.',
+      'Evaluate Klaviyo with a representative catalog: can the selected integration and plan supply collection membership, purchase updates and eligible browse events? Check product blocks against room mappings, stock changes and exclusions. A predicted value score is not evidence that a person intends to complete a room.',
+      'Propose an inspiration-versus-offer experiment with a randomized eligible holdout. Purchase recency, frequency and value can describe past behavior, but should not be treated as certain future preferences or permission to send.',
+      'Compare the current quoted bill for the same eligible audience and send volume, including channels, integrations, implementation and operator time. Choose retention and suppression rules from permission, data quality and observed engagement; absence of browse events may reflect tracking limits.',
+      'Order count alone is not a selection threshold. Test catalog coverage, maintenance effort and measured value against the cost of the actual plan.',
     ]} />
 
     <ToolReview app={featuredApps[2]} rank={3} paragraphs={[
-      'Drip excels when home goods operators want explicit visual control over room-based branches. Map living room buyers through sofa → rug → accent cross-sell over 10 weeks. Kitchen buyers follow different product logic entirely. Tags like "room-living," "project-in-progress," and "style-modern" drive conditional paths.',
-      'Visual workflow builder makes long consideration nurture tangible — you see exactly where inspiration transitions to cross-sell. Revenue dashboards track project completion rate by entry collection.',
-      'Per-contact pricing and thinner home-goods agency ecosystem versus Klaviyo. Best for teams who enjoy building workflows and focused room categories.',
+      'For a Drip evaluation, prototype explicit room-based branches. An illustrative living room path could suggest sofa → rug → accent items; choose delays from delivery readiness and observed purchase intervals rather than a universal ten-week sequence. Kitchen buyers follow different product logic entirely. Tags like "room-living," "project-in-progress," and "style-modern" drive conditional paths.',
+      'In the prototype, verify where inspiration transitions to cross-sell and how a purchase or withdrawal exits the queue. Define project completion from order records by entry collection; confirm any dashboard definition before relying on it.',
+      'Obtain a current quote and assess workflow maintenance with your own team. Compare the same audience, volume, support needs and integration work across candidates.',
       'See <a class="link" href="/compare/sequenzy-vs-drip">Sequenzy vs Drip</a> for strategy versus builder tradeoffs.',
     ]} />
 
     <ToolReview app={featuredApps[3]} rank={4} paragraphs={[
-      'Mailchimp remains relevant for established home retailers with existing Mailchimp investment — email templates, team familiarity, and integrated marketing features beyond email. Shopify product sync supports basic product campaigns and simple automations.',
+      'An existing Mailchimp setup may represent substantial template and training investment. Before extending it, verify current Shopify data mappings, automation requirements and plan access in a test account.',
       'Lifecycle depth trails ecommerce natives significantly. Browse abandonment by collection, room segmentation, and project-based cross-sell require workarounds or accept limitations. Most home brands focused on retention revenue migrate to Sequenzy or Klaviyo.',
-      'Acceptable transitional tool, not destination platform for serious home goods retention. Evaluate migration when email revenue plateaus despite growing list.',
+      'Evaluate migration when a documented requirement cannot be met economically. A plateau in attributed revenue alone does not establish that changing platforms will improve outcomes.',
       'See <a class="link" href="/alternatives/mailchimp-alternative">Mailchimp alternatives</a> when ready to switch.',
     ]} />
 
     <ToolReview app={featuredApps[4]} rank={5} paragraphs={[
-      'Omnisend delivers fast multichannel setup for smaller home decor brands: welcome, cart, post-purchase, and basic browse recovery live in days. Email, SMS, and push coordinate for back-in-stock alerts on popular furniture pieces.',
+      'For an Omnisend evaluation, prototype welcome, cart, post-purchase and requested stock-alert journeys. Verify each channel and event on the chosen plan; do not promise setup in days. Email, SMS and push require separate eligibility checks and clear ownership of overlapping sends.',
       'Room segmentation and extended inspiration nurture are less sophisticated than Sequenzy or Klaviyo. Reporting is campaign-practical. Fine for boutiques under ~500 monthly orders.',
-      'Strong bridge platform during early growth. Plan upgrade when catalog and project complexity demand deeper segmentation.',
+      'Compare the prototype with current catalog and project requirements. Expand or migrate only when a measured gap justifies the additional work and cost.',
       'Compare <a class="link" href="/compare/omnisend-vs-klaviyo">Omnisend vs Klaviyo</a> at growth inflection points.',
     ]} />
 
     <ToolReview app={shopifyEmail} rank={6} badge="Native baseline" paragraphs={[
-      'Shopify Email works for seasonal sale announcements and new collection blasts — common starting point for home decor brands focused on photography and merchandising before retention maturity.',
-      'Lacks room segmentation, inspiration series, extended browse nurture, and project-completion cross-sell. Home goods consideration windows exceed Shopify Email automation capability.',
-      'Typical graduation trigger: first time customer browses living room collection for three weeks without purchase and you have no email touchpoint beyond generic newsletter.',
+      'Include the current Shopify-native email option in the same seasonal campaign and new-collection tests as external apps. Verify its current name, plan terms and automation support before purchasing.',
+      'Test room segments, inspiration sequences, purchase exits and catalog mappings in the current native setup before declaring a capability gap. Shared app summaries are pending separate verification and are not a substitute for this test.',
+      'A possible evaluation trigger is a documented inability to support an eligible room-specific journey. Three weeks of browsing does not establish permission, urgency or the need to migrate.',
       'See <a class="link" href="/alternatives/mailchimp-alternative">migration options</a> from basic senders.',
     ]} />
   </section>
@@ -168,7 +168,7 @@ const comparisonApps = [
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Monthly home goods email health check</h2>
       <ul class="mt-6 space-y-4 text-[17px] leading-8 text-slate-700">
         <li><strong class="text-slate-950">Room segmentation:</strong> Cross-sell recommendations stay within room project, not random catalog?</li>
-        <li><strong class="text-slate-950">Project completion rate:</strong> % buying 2+ items same room in 90 days — trending up?</li>
+        <li><strong class="text-slate-950">Project completion rate:</strong> Share buying two or more items in the same room over a store-defined observation window; compare with an eligible holdout?</li>
         <li><strong class="text-slate-950">Inspiration before promo:</strong> New browsers receive content series before discount codes?</li>
         <li><strong class="text-slate-950">Browse window:</strong> Average days from first browse to purchase tracked by collection?</li>
         <li><strong class="text-slate-950">Return reduction:</strong> Post-purchase dimension education live for bulky SKU categories?</li>
@@ -183,14 +183,14 @@ const comparisonApps = [
         <p class="editorial-kicker">Room segmentation</p>
         <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Project completion cross-sell</h2>
         <p class="mt-4 text-[17px] leading-8 text-slate-700">
-          After first room purchase, wait 14 days before cross-sell. Recommend complementary items within same room, not random catalog highlights. Track project completion rate: % of customers buying 2+ items in same room within 90 days. Email priorities: {segment.emailPriorities.join('; ')}.
+          After a room purchase, choose cross-sell timing from delivery status, support needs and observed intervals. Recheck purpose/channel permission, withdrawals, current purchases, refunds, inventory and active subscriptions immediately before sending. Recommend relevant complements and measure the share buying two or more same-room items over a declared observation window. Email priorities: {segment.emailPriorities.join('; ')}.
         </p>
       </div>
       <div class="ledger-card">
         <p class="editorial-kicker">Inspiration series</p>
         <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Content before coupon</h2>
         <p class="mt-4 text-[17px] leading-8 text-slate-700">
-          4-email inspiration arc for browsers: room reveal, styling tips, customer feature, dimension guide. Promo only on email 5 if no purchase. Reduces returns and sustains engagement through long consideration. Metrics: {segment.metrics.join('; ')}.
+          Illustrative four-message test: room reveal, styling tips, permission-cleared customer feature and dimension guide. Sending all four is optional; stop on withdrawal or changed relevance and recheck purchase state before each step. An offer in a fifth message is a hypothesis, not a default rule or a proven way to reduce returns. Metrics: {segment.metrics.join('; ')}.
         </p>
       </div>
     </div>
@@ -204,7 +204,7 @@ const comparisonApps = [
         Home goods stores with 2,000+ SKUs cannot manually merchandise every email. Collection-level dynamic blocks become mandatory — living room browsers see living room products, not bestsellers from unrelated categories. Klaviyo and Sequenzy both support collection-triggered content; the operational work is defining which collections map to which room segments and maintaining that mapping when merchandising reorganizes. Plan quarterly catalog audits aligned with email segment definitions. A reorganized Shopify navigation without updated email segments produces irrelevant recommendations overnight.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Returns on bulky items make post-purchase education critical: assembly guides, dimension confirmation, care instructions before cross-sell. Reducing return rate by 2 points on sofa purchases often exceeds revenue from an extra promo blast. Wire return reasons into segments when your returns app supports Shopify metafields or tags.
+        For bulky items, consider assembly guides, dimension confirmation and care instructions before cross-sell. Estimate net value from avoided return costs using your own baseline; no two-point reduction is assumed. Verify the current returns integration, field permissions and update latency before using return reasons, and distinguish necessary service messages from marketing.
       </p>
     </div>
   </section>
@@ -214,7 +214,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Moving & life events</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Trigger campaigns from life stage, not calendar</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Capture move dates, new home, new baby, or renovation intent via post-purchase surveys and quiz popups. Life-event segments receive accelerated inspiration series — "setting up your nursery" outperforms generic nursery sale blasts. Partner with <a class="link" href="/use-cases/segmentation">segmentation workflows</a> to maintain custom properties as customers progress through projects. Home goods LTV lives in project completion; email should accelerate room-by-room purchasing, not spray catalog-wide discounts.
+        Offer optional room or project preferences with a clear purpose and retention period. Avoid collecting unnecessary life-event details or inferring pregnancy or household changes. A voluntary nursery-content preference could support a relevant test; it does not prove better performance or grant permission for another channel. Partner with <a class="link" href="/use-cases/segmentation">segmentation workflows</a> to maintain custom properties as customers progress through projects. Home goods LTV lives in project completion; email should accelerate room-by-room purchasing, not spray catalog-wide discounts.
       </p>
     </div>
   </section>
@@ -232,7 +232,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Returns linkage</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Return reasons feed segmentation</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Home goods returns for "did not fit space" need dimension education, not immediate cross-sell. Returns for "color mismatch" need style quiz refinement. Feed return tags from Loop, Returnly, or Shopify returns into email platform monthly. Segments without return awareness repeat mistakes in recommendations and damage trust on high-ticket pieces.
+        Home goods returns for "did not fit space" need dimension education, not immediate cross-sell. Returns for "color mismatch" need style quiz refinement. Use a verified current returns source with documented field mapping and update latency. Do not assume that a named returns app remains available or exposes the required tags. Segments without return awareness repeat mistakes in recommendations and damage trust on high-ticket pieces.
       </p>
     </div>
   </section>
@@ -250,8 +250,8 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-3xl font-black text-slate-950">Operator notes for home goods leads</h2>
-      <p>Project completion rate beats email revenue as strategic KPI. Email exists to accelerate room completion, not maximize single-send clicks. Report both but optimize for completion.</p>
-      <p>Mailchimp migration is emotional for long-tenured teams — document quick wins in first 30 days (browse recovery, inspiration series) to maintain stakeholder confidence during transition.</p>
+      <p>Define project completion alongside contribution margin, returns, unsubscribes and customer usefulness. Attributed email revenue does not establish causal lift. Compare randomized eligible groups and matched all-in costs where feasible.</p>
+      <p>During a Mailchimp migration, document test outcomes and unresolved gaps rather than promising wins in thirty days. Pause affected automations, reconcile permission and suppression records, purchase/refund state and pending queues, then assign one sender per journey. Deduplicate replayed events and verify exits before resuming.</p>
       <p>Large catalog stores should assign one person to collection-to-segment mapping. Merchandising changes without email updates is silent revenue leak.</p>
       <p>Sequenzy versus Klaviyo for home goods splits on catalog size and team: under 800 SKUs and lean team favors Sequenzy strategy; 2,000+ SKUs with data operator favors Klaviyo dynamic blocks.</p>
     </div>
@@ -261,7 +261,7 @@ const comparisonApps = [
     <div class="card">
       <p class="editorial-kicker">8-week implementation</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Rollout plan for home goods email</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Week 1: Room tags from purchase history. Week 2: Inspiration series for top collection. Week 3: Post-purchase dimension education for bulky SKUs. Week 4: Cross-sell delay rules. Week 5: Browse abandonment by room. Week 6: Life-event survey on thank-you page. Week 7: Seasonal refresh campaign. Week 8: Project completion rate baseline. Home goods rewards patience — measure browse-to-purchase in weeks, not days.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Illustrative eight-stage plan, with duration set by readiness: 1. Validate room tags and permission records. 2. Draft a top-collection inspiration test. 3. Review bulky-item service education. 4. Test cross-sell delays and exits. 5. Verify permitted browse signals. 6. Offer optional project preferences. 7. Test a seasonal campaign with one queue owner. 8. Evaluate the declared observation window against an eligible holdout. Pause rollout when reconciliation or duplicate prevention fails.</p>
     </div>
   </section>
 
