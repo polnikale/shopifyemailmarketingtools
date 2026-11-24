@@ -35,7 +35,7 @@ const comparisonApps = [
         Discount strategy is the guardrail system for every other email workflow. When welcome, cart, browse, winback, and BFCM each ship 10–20% off by default, you do not have a retention program — you have a coupon newsletter with extra steps. The right Shopify email marketing tool enforces graduated incentives, respects full-price loyalists, and prevents popup-to-cart-to-winback stacking that finance sees as margin leakage.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This playbook ranks apps for {uc.job}. We audited flow-level discount penetration, collision rules, and full-price repeat metrics across merchants recovering from "discount treadmill" programs. Margin recovered from softer offers often exceeds revenue lost from shallower discounts — measure both.
+        This playbook ranks apps for {uc.job}. Audit flow-level discount penetration, collision rules, and full-price repeat metrics when redesigning a discount treadmill program. This is a proposed framework, not an observed merchant audit. Measure contribution margin and revenue together; softer offers do not guarantee an improvement.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -50,7 +50,7 @@ const comparisonApps = [
       title="Top Shopify email marketing tools for discount strategy"
       picks={[
         { label: 'Best overall', tool: 'Sequenzy', reason: 'Discount governance playbooks with proof-first defaults, graduated escalation, and cross-flow collision documentation.' },
-        { label: 'Best data depth', tool: 'Klaviyo', reason: 'Predictive discount sensitivity, segment offer testing, and revenue-after-discount reporting.' },
+        { label: 'Best data depth', tool: 'Klaviyo', reason: 'Segment offer testing and revenue reporting; verify current fields and reconcile costs independently.' },
         { label: 'Best workflow control', tool: 'Drip', reason: 'Visual discount-cap branches and explicit full-price paths per automation.' },
         { label: 'Best multichannel', tool: 'Omnisend', reason: 'Unified email and SMS offer rules when both channels carry incentives.' },
         { label: 'Best capture alignment', tool: 'Privy', reason: 'Popup offer design feeding lifecycle suppression when paired with execution platform.' },
@@ -63,10 +63,10 @@ const comparisonApps = [
         <strong>Scenario A — Apparel brand, 19% full-price orders.</strong> Sequenzy audit removed discount from browse email one and cart email one; graduated winback discount to email three only. Full-price order share rose to 38% in two quarters without revenue drop.
       </p>
       <p>
-        <strong>Scenario B — Home goods, stacked popup + cart.</strong> Klaviyo global property "active_offer_window" set on any discount redemption; suppressed second offer for 14 days. Support tickets on code confusion fell 31%.
+        <strong>Scenario B — Home goods, stacked popup + cart.</strong> Illustrative plan: maintain an "active_offer_window" property and test a 14-day second-offer exclusion. Assign the system that updates it, recheck current redemption state and test expiry; no reduction in support tickets is documented.
       </p>
       <p>
-        <strong>Scenario C — POD merch, margin-sensitive.</strong> Drip capped all automation discounts at 10% max with cart value floor — no discount on carts under $45. Privy popup reduced from 20% to 10% with higher minimum order. Contribution margin positive on email-acquired orders.
+        <strong>Scenario C — POD merch, margin-sensitive.</strong> Illustrative plan: test a 10% automation cap with no discount below a $45 cart value, and compare a 10% popup with a 20% offer under a higher minimum order. Enforce approved limits in checkout configuration as well as workflow branches; measure contribution margin rather than assume it is positive.
       </p>
     </div>
 
@@ -121,9 +121,9 @@ const comparisonApps = [
     ]} />
 
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
-      'Klaviyo predictive discount affinity segments customers before you offer — send proof to predicted full-price buyers, codes to predicted responders only.',
+      'Test whether current plan data supports a usable discount-response segment; do not assume a native predictive discount-affinity score. Compare proof-only and code branches for eligible buyers.',
       'Flow A/B tests offer depth versus access-based perks — data-driven discount policy refinement.',
-      'Revenue reporting net of discount shows true flow contribution — essential for quarterly audit.',
+      'Revenue net of discount is only one input to contribution: reconcile refunds, product cost, shipping subsidy, platform fees and operator costs over the same window.',
       'Risk: powerful segmentation makes aggressive discounting easier too — discipline still operational.',
     ]} />
 
@@ -184,7 +184,7 @@ const comparisonApps = [
         Unique single-use codes per recipient reduce leakage on forums — Klaviyo dynamic coupons, Sequenzy integration patterns, manual static codes leak and stack. Set minimum order value on codes aligned with margin floor. Expire codes in 72 hours for urgency without permanent train-waiting.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Automatic discounts in Shopify Admin conflict with email codes — customer gets lower of two or double confusion. Pick one incentive mechanism per promotion window.
+        Do not assume automatic discounts and email codes always conflict or always stack. Inspect the configured combination rules and test the actual eligible cart at checkout. Document one approved offer policy for the promotion window.
       </p>
     </div>
   </section>
@@ -221,9 +221,9 @@ const comparisonApps = [
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three discount discipline scenarios</h2>
-      <p><strong>Scenario A — Cart recovery ladder.</strong> Email one no discount; email two ten percent only under $60 cart; email three fifteen percent only for segment tagged discount-sensitive from prior purchase behavior. Full-price recovery on email one recovered thirty-one percent of cart revenue — instant ten-percent default would have captured more orders at lower margin.</p>
-      <p><strong>Scenario B — Black Friday treadmill reset.</strong> Prior year sent escalating codes daily; margin collapsed. Year two capped three sends, excluded full-price buyers last ninety days. Revenue flat, margin up eleven points — proof discount volume isn't revenue quality.</p>
-      <p><strong>Scenario C — Wholesale tag leak.</strong> Consumer fifteen-percent cart code fired on B2B-tagged account until exclusion added. Rep follow-up workflow ran parallel without consumer promo — estimated $2,800/Q4 margin leak prevented after fix.</p>
+      <p><strong>Scenario A — Cart recovery ladder.</strong> Email one no discount; email two ten percent only under $60 cart; email three fifteen percent only for segment tagged discount-sensitive from prior purchase behavior. This is an illustrative ladder, not an observed recovery result. Randomize eligible recipients across approved ladders and measure incremental contribution with uncertainty; do not assume an immediate code would add orders.</p>
+      <p><strong>Scenario B — Black Friday treadmill reset.</strong> Illustrative redesign: replace daily escalating codes with a three-send cap and test a ninety-day recent-full-price exclusion. Year-over-year revenue and margin are descriptive, not causal evidence; use a randomized eligible holdout where feasible.</p>
+      <p><strong>Scenario C — Wholesale tag leak.</strong> Illustrative failure: a consumer fifteen-percent code could reach a B2B-tagged account unless excluded. Test representative accounts and route eligible buyers to rep follow-up without a consumer promo. No prevented-loss estimate is documented.</p>
     </div>
   </section>
   <section class="container py-12">
@@ -232,7 +232,7 @@ const comparisonApps = [
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Discount governance rhythm</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Wednesday margin report: discounted recovery revenue versus full-price recovery, by flow. Flag flows where discount depth exceeds cart-value cap rules. Quarterly holdout on cart email two — does no-discount email one recover sufficiently before enabling code?</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Document maximum discount by flow in ops wiki: welcome (often zero), cart (tiered by value), winback (gated by engagement), VIP (access over depth). Ad-hoc sale exceptions require written override with expiry date.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Platform attribution counts discounted orders as wins — finance needs margin per recovered order, not gross recovery rate.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Platform attribution is not causal recovery. Compare randomized eligible cohorts over matched windows and report uncertainty. Use net sales after discount and refunds, then subtract product, fulfillment, shipping subsidy, messaging, platform, integration and operator costs; do not subtract the discount again if it is already in net sales.</p>
     </div>
   </section>
   <section class="container py-12">
@@ -241,7 +241,7 @@ const comparisonApps = [
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Ship discount ladders without margin leak</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Define incentive ladder per flow before builder: trigger depth, cart-value caps, segment gates, wholesale and VIP exclusions. Test gift-buyer and B2B profiles — consumer promo must not fire on tagged accounts.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Run holdout cohort on cart email two quarterly — incremental lift must clear margin threshold, not just conversion delta.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Sale week: cap broadcast count and exclude recent full-price purchasers — discount treadmill destroys repeat economics.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Sale week: define and test broadcast caps and recent-purchase exclusions. Recheck current purpose-specific channel permission, withdrawal, suppression, purchase and offer state at dispatch. Assign one sender and queue owner, cancel stale jobs and deduplicate replayed events; a cap written in a document does not enforce itself.</p>
     </div>
   </section>
   <section class="container py-12">
