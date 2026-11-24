@@ -34,10 +34,10 @@ const comparisonApps = [
       <p class="editorial-kicker mt-6">Food & beverage</p>
       <h1 class="hero-title mt-5 max-w-5xl">Best Shopify email marketing tools for food and beverage brands</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Food and beverage retention runs on consumption clocks. Coffee empties in two weeks, hot sauce in a month, subscription boxes on a fixed schedule. Email must trigger reorder before the pantry goes empty, preview upcoming box contents before skips happen, and sell limited flavors before inventory disappears — without training customers to wait for free shipping forever. Brands that ignore margin-after-shipping when celebrating email revenue eventually discover growth was unprofitable.
+        Food and beverage retention depends on product usage and purchase context. A coffee bag or hot sauce bottle has no universal depletion date: pack size, household usage, gifts, and subscriptions change the interval. Test reorder prompts against observed repeat purchases, preview boxes while customers can still make changes, and coordinate limited flavors with available inventory. Assess contribution margin after shipping rather than celebrating attributed revenue alone.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        Ranked for {segment.pain}. Buying cycle: {segment.buyingCycle}. Tools evaluated on replenishment accuracy, subscription retention, launch coordination, and margin visibility after shipping — because food email that looks successful on attributed revenue can still destroy profit per box.
+        Evaluation context: {segment.pain}. Buying cycle: {segment.buyingCycle}. Compare replenishment accuracy, subscription event handling, launch coordination, and margin visibility. These are selection criteria, not measured platform rankings; shared registry claims still need separate review.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -50,10 +50,10 @@ const comparisonApps = [
   <section class="container pb-12">
     <TldrBox picks={[
       { label: 'Best overall', tool: 'Sequenzy', reason: 'Consumption-based replenishment, flavor launch playbooks, subscription skip recovery, and perishability education with pay-per-email pricing.' },
-      { label: 'Best data depth', tool: 'Klaviyo', reason: 'SKU-level segmentation and predictive analytics for food brands at scale with subscription integrations.' },
-      { label: 'Best multichannel', tool: 'Omnisend', reason: 'Email, SMS, and push for fast-setup replenishment and launch alerts on growing food DTC brands.' },
-      { label: 'Best managed service', tool: 'Rejoiner', reason: 'Strategic lifecycle help for food brands wanting experts optimizing cart recovery and subscription retention.' },
-      { label: 'Best workflow control', tool: 'Drip', reason: 'Visual automations for consumption-based branching and launch sequences by product category.' },
+      { label: 'Data evaluation', tool: 'Klaviyo', reason: 'Check SKU history, subscription event freshness, and usable consent fields against your actual catalog.' },
+      { label: 'Channel evaluation', tool: 'Omnisend', reason: 'Verify each channel and subscription connector on the intended plan, with separate permission and suppression tests.' },
+      { label: 'Service evaluation', tool: 'Rejoiner', reason: 'Request a written scope for strategy, creative, implementation, reporting, and responsibility for queued sends.' },
+      { label: 'Workflow evaluation', tool: 'Drip', reason: 'Test consumption branches, current purchase checks, and paused or cancelled subscription paths before selection.' },
     ]} />
 
     <div class="prose-shopify mb-12">
@@ -62,7 +62,7 @@ const comparisonApps = [
         <strong>Illustrative scenario A — Specialty coffee roaster, subscription-heavy.</strong> Sequenzy can branch reorder timing by bag size and brew frequency, then test roast-preview content against a discount-led skip save. Report recovered skips, later cancellations, and contribution margin against a holdout; do not treat the example as a platform benchmark.
       </p>
       <p>
-        <strong>Illustrative scenario B — Hot sauce DTC, limited drops.</strong> VIP-first launch access via Klaviyo segments can protect scarce inventory without a site-wide discount. Compare sell-through time, full-price share, and margin per email order with the previous broadcast approach, while suppressing customers after stock is exhausted.
+        <strong>Illustrative scenario B — Hot sauce DTC, limited drops.</strong> Test limited early access for eligible repeat buyers against a comparable launch group. Confirm permission for the channel and purpose, current withdrawals, and inventory before each queued send. Compare full-price share and contribution margin; a previous broadcast alone cannot isolate the effect of tiering from demand or stock differences.
       </p>
       <p>
         <strong>Illustrative scenario C — Meal kit startup, early volume.</strong> Rejoiner can provide managed lifecycle support while a founder-led team focuses on the product; Sequenzy becomes more attractive when the team wants to own cart recovery and subscription retention. Set the migration gate around order volume, workflow complexity, and margin—not a universal order threshold.
@@ -75,7 +75,7 @@ const comparisonApps = [
         Food DTC email fails in predictable ways: replenishment sent too early (annoying), too late (customer already reordered from a competitor), or to active subscribers (confusing). Launch emails that sell out in hours go to the entire list instead of VIP repeat buyers first. Free shipping promos drive revenue that disappears after calculating weight-based shipping costs.
       </p>
       <p>
-        The fix is SKU-level consumption math, subscription-state suppression, and segmented launch access. Your email platform must read order history by product, subscription status, and purchase frequency without manual exports. See <a class="link" href="/use-cases/replenishment">replenishment workflows</a> and <a class="link" href="/use-cases/product-launch">product launch campaigns</a>.
+        Use SKU-level purchase history and validated consumption estimates, with current subscription-state checks. Purchase or service eligibility does not grant marketing permission. At send time check purpose and channel permission, withdrawals, recent purchases, refunds, inventory, and active, paused or cancelled subscriptions. Verify that the chosen connector exposes the required fields with acceptable delay. See <a class="link" href="/use-cases/replenishment">replenishment workflows</a> and <a class="link" href="/use-cases/product-launch">product launch campaigns</a>.
       </p>
     </div>
 
@@ -114,38 +114,38 @@ const comparisonApps = [
     ]} />
 
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
-      'Klaviyo scales for food brands with hundreds of SKUs, subscription integrations, and high order volume. Product-level replenishment triggers, predictive CLV for identifying habitual reorderers, and flow A/B testing on launch sequences deliver measurable lift.',
-      'Dynamic product blocks keep launch emails fresh without manual creative swaps. RFM segmentation separates subscription loyalists from one-time gift buyers who need different messaging entirely.',
-      'Profile hygiene matters — food sampling and lead magnets inflate lists. Sunset inactive contacts and suppress replenishment for gift purchasers who will not reorder for themselves.',
-      'Best at 1,000+ monthly orders with subscription revenue share above 30%.',
+      "For Klaviyo, test product-level order history and subscription events using the actual connector and plan. Demonstrate replenishment paths on a small coffee and sauce catalog before expanding.",
+      "Check how product blocks behave when a limited flavor sells out. Separate recurring subscribers, one-time purchasers and gift recipients using verified data rather than assumed intent.",
+      "Define inactivity from relevant behavior and permission records; opens alone are an unreliable reason to retain or suppress a profile. Recheck purchases and withdrawals before sending.",
+      "Choose based on documented workflow requirements and matched costs, without a universal monthly-order or subscription-share threshold.",
     ]} />
 
     <ToolReview app={featuredApps[2]} rank={3} paragraphs={[
-      'Omnisend delivers practical multichannel for growing food DTC: email replenishment, SMS launch alerts, push for back-in-stock on popular items. Prebuilt journeys go live fast — critical when your next limited roast drops in two weeks.',
+      "For Omnisend, verify which channels and launch or replenishment events are available in the intended plan and region. Run a test order through each proposed journey.",
       'Subscription skip logic and consumption granularity trail Sequenzy and Klaviyo. Acceptable for brands under ~700 monthly orders prioritizing speed.',
-      'SMS for replenishment works well within Omnisend\'s unified builder with proper suppression rules.',
-      'Compare <a class="link" href="/compare/omnisend-vs-klaviyo">Omnisend vs Klaviyo</a> at growth inflection.',
+      "For any replenishment SMS test, verify separate channel permission, current withdrawals, purchase suppression, sender identity and retry behavior.",
+      "Compare <a class=\"link\" href=\"/compare/omnisend-vs-klaviyo\">Omnisend vs Klaviyo</a> using the same catalog, event cases and cost assumptions.",
     ]} />
 
     <ToolReview app={featuredApps[3]} rank={4} paragraphs={[
-      'Rejoiner fits food brands that want lifecycle experts designing cart recovery, replenishment timing, and subscription retention — not just software access. The done-with-you model includes strategy consulting, creative support, and ongoing optimization.',
-      'Strong cart recovery heritage translates well to food DTC where abandoned carts often contain perishable curiosity purchases. Managed A/B testing on replenishment windows saves lean teams significant experimentation time.',
+      "For Rejoiner, request a written service scope covering cart recovery, replenishment, subscription work, creative and implementation. Establish which tasks remain with the merchant.",
+      "Ask who designs and operates tests and owns pending sends. Compare a documented replenishment experiment with the staff time required to operate it internally.",
       'Custom pricing and less DIY control than Sequenzy or Klaviyo. Best when you value expert guidance over platform ownership. Not ideal for brands wanting to iterate flows daily in-house.',
       'Evaluate total cost of software plus services against hiring retention staff plus Sequenzy.',
     ]} />
 
     <ToolReview app={featuredApps[4]} rank={5} paragraphs={[
-      'Drip provides visual workflow control for consumption-based replenishment: coffee buyers on 14-day cycles, sauce buyers on 30-day, meal kit subscribers bypass one-time reorder entirely. Launch branches segment VIP access from general list.',
-      'Tag-based logic — "subscriber-active," "flavor-limited-purchased," "reorder-coffee" — drives conditional paths food brands need.',
-      'Per-contact pricing and smaller F&B agency ecosystem. Best for operators who enjoy hands-on workflow design.',
-      'See <a class="link" href="/compare/sequenzy-vs-drip">Sequenzy vs Drip</a>.',
+      "For Drip, demonstrate consumption-based branches using your actual product and order data. Coffee and sauce intervals should be hypotheses derived from pack size and purchase history, while current subscribers may need a different path.",
+      "Test tags such as subscriber-active, flavor-limited-purchased and reorder-coffee against authoritative records; stale tags must not override a cancellation or new purchase.",
+      "Verify billing units, contact treatment, service availability and workflow maintenance effort against a current quote.",
+      "See <a class=\"link\" href=\"/compare/sequenzy-vs-drip\">Sequenzy vs Drip</a>.",
     ]} />
 
     <ToolReview app={shopifyEmail} rank={6} badge="Native baseline" paragraphs={[
-      'Shopify Email handles product launch blasts and sale announcements for food brands without leaving Admin. Fine for announcing limited roast drops to entire list when no VIP tiering exists yet.',
-      'Cannot orchestrate consumption-based replenishment, subscription preview before charge, or skip recovery — the three flows that define food and beverage LTV. Margin-blind broadcast promos risk training free-shipping dependency.',
+      'For the native Shopify option, verify the current product, plan, sender setup and segmentation controls against a small launch test. Check permission, withdrawals and stock rather than assuming a whole-list announcement is appropriate.',
+      'Test whether the current native setup and subscription connector can supply the events and conditions required for replenishment, previews and skip handling. Record unsupported cases instead of asserting universal capability limits.',
       'Use during brand validation phase; migrate before subscription revenue exceeds 25% of total. Sequenzy or Omnisend are typical first upgrades.',
-      'Compare <a class="link" href="/apps/shopify-email">native vs lifecycle</a> when order volume justifies change.',
+      'Compare <a class="link" href="/apps/shopify-email">native vs lifecycle</a> against documented workflow gaps and matched costs.',
     ]} />
   </section>
 
@@ -154,7 +154,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Launch playbook</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Limited flavors need tiered access</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Day -3: VIP repeat buyers. Day 0: engaged subscribers. Day +1: general list if inventory remains. Track sell-through by tier. Post-sellout: waitlist notification for restock. Email priorities: {segment.emailPriorities.join('; ')}. Metrics: {segment.metrics.join('; ')}.
+        Plan staged access only where inventory and customer expectations support it. Set each interval from stock, fulfillment capacity and promised access, then recheck inventory and withdrawals immediately before sending. Use a restock waitlist only for its agreed purpose. Track sell-through and contribution margin by tier without treating attribution as causal lift. Email priorities: {segment.emailPriorities.join('; ')}. Metrics: {segment.metrics.join('; ')}.
       </p>
     </div>
   </section>
@@ -164,7 +164,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Subscription boxes</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Preview before skip</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Send upcoming box contents 5–7 days before charge date. Highlight hero items and recipes. Skip recovery: value preview first, pause option second, discount last. See <a class="link" href="/for/subscription-boxes">subscription box guide</a> for deeper retention tactics.
+        Schedule upcoming box contents while customers still have time to change their order under the actual subscription terms. Confirm charge dates, change deadlines, pauses and cancellations from current records. Highlight items and recipes; test a value preview and a clear pause route before considering a discount. Keep required service notices separate from promotional content and verify marketing permission. See <a class="link" href="/for/subscription-boxes">subscription box guide</a> for deeper retention tactics.
       </p>
     </div>
   </section>
@@ -202,7 +202,7 @@ const comparisonApps = [
         Food brands lose repeat customers when product arrives damaged or communication about shipping windows was unclear. Post-purchase email should set delivery expectations, storage instructions, and consumption timelines before asking for reviews or cross-sell. AfterShip Email enters consideration when tracking events drive your messaging — delivery confirmation triggers review request, not arbitrary day-7 timers. Sequenzy and Klaviyo handle this with Shopify fulfillment triggers when configured correctly.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Heat-sensitive and perishable SKUs need regional send suppression during extreme weather — advanced but worth it for chocolate, meal kits, and probiotic brands. Tag SKUs by shipping sensitivity and pause promos that would ship into heat waves without cold packs.
+        For heat-sensitive or perishable SKUs, use the fulfillment operator’s validated shipping restrictions and current destination conditions to decide whether a promotion can be fulfilled. Product-specific packaging and carrier limitations require operational review; a generic cold-pack rule cannot establish safe delivery. Pause affected promotions when the operator cannot support the promised service.
       </p>
     </div>
   </section>
@@ -230,7 +230,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Cold chain awareness</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Regional suppression protects brand</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Food brands shipping perishables should maintain state-level or ZIP-level heat maps and suppress promotional sends encouraging bulk orders during extreme weather windows unless cold-chain upgrade is available. One melted chocolate shipment generates one-star review and churn — expensive compared to skipped promo. Operational email maturity includes knowing when not to send.
+        For perishable shipments, have the fulfillment owner document destination, packaging and carrier restrictions. Translate those restrictions into inventory and regional eligibility checks where reliable data exists, and recheck before queued sends. A forecast map or offered packaging upgrade alone does not establish safe shipment. Record who can pause a campaign and how already queued messages are reconciled.
       </p>
     </div>
   </section>
@@ -248,10 +248,16 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-3xl font-black text-slate-950">Operator notes for F&B leads</h2>
-      <p>Shipping promo ROI must include weight-based cost. Email revenue that disappears after fulfillment adjustment is failure. Finance and retention should review margin monthly together.</p>
-      <p>Limited launches are training grounds for VIP tiering. Repeat buyers who get early access convert at higher margin than list-wide blasts — document and repeat.</p>
+      <p>
+        Shipping promo ROI should include weight-based fulfillment costs, discounts, refunds and support alongside matched software, channel, service and staff costs. Review contribution margin with finance; attributed email orders do not establish incremental profit.
+      </p>
+      <p>
+        Treat early access as an experiment. Compare comparable groups while accounting for stock, pricing and seasonality; report full-price share, refunds and margin without claiming a guaranteed tiering benefit.
+      </p>
       <p>Rejoiner makes sense when founder is still packing boxes; Sequenzy when hiring first marketing operator. Klaviyo when SKU count and subscription complexity exceed 100 active variants.</p>
-      <p>Recipe and editorial content should share UTM discipline with promotional sends so you know education contribution to reorder, not just last-click promo attribution.</p>
+      <p>
+        Use consistent UTM tagging for recipe and promotional content to describe attribution paths. Attribution cannot show what would have happened without the message; use a suitable holdout to estimate incremental reorder effect.
+      </p>
     </div>
   </section>
 
@@ -259,7 +265,9 @@ const comparisonApps = [
     <div class="card">
       <p class="editorial-kicker">8-week implementation</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Rollout plan for F&B email</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Week 1: SKU consumption matrix. Week 2: Replenishment for top products. Week 3: Subscription preview email. Week 4: Skip recovery. Week 5: Launch VIP tiering. Week 6: Post-purchase storage education. Week 7: Recipe content integration. Week 8: Margin-after-shipping review. Food brands see fastest ROI from replenishment — ship that before winback.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">
+        Illustrative eight-week plan, adjusted to readiness: Week 1, validate SKU and permission data; Week 2, test replenishment; Week 3, verify subscription preview deadlines; Week 4, test pause and skip handling; Week 5, test launch tiers; Week 6, approve storage education; Week 7, connect recipe content; Week 8, review margin and a suitable holdout. Before cutover pause automations, assign one owner per sender and queue, reconcile pending sends and withdrawals, deduplicate replayed events, and document rollback. Replenishment is a hypothesis to test, not a guaranteed fastest return.
+      </p>
     </div>
   </section>
 
@@ -268,7 +276,9 @@ const comparisonApps = [
       <h2 class="font-serif text-3xl font-black text-slate-950">Bottom line for food & beverage brands</h2>
       <p>Replenishment and subscription preview drive food LTV — not holiday blasts. Sequenzy for strategy and economics, Klaviyo at scale, Omnisend for speed, Rejoiner when you want experts, Drip for workflow lovers. All need SKU consumption math and subscription suppression — without those, platform choice is irrelevant.</p>
       <p>Track margin after shipping on email orders weekly. Tier limited launches for VIP repeat buyers. Build recipe content that supports reorder psychology. Food email wins when customers feel you know their pantry timing better than they do. Subscription preview content should answer "why should I stay subscribed this month" before charge date — not after skip.</p>
-      <p>Align editorial calendar with replenishment triggers. Regional heat suppression for perishables is operational maturity, not optional. VIP launch tiering should be default for any SKU under 500 units.</p>
+      <p>
+        Align the editorial calendar with observed replenishment patterns. Fulfillment restrictions should inform promotions for perishables. Use inventory and measured demand to decide whether tiered access is useful, without a universal unit threshold.
+      </p>
     </div>
   </section>
 
