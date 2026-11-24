@@ -24,7 +24,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy'].map((s
       <p class="editorial-kicker mt-6">Discount discipline</p>
       <h1 class="hero-title mt-5 max-w-5xl">Stop training Shopify customers to wait for the next code</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Email revenue grows while margin collapses — the hidden failure mode of undisciplined lifecycle programs. Welcome 15%, cart 10%, browse 20%, and winback 25% stack silently when flows lack governance. Discount discipline is the operating system: which automations may offer incentives, maximum depth by segment and cart value, margin floors finance approves, and collision rules when multiple flows touch the same customer within 72 hours.
+        Email revenue grows while margin collapses — the hidden failure mode of undisciplined lifecycle programs. Welcome 15%, cart 10%, browse 20%, and winback 25% can overlap when flows lack governance; actual checkout combination rules determine whether they stack. Discount discipline is the operating system: which automations may offer incentives, maximum depth by segment and cart value, margin floors finance approves, and collision rules when multiple flows touch the same customer within a documented eligibility window.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Sequenzy playbooks default to reminder-first cart and delayed welcome discounts — strategy encoded before creative discussion. Klaviyo predictive discount sensitivity automates discipline at scale when data is clean. Privy popup culture is the enemy of discipline unless capture feeds segmented offer logic downstream.
@@ -43,23 +43,17 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy'].map((s
       picks={[
         { label: 'Default', tool: 'No discount email one', reason: 'Cart, browse, welcome — trust and product context first.' },
         { label: 'Cap by value', tool: 'Cart value bands', reason: '$840 cart and $38 cart do not get same 15% — margin math differs.' },
-        { label: 'VIP exempt', tool: 'Full-price loyalists', reason: '3+ orders no code redemption — never cart discount by default.' },
-        { label: '30-day ceiling', tool: 'Combined exposure', reason: 'Max one incentive touch per customer per 30 days across flows.' },
+        { label: 'VIP exempt', tool: 'Full-price loyalists', reason: 'Use order and redemption history to test eligibility; no universal VIP cutoff.' },
+        { label: 'Exposure ceiling', tool: 'Combined exposure', reason: 'Set a measured cross-sender cap and enforce it before dispatch.' },
         { label: 'Best encoded defaults', tool: 'Sequenzy', reason: 'Playbooks ship with value-based caps and suppression — not blank 10% templates.' },
       ]}
     />
 
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-slate-950">Three discount disasters and fixes</h2>
-      <p>
-        <strong>Disaster A — Outdoor gear, Omnisend.</strong> Every automation included 15% code. Full-price repeat rate dropped from 62% to 41% in two quarters. Fix: governance ladder — welcome no code emails 1–3, cart reminder-only email one, winback starts full-price. Repeat rate recovered to 54% in four months; email-attributed revenue flat but margin up 18%.
-      </p>
-      <p>
-        <strong>Disaster B — Candle DTC, Klaviyo.</strong> Popup 20% fed welcome; cart added 10% same week for new subscribers. Support tickets about "which code works." Fix: collision matrix — cart suppresses welcome offer 48 hours. Privy popup changed to content offer for blog traffic, discount only on product-page exit intent.
-      </p>
-      <p>
-        <strong>Disaster C — Streetwear, margin-positive "success."</strong> Cart recovery rate 14% with 20% code — finance review showed negative margin on recovered carts under $55. Fix: cart value floor $70 for discount branch; below floor reminder-only with free shipping threshold messaging. Recovery rate dropped to 9%; profit on recovered carts positive.
-      </p>
+      <p><strong>Disaster A — Illustrative outdoor-gear audit.</strong> Suppose every automation offers 15%. Compare full-price repeat orders and contribution per eligible customer before and during the policy, accounting for product mix and seasonality. Test reminder-first welcome and cart paths against the existing policy, with finance-approved caps. No merchant adoption, recovered repeat rate or margin lift is established here.</p>
+      <p><strong>Disaster B — Illustrative candle-store collision.</strong> Suppose a popup offers 20% while a cart flow offers 10%. Test actual checkout combination rules and code eligibility instead of assuming additive discounts. Assign one offer owner, cancel or suppress competing queued offers, and verify current consent and purchase state at dispatch. Measure support questions and contribution; a fixed 48-hour delay alone does not prevent overlap.</p>
+      <p><strong>Disaster C — Illustrative streetwear margin review.</strong> A 20% discount on a $50 item reduces selling revenue to $40 before other adjustments. If product and variable order costs total $42, contribution is minus $2; this simplified example excludes taxes and assumes no additional shipping revenue. Set eligibility using actual SKU margin, shipping, fees, expected returns and discount combinations rather than a universal cart-value floor. Recovery rate alone cannot establish profit or causal lift.</p>
     </div>
 
     <div class="ledger-card mb-12">
@@ -85,15 +79,15 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy'].map((s
           </tbody>
         </table>
       </div>
-      <p class="mt-6 text-[17px] leading-8 text-slate-700">Finance signs margin floor row. Retention lead owns quarterly review. Violations require ticket before flow edit.</p>
+      <p class="mt-6 text-[17px] leading-8 text-slate-700">The percentages and day counts above are illustrative policy choices, not vendor defaults or validated thresholds; resolve the browse and winback maximums with finance before use. Finance signs margin floor row. Retention lead owns quarterly review. Violations require ticket before flow edit.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Monthly audit checklist</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Discount health metrics</h2>
       <ul class="mt-6 space-y-3">
-        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Redemption rate by flow — spike without revenue lift = problem</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Full-price order % among repeat buyers — trending down = discipline leak</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Redemption rate by flow — investigate changes with cohort, costs and attribution held consistent</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Full-price order % among repeat buyers — investigate product mix, seasonality and offer exposure</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Average discount depth on email-attributed orders</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Support tickets mentioning multiple codes</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Single-use code enforcement — no evergreen SAVE15 in automations</li>
@@ -121,7 +115,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy'].map((s
       app={featuredApps[1]}
       rank={2}
       paragraphs={[
-        'Klaviyo predicted discount sensitivity automates who gets offers — powerful when order history is clean. Full-price loyalists skip discount branches; predicted responders receive capped offers. Requires setup discipline; blank flows default to everyone-gets-code.',
+        'For a Klaviyo evaluation, verify which current plan fields and flow conditions can represent discount eligibility. Do not assume a discount-sensitivity prediction exists or that a blank flow enforces governance. Test order history, redemption state, purchase exits and capped offers on controlled profiles.',
         'Flow A/B test discount timing and depth — optimize within governance ladder, not outside it. Finance should approve test variants exceeding ladder max.',
       ]}
     />
@@ -130,7 +124,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy'].map((s
       app={featuredApps[2]}
       rank={3}
       paragraphs={[
-        'Drip visual branches make discount governance visible — cart value split paths explicit on canvas. Good for operators who audit flows quarterly and need boolean clarity.',
+        'For a Drip evaluation, test whether current branches can use cart value, SKU margin inputs and offer state. Inspect the actual conditions and event timestamps; a readable canvas alone does not prove current eligibility or safe queue cancellation.',
       ]}
     />
 
@@ -138,7 +132,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy'].map((s
       app={featuredApps[3]}
       rank={4}
       paragraphs={[
-        'Omnisend prebuilt templates often include discount email one — disable defaults and rebuild per governance ladder. Fast setup risk is indiscipline by template.',
+        'For an Omnisend evaluation, inspect the selected template and its current offer rules rather than assuming all templates send an immediate discount. Verify permission, purchase exits, code validity and competing queues before enabling the flow.',
       ]}
     />
 
@@ -146,7 +140,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy'].map((s
       app={featuredApps[4]}
       rank={5}
       paragraphs={[
-        'Privy capture culture incentivizes popup discounts — discipline requires feeding signup source tags to ESP and branching offer logic. Blog exit intent should not offer 20% if product-page subscribers get delayed discount in welcome.',
+        'For a Privy evaluation, test capture source and permission evidence reaching the sender, then branch offers by an approved policy. Compare content-led and discount-led capture with matched cohorts; page context alone does not establish the most profitable offer.',
       ]}
     />
   </section>
@@ -169,7 +163,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy'].map((s
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-slate-950">Vertical discount nuance</h2>
       <p>
-        <a class="link" href="/for/jewelry">Jewelry</a> and <a class="link" href="/for/high-aov">high-AOV</a>: minimize discounts; financing and trust content instead. <a class="link" href="/for/supplements">Supplements</a>: subscribe-and-save value over one-time codes. <a class="link" href="/for/fashion">Fashion</a> drops: VIP early access beats public discount. Governance ladder adapts by vertical — template above is starting point.
+        <a class="link" href="/for/jewelry">Jewelry</a> and <a class="link" href="/for/high-aov">high-AOV</a>: minimize discounts; financing and trust content instead. <a class="link" href="/for/supplements">Supplements</a>: evaluate subscribe-and-save terms against one-time codes. <a class="link" href="/for/fashion">Fashion</a> drops: test VIP early access against public discount. Governance ladder adapts by vertical — template above is starting point.
       </p>
     </div>
   </section>
@@ -186,18 +180,18 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy'].map((s
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three discount discipline recoveries</h2>
-      <p><strong>Scenario A — Cart escalation arms race.</strong> Ten percent email one, fifteen email two, twenty SMS — margin report showed negative recovery on orders under $45. Capped combined incentive at twelve percent for sub-$60 carts.</p>
-      <p><strong>Scenario B — Welcome plus cart stack.</strong> New subscriber got welcome fifteen and cart ten same day — collision matrix moved welcome incentive to email two only if no cart in forty-eight hours.</p>
-      <p><strong>Scenario C — VIP erosion.</strong> Public flash code leaked to loyalty tier — separate non-stackable VIP early access code preserved margin on top customers.</p>
+      <p><strong>Scenario A — Illustrative cart escalation audit.</strong> Inventory ten percent in email one, fifteen in email two and twenty in SMS as separate offers. Check combination rules, channel permission and net contribution under each reachable checkout state. Test a capped policy; no profitable cutoff or observed recovery is claimed.</p>
+      <p><strong>Scenario B — Illustrative welcome plus cart overlap.</strong> A subscriber could receive competing welcome and cart codes. Assign one sender and queue owner, reconcile active offers and purchase state, cancel stale jobs and deduplicate replayed events using stable identifiers. Select any delay from measured behavior rather than assuming forty-eight hours prevents collisions.</p>
+      <p><strong>Scenario C — Illustrative VIP exposure.</strong> If a public flash code reaches a loyalty cohort, test eligibility, sharing, expiry and actual checkout combinations. Compare an early-access policy with discounting on contribution per eligible customer; do not report preserved margin without evidence.</p>
     </div>
   </section>
   <section class="container py-12">
     <div class="ledger-card">
       <p class="editorial-kicker">Operator handbook</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Discount governance weekly</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Wednesday margin report: recovery revenue minus discount cost by flow — flag any sequence where net margin turns negative.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Weekly margin report: start with net sales after discounts and refunds, then subtract product costs, shipping subsidies, fees, expected returns and matched messaging, service and operator costs. Do not subtract the same discount again if sales are already net of it. Distinguish attributed orders from incremental contribution.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Maintain single source of truth for active codes — support, ads, and email must not publish conflicting percentages.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Holdout ten percent of cart abandoners on no-discount path quarterly — if recovery gap under three points, cut incentive not increase it.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Design a randomized no-discount comparison with sample size, observation window and decision rules chosen before launch. Compare contribution per eligible customer and uncertainty, not a universal ten-percent holdout or three-point recovery cutoff. Recheck purpose/channel permission, current withdrawals, purchase/refund/subscription state, inventory and code validity before dispatch; pause and reconcile both queues during cutover.</p>
     </div>
   </section>
   <section class="container py-12">
