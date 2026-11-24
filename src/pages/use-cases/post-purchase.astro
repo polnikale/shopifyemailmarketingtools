@@ -35,7 +35,7 @@ const comparisonApps = [
         Post-purchase email is the bridge between fulfillment scan and second-order seed — not a 20% off banner fired at order placed. A workwear customer who just bought flame-resistant pants needs break-in guidance and care instructions before cross-sell for base layers. A meal-kit buyer needs cold-chain handling and prep timing before you pitch add-on sauces. Gift buyers, subscription starters, and high-return categories each need different logic tied to Shopify order properties and carrier events.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This runbook ranks Shopify email marketing tools for {uc.job}. We evaluated fulfillment-gated triggers, line-item dynamic content, gift branching, and collision rules with replenishment — the workflows ops should deploy before cart recovery.
+        This runbook ranks Shopify email marketing tools for {uc.job}. Use these proposed checks for fulfillment-gated triggers, line-item dynamic content, gift branching, and collision rules with replenishment; no observed evaluation is documented here. Prioritize the workflows according to the store’s actual service needs.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -63,13 +63,13 @@ const comparisonApps = [
         <strong>Scenario A — Cold-chain meal kit, 3PL two-line pack operation.</strong> Sequenzy gated education on carrier "delivered" scan, not order placed. Email one: unbox and refrigerate within 30 minutes. Email two at delivery+3 days: prep shortcuts from UGC. Cross-sell add-on sauces at delivery+12 days only for non-subscribers. Support tickets on spoilage down 23% versus order-placed trigger.
       </p>
       <p>
-        <strong>Scenario B — Workwear brand, high-return fit category.</strong> Klaviyo branched post-purchase by SKU collection: pants buyers received break-in guide before any cross-sell; jacket buyers received layering education. Return tag "fit_issue" suppressed promotional sends — routed to exchange sizing content. Second order within 60 days up 14% with cross-sell delayed to day 18.
+        <strong>Scenario B — Workwear brand, high-return fit category.</strong> Illustrative Klaviyo test: branch by SKU collection, with break-in guidance for pants and layering education for jackets. Test a service pause on fit_issue returns and route to exchange sizing help. Compare an illustrative day-18 cross-sell with a suitable control; no 14% second-order improvement is documented.
       </p>
       <p>
-        <strong>Scenario C — Home goods, gift-heavy Q4 orders.</strong> Drip detected gift message property at checkout — gift purchaser path sent receipt-friendly confirmation and gift card upsell; self-purchaser path sent assembly guide gated on delivery. AfterShip Email handled split-shipment tracking per carton. Review request fired day 8 post-final delivery only.
+        <strong>Scenario C — Home goods, gift-heavy Q4 orders.</strong> Proposed Drip and AfterShip test: verify access to gift-message properties and per-carton tracking events rather than assuming either integration exposes them. Separate purchaser confirmation from permissioned gift-card marketing; provide assembly help to the appropriate recipient without treating a shipping address as marketing permission. Test a day-8 review request after relevant item delivery, with split-shipment and missing-scan fallbacks.
       </p>
       <p>
-        Ops anti-pattern: cross-sell email at order placed before package leaves dock. Customer has not experienced product; support load increases; unsubscribe on email two spikes. Gate on fulfillment reality same way you gate pick tickets on inventory confirmation.
+        Ops anti-pattern: cross-sell email at order placed before package leaves dock. The customer may not have experienced the product; support and unsubscribe effects need measurement rather than assumed increases. Gate on fulfillment reality same way you gate pick tickets on inventory confirmation.
       </p>
     </div>
 
@@ -125,8 +125,8 @@ const comparisonApps = [
 
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Klaviyo post-purchase depth unmatched for line-item dynamic content at scale. Each SKU in order drives education block, cross-sell recommendation, review ask timing.',
-      'Predictive second-purchase date optimizes cross-sell timing per customer — beats fixed day-14 for heterogeneous catalogs.',
-      'Flow analytics attribute second-order revenue by post-purchase touch — ops can kill branches below margin floor.',
+      'Verify predictive eligibility and available fields, then test estimated second-purchase timing against a fixed day-14 baseline; superiority is not established.',
+      'Flow-attributed second-order revenue is diagnostic, not causal incrementality. Compare eligible randomized holdouts where feasible, report uncertainty and match observation windows and platform, channel, integration, operator, support and return costs. Count discounts once against net margin.',
       'Profile pricing on gift-heavy Q4 when many one-time buyers enter file — segment aggressively, sunset non-engaged gift purchasers from expensive branches.',
     ]} />
 
@@ -157,7 +157,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Trigger hierarchy</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Order placed is not delivery confirmed</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Confirmation email: immediate on payment — order summary, support contact, no hard sell. Shipping notification: on fulfillment scan from WMS. Education: delivery scan plus 2–3 days. Cross-sell: delivery plus 7–14 days physical, 48–72 hours digital. Document in retention wiki same section as carrier cutoff times.
+        Confirmation: use the actual order/payment state, order summary and support contact. Shipping: distinguish label creation, fulfillment and carrier acceptance. Provide safety-critical cold-chain instructions before expected receipt and on the package; do not rely solely on an email or delayed delivery scan. A delivery+2–3-day education and delivery+7–14-day physical cross-sell (48–72 hours digital) are illustrative starting windows, adjusted to product experience, permission and delivery uncertainty. Document in retention wiki same section as carrier cutoff times.
       </p>
     </div>
   </section>
@@ -167,15 +167,15 @@ const comparisonApps = [
       <p class="editorial-kicker">Replenishment collision</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Route consumables correctly</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Order containing replenishment-eligible SKU exits generic cross-sell at placement. Enroll in <a class="link" href="/use-cases/replenishment">replenishment runbook</a> with consumption window from metafield. Subscription-active on SKU suppresses both cross-sell and replenishment email — subscription management owns comms.
+        Order containing replenishment-eligible SKU exits generic cross-sell at placement. Enroll in <a class="link" href="/use-cases/replenishment">replenishment runbook</a> with consumption window from metafield. Subscription-active on SKU should suppress duplicate sales reminders. Name the sender and queue owner across subscription, education and lifecycle tools; cancel stale queued jobs after purchase, return or subscription changes and deduplicate replayed events by order, item and touch. At dispatch check current purpose-specific channel permission, withdrawal, suppression, purchase and offer state. Keep necessary service notices separate from permissioned marketing.
       </p>
     </div>
   </section>
 
   <section class="container py-12">
     <div class="prose-shopify">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Post-purchase reduces WISMO load</h2>
-      <p>Proactive shipping and delivery emails with tracking deep links cut "where is my order" tickets — measurable in support dashboard week over week. Education emails answering top three pre-purchase objections reduce returns on fit and usage. Ops should review support tag volume monthly alongside second-order rate; post-purchase success shows in both.</p>
+      <h2 class="font-serif text-4xl font-black text-slate-950">Measure post-purchase WISMO effects</h2>
+      <p>Track shipping and delivery messages with tracking links alongside "where is my order" tickets per delivered order. Test education addressing fit and usage against suitable controls; neither fewer returns nor fewer tickets is guaranteed. Compare matched cohorts and report delivery, seasonal and product-mix changes rather than treating a week-over-week change as causal.</p>
       <p>Referral ask belongs after positive review or second purchase — not order one. Suppress if first order returned or chargeback filed. Stack with <a class="link" href="/use-cases/loyalty">loyalty</a> cleaner than standalone discount.</p>
     </div>
   </section>
@@ -183,9 +183,9 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="ledger-card">
       <p class="editorial-kicker">Support integration</p>
-      <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Post-purchase reduces ticket load</h2>
+      <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Measure post-purchase ticket load</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Tag top five WISMO and "how do I use this" ticket drivers monthly. Map each to post-purchase education block — if "assembly" tickets spike on furniture SKU, assembly video belongs in delivery-gated email one, not FAQ buried on site. If "spoilage" tickets spike on meal kits, cold-chain handling email fires on shipped scan, not delivery. Measure support tag volume week-over-week after post-purchase deploy — ops should see ticket reduction before second-order revenue lift.
+        Tag top five WISMO and "how do I use this" ticket drivers monthly. Map each to post-purchase education block — if "assembly" tickets spike on furniture SKU, assembly video belongs in delivery-gated email one, not FAQ buried on site. If "spoilage" tickets spike on meal kits, cold-chain handling email fires on shipped scan, not delivery. Provide cold-chain handling instructions before expected receipt and in packaging as well; shipping scans alone do not guarantee timely notice. Measure normalized support tag volume and uncertainty without promising ticket reduction or a particular order of effects.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         Chargeback or fraud-flagged orders: suppress all promotional post-purchase. Transactional tracking only until case closed.
