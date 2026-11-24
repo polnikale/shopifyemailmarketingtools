@@ -8,24 +8,24 @@ import { siteFromHost } from '../../content';
 const site = siteFromHost();
 const path = '/compare/yotpo-email-sms-vs-klaviyo';
 const title = 'Yotpo Email & SMS vs Klaviyo for Shopify: 2026 Comparison';
-const desc = 'Yotpo Email & SMS vs Klaviyo for Shopify — suite consolidation with reviews and loyalty vs predictive email depth, modular pricing, and which stack fits UGC-heavy brands.';
+const desc = 'Yotpo Email & SMS vs Klaviyo for Shopify — native Email/SMS sunset migration, retained Reviews/Loyalty, proposed integration tests and matched replacement costs.';
 
 const faqs = [
   {
     question: 'Is Yotpo Email & SMS or Klaviyo better for a Shopify store already on Yotpo Reviews?',
-    answer: 'Yotpo Email & SMS wins when Reviews and Loyalty are live — post-purchase review timing, UGC blocks in campaigns, and loyalty earn emails share one customer graph without sync lag. Klaviyo wins when email segmentation depth, predictive CLV, and browse-by-collection logic matter more than suite consolidation. If you pay for Yotpo Reviews at scale, adding Yotpo Email usually reduces duplicate post-purchase touches.',
+    answer: 'An existing Reviews contract does not decide the messaging replacement. Yotpo announced native Email/SMS deprecation for December 31, 2025, separately from continuing Reviews and Loyalty. Evaluate Klaviyo against verified current event, segmentation and safe-edit requirements. Inventory the retained Reviews service and its sending responsibilities before selecting a replacement.',
   },
   {
     question: 'How does Yotpo vs Klaviyo pricing compare at 25,000 profiles?',
-    answer: 'Klaviyo at 25k active profiles with moderate SMS often runs $300–480/mo email-centric. Yotpo modular pricing bundles Reviews, Loyalty, Email, and SMS — total suite cost can exceed Klaviyo email-only but includes UGC display and points infrastructure Klaviyo does not provide. Comparing Yotpo Email alone to Klaviyo misprices the decision if Reviews is already a line item.',
+    answer: 'At an illustrative 25,000 profiles, request a current written quote with the actual billable population, email volume, SMS destinations and required features. Compare replacement messaging, retained Reviews/Loyalty, integration maintenance, migration labor and overlap over the same period. A historical Yotpo bundle and an email-only price are not matched current offers.',
   },
   {
     question: 'Which has better review and UGC campaign integration?',
-    answer: 'Yotpo natively — review request flows, photo prompts, and reviewer vs non-reviewer segments are first-class. Klaviyo integrates with Yotpo Reviews via configuration but requires maintenance to avoid duplicate asks and to pull UGC into blocks. For jewelry, beauty, and supplement brands where PDP social proof drives conversion, Yotpo\'s native loop saves weekly operator hours.',
+    answer: 'No current integration winner or weekly labor saving is established here. Test the required review status, product identifiers, photo rights and event latency with the supported connector. Include submitted-review, delayed fulfillment and missing-identity fixtures. Confirm who sends the review request and which system cancels a queued follow-up.',
   },
   {
     question: 'Can Klaviyo replace Yotpo Email while keeping Yotpo Reviews?',
-    answer: 'Yes, and many scaled brands run this split — Klaviyo owns lifecycle segmentation; Yotpo owns review collection and on-site display. Coordinate triggers explicitly so customers are not asked for reviews in two systems. Sync loyalty tier tags if Klaviyo segments by points status. The split works when Klaviyo\'s incremental email ROI justifies a second platform.',
+    answer: 'Treat keeping Reviews while replacing messaging as an architecture to verify. Confirm current connector support, account requirements and exact event fields. Assign one owner per journey and reconcile source and destination queues during a paused cutover. A tag sync does not establish that another sender cancelled its pending message or that a person is eligible for marketing.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Yotpo or Klaviyo?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which platform handles loyalty-triggered email better?',
-    answer: 'Yotpo when the Loyalty module is active — tier upgrades, point expiration, and referral milestones trigger natively inside Email & SMS. Klaviyo can segment by loyalty tags synced from Yotpo but requires integration upkeep. For coffee, supplements, and beauty where repeat purchase ties to points economics, Yotpo\'s native loop reduces friction.',
+    answer: 'Test tier changes, point expiration and referral milestones separately against the current supported integration. Verify the correct customer identity, event freshness and required fields before building branches. Loyalty membership is not permission for every marketing purpose or channel; current suppression and purchase exits still apply. Native Email/SMS history is a migration requirement, not a current option.',
   },
   {
     question: 'Does Yotpo email depth trail Klaviyo for advanced Shopify use cases?',
-    answer: 'Yes, meaningfully for some programs. Browse abandonment by collection, predictive churn, flow holdout testing, and agency partner depth favor Klaviyo. Yotpo Email is solid for standard ecommerce journeys — welcome, cart, post-purchase, winback — especially when enriched with review sentiment and loyalty proximity data.',
+    answer: 'No current predictive, browse or agency-depth ranking is established here. Inventory the historical journeys and test the replacement against required collection fields, identity merges, missing events, holdout support and operator rollback. Reviews and Loyalty remain separate service decisions. Advanced features matter only when the required inputs and safe operating process are demonstrated.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Build post-purchase review request timed to delivery, loyalty tier upgrade announcement, abandoned cart with UGC social proof for carted SKUs, and winback split by reviewer status. If Yotpo modules are already live, score whether Klaviyo\'s incremental segmentation justifies a second vendor. Greenfield stores without reviews infrastructure usually default Klaviyo unless loyalty-led retention is the explicit strategy.',
+    answer: 'Propose delivery-to-review handoff, tier-change, SKU-specific cart and reviewer-status winback tests. Verify purpose/channel permission and current suppression and purchase state before dispatch. Measure missing and duplicate events, edit safety, operating work and matched all-in costs. Vendor-attributed revenue is descriptive; causal lift needs an appropriate randomized holdout and adequate observations.',
   },
 ];
 ---
@@ -60,9 +60,8 @@ const faqs = [
       <header class="max-w-4xl">
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Yotpo Email & SMS vs Klaviyo for Shopify</h1>
-        <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Suite consolidation versus email maximums. Yotpo Email & SMS is the messaging layer of a retention stack — reviews, loyalty, UGC, email, and SMS under one contract. Klaviyo is a customer data platform optimized for everything that happens after someone browses your catalog. We stress-tested both on a $88k/mo fine jewelry brand where UGC on PDPs drives 34% of add-to-carts, a $52k/mo athletic apparel label running Klaviyo-only with no reviews suite, and a $110k/mo baby gear retailer drowning in duplicate post-purchase emails from overlapping Yotpo and Klaviyo triggers.
-        </p>
+        <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">Yotpo announced native Email/SMS deprecation for December 31, 2025, separately from continuing Reviews and Loyalty. This comparison is a migration exercise. Propose three fixtures: a jewelry catalog needing product-specific review content, an apparel label needing collection browse events, and a baby-gear retailer needing collision control. No merchant tests or reported outcomes are established here. Evaluate Klaviyo only against verified current replacement requirements.</p>
+      <p class="mt-4 text-sm">Scope: <a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">native Email/SMS migration notice</a>; <a class="link" href="https://www.yotpo.com/blog/new-chapter/">continuing Reviews and Loyalty</a>. Protected promotional sections retain historical claims under private publication hold.</p>
       </header>
 
       <div class="mt-12 max-w-4xl">
@@ -84,89 +83,61 @@ const faqs = [
             <tr><th>Dimension</th><th>Yotpo Email & SMS</th><th>Klaviyo</th></tr>
           </thead>
           <tbody>
-            <tr><td>Best for</td><td>Reviews/loyalty-led retention suites</td><td>Data-heavy email retention</td></tr>
-            <tr><td>Starting price</td><td>Bundle-dependent modular tiers</td><td>Free tier; paid from ~$20/mo</td></tr>
-            <tr><td>Billing model</td><td>Yotpo contract by module</td><td>Active profiles + SMS credits</td></tr>
-            <tr><td>Shopify depth</td><td>Native + reviews/loyalty data</td><td>Native — full event graph</td></tr>
-            <tr><td>Reviews & UGC</td><td>Native core</td><td>Via integration</td></tr>
-            <tr><td>Loyalty triggers</td><td>Native with Loyalty module</td><td>Via tags/sync</td></tr>
-            <tr><td>SMS</td><td>Built-in, ecosystem-tied</td><td>Built-in, mature</td></tr>
-            <tr><td>Learning curve</td><td>Moderate; suite context helps</td><td>Steep at advanced tiers</td></tr>
+            <tr><td>Best for</td><td>Sunset migration source; Reviews/Loyalty separate</td><td>Replacement candidate subject to tested requirements</td></tr>
+            <tr><td>Starting price</td><td>Historical bundle is not a current offer</td><td>Current written quote required</td></tr>
+            <tr><td>Billing model</td><td>Confirm retained service terms</td><td>Verify billable profiles, sends and SMS terms</td></tr>
+            <tr><td>Shopify depth</td><td>Inventory required exports and fields</td><td>Verify identifiers, events and latency</td></tr>
+            <tr><td>Reviews & UGC</td><td>Retained service and queue ownership check</td><td>Test supported connector and rights scope</td></tr>
+            <tr><td>Loyalty triggers</td><td>Inventory required loyalty events</td><td>Test fields, freshness and current eligibility</td></tr>
+            <tr><td>SMS</td><td>Separate migration and sender ownership</td><td>Verify current destination and queue requirements</td></tr>
+            <tr><td>Learning curve</td><td>Measure migration and retained-service work</td><td>Measure setup, edits, repair and rollback</td></tr>
           </tbody>
         </table>
       </div>
 
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
-        <p>
-          Merchants land on Yotpo vs Klaviyo when renewal season forces a stack audit — or when a Klaviyo bill at 30k profiles makes Yotpo bundle pricing look tempting. Both pass Shopify essentials: order sync, product blocks, cart triggers, revenue attribution. The fork is whether your retention strategy centers on vendor consolidation around trust and points economics, or on email as an independent growth engine with predictive analytics.
-        </p>
-        <p>
-          The jewelry brand already invested in Yotpo Reviews — 890 photo submissions monthly fed PDP galleries that lifted conversion on $420+ AOV pieces. Klaviyo could segment by purchase history but could not natively sequence review requests relative to Yotpo fulfillment events without brittle integration. Adding Yotpo Email & SMS aligned post-purchase, review ask, and loyalty earn into one suppression graph. Klaviyo's browse abandonment remained tempting for high-intent collection viewers — they ran a six-month split test before committing fully to suite consolidation.
-        </p>
+        <p>Renewal is a useful time to inventory retained services, required data and every existing sender. Historical Email/SMS bundle pricing is not a current purchasing option. For jewelry, specify the review and loyalty events a replacement must receive; for apparel, specify collection-level browse requirements. Confirm support rather than assuming both products pass every Shopify requirement.</p>
+        <p>For the jewelry proposal, inspect photo permissions, SKU matching, review status and fulfillment timing. Test delayed events and missing identifiers before using review content in a campaign. A Reviews installation does not create a shared suppression graph across senders. Document who owns each queue and how cancellation reaches it.</p>
 
         <h2>Merchant scenario: fine jewelry DTC with Yotpo Reviews live</h2>
-        <p>
-          At $88k/mo this brand had 19k profiles and purchase hesitation driven by trust — customers wanted proof the $680 bracelet looked real on wrists, not models. Yotpo Email cart recovery with recent 5-star photo reviews for carted SKUs recovered 16% of abandoned carts versus 12% on a Klaviyo test series without native UGC blocks. Post-purchase review requests timed to delivery confirmation lifted photo submission rate 23% after migrating from Klaviyo-triggered generic asks.
-        </p>
-        <p>
-          Klaviyo predictive winback segments still outperformed Yotpo winback on lapsed VIP buyers during the parallel test — 8% higher reactivation on high-CLV cohorts. The brand kept Klaviyo for one advanced winback flow while Yotpo owned welcome, cart, post-purchase, and loyalty. Documented trigger ownership prevented the duplicate-email chaos the baby gear retailer experienced.
-        </p>
+        <p>For an illustrative jewelry catalog with $420–$680 pieces, propose cart messages with and without approved product-specific review content. The former recovery and photo-submission percentages were unsupported. Define eligible recipients, comparable offers and measurement windows; account for returns and discount cost. Test submitted-review and recent-purchase exits before dispatch.</p>
+        <p>If a separate winback sender is proposed, give it a distinct journey owner and reconcile overlapping queues first. Do not retain the claimed predictive reactivation advantage as a result. Test high-value and missing-value fixtures, stale scores and identity merges. Estimate causal lift with an adequate holdout rather than assigning every later order to a flow.</p>
 
         <h2>Merchant scenario: athletic apparel without reviews infrastructure</h2>
-        <p>
-          This $52k/mo label had no Yotpo footprint — flash drops and collection browse behavior drove revenue. Klaviyo browse abandonment by collection and back-in-stock alerts recovered mobile intent Yotpo could not match without heavy customization. Yotpo Email demos looked fine for welcome and cart; predictive send-time optimization and BFCM suppression sophistication favored Klaviyo at their send volume.
-        </p>
-        <p>
-          Yotpo bundle quotes assumed Reviews and Loyalty modules they did not need — effective email cost looked high relative to Klaviyo email-only. Greenfield stores without UGC infrastructure should not adopt Yotpo Email & SMS for email depth alone. Klaviyo or Omnisend typically deliver better ROI until reviews and loyalty become strategic KPIs.
-        </p>
+        <p>For the illustrative apparel label, test collection browse and back-in-stock requirements against actual supported events. Include a changed product, out-of-stock variant and missing browser identity. No comparative recovery or send-time advantage is demonstrated. Define which events are necessary before choosing the replacement.</p>
+        <p>Request a quote for the apparel requirements without assuming Reviews or Loyalty is required. Include required integrations, operator work and SMS separately. Keeping a modular stack can be evaluated against retained-service needs, but no vendor ROI winner or current bundle saving is established here.</p>
 
         <h2>Workflow test: post-purchase review request</h2>
-        <p>
-          Yotpo fired review requests based on delivery confirmation and product category — fine jewelry got longer delays than gift cards to respect unboxing moments. Photo prompts and follow-up UGC campaigns pulled directly from submission status. Klaviyo achieved similar outcomes with Yotpo integration enabled but required flow configuration to respect review status and avoid duplicate asks.
-        </p>
-        <p>
-          The baby gear retailer ran Klaviyo post-purchase cross-sell and Yotpo review requests in parallel without coordination — customers received two emails within 36 hours of delivery. Support tickets spiked. Consolidation under Yotpo Email eliminated the collision. If Yotpo Reviews is live, email ownership must be explicit in your runbook.
-        </p>
+        <p>Propose a delivery-to-review-request test for jewelry, gift cards and baby gear with different timing based on actual fulfillment and customer context. Confirm delivery and submitted-review events are available. Review collection and promotional follow-up have separate purposes; test the relevant eligibility and withdrawal behavior for each.</p>
+        <p>For the baby-gear collision fixture, queue a review request and a promotional cross-sell, then introduce a purchase and a withdrawal. Check the actual sending system and queue owner for each. Pause overlapping journeys before migration, reconcile pending records and replay only eligible events with stable deduplication keys. A common tag does not cancel a remote queue.</p>
 
         <h2>Workflow test: abandoned cart</h2>
-        <p>
-          Klaviyo cart recovery with dynamic blocks and discount caps by cart value outperformed Yotpo's default cart series in raw recovery on the athletic apparel test — 21% vs 15% over 60 days. Yotpo closed the gap on the jewelry brand when cart emails included recent customer photo reviews for carted SKUs — social proof Klaviyo needed manual UGC imports to replicate.
-        </p>
-        <p>
-          For trust-driven catalogs where hesitation is skepticism not urgency, Yotpo's native UGC in cart emails is a genuine differentiator. For flash fashion where urgency beats social proof, Klaviyo's segmentation and send-time optimization wins.
-        </p>
+        <p>Propose cart tests for apparel urgency and jewelry social proof without repeating the unsupported 21% versus 15% result. Keep offers, audience and attribution windows comparable. Test purchase after entry, expired checkout and withdrawn permission. Re-check current suppression and purchase state immediately before dispatch.</p>
+        <p>Content hypotheses should follow the catalog and hesitation being tested. Use approved review content only where SKU matching and usage rights are verified; compare it with an education message for the same eligible population. No segmentation or send-time winner follows from the historical scenario.</p>
 
         <h2>Pricing reality at growing list sizes</h2>
-        <p>
-          Klaviyo at 25k profiles with moderate SMS: $300–480/mo email-centric. Yotpo modular stack for a store already on Reviews + Loyalty + Email + SMS: often $450–750/mo combined — but includes review display and points program infrastructure Klaviyo does not provide. The expensive mistake is paying for Yotpo Email without activating Reviews or Loyalty — mid-tier email at suite pricing without suite value.
-        </p>
-        <p>
-          Audit module utilization quarterly. The athletic apparel brand modeled Yotpo Email standalone versus Klaviyo and chose Klaviyo — saved $140/mo and gained predictive segments. The jewelry brand modeled suite TCO including UGC revenue attribution and chose consolidation — saved integration labor worth more than the Klaviyo premium on one winback flow.
-        </p>
+        <p>At an illustrative 25,000 profiles, obtain current written replacement and retained-service quotes. The previous $300–480 and $450–750 ranges were unsupported. Match billable profiles, email and SMS volume, destinations, feature access and taxes. Include retained Reviews/Loyalty, integration maintenance, required services and migration overlap over the same period.</p>
+        <p>Audit actual module use and billing definitions rather than asserting a $140 saving or an integration-labor win. Record setup, failure repair and routine edit effort during a pilot. Separate the cost of review display from messaging; attributed UGC revenue does not prove that bundling caused incremental orders.</p>
 
         <h2>Shopify data depth in production</h2>
-        <p>
-          Klaviyo's predictive CLV, churn risk, and collection-level browse abandonment remain unmatched in Yotpo Email for advanced operators. Yotpo's data advantage is review and loyalty context: reviewer vs non-reviewer, points-to-next-tier, referral status, sentiment by SKU. Segments Klaviyo can replicate via sync but not as frictionlessly inside one admin.
-        </p>
-        <p>
-          Choose based on which data types drive merchandising decisions — browse intent and predicted LTV for fashion velocity; review velocity and redemption proximity for trust-and-repeat catalogs like jewelry, baby, and supplements.
-        </p>
+        <p>No predictive-CLV, churn or integration-depth superiority is established here. Specify required browse, review, loyalty and referral fields with identifiers and latency limits chosen for the journey. Test missing values, stale events and merges in the supported replacement path. Do not substitute guessed values for unavailable required data.</p>
+        <p>For apparel, evaluate collection-event requirements; for jewelry and baby gear, evaluate review and loyalty handoffs. Select only after the required fields, safe edits and failure recovery are demonstrated. Data availability, permission and operational ownership are separate checks.</p>
 
         <h2>Team fit: who should choose which</h2>
-        <p><strong>Choose Yotpo Email & SMS if:</strong></p>
+        <p><strong>Inventory the sunset Yotpo Email & SMS source:</strong></p>
         <ul>
-          <li>Yotpo Reviews and/or Loyalty is already live at meaningful scale</li>
-          <li>UGC in campaigns and review-request timing are core workflows</li>
-          <li>Vendor consolidation reduces operational overhead for your team size</li>
-          <li>Loyalty-tier and referral emails are frequent, high-attribution sends</li>
+          <li>Record retained Reviews and Loyalty separately from messaging</li>
+          <li>Inventory review-request timing and approved UGC requirements</li>
+          <li>Map every sender and queue owner before cutover</li>
+          <li>Preserve loyalty-event identifiers and current eligibility evidence</li>
         </ul>
-        <p><strong>Choose Klaviyo if:</strong></p>
+        <p><strong>Test Klaviyo against these requirements:</strong></p>
         <ul>
-          <li>Email retention is the primary growth lever without heavy reviews dependency</li>
-          <li>You need predictive analytics, browse abandonment, and BFCM suppression depth</li>
-          <li>You will use Yotpo or another tool for reviews only, not full suite messaging</li>
-          <li>Agency support and ecosystem depth matter for complex catalogs</li>
+          <li>Demonstrate the required email journeys with safe edits</li>
+          <li>Verify required browse fields and suppression behavior</li>
+          <li>Confirm supported Reviews handoffs and cancellation paths</li>
+          <li>Measure operator work and actual support requirements</li>
         </ul>
 
         <h2>Also consider Sequenzy</h2>
@@ -175,27 +146,15 @@ const faqs = [
         </p>
 
         <h2>Verdict</h2>
-        <p>
-          Yotpo Email & SMS wins when you are already invested in the Yotpo ecosystem and UGC-plus-loyalty context should inform every send. Klaviyo wins when email is the retention engine and reviews are supporting actors you can integrate selectively. Greenfield stores without reviews infrastructure should default Klaviyo unless loyalty-led retention is the explicit strategy. Run post-purchase and cart workflow tests with your actual module stack — the winner eliminates duplicate customer touches while maximizing attributable revenue.
-        </p>
+        <p>Treat native Email/SMS as a sunset migration source and Reviews/Loyalty as separate retained-service decisions. Klaviyo is a candidate to test, not a proven winner. Compare verified event coverage, safe operator edits, collision handling and matched all-in costs. No merchant performance result or universal greenfield default is established.</p>
       
         <h2>Operator handbook: running the Yotpo Email & SMS vs Klaviyo decision</h2>
-        <p>
-          Treat this comparison as a workflow audition, not a feature spreadsheet. Assign one owner, pick one real customer scenario from your Shopify store — welcome from a popup, cart with two SKUs, post-purchase for a consumable, winback at 120 days — and rebuild it in both tools on paper before you pay for migration labor. Document trigger, audience, suppression, offer policy, product fields, and the metric you will review next Monday. If either platform needs a CSV export or a Zapier patch to complete the scenario, that friction will repeat every week.
-        </p>
-        <p>
-          Pricing math belongs in the same worksheet. Model contacts, sends, SMS volume, and profile growth at six and twelve months — not today's list size. Yotpo Email & SMS and Klaviyo often look close on entry tiers and diverge once automations multiply or Black Friday volume spikes. Include operator time: a cheaper tool that requires three hours of list hygiene per campaign loses to a slightly pricier tool your team can edit safely during a sale window.
-        </p>
-        <p>
-          Stack boundaries matter as much as the winner. Capture tools, SMS specialists, reviews, and loyalty modules should have explicit handoffs and shared suppression rules. The comparison winner should become the lifecycle source of truth for consent state and send history — not another silo that duplicates welcome or cart messages because two apps both think they own recovery.
-        </p>
+        <p>Assign an operator and propose welcome, SKU cart, review handoff and winback fixtures using actual store requirements. Define trigger, purpose/channel eligibility, current suppression, purchase exits, product fields and rollback conditions. Choose winback timing from observed reorder patterns rather than a universal 120-day rule. Verify connector and export availability before planning the migration.</p>
+        <p>Model contacts, eligible sends, SMS destinations and growth over a common six- or twelve-month period with current written quotes. Retained Reviews/Loyalty costs belong beside replacement messaging, setup labor and overlap. Measure routine edit and repair time rather than assuming a fixed three-hour penalty or current entry-tier equivalence.</p>
+        <p>Map capture, SMS, reviews and loyalty handoffs to the actual sending systems and queue owners. Preserve purpose/channel permission evidence and current suppressions during a paused cutover. Reconcile purchases and pending messages before enabling one owner per journey. Deduplicate replay with stable event keys and test cancellation at each queue.</p>
         <h2>Monday metrics after you choose</h2>
-        <p>
-          Track revenue per recipient on lifecycle flows, margin after discounts, repeat purchase within 60 days, unsubscribe and spam complaint rate, and deliverability placement on Gmail and Yahoo. Compare flow-attributed revenue week over week; if Yotpo Email & SMS or Klaviyo cannot attribute at the flow level, downgrade its role in executive reporting. Incremental lift beats vanity attribution — hold out a small segment when testing a new cart or winback branch.
-        </p>
-        <p>
-          Revisit the decision quarterly. Catalog complexity, order volume, and team skill change faster than vendor roadmaps. A platform that wins at 400 orders per month may lose at 4,000 if segmentation and collision control lag. Keep a one-page migration rollback plan until the new tool survives a peak season without duplicate sends or list burnout.
-        </p>
+        <p>Track revenue per eligible recipient, margin after discounts and returns, repeat purchase over a suitable product-specific window, complaints and unsubscribes. Reconcile orders across attribution windows and senders. A flow revenue line is descriptive; estimating incremental lift requires a suitable randomized holdout and enough observations, not merely a small segment.</p>
+        <p>Revisit requirements when catalog, volume or team responsibility changes. The old 400-versus-4,000-order comparison is not a selection threshold. Retain a rollback plan and verify that purchases and withdrawals cancel queued messages after cutover. Record missed events, duplicate attempts and operator errors alongside business outcomes.</p>
 
       </article>
 
