@@ -8,24 +8,24 @@ import { siteFromHost } from '../../content';
 const site = siteFromHost();
 const path = '/compare/yotpo-email-sms-vs-activecampaign';
 const title = 'Yotpo Email & SMS vs ActiveCampaign for Shopify: 2026 Comparison';
-const desc = 'Yotpo Email & SMS vs ActiveCampaign for Shopify — reviews-loyalty suite lifecycle vs CRM automation depth, B2B hybrid tags, and ecommerce operator fit.';
+const desc = 'Yotpo Email & SMS vs ActiveCampaign for Shopify — Email/SMS sunset, replacement evaluation, CRM workflow requirements, and keeping Reviews or Loyalty separate.';
 
 const faqs = [
   {
     question: 'Is Yotpo Email & SMS or ActiveCampaign better for a Shopify store doing $70k/mo?',
-    answer: 'ActiveCampaign wins when CRM depth matters — lead scoring, deal pipelines, custom object logic, and B2B wholesale tags alongside DTC email. Yotpo Email & SMS wins when Yotpo Reviews or Loyalty is live and post-purchase UGC drives repeat revenue without complex CRM requirements. Pure DTC with UGC maturity leans Yotpo; hybrid B2B-plus-DTC with sales-assist workflows lean ActiveCampaign.',
+    answer: 'Yotpo Email & SMS is no longer a current buying option: Yotpo scheduled its full deprecation for December 31, 2025. Revenue alone cannot select a replacement. For a Shopify business with wholesale and DTC customers, evaluate whether a candidate can support the required CRM handoffs and ecommerce journeys with the selected plan and integration. Keep Yotpo Reviews and Loyalty decisions separate; those products are outside this Email/SMS sunset.',
   },
   {
     question: 'Can ActiveCampaign replace Yotpo Email & SMS while keeping Yotpo Reviews?',
-    answer: 'Yes — many hybrid merchants run ActiveCampaign for lifecycle and CRM while Yotpo owns review collection and display. You lose native review-request timing ActiveCampaign must configure via integration. Coordinate triggers to avoid duplicate post-purchase touches. The split works when CRM automation justifies maintenance ActiveCampaign operators accept.',
+    answer: 'Keeping Yotpo Reviews while replacing Email/SMS is a separate integration decision. Verify the supported review-request route, data mapping, permissions and ownership rather than assuming shared suppression. Assign one sender and queue owner per message purpose. Test a fulfilled order, a refunded order and an already-reviewed order with test profiles before approving production requests.',
   },
   {
     question: 'How does Yotpo vs ActiveCampaign pricing compare at 18,000 contacts?',
-    answer: 'ActiveCampaign at 18k contacts often runs $150–280/mo depending on automation tier and seat count. Yotpo Email & SMS pricing ties to broader Yotpo contract — bundle economics improve when Reviews and Loyalty are already line items. ActiveCampaign looks expensive until you value CRM features Yotpo does not provide; Yotpo looks expensive without Reviews infrastructure.',
+    answer: 'Obtain a current written quote for 18,000 comparable billable contacts, the required features, seats and send volume. Include SMS destination charges, integrations, review or loyalty subscriptions and migration labor over the same period. Historical Yotpo Email/SMS bundle prices are not current purchase options. A bundle discount does not establish a lower matched all-in cost or justify retaining a sunset messaging service.',
   },
   {
     question: 'Which has better ecommerce Shopify automations?',
-    answer: 'Yotpo Email & SMS when suite modules are active — post-purchase review requests, loyalty earn, cart recovery enriched by UGC data. ActiveCampaign offers flexible automation with CRM layers — stronger for B2B reorder nudges, sales-assist handoffs, and custom field branching, weaker for native review sequencing without integration.',
+    answer: 'Compare supported current replacements using the same Shopify event fixtures: signup, cart, purchase, cancellation and refund. Verify fields and event latency in the actual integration and plan. Treat review and loyalty data as separately permissioned inputs, not proof that Email/SMS remains available. CRM branching is useful only if the chosen integration supplies the required data reliably.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Yotpo or ActiveCampaign?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which handles B2B wholesale plus DTC email better?',
-    answer: 'ActiveCampaign decisively when Shopify wholesale tags, account-based sequences, and sales team notifications are daily workflows. Yotpo Email assumes DTC retention with reviews and loyalty context — wholesale exclusion and rep handoffs require workarounds. Hybrid industrial supply and pro-equipment brands typically lean ActiveCampaign for CRM, Yotpo only if Reviews serves DTC UGC.',
+    answer: 'For wholesale plus DTC, specify account tags, rep assignment, deal stages and promotional exclusions before choosing a platform. Confirm each required operation on the proposed plan with test records; do not infer capability from a product category. A sales-assisted workflow and consumer marketing journey need explicit ownership and applicable purpose/channel permission, including current suppression checks.',
   },
   {
     question: 'Which handles post-purchase review requests better?',
-    answer: 'Yotpo natively when Reviews module is active — fulfillment timing, photo prompts, reviewer segmentation without sync. ActiveCampaign can branch on review tags synced from Yotpo but requires integration maintenance. If post-purchase UGC velocity is a KPI on DTC channel, Yotpo integrated post-purchase wins unless CRM logic is equally critical.',
+    answer: 'Review requests should have one owner and documented eligibility rules. Yotpo Reviews is distinct from the discontinued Email/SMS product. Verify whether the current Reviews setup sends requests itself or provides supported events to the replacement. Check fulfillment, returns, existing reviews and permission for the request purpose before enqueueing; integration availability and plan requirements remain to be confirmed.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Build welcome, cart, post-purchase review request if Reviews is live, winback, and if B2B applies — wholesale reorder nudge with rep notification. Score time-to-live, review submission lift, and CRM workflow reliability. If wholesale tags and pipelines matter, lean ActiveCampaign. If Reviews and Loyalty are live on pure DTC, lean Yotpo.',
+    answer: 'Propose tests for welcome, cart, post-purchase review requests, winback and wholesale reorder handoffs. Record setup time, missing fields, duplicate sends and purchase exits. Use test profiles first and designate a single sending owner. Attributed revenue and review counts do not prove incremental lift; a suitable randomized holdout and consistent measurement are needed for causal claims. No merchant results are established here.',
   },
 ];
 ---
@@ -60,9 +60,7 @@ const faqs = [
       <header class="max-w-4xl">
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Yotpo Email & SMS vs ActiveCampaign for Shopify</h1>
-        <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Suite trust loops versus CRM automation depth. Yotpo Email & SMS optimizes DTC lifecycle messaging when reviews and loyalty data should inform every send. ActiveCampaign optimizes for merchants who need lead scoring, pipeline logic, and B2B wholesale workflows alongside Shopify DTC email. We stress-tested both on a $76k/mo pro kitchen equipment brand with 30% wholesale revenue, a $68k/mo clean skincare DTC running Yotpo Reviews and Loyalty, and a $54k/mo industrial safety gear shop that chose ActiveCampaign for rep-assist reorder sequences ActiveCampaign expressed natively.
-        </p>
+        <p>Yotpo announced full Email/SMS deprecation for December 31, 2025. This comparison therefore concerns replacing that messaging service, not purchasing it in 2026. Reviews and Loyalty are separate products. Consider a hypothetical kitchen-equipment business with wholesale and DTC customers: its useful evaluation asks whether the replacement supports sales handoffs and consumer lifecycle messages without conflicting queues. The examples below are proposed evaluation scenarios, not observed merchant tests.</p>
       </header>
 
       <div class="mt-12 max-w-4xl">
@@ -84,89 +82,61 @@ const faqs = [
             <tr><th>Dimension</th><th>Yotpo Email & SMS</th><th>ActiveCampaign</th></tr>
           </thead>
           <tbody>
-            <tr><td>Best for</td><td>Reviews/loyalty DTC merchants</td><td>CRM-heavy hybrid B2B+DTC</td></tr>
-            <tr><td>Starting price</td><td>Bundle-dependent pricing</td><td>From ~$29/mo</td></tr>
-            <tr><td>Billing model</td><td>Yotpo contract tiers</td><td>Contacts + feature tier</td></tr>
-            <tr><td>Shopify depth</td><td>Native + reviews/loyalty data</td><td>Native + CRM layers</td></tr>
-            <tr><td>Reviews integration</td><td>Native</td><td>Via integration</td></tr>
-            <tr><td>B2B / wholesale</td><td>Limited</td><td>Core strength</td></tr>
-            <tr><td>Lead scoring</td><td>Basic segments</td><td>Advanced CRM</td></tr>
-            <tr><td>Learning curve</td><td>Moderate; suite context</td><td>Steep with CRM features</td></tr>
-          </tbody>
+<tr><td>Best for</td><td>Discontinued Email/SMS; Reviews/Loyalty separate</td><td>Evaluate required CRM + DTC workflows</td></tr>
+<tr><td>Starting price</td><td>No current Email/SMS offer; historical pricing held</td><td>Obtain current matched quote</td></tr>
+<tr><td>Billing model</td><td>Historical Email/SMS contracts</td><td>Verify contacts, features, seats and usage</td></tr>
+<tr><td>Shopify depth</td><td>Historical integration; verify retained product routes</td><td>Test required fields and events</td></tr>
+<tr><td>Reviews integration</td><td>Reviews is a separate continuing product</td><td>Verify supported route and ownership</td></tr>
+<tr><td>B2B / wholesale</td><td>Not a current Email/SMS option</td><td>Demonstrate account and rep workflow</td></tr>
+<tr><td>Lead scoring</td><td>Historical comparison only</td><td>Confirm required plan and inputs</td></tr>
+<tr><td>Learning curve</td><td>Migration work required</td><td>Measure setup and ongoing operator work</td></tr>
+</tbody>
         </table>
       </div>
 
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
-        <p>
-          ActiveCampaign and Yotpo Email & SMS serve overlapping but distinct buyer personas. Merchants search this comparison when ActiveCampaign CRM depth feels necessary for wholesale tags — or when Yotpo renewal bundles email alongside Reviews they already depend on for DTC UGC. Pure DTC with UGC maturity favors Yotpo consolidation; hybrid B2B-plus-DTC with sales-assist workflows favors ActiveCampaign unless Reviews is the sole retention lever.
-        </p>
-        <p>
-          The kitchen equipment brand ran 70% DTC and 30% wholesale through Shopify B2B tags. ActiveCampaign lead scoring routed high-AOV wholesale inquiries to rep inboxes while DTC cart recovery ran in parallel — logic Yotpo Email could approximate only with awkward workarounds. They kept Yotpo Reviews for DTC product pages but never considered Yotpo Email because CRM was the binding constraint.
-        </p>
+        <p>For a Shopify merchant separating wholesale and DTC operations, retaining Reviews does not require retaining discontinued Email/SMS. Establish which system owns each purpose and what data it needs. A CRM candidate should demonstrate account assignment, customer tags and deal transitions on the proposed integration. A DTC candidate should demonstrate cart and purchase handling; neither result can be inferred from a bundle name.</p>
+        <p>Illustrative kitchen-equipment scenario: a team wants wholesale sales assistance alongside consumer cart recovery. Test a tagged business account, an untagged consumer and a customer whose status changes after signup. Check whether the proposed integration passes those distinctions and whether the sending platform rechecks them before delivery. No actual merchant deployment or outcome is documented here.</p>
 
         <h2>Merchant scenario: pro kitchen equipment hybrid on ActiveCampaign</h2>
-        <p>
-          At $76k/mo this brand had wholesale accounts reordering on 90–180 day cycles with rep-assist for custom quotes above $2,400. ActiveCampaign automation triggered rep notifications when tagged wholesale accounts viewed premium SKU collections without ordering in 45 days — pipeline feature Yotpo does not offer. DTC welcome and cart ran in same account with wholesale exclusions on promotional winback.
-        </p>
-        <p>
-          Yotpo Email demos focused on review requests and loyalty earn — relevant for DTC line but irrelevant for commercial buyers who never left UGC. ActiveCampaign won on organizational fit, not email template aesthetics.
-        </p>
+        <p>Use reorder intervals and quote values derived from the merchant’s records rather than fixed thresholds. A proposed test can create an overdue wholesale account and a recent purchaser, then verify rep routing and purchase exits. Notify an authorized rep only through an approved workflow. Keep promotional eligibility separate from sales task creation and do not assume account browsing permits marketing.</p>
+        <p>Review and loyalty examples belong to the continuing products, not a current Yotpo Email/SMS demo. Ask each replacement to demonstrate how a review request or loyalty event reaches the intended owner. Record unsupported fields and integration maintenance. Choose from verified requirements and operator capacity rather than an invented demo winner.</p>
 
         <h2>Merchant scenario: clean skincare DTC on Yotpo suite</h2>
-        <p>
-          This brand at $68k/mo had pure DTC traffic — no wholesale tags. Yotpo Reviews drove 265 photo submissions monthly; Loyalty with tiered earn on repurchase. Post-purchase review requests and loyalty earn emails shared suppression natively in Yotpo Email & SMS. ActiveCampaign could replicate some logic via synced tags — maintenance cost exceeded their one-person retention team capacity versus suite consolidation.
-        </p>
-        <p>
-          ActiveCampaign lead scoring and deal pipelines added complexity without corresponding revenue on pure DTC. Yotpo suite won on operator hours and native UGC context — CRM depth was solution looking for problem.
-        </p>
+        <p>Illustrative skincare scenario: a DTC team already uses Reviews and Loyalty and needs replacement lifecycle messaging. Inventory review-request ownership, loyalty events and their timestamps before migration. Test a purchase, refund and consent withdrawal. Do not assume separate products share suppression or permission; confirm each route and stop the send if the required state cannot be established.</p>
+        <p>A small team should estimate the recurring work required to monitor integrations, review failed events and reconcile suppression. Compare the same workload on each current candidate. Neither operator-hour savings nor revenue superiority is established by this hypothetical scenario, and the Email/SMS sunset prevents treating the old suite as a live alternative.</p>
 
         <h2>Workflow test: welcome series with channel branching</h2>
-        <p>
-          ActiveCampaign built welcome with explicit branches for wholesale-tagged signups versus DTC popup discount seekers on the kitchen equipment brand — education paths differed materially. Yotpo welcome templates assumed loyalty enrollment and review social proof — powerful for skincare DTC, awkward for wholesale accounts without UGC participation.
-        </p>
-        <p>
-          For pure DTC with Reviews live, Yotpo presets accelerate. For hybrid catalogs where signup source implies different sales motion, ActiveCampaign CRM branching wins.
-        </p>
+        <p>For a welcome test, create wholesale-tagged and DTC test profiles with recorded signup source and purpose/channel permission. Confirm that each reaches only the intended journey and that changing an account tag does not replay old messages. Check current suppression at send time. The proposed test does not establish that either vendor has been observed to pass it.</p>
+        <p>For DTC profiles with Reviews enabled, test whether approved review data is available to the replacement through a supported route. Missing or stale data should follow a documented fallback. For wholesale profiles, test rep handoffs separately from promotional welcome messages. Score correctness and maintenance before claiming a setup-speed winner.</p>
 
         <h2>Workflow test: abandoned cart and reorder nudges</h2>
-        <p>
-          Yotpo cart email with UGC social proof recovered 14% on skincare DTC — reviewer photos in cart emails lifted click rate. ActiveCampaign cart recovery on kitchen equipment DTC line performed similarly; wholesale reorder nudges with rep CC on high-value stalled carts were ActiveCampaign-only capability driving $8k/mo incremental B2B pipeline.
-        </p>
-        <p>
-          The industrial safety gear shop used ActiveCampaign to alert territory reps when tagged accounts abandoned carts above $900 — workflow that prevented Yotpo from competing meaningfully despite Reviews demos on DTC SKUs only.
-        </p>
+        <p>For cart recovery, simulate an abandoned cart followed by a purchase before the message is sent. The owning sender must cancel pending recovery when current purchase or suppression state requires it. Test duplicate and delayed events with stable event and order identifiers. A displayed recovery percentage or attributed pipeline amount would not establish incremental revenue; no observed lift is documented here.</p>
+        <p>For the industrial-safety example, propose a sales task for a stalled business order using merchant-defined eligibility rather than an arbitrary cart value. Confirm account ownership and avoid simultaneously sending an automated promotion and an uncoordinated rep follow-up. The example is a test plan, not evidence of an exclusive vendor capability.</p>
 
         <h2>Pricing reality at growing list sizes</h2>
-        <p>
-          ActiveCampaign at 18k contacts with automation plus CRM tier often runs $200–320/mo — seat count adds cost. Yotpo Email pricing varies with bundle; skincare brand paying Reviews + Loyalty + Email saw consolidation savings versus ActiveCampaign plus separate review tooling.
-        </p>
-        <p>
-          Model binding constraints before comparing line items. Kitchen equipment brand's ActiveCampaign CRM value exceeded incremental cost versus hypothetical Yotpo bundle. Skincare brand's Yotpo suite value exceeded ActiveCampaign CRM features they would never activate.
-        </p>
+        <p>Pricing for a replacement requires a current written quote at the same billable contacts, eligible recipients, sends, seats, SMS destinations and required features. Include migration work, integrations and separately retained Reviews or Loyalty. Historical Yotpo Email/SMS bundle economics are not a current quote. No monthly savings for the illustrative skincare business have been measured.</p>
+        <p>Model the merchant’s actual required workload and matched all-in cost over the same term. A wholesale team may value verified CRM functions; a DTC team may prioritize lifecycle operations. Do not monetize hypothetical capabilities as measured savings. Keep contracts and any continuing Yotpo product charges separate from discontinued Email/SMS.</p>
 
         <h2>Shopify data depth in production</h2>
-        <p>
-          ActiveCampaign goes deep on custom fields, lead scores, and pipeline stages when Shopify customer metadata includes B2B tags and account hierarchies. Yotpo adds review sentiment, loyalty tier, and redemption proximity for DTC UGC programs — data types ActiveCampaign syncs but not as frictionlessly inside one admin.
-        </p>
-        <p>
-          Neither matches Klaviyo predictive CLV for pure DTC maximums. Choose based on whether CRM motion or trust-loop UGC drives your retention P&L — hybrid industrial brands skew ActiveCampaign; pure DTC beauty skew Yotpo.
-        </p>
+        <p>Test the actual Shopify integration for customer tags, account identifiers, order state and event timestamps. If review or loyalty fields are needed, verify their supported source and update behavior separately. Document missing fields and latency; a shared vendor name does not prove that all products share data, suppression or queues.</p>
+        <p>Predictive scores and customer-value metrics require their own current plan and methodology checks. Do not rank suppliers here on an unverified ceiling. Define the required CRM and DTC decisions, verify their inputs and compare test results on the same records before selecting a replacement.</p>
 
         <h2>Team fit: who should choose which</h2>
-        <p><strong>Choose Yotpo Email & SMS if:</strong></p>
+        <p>Choose a current replacement for Yotpo Email & SMS:</p>
         <ul>
-          <li>Yotpo Reviews or Loyalty is already live on pure DTC channel</li>
-          <li>Post-purchase UGC and loyalty earn emails are retention infrastructure</li>
-          <li>Wholesale or CRM pipelines are absent or handled outside email</li>
-          <li>Suite consolidation reduces integration labor for lean teams</li>
+          <li>Retain Reviews or Loyalty only on their own verified requirements</li>
+          <li>Move lifecycle messaging to an available replacement</li>
+          <li>Assign one queue and sender owner for each message purpose</li>
+          <li>Verify permission, suppression and purchase exits before sending</li>
         </ul>
-        <p><strong>Choose ActiveCampaign if:</strong></p>
+        <p>Consider ActiveCampaign subject to verification:</p>
         <ul>
-          <li>B2B wholesale tags and rep-assist workflows are daily operations</li>
-          <li>Lead scoring and pipeline automation matter alongside Shopify DTC</li>
-          <li>Custom field branching exceeds ecommerce preset comfort</li>
-          <li>You have operator capacity to maintain CRM automation monthly</li>
+          <li>Require demonstrations of wholesale account tags and rep handoffs</li>
+          <li>Verify the selected plan supports required CRM operations</li>
+          <li>Test custom fields and event replay with realistic records</li>
+          <li>Budget ongoing integration monitoring and operator work</li>
         </ul>
 
         <h2>Also consider Sequenzy</h2>
@@ -175,9 +145,7 @@ const faqs = [
         </p>
 
         <h2>Verdict</h2>
-        <p>
-          Yotpo Email & SMS wins when Reviews or Loyalty modules anchor pure DTC retention and trust-loop messaging should not depend on integrations. ActiveCampaign wins when CRM depth, wholesale tags, and sales-assist automation are organizational requirements alongside Shopify email. Hybrid merchants often run ActiveCampaign for B2B motion and Yotpo Reviews for DTC UGC display — full Yotpo Email only when DTC lifecycle consolidation beats CRM split. Run welcome, cart, and post-purchase tests against your actual channel mix; the winner matches whether CRM or UGC is the binding constraint.
-        </p>
+        <p>Yotpo Email/SMS was scheduled for full deprecation on December 31, 2025, so it should not win a current procurement decision. Evaluate ActiveCampaign or other available replacements against verified wholesale and DTC requirements. Reviews and Loyalty may remain separate decisions. Use the same test fixtures and a single sending owner per purpose; document unsupported integration behavior before approving a migration.</p>
         <h2>Operator runbook: Yotpo bundle vs CRM automation</h2>
         <p>
           Yotpo Email &amp; SMS bundles with reviews/loyalty; ActiveCampaign sells CRM pipelines and cross-channel automations. Compare on hybrid B2B/DTC stores — AC for deals, Yotpo for reviews+retail email. Pure DTC often graduates Klaviyo or Sequenzy instead of AC.
@@ -189,14 +157,10 @@ const faqs = [
         </p>
 
         <h2>Field scenario: $33k/mo cosmetics, Yotpo bundle retained</h2>
-        <p>
-          Reviews load-bearing; AC trial zero deals created. Yotpo email adequate at 280 SKUs. AC rejected — wrong product category for team.
-        </p>
+        <p>Illustrative cosmetics scenario: keeping Reviews does not make discontinued Email/SMS a current lifecycle option. Test the replacement against the actual catalog and review-request route. A lack of CRM activity in a proposed test would explain a requirement mismatch, not prove a supplier is inferior. No trial result or merchant retention decision is established.</p>
 
         <h2>Workflow test: wholesale deal open suppresses DTC promo</h2>
-        <p>
-          AC must suppress; Yotpo email must respect Shopify wholesale tag if synced. Failure on either side — margin leak. Test before annual Yotpo renewals.
-        </p>
+        <p>In a wholesale suppression test, open a deal and change a customer tag while a DTC promotion is queued. Confirm that the owning sender rechecks applicable suppression and permission before delivery. A synced tag is an input, not a guarantee; missing or stale state should pause the send until reconciled.</p>
 
         <h2>Migration note: Yotpo Email → ActiveCampaign</h2>
         <p>
@@ -211,21 +175,19 @@ const faqs = [
           Weakest bundle component retired; AC wholesale; Sequenzy DTC lifecycle; Judge.me reviews — rational stack map.
         </p>
         <h2>Wholesale promo suppression</h2>
-        <p>
-          Yotpo email must respect Shopify wholesale tag if synced — P1 margin test before renewals.
-        </p>
+        <p>For wholesale promotional exclusion, test fresh and delayed tag updates on the current replacement. Use the merchant’s documented account policy and applicable purpose/channel permission. Ensure pending messages are reevaluated, record the responsible operator and pause the affected journey if required state is unavailable.</p>
         <h2>Hybrid org stack sign-off</h2>
         <p>
           Wholesale AC pipelines plus Yotpo reviews plus Sequenzy DTC email requires suppression wiki: wholesale tags never enter Sequenzy promo; AC deals suppress DTC winback CSV Sunday export if sync lag. Yotpo bundle email retired first — weakest component typical unbundle order.
         </p>
         <h2>Operator closing note — Yotpo Email & SMS vs ActiveCampaign</h2>
         <p>AC pipelines plus Yotpo reviews plus Sequenzy DTC email — three-way split beats forcing one vendor across B2B and DTC. ActiveCampaign owns sales pipelines and wholesale follow-up; Yotpo owns reviews; DTC lifecycle email is third decision.</p>
-        <p>Revisit after peak season with separate P&L lines per channel — blended Yotpo bundle attribution hides AC pipeline value and DTC email gaps simultaneously.</p>
+        <p>Review channel costs and outcomes over the same period with consistent attribution windows and order deduplication. Attributed pipeline and email revenue can overlap; do not add them as independent incremental gains. Use a suitable holdout if a causal estimate is needed, and keep the separately retained Reviews or Loyalty contract visible.</p>
         <h2>Hybrid stack hygiene — AC + Yotpo</h2>
         <p>
           Wholesale and DTC must never share welcome journey — tag separation day one. Disable Yotpo marketing email if Sequenzy or Klaviyo handles DTC lifecycle; keep Yotpo reviews post-purchase only. AC deal-stage emails suppress when Yotpo review request fires same order — order-ID collision test quarterly. Sunset DTC marketing profiles on active ESP before peak; AC contact hygiene separate cadence for B2B reps.
         </p>
-        <p>Operator handbook rule: name the owner, name the metric, name the rollback trigger — then sign the contract. Comparisons without those three names are research theater, not procurement.</p>
+        <p>Operator handbook rule: name the queue and sender owner, the metric definition and the rollback trigger. Record test fixtures and unresolved requirements before contracting. This comparison has no observed merchant performance evidence and does not resolve unknown current plan, integration or contract details.</p>
         <h2>Yotpo bundle renewal checklist</h2>
         <p>
           Ninety days before Yotpo Email and SMS contract renewal, run cart recovery and winback parallel test against Sequenzy or Klaviyo finalist — bundle invoice simplicity does not extend automatically if marketing email underperforms standalone lifecycle platform. Reviews module may stay Yotpo while email migrates; document partial unbundle ROI in renewal memo with flow-level revenue not blended vendor attribution. SMS unbundle to Postscript or Attentive when keyword and two-way campaigns exceed eighteen percent of SMS-attributed retention revenue — bundle SMS rarely matches specialist depth at scale.
