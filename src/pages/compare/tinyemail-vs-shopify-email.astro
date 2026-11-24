@@ -21,11 +21,11 @@ const faqs = [
   },
   {
     question: 'Which has better abandoned cart automation?',
-    answer: 'Both handle basic cart recovery. TinyEmail offers more template customization and multi-step cart series with clearer automation UI. Shopify Email cart automation is functional but limited — single-flow feel, fewer design options. For stores where cart recovery is primary email revenue, TinyEmail edges ahead; Shopify Email suffices for set-and-forget basics.',
+    answer: 'Use a controlled checkout to compare the required cart sequence, product rendering and editing effort on the current plans. Check purchase exits both before entry and immediately before a queued send, current suppression and frequency exclusions. Test duplicate and delayed checkout events with stable identifiers. Neither a native integration nor a longer sequence establishes better recovery; compare attributed orders consistently and use an appropriate holdout to estimate causal lift.',
   },
   {
     question: 'Can I migrate from Shopify Email to TinyEmail easily?',
-    answer: 'Yes. Export contacts from Shopify customer list with consent metadata. Rebuild cart and welcome in TinyEmail before disabling Shopify Email automations — run parallel one week with purchase suppression to avoid duplicates. Migration takes days, not weeks, for stores with two active flows.',
+    answer: 'Plan the cutover around verified field mapping and workflow ownership. Carry purpose and channel permission records, current unsubscribes and suppressions, and purchase state; an imported customer record alone is not marketing permission. Build the replacement journeys paused, test with controlled profiles, then disable old triggers and cancel or drain their queued messages before enabling the replacement. Assign one sender per journey and channel, deduplicate replayed events by customer and order or checkout identifier, and recheck suppression and purchase exits immediately before sending. Reconcile results and retain a rollback owner; elapsed days alone do not prove migration readiness.',
   },
   {
     question: 'Should I also consider Sequenzy instead of TinyEmail or Shopify Email?',
@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     question: 'Does TinyEmail AI content matter vs Shopify Email?',
-    answer: 'TinyEmail markets AI-assisted email generation and product recommendations — useful for solo founders without copywriting bandwidth. Shopify Email templates are simpler with manual copy. AI quality varies on both — neither replaces strategic messaging. TinyEmail wins on creative speed for resource-constrained merchants.',
+    answer: 'Evaluate AI assistance as a drafting aid using the same brand brief and product facts. Record editing time, factual errors and approval work before deciding whether it helps the operator. Verify current availability on each plan rather than assuming one tool requires manual copy. Generated recommendations and claims still require human review; no saved hours or vendor speed advantage has been measured here.',
   },
   {
     question: 'When should I skip both and go straight to Klaviyo or Omnisend?',
@@ -91,7 +91,7 @@ const faqs = [
             <tr><td>Automations</td><td>Multi-step cart, welcome</td><td>Basic cart, limited flows</td></tr>
             <tr><td>Templates</td><td>Broader library</td><td>Shopify-branded, simpler</td></tr>
             <tr><td>SMS</td><td>Not available</td><td>Not available</td></tr>
-            <tr><td>Scale ceiling</td><td>~500–800 orders/mo</td><td>~300–500 orders/mo</td></tr>
+            <tr><td>Scale ceiling</td><td>Validate required workflows</td><td>Validate required workflows</td></tr>
           </tbody>
         </table>
       </div>
@@ -123,15 +123,15 @@ const faqs = [
 
         <h2>Workflow test: abandoned cart</h2>
         <p>
-          Shopify Email activated single-template cart reminder within Shopify admin in 20 minutes. TinyEmail configured three-email cart series with product recommendations and discount code in step three — live in 90 minutes with better mobile rendering.
+          Test a proposed single-reminder baseline against a three-message cart journey using controlled profiles. Check product data, rendering, discount eligibility and exits after a purchase. Record actual setup effort on the current plans; no twenty-minute or ninety-minute implementation result has been established.
         </p>
         <p>
-          Neither offered cross-flow suppression with winback or browse abandonment — acceptable at low order volume, unacceptable past 600 orders/month. Both passed the starter test; neither passed the scale test.
+          Test collisions between cart, welcome, winback and browse journeys explicitly. Recheck current permission, suppression and purchase state before dispatch, and assign one sending owner. A missing control matters at any order volume; six hundred monthly orders is not a validated capability boundary.
         </p>
 
         <h2>Workflow test: welcome series</h2>
         <p>
-          TinyEmail welcome with AI-generated brand story draft saved the candle maker four hours on launch week. Shopify Email welcome was single-email confirmation style — fine for transactional feel, weak for conversion-oriented onboarding.
+          For the candle-maker scenario, compare a reviewed AI-assisted brand-story draft with existing copy, then test the proposed welcome sequence on each current plan. Verify product fields, purchase exits and audience purpose. Four hours saved and a single-email limitation have not been demonstrated here.
         </p>
         <p>
           For founders who hate copywriting, TinyEmail AI is the tangible differentiator. For founders who already have email copy, Shopify Email is free and sufficient.
@@ -153,17 +153,17 @@ const faqs = [
         <h2>Team fit: who should choose which</h2>
         <p><strong>Choose Shopify Email if:</strong></p>
         <ul>
-          <li>You are under 300 orders/month and email is not yet a revenue channel</li>
+          <li>Your required journeys pass controlled tests and the team can maintain them</li>
           <li>Zero extra subscriptions matters more than template polish</li>
           <li>You send occasional campaigns and one basic cart flow</li>
-          <li>You expect to migrate to a real ESP within 12 months anyway</li>
+          <li>You have a documented review trigger based on unmet workflow requirements</li>
         </ul>
         <p><strong>Choose TinyEmail if:</strong></p>
         <ul>
           <li>Shopify Email templates hurt brand perception on cart recovery</li>
           <li>You want multi-step automations without Klaviyo pricing</li>
           <li>AI copy assist saves meaningful founder time</li>
-          <li>You are at 300–700 orders/month and not ready for full ESP commitment</li>
+          <li>Your current plan supports the required event fields, exits and exclusions</li>
         </ul>
 
         <h2>Also consider Sequenzy</h2>
@@ -229,7 +229,7 @@ const faqs = [
 
         <h2>Peak season re-certification</h2>
         <p>
-          Sixty days before Black Friday, re-run suppression and deliverability checks only — not full feature re-evaluation. Verify: global promo pause while transactional continues; VIP segment excludes recent full-price buyers automatically; SMS and email share exclusion without manual export; deliverability placement stable after list sunset. Platform failing two of four stays off annual renew list regardless of Q3 product release notes. Pair-specific migration pause order in wiki — cart journey never parallel between old and new sender during cutover week.
+          Before peak season, test promotional pauses separately from necessary service messages under the appropriate purpose and channel permissions. Check recent-purchase exclusions, unsubscribe propagation and cross-channel collisions with controlled profiles. Do not assume shared exclusions exist. Name the queue owner, cancel or drain old scheduled sends during cutover, and test replay deduplication before enabling the replacement. A critical failure blocks the affected journey until fixed.
         </p>
 
         <h2>Unit economics reminder</h2>
