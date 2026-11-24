@@ -35,7 +35,7 @@ const comparisonApps = [
         VIP email is not a bigger coupon — it is differentiated treatment for customers who already buy at full price, refer friends, and forgive occasional stockouts. When VIPs receive the same 25% off as bargain hunters, you destroy the tier's meaning and train your best buyers to wait like everyone else. The right Shopify email marketing tool maintains dynamic VIP segments, gates early access, and suppresses VIP from blanket promos automatically.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This playbook ranks apps for {uc.job}. We evaluated RFM freshness, POS plus ecommerce merge for omnichannel VIP, and full-price ratio tracking — not static "VIP list" blast capability. VIP treatment is access and recognition; deeper coupons usually erode the tier's meaning. Merchants who promote everyone to VIP within twelve months lose the segment's power for launch gating and early access.
+        This playbook ranks apps for {uc.job}. Evaluate RFM freshness, POS plus ecommerce merge for omnichannel VIP, and full-price ratio tracking — not static "VIP list" blast capability. VIP treatment is access and recognition; deeper coupons usually erode the tier's meaning. Merchants who promote everyone to VIP within twelve months lose the segment's power for launch gating and early access.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -63,10 +63,10 @@ const comparisonApps = [
         <strong>Scenario A — Leather goods DTC, LTV-based VIP.</strong> Sequenzy VIP: top 8% by 12-month LTV excluded from site-wide sales; received 48h early access and handwritten-style thank-you quarterly. VIP full-price ratio 89% versus 34% on general list during sale week.
       </p>
       <p>
-        <strong>Scenario B — Omnichannel home retailer, Marsello tiers.</strong> POS and Shopify orders merged; Gold tier received email preview of seasonal collection. Klaviyo synced Marsello tier tag for email orchestration. VIP retention up 12% year-over-year.
+        <strong>Scenario B — Omnichannel home retailer, Marsello tiers.</strong> Proposed test: reconcile POS and Shopify identities before a Gold-tier seasonal preview. Verify that the selected integrations can pass tier state to the email sender. Compare retention over a defined period with a randomized eligible holdout; a year-over-year change alone does not isolate the perk effect.
       </p>
       <p>
-        <strong>Scenario C — Beauty brand, discount-history exclusion.</strong> Klaviyo RFM Champions included only if fewer than 40% of orders used codes. "False VIP" discount hunters routed to standard promos. Margin on true VIP segment improved 19%.
+        <strong>Scenario C — Beauty brand, discount-history exclusion.</strong> Proposed test: evaluate an RFM cohort with an illustrative threshold of fewer than 40% discounted orders. Compare net contribution with an eligible randomized holdout, including returns, perk fulfillment and messaging costs. Do not treat full-price ratio as proof of causal margin improvement.
       </p>
     </div>
 
@@ -192,9 +192,9 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="ledger-card">
       <p class="editorial-kicker">VIP service recovery</p>
-      <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Complaint customers leave VIP immediately</h2>
+      <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Pause promotions during service recovery</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Open support escalations, chargebacks, and negative <a class="link" href="/use-cases/reviews-and-ugc">reviews</a> in last 30 days exclude from VIP perks until resolved. Sending VIP early access to angry customers amplifies public complaints.
+        Open support escalations and unresolved chargebacks may warrant a temporary promotional pause. Negative <a class="link" href="/use-cases/reviews-and-ugc">reviews</a> alone must not remove earned perks or penalize criticism. Resolve the service issue, preserve promised tier benefits, and resume optional promotions only when appropriate and permitted.
       </p>
     </div>
   </section>
@@ -202,7 +202,7 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-3xl font-black text-slate-950">Quarterly VIP program review</h2>
-      <p>Audit VIP roster: full-price purchase ratio, discount redemption history, complaint flags, revenue per VIP versus non-VIP. Demote discount-dependent high spenders from VIP perks — move to standard <a class="link" href="/use-cases/winback">winback</a> logic.</p>
+      <p>Audit VIP roster: full-price purchase ratio, discount redemption history, service pauses, revenue per VIP versus non-VIP. Apply published tier terms prospectively and honor earned benefits before changing eligibility — move to standard <a class="link" href="/use-cases/winback">winback</a> logic.</p>
       <p>Survey VIP cohort annually — perks they value versus perks you send. Early access beats deeper discount for most full-price loyalists. Adjust email calendar to match.</p>
       <p>Align VIP email with <a class="link" href="/use-cases/loyalty">loyalty tier</a> if both exist — conflicting tier stories erode program credibility.</p>
       <p>VIP surprise and delight unannounced — occasional unexpected perk email without calendar predictability strengthens emotional loyalty beyond transactional early access. Cap frequency quarterly to preserve surprise.</p>
@@ -220,28 +220,31 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
-      <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three VIP segment scenarios from operator logs</h2>
-      <p><strong>Scenario A — Luxury skincare, $890 AOV.</strong> VIP defined as two full-price orders within twelve months excluding discount codes above ten percent. Early access email sent Tuesday six hours before public launch; VIP segment excluded anyone who opened support ticket in last thirty days. Result: VIP cohort converted at 18% versus 4% general list, zero public complaint posts. Klaviyo predictive CLV tier validated quarterly against manual LTV export — divergence over eight percent triggered segment rule review.</p>
-      <p><strong>Scenario B — Coffee subscription, $42 AOV.</strong> VIP conflated with active subscriber status initially — churned subscribers still received VIP perks until segment rule added `subscription_status = active`. Fixed leakage estimated $1,100/mo in unwarranted free-shipping codes. Rolling twelve-month spend threshold replaced lifetime tag; tier decay email sent honestly with requalification path.</p>
-      <p><strong>Scenario C — Streetwear drops, $120 AOV.</strong> VIP meant prior drop purchase plus SMS opt-in for size-specific back-in-stock. Size-run inventory check suppressed VIP early access when their size sold out before send — routed to waitlist instead of false urgency. Drop VIP without inventory sync trains customers VIP status is meaningless.</p>
+      <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three proposed VIP segment tests</h2>
+      <p><strong>Scenario A — Luxury skincare, illustrative $890 AOV.</strong> Test two full-price orders within twelve months as an eligibility rule, excluding codes above ten percent only if consistent with published tier terms. Try a six-hour launch preview with a randomized eligible holdout. Pause promotional sends during unresolved service issues without removing earned benefits. Reconcile any predictive tier against net order history; an illustrative eight-percent divergence can trigger investigation, not an automatic verdict. No conversion or complaint outcome is claimed.
+      </p>
+      <p><strong>Scenario B — Coffee subscription, illustrative $42 AOV.</strong> Test whether VIP and active-subscriber status should be distinct. If a perk requires an active subscription, check current subscription state before dispatch and fulfillment. Compare rolling spend with the published tier promise, retain earned benefits, and explain any prospective requalification rule. Record actual shipping subsidy costs rather than claiming a hypothetical $1,100 monthly saving.
+      </p>
+      <p><strong>Scenario C — Streetwear drops, illustrative $120 AOV.</strong> Test prior-drop purchase and current size inventory for an early-access offer. SMS requires its own current purpose-specific permission; email membership does not supply it. If the size sells out, suppress the stale offer and offer a permitted waitlist route. This is a proposed test, not an observed merchant result.
+      </p>
     </div>
   </section>
   <section class="container py-12">
     <div class="ledger-card">
       <p class="editorial-kicker">Operator handbook</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">VIP segment ops rhythm</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Monday: pull VIP roster against complaint and chargeback flags — angry VIPs amplify publicly. Tuesday: verify VIP exclusion from broad promos in active sale campaigns. Wednesday: compare VIP full-price ratio versus general list margin. Thursday: audit tier decay queue — customers who fell below threshold should receive honest status change, not silent removal. Friday: log one VIP perk experiment with holdout if volume allows.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Monday: review unresolved service and chargeback cases for temporary promotional pauses without revoking earned benefits or penalizing negative reviews. Tuesday: verify VIP exclusion from broad promos in active sale campaigns. Wednesday: compare VIP full-price ratio versus general list margin. Thursday: audit tier decay queue — customers who fell below threshold should receive honest status change, not silent removal. Friday: log one VIP perk experiment with holdout if volume allows.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">VIP segments fail when treated as permanent lists. Rolling thresholds with documented recalc cadence keep tier meaningful and prevent discount hunters who qualified once in 2022 from draining margin every drop.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Platform choice matters less than suppression discipline: gift buyers, wholesale tags, and recent full-price purchasers need explicit VIP exclusion rules before early-access sends.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Platform choice matters less than suppression discipline: gift buyers, wholesale tags, and recent full-price purchasers need documented eligibility and offer-specific suppression rules before early-access sends.</p>
     </div>
   </section>
   <section class="container py-12">
     <div class="card">
       <p class="editorial-kicker">Execution checklist</p>
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Ship VIP segments without perk leakage</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Define VIP threshold in Shopify metafields or platform segment with rolling window — not static list export. Exclusions required: open support escalations, active chargebacks, wholesale tags, gift-only purchasers if full-price VIP is the goal, and anyone in active winback with deeper discount.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Define VIP threshold in Shopify metafields or platform segment with rolling window — not static list export. VIP status is not marketing permission: at each dispatch check current channel and purpose permission, withdrawal, suppression, tier, purchase and offer availability. Assign one sender and queue owner per message; cancel stale jobs on purchase or state change, and deduplicate retries and replays with a stable event/message key across providers. Document temporary service pauses, chargeback handling, wholesale scope, gift-buyer eligibility and priority over active winback offers. A recent full-price purchase does not by itself disqualify a VIP; it may suppress only a redundant product offer.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Test staff account through: qualify, receive early access, purchase, refund, fall below threshold — each state should branch or suppress correctly. Photograph VIP email beside general launch email to verify offer differentiation.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Measure VIP incremental revenue with five percent holdout quarterly — VIP perks that merely accelerate purchases that would happen anyway are margin leaks, not loyalty wins.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Estimate VIP incrementality with a randomized eligible holdout sized for the available sample and chosen horizon. Five percent is only a planning example. Report uncertainty, returns and net contribution after perk fulfillment, shipping, messaging and operator costs. Earlier purchases can shift revenue timing without increasing total demand; attributed orders alone do not establish a causal lift.</p>
     </div>
   </section>
   <section class="container py-12">

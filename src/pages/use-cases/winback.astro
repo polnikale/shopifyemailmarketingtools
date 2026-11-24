@@ -35,7 +35,7 @@ const comparisonApps = [
         Winback is reactivation surgery for lapsed buyers — not a list-wide amputation with 30% off. A paused meal-kit subscriber needs flexible restart messaging and delivery window clarity, not the same coupon as a one-time corporate gift purchaser who has never brewed a cup. Former full-price workwear fleet buyers deserve allocation notice on new ANSI-rated stock before markdown training kicks in. Winback done wrong teaches your entire file to go dormant until the next blast.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This runbook ranks Shopify email marketing tools for {uc.job}. We modeled cohort branches, discount escalation discipline, replenishment exclusion, and margin on reactivated orders — not vanity reactivation rates ops cannot defend in finance review.
+        This runbook ranks Shopify email marketing tools for {uc.job}. Evaluate cohort branches, discount escalation discipline, replenishment exclusion, and margin on reactivated orders — not vanity reactivation rates ops cannot defend in finance review.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -58,15 +58,15 @@ const comparisonApps = [
     />
 
     <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Three winback field scenarios</h2>
+      <h2 class="font-serif text-4xl font-black text-slate-950">Three winback planning scenarios</h2>
       <p>
         <strong>Scenario A — Industrial supply DTC, 156-day reorder cycle.</strong> Sequenzy winback at 140 days with SKU-specific restock narrative — not generic "we miss you." Email one: compatibility chart for last ordered line. Email two: bulk pricing for fleet buyers. Email three: 8% only for accounts with prior promo redemption. Full-price reactivation 71% of winback revenue. Former wholesale portal accounts excluded via B2B tag.
       </p>
       <p>
-        <strong>Scenario B — Specialty coffee, gift-driven one-time buyers.</strong> Klaviyo split gifters (December ship-to ≠ bill-to) from self-purchasers January 8. Gifters received "brew for yourself" education; self-purchasers received origin rotation story. Subscription restart link for lapsed subscribers — zero discount. Replenishment collision audit suppressed 6% of file incorrectly enrolled in both flows.
+        <strong>Scenario B — Specialty coffee, gift-driven one-time buyers.</strong> Proposed test: use an explicit gift indicator rather than assuming different shipping and billing addresses prove gift intent. Test gift-oriented education versus an origin story for self-purchasers, and a restart route only for eligible lapsed subscribers. Audit overlap with replenishment and report the actual denominator; no six-percent suppression outcome is claimed.
       </p>
       <p>
-        <strong>Scenario C — Outdoor gear, clearance-trained cohort.</strong> Drip killed perpetual 90-day 25% loop after margin review. Replaced with seasonal narrative winback 4 weeks pre-spring catalog — early access for former Champions, education-only for one-time buyers. Unsubscribes down 24%; reactivation margin up 31% despite lower headline reactivation rate.
+        <strong>Scenario C — Outdoor gear, clearance-trained cohort.</strong> Proposed Drip workflow to verify: replace a recurring 90-day, 25%-off loop with a seasonal narrative four weeks before the spring catalog. Compare early access for eligible former VIPs and education for one-time buyers against randomized eligible holdouts. Measure net contribution and unsubscribes over a defined horizon with uncertainty; no 24% or 31% merchant improvement is claimed.
       </p>
       <p>
         Document lapse definition before building automation. "No purchase in 90 days" means nothing if average category cycle is 140 days — you are spamming customers between natural reorders, same as shipping replenishment reminder before box is empty.
@@ -157,7 +157,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Cohort design</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Four lapsed segments, four stories</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Former VIPs: exclusivity and first look. Repeat buyers lapsed 90+ days: new arrivals in last category. One-time buyers: complementary category education. Discount-only historical: graduated incentive in final touch only. Never one creative for all four.
+        Former VIPs: exclusivity and first look. Repeat buyers beyond a category-specific lapse window (90 days only as an example): new arrivals in last category. One-time buyers: complementary category education. Discount-only historical: graduated incentive in final touch only. Never one creative for all four.
       </p>
     </div>
   </section>
@@ -176,7 +176,7 @@ const comparisonApps = [
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-slate-950">Winback incrementality for ops</h2>
       <p>Hold out 10% of lapsed cohort quarterly — no winback send. Compare purchase rate to treated group; spreadsheet margin on reactivated orders. Klaviyo formalizes holdout; Sequenzy and Drip use export plus spreadsheet. Kill branches below finance margin floor. See <a class="link" href="/use-cases/analytics">analytics runbook</a>.</p>
-      <p>Winback sunset: after three series touches with no purchase, move to annual check-in only. Perpetual winback every 90 days trains ignores. Document sunset alongside <a class="link" href="/use-cases/deliverability">deliverability</a> engaged definition.</p>
+      <p>Winback sunset: after an illustrative three-touch test with no purchase, assess suppression rather than automatically scheduling an annual check-in. Any later promotion still requires current permission and suppression checks. Perpetual winback every 90 days trains ignores. Document sunset alongside <a class="link" href="/use-cases/deliverability">deliverability</a> engaged definition.</p>
       <p>Map cohorts to merchandising calendar — industrial supply pre-contract renewal, specialty coffee harvest rotation, outdoor gear pre-season. Lapse window must reflect category purchase cycle in ops wiki, not generic blog default.</p>
     </div>
   </section>
@@ -184,7 +184,7 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-3xl font-black text-slate-950">Winback QA before enable</h2>
-      <p>Staff account test per cohort: verify replenishment exclusion, subscription suppression, gift-buyer branch, discount escalation only touch three. Confirm lapse window matches category purchase cycle documented in ops wiki — not arbitrary 90-day default copied from blog post.</p>
+      <p>Staff account test per cohort: verify replenishment exclusion, subscription suppression, gift-buyer branch, discount escalation only touch three. Before each dispatch recheck current purpose-specific channel permission, withdrawal, suppression, purchase, subscription and offer state. Name one sender and queue owner; cancel stale jobs across tools on purchase or withdrawal, and deduplicate retries and replays with stable event/message keys. Test these transitions as well as enrollment. Confirm lapse window matches category purchase cycle documented in ops wiki — not arbitrary 90-day default copied from blog post.</p>
     </div>
   </section>
 
@@ -196,7 +196,7 @@ const comparisonApps = [
         Document minimum contribution margin on winback orders with finance before enabling discount branches. If 15% reactivation at 35% discount is below floor, kill discount branch even if click rate looks healthy. Report winback revenue as margin-weighted, not gross — ops and finance review quarterly. Sequenzy and Klaviyo both attribute flow revenue; ops adds margin column in export spreadsheet until platform native margin tracking matures.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Subscription churn winback is different job from purchase lapse — separate runbook branch with restart CTA, not coupon. Paused subscribers are not lapsed; churned need winback, active need retention.
+        Subscription churn winback is different job from purchase lapse — separate runbook branch with restart CTA, not coupon. Use current subscription state: paused subscribers may need a permitted restart path, cancelled subscribers may qualify for a separate winback test, and active subscribers need service and retention handling. None of these states independently grants marketing permission.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         Archive each winback series version with send dates and margin outcome — repeating identical offer quarterly trains lapsed buyers to wait for next identical blast.

@@ -35,7 +35,7 @@ const comparisonApps = [
         Welcome is where list quality meets revenue quality — the first SOP new retention hires should read. A cold-chain meal kit brand capturing subscribers from a recipe blog needs prep education and box-size benefits before any offer. A workwear operator growing list from a pre-season sizing guide needs fit proof and return-window clarity, not the same three-email template as a spin-to-win popup. The right email marketing tool branches by signup intent, delays discounts until trust lands, and suppresses customers who already ordered — before anyone opens the template editor.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This runbook ranks Shopify email marketing tools for {uc.job}. We evaluated trigger accuracy, source branching, collision control with cart flows, and whether lean ops can rewrite welcome logic when the next collection launches — not which platform has the prettiest gallery.
+        This runbook ranks Shopify email marketing tools for {uc.job}. Evaluate trigger accuracy, source branching, collision control with cart flows, and whether lean ops can rewrite welcome logic when the next collection launches — not which platform has the prettiest gallery.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -58,12 +58,12 @@ const comparisonApps = [
     />
 
     <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Three welcome field scenarios</h2>
+      <h2 class="font-serif text-4xl font-black text-slate-950">Three welcome planning scenarios</h2>
       <p>
         <strong>Scenario A — Cold-chain meal kit, footer capture on recipe blog.</strong> Sequenzy agent prompt described three-email arc: cold-chain story, prep tips with UGC, social proof with box-size benefits. Branch suppressed anyone purchasing within 36 hours of signup. Dynamic block pulled starter box SKU, not bestseller bundle. 16.8% click-to-purchase on email two among non-buyers; 34% of first purchases used no discount code.
       </p>
       <p>
-        <strong>Scenario B — Workwear brand, sizing-guide PDF gate.</strong> Drip built four-email nurture over 14 days — fit guide recap, fabric durability proof, return-window FAQ, curated entry SKU. Discount appeared only in email four for subscribers with zero browse activity. Sizing-guide subscribers converted at 13% higher AOV than spin-to-win popup subscribers on first order.
+        <strong>Scenario B — Workwear brand, sizing-guide PDF gate.</strong> Proposed Drip workflow to verify: four emails over an illustrative 14 days — fit guide recap, documented fabric evidence, return-window FAQ and curated entry SKU. Test an optional fourth-touch incentive only for eligible non-buyers. Compare source cohorts descriptively; acquisition differences confound AOV comparisons. Use a randomized eligible holdout to estimate incremental contribution, with uncertainty, rather than claiming a 13% observed lift.
       </p>
       <p>
         <strong>Scenario C — Supplement shop, podcast landing page UTM.</strong> Klaviyo branched welcome by UTM: podcast listeners received founder story and third-party testing proof; generic footer subscribers received bestseller grid. Omnisend SMS reminder at 48 hours when email one unopened — coordinated suppression prevented double touch within four hours. Migration to Sequenzy at 600 orders/month preserved branches via agent rebuild in four business days.
@@ -148,12 +148,12 @@ const comparisonApps = [
       'Klaviyo benchmark when welcome complexity scales with catalog and channel mix. Multiple popup tools, influencer landing pages, Shopify Markets each need distinct branches — custom properties and segment boolean logic handle without brittle workarounds.',
       'Predictive analytics change welcome prioritization at volume. Predicted first-purchase date lets ops throttle discount depth for subscribers modeled as full-price likely. Requires clean profile hygiene and order history — young stores may not benefit for six months.',
       'Flow A/B testing is welcome-specific gold when iterating subject lines and proof blocks weekly. Revenue per recipient by variant beats open rate.',
-      'Choose Klaviyo when welcome ties to collection launches, variant-level recommendations in email one, and SMS welcome in same journey. Profile pricing stings on giveaway-imported lists — sunset non-openers after 90 days.',
+      'Choose Klaviyo when welcome ties to collection launches, variant-level recommendations in email one, and SMS welcome in same journey. Audit profile billing on giveaway-acquired lists. Define sunset using reliable clicks, purchases and permission history; privacy-protected opens and a generic 90-day cutoff are insufficient.',
     ]} />
 
     <ToolReview app={featuredApps[2]} rank={3} paragraphs={[
       'Omnisend wins when welcome must go live before next week\'s drop. Prebuilt templates with Shopify product blocks and optional SMS branch reduce implementation from days to hours — acceptable when source branching is two paths, not twelve.',
-      'Multichannel welcome matters for mobile-first traffic. SMS reminder at 48 hours when email unopened — coordinated in one builder with shared suppression.',
+      'Multichannel welcome matters for mobile-first traffic. Test an SMS reminder after an illustrative 48 hours only with current purpose-specific SMS permission and shared caps. Email non-opening is unreliable and does not authorize SMS.',
       'Struggles when welcome logic crosses many custom properties from quiz or B2B account states. Adequate when paths are simple and speed is constraint.',
       'Fits 100–600 orders/month graduating from Shopify Email. Run 12–18 months, migrate to Sequenzy or Klaviyo when branches multiply.',
     ]} />
@@ -178,7 +178,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Source branching</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Welcome is four series, not one</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Popup discount seekers, product-page browsers, content subscribers, checkout email captures — different intents. Popup: honor coupon email one, proof email two, urgency email three only if no purchase. PDP: product-specific social proof first, complementary collection email two, soft incentive email four. Content: education arc before product push. Checkout: suppress discount — they nearly bought; welcome supports completion.
+        Popup discount seekers, product-page browsers, content subscribers, checkout email captures — different intents. Popup: honor coupon email one, proof email two, urgency email three only if no purchase. PDP: product-specific social proof first, complementary collection email two, soft incentive email four. Content: education arc before product push. Checkout: entering an address does not grant promotional welcome permission. Enroll only when current channel and purpose permission supports the series; keep service delivery separate from marketing.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         Map sources in spreadsheet before building. Each row: source, first-email job, discount rule, suppression, success metric. <a class="link" href="/for/print-on-demand">POD stores</a> add pre-drop waitlist as fifth path — see <a class="link" href="/use-cases/product-launch">product launch runbook</a>.
@@ -192,14 +192,14 @@ const comparisonApps = [
         <p class="editorial-kicker">Collision control</p>
         <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Welcome versus cart recovery</h2>
         <p class="mt-4 text-[17px] leading-8 text-slate-700">
-          New subscribers who add to cart within 48 hours of opt-in exit welcome discount paths and enter <a class="link" href="/use-cases/abandoned-cart">cart recovery</a> with priority. Double incentives cause margin leakage. Global suppression: active in cart flow → skip welcome emails containing offers. Test with staff account monthly.
+          New subscribers who add to cart within 48 hours of opt-in exit welcome discount paths and enter <a class="link" href="/use-cases/abandoned-cart">cart recovery</a> with priority. Double incentives cause margin leakage. Global suppression: active in cart flow → skip welcome emails containing offers. Check current permission, withdrawal, suppression, purchase and offer state before every dispatch. Assign a single sender and queue owner; cancel stale jobs on purchase, withdrawal or branch change and use stable event/message keys to deduplicate provider retries and replayed signup events. Test with staff accounts monthly.
         </p>
       </div>
       <div class="ledger-card">
         <p class="editorial-kicker">Proof blocks</p>
         <h3 class="mt-3 text-xl font-black text-slate-950">Email two ingredients</h3>
         <ul class="mt-4 space-y-3 text-slate-700">
-          <li class="flex gap-2"><span class="text-cyan-800">→</span>One review with photo matching subscriber interest</li>
+          <li class="flex gap-2"><span class="text-cyan-800">→</span>One review with a photo licensed for this promotional use, matching subscriber interest</li>
           <li class="flex gap-2"><span class="text-cyan-800">→</span>Founder or ops paragraph — not corporate boilerplate</li>
           <li class="flex gap-2"><span class="text-cyan-800">→</span>Single entry SKU or collection anchor</li>
           <li class="flex gap-2"><span class="text-cyan-800">→</span>Shipping, fulfillment, and return policy for objection handling</li>
@@ -221,7 +221,7 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-3xl font-black text-slate-950">Welcome QA before peak pick season</h2>
-      <p>Create four test accounts: popup, PDP, blog footer, checkout capture. Verify branch creative, exclusion of existing customer, purchase-within-session suppression. Log in retention wiki. Re-run after popup vendor change or UTM structure update. Welcome errors scale with list growth — fix before BFCM list import, not after complaint spike.</p>
+      <p>Create four test accounts: popup, PDP, blog footer, checkout capture. Verify branch creative, exclusion of existing customer, purchase-within-session suppression. Log in retention wiki. Include withdrawal while queued, SMS without permission, duplicate signup replay and purchase before dispatch. Confirm that the queue owner cancels stale jobs across tools. Re-run after popup vendor change or UTM structure update. Welcome errors scale with list growth — fix before BFCM list import, not after complaint spike.</p>
     </div>
   </section>
 
