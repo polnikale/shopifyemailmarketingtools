@@ -50,10 +50,10 @@ const comparisonApps = [
   <section class="container pb-12">
     <TldrBox picks={[
       { label: 'Best overall', tool: 'Sequenzy', reason: 'Account onboarding, bulk reorder reminders, catalog/MOQ updates, and API-triggered rep follow-up with pay-per-email pricing for large account lists.' },
-      { label: 'Best CRM + B2B', tool: 'ActiveCampaign', reason: 'Pipeline automations, rep coordination, and account-based workflows when sales process drives revenue.' },
-      { label: 'Best Shopify data', tool: 'Klaviyo', reason: 'Order and catalog sync for hybrid wholesale/DTC operations needing ecommerce-native segmentation.' },
-      { label: 'Best budget', tool: 'Brevo', reason: 'Affordable volume for account communications and transactional messaging on simpler wholesale models.' },
-      { label: 'Best workflow control', tool: 'Drip', reason: 'Visual automations for account lifecycle branching and reorder cadence triggers.' },
+      { label: 'CRM evaluation', tool: 'ActiveCampaign', reason: 'Verify company/buyer mapping, quote-stage events and rep-task ownership in the selected plan.' },
+      { label: 'Data evaluation', tool: 'Klaviyo', reason: 'Test required company, buyer, order and catalog fields in the actual integration before choosing segments.' },
+      { label: 'Cost evaluation', tool: 'Brevo', reason: 'Compare matched seasonal sends, contacts, channels, seats, connectors and implementation costs.' },
+      { label: 'Workflow evaluation', tool: 'Drip', reason: 'Test account-state branching, purchase exits and current suppression with representative buyer records.' },
     ]} />
 
     <div class="prose-shopify mb-12">
@@ -62,20 +62,20 @@ const comparisonApps = [
         <strong>Illustrative scenario A — Wholesale skincare, 180 accounts.</strong> Pilot an account-activation series for approved-but-never-ordered accounts, with Sequenzy onboarding and a rep alert at day 21. Measure first-order rate against a documented baseline; this example is a planning model, not a reported benchmark.
       </p>
       <p>
-        <strong>Illustrative scenario B — B2B equipment, rep-driven sales.</strong> Use ActiveCampaign for quote stages and trigger bulk reorder reminders from Shopify order-interval data. Attribute revenue only after defining the attribution window, holdout, and rep-ownership rules.
+        <strong>Illustrative scenario B — B2B equipment, rep-driven sales.</strong> Test a CRM-owned quote-stage workflow and Shopify order-interval reminders only after verifying the required fields and triggers in the selected plan. Define rep and sender ownership, attribution windows and a comparable holdout before launch. Attributed orders describe credit under a rule; causal incrementality requires a credible comparison.
       </p>
       <p>
-        <strong>Illustrative scenario C — Hybrid DTC + wholesale on Shopify Plus.</strong> Segment company buyers separately from consumers, run B2B catalog updates through the chosen lifecycle tool, and keep DTC replenishment separate. Test collision suppression before sending MOQ messages across both audiences.
+        <strong>Illustrative scenario C — Hybrid DTC + wholesale on Shopify Plus.</strong> Map company buyers separately from consumers and test dual-role recipients, restricted catalogs and current withdrawals. During migration, pause old and replacement marketing queues, reconcile scheduled messages, recent purchases, subscriptions and eligibility, then assign one sender owner per purpose before resuming. Keep a stable event/message deduplication key and replay ledger so retries cannot recreate completed onboarding or reorder sends. Reconcile service notifications separately with their existing owner.
       </p>
     </div>
 
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-slate-950">B2B email is account lifecycle, not broadcast</h2>
       <p>
-        Wholesale accounts progress through states: applied, approved, activated (first order), reordering, dormant, churned. Each state needs different email — and approved-but-never-ordered accounts represent the biggest leak. Generic promotional blasts ignore MOQ requirements, rep relationships, and seasonal ordering patterns that define wholesale purchasing.
+        Model wholesale accounts as applied, approved, first order, reordering and inactive, with definitions based on the account buying cycle. Approval and catalog access establish purchasing rights, not marketing permission. Track purpose and channel eligibility for each buyer separately, including current withdrawals; a company relationship does not authorize every employee address. Diagnose approved accounts without orders before choosing an intervention, considering MOQ, stock, terms, rep relationships and seasonal demand.
       </p>
       <p>
-        Shopify B2B features (company accounts, catalogs, payment terms) add data your email platform should read. Account approval status, credit terms, and catalog access shape messaging. See <a class="link" href="/use-cases/segmentation">segmentation</a> and <a class="link" href="/compare/activecampaign-vs-klaviyo">Klaviyo vs ActiveCampaign</a> for hybrid stack decisions.
+        Map company, company-location and buyer identifiers explicitly. Verify which approval, catalog and payment-term fields reach the selected integration and how updates and removals propagate; do not assume a generic customer sync contains B2B entitlements. These fields shape relevance but do not replace purpose and channel permission. See <a class="link" href="/use-cases/segmentation">segmentation</a> and <a class="link" href="/compare/activecampaign-vs-klaviyo">Klaviyo vs ActiveCampaign</a> for hybrid stack decisions.
       </p>
     </div>
 
@@ -114,36 +114,36 @@ const comparisonApps = [
     ]} />
 
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
-      'ActiveCampaign is the CRM-native choice for B2B wholesale when sales reps, approval workflows, and pipeline stages drive revenue. Account records, deal stages, and conditional automations trigger emails from business events — not just Shopify orders.',
-      'Rep-triggered follow-up: when rep moves account to "quoted" stage, email sequence activates. When account goes dormant 90 days, rep notification plus account winback email fires. Lead scoring identifies accounts worth personal outreach.',
-      'Shopify integration provides order data but ActiveCampaign\'s strength is the overlap between ecommerce events and sales process. Hybrid wholesale/DTC brands benefit from unified contact records across channels.',
+      'Evaluate ActiveCampaign against a concrete CRM workflow: map company, buyer, deal and rep identities, then verify that the selected plan and integration can route the required business events. A quote-stage change should create a task or eligible message only for its intended purpose; account approval alone must not start marketing.',
+      'Proposed test: move an account to the quoted stage and verify the assigned rep task, eligible recipient and suppression behavior. Define inactivity from historical reorder intervals and seasonality, then test a rep review before any winback. Recheck withdrawals, recent purchases, open quotes and active rep conversations at send time.',
+      'Verify Shopify event payloads and CRM mapping with multiple buyers at one company, buyers at multiple locations and contacts who also shop as consumers. A merged contact record must retain distinct company roles and purpose/channel eligibility rather than transferring permission across identities.',
       'Setup can become complex — best with someone owning CRM hygiene. Compare <a class="link" href="/compare/activecampaign-vs-klaviyo">Sequenzy vs ActiveCampaign</a> for division of labor.',
     ]} />
 
     <ToolReview app={featuredApps[2]} rank={3} paragraphs={[
-      'Klaviyo serves hybrid B2B/DTC Shopify operations needing strong order and catalog data. Segment by company versus individual buyer, order volume, and product category for targeted catalog campaigns.',
-      'Less native CRM pipeline support than ActiveCampaign. Best when B2B channel is self-serve wholesale portal with less rep involvement — account orders through Shopify B2B without heavy sales process.',
-      'Predictive analytics identify high-value accounts for VIP treatment. Flow testing optimizes activation and reorder campaigns.',
-      'Strong when wholesale is ecommerce-first with minimal rep touch.',
+      'For a Klaviyo evaluation, test whether the actual Shopify integration exposes the company, location, buyer and catalog fields needed by the campaign. Order volume and product interest can refine relevance after eligibility is established; they cannot grant access to a restricted catalog.',
+      'Compare CRM handoff requirements using the same quote, order and reply scenarios in each candidate. For a self-serve portal, test buyer-role changes, catalog entitlement removal and a purchase arriving while a reminder is queued.',
+      'Treat predictive scores as hypotheses requiring validation on your own accounts. Test activation and reorder flows against a comparable untreated group, and report contribution after discounts, returns and service costs alongside attributed revenue.',
+      'A proposed acceptance criterion is reliable self-serve ordering with explicit exception routing to a named rep; confirm it with representative account records.',
     ]} />
 
     <ToolReview app={featuredApps[3]} rank={4} paragraphs={[
-      'Brevo provides affordable email volume for wholesale account communications — order confirmations, catalog updates, MOQ announcements. Transactional and marketing in one platform reduces tool sprawl for budget-conscious operations.',
-      'Account segmentation and CRM features lighter than ActiveCampaign. Suitable for simpler wholesale models: approved accounts, straightforward reorder, minimal pipeline.',
-      'Pay-per-email model aligns with seasonal B2B send patterns. Good starting point; migrate when account lifecycle complexity grows.',
+      'For Brevo, verify the selected plan and integration against separate order-confirmation, catalog-update and MOQ workflows. A service notification and a promotional catalog message have different purposes and eligibility rules even when one platform sends both.',
+      'Test company/buyer segmentation and rep-task ownership rather than assuming a feature ranking. Include an approved buyer who withdrew marketing permission and an unapproved applicant with a legitimate service request.',
+      'Compare current quoted costs on the same account population and seasonal send schedule, including contacts, sends, channels, seats, connectors, implementation and support. A migration decision should follow demonstrated workflow gaps and total cost rather than account count alone.',
       'See <a class="link" href="/apps/brevo">Brevo review</a>.',
     ]} />
 
     <ToolReview app={featuredApps[4]} rank={5} paragraphs={[
-      'Drip enables visual account lifecycle workflows: application submitted → approval pending → approved onboarding → first order celebration → reorder cadence → dormancy winback. Tags track account state explicitly.',
-      'Reorder triggers based on historical purchase interval per account. Visual builder suits operators who want hands-on control over B2B branching.',
-      'CRM pipeline features trail ActiveCampaign. Best for self-serve wholesale with clear account states.',
+      'Use a proposed application → approval → first order → reorder → inactivity workflow to evaluate Drip. Verify required events, tags and company/buyer identities in the actual connector; keep purchasing state distinct from marketing permission.',
+      'Test historical purchase-interval reminders with seasonal and irregular accounts. Recheck current stock, recent orders, subscriptions and active sales conversations before dispatch; a stale tag must not trigger an inappropriate reminder.',
+      'Compare pipeline ownership and exception handling against the same scenarios used for other candidates. Record missing fields or manual steps instead of assigning an unsupported feature rank.',
       'Compare <a class="link" href="/compare/sequenzy-vs-drip">Sequenzy vs Drip</a>.',
     ]} />
 
     <ToolReview app={shopifyEmail} rank={6} badge="Native baseline" paragraphs={[
-      'Shopify Email can broadcast catalog updates to all customers — dangerous for B2B when consumer and wholesale recipients receive identical promos without segmentation.',
-      'No account approval workflows, reorder cadence by company, rep triggers, or MOQ-aware messaging. B2B wholesale on Shopify Email alone leaves approved-but-dormant accounts invisible.',
+      'Evaluate a native Shopify email workflow against an eligible, entitled buyer segment. Test a consumer buyer, a wholesale buyer and a buyer with both roles so catalog updates reach only the intended audience.',
+      'Verify current native automation and segmentation scope before concluding a connector is required. Document which company-level reorder, rep-task and MOQ checks are supported, which need manual ownership and which remain unverified.',
       'Wholesale operators should skip Shopify Email entirely unless purely DTC side business under 50 orders monthly. Start Sequenzy or ActiveCampaign when first wholesale account approves.',
       'See <a class="link" href="/compare/activecampaign-vs-klaviyo">Sequenzy vs ActiveCampaign</a> for B2B stack decisions.',
     ]} />
@@ -167,8 +167,8 @@ const comparisonApps = [
       <p class="editorial-kicker">Audit checklist</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Monthly B2B wholesale email health check</h2>
       <ul class="mt-6 space-y-4 text-[17px] leading-8 text-slate-700">
-        <li><strong class="text-slate-950">Activation rate:</strong> % of approved accounts with first order — above 60%?</li>
-        <li><strong class="text-slate-950">Dormant accounts:</strong> 90-day no-order accounts receiving winback?</li>
+        <li><strong class="text-slate-950">Activation rate:</strong> Share of approved accounts placing a first order, with cohort, observation window and baseline documented; no universal target.</li>
+        <li><strong class="text-slate-950">Dormant accounts:</strong> Inactivity defined by account cadence and seasonality, with eligible recipients and rep review before winback?</li>
         <li><strong class="text-slate-950">Reorder cadence:</strong> Reminders aligned to account purchase intervals?</li>
         <li><strong class="text-slate-950">Rep handoff:</strong> High-value accounts escalate to rep at defined triggers?</li>
         <li><strong class="text-slate-950">MOQ clarity:</strong> Cart abandoners near MOQ receive helpful email?</li>
@@ -182,7 +182,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Account activation</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Approved ≠ activated</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Track accounts approved but never ordered — largest B2B leak. Onboarding series: day 1 catalog tour, day 3 MOQ and terms, day 7 rep introduction, day 14 first-order guidance. Rep alert at day 21 if no order. Email priorities: {segment.emailPriorities.join('; ')}. Metrics: {segment.metrics.join('; ')}.
+        Track approved accounts without a first order by cohort and diagnose access, stock, MOQ, payment and rep issues. A proposed sequence can cover catalog access, MOQ and terms, rep introduction and first-order guidance; choose timing from the buying cycle and support capacity, not fixed days. Service onboarding must remain purpose-limited; promotional follow-ups require their own eligibility. Exit or reconcile queued messages after purchase, permission withdrawal or a rep takeover. Email priorities: {segment.emailPriorities.join('; ')}. Metrics: {segment.metrics.join('; ')}.
       </p>
     </div>
   </section>
@@ -192,7 +192,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Bulk reorder cadence</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Predictable revenue from predictable timing</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Calculate reorder interval per account from order history. Trigger reminder 14 days before typical reorder window. Include new catalog items in their category and MOQ compliance note. Rep copy on high-value accounts. Reference <a class="link" href="/use-cases/replenishment">replenishment logic</a> adapted for B2B cadence.
+        Estimate reorder intervals from account history with seasonality and sample uncertainty recorded. Test reminder timing around a plausible buying window rather than a universal fourteen-day lead. Recheck purchases, stock, active subscriptions, catalog access and current withdrawals before dispatch. Include relevant MOQ guidance and assign rep follow-up explicitly, avoiding duplicate automated and personal outreach. Reference <a class="link" href="/use-cases/replenishment">replenishment logic</a> adapted for B2B cadence.
       </p>
     </div>
   </section>
@@ -205,7 +205,7 @@ const comparisonApps = [
         Shopify Plus B2B provides company accounts, catalogs, payment terms, and quantity rules. Your email platform should read company metafields, catalog access, and approval status — not treat wholesale buyers as individual DTC customers. Sequenzy and Klaviyo ingest Shopify company data when configured; ActiveCampaign maps companies to CRM accounts for rep coordination. Test with five approved accounts before scaling onboarding automations — B2B edge cases (multiple buyers per company, PO requirements) break naive flows quickly.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Payment terms (net 30, net 60) affect reorder reminder timing — remind before terms expire, not arbitrary calendar dates. MOQ violations in cart should trigger helpful email explaining minimums, not silent abandonment.
+        Payment due dates belong to the payment-service workflow and do not define a replenishment window or grant marketing permission. Route invoice questions to the responsible team. For an MOQ cart issue, verify current cart and purchase state, recipient eligibility and sender ownership before a purpose-appropriate explanation.
       </p>
     </div>
   </section>
@@ -251,9 +251,9 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-3xl font-black text-slate-950">Operator notes for B2B wholesale leads</h2>
-      <p>Account activation rate is the wholesale email north star. Traffic and lead gen matter less than converting approved accounts to first order within 60 days. Report activation weekly to sales leadership.</p>
-      <p>Rep relationships override automation when account value exceeds threshold — define dollar threshold explicitly. Automation handles long tail; reps handle top 20% by revenue.</p>
-      <p>Hybrid DTC plus wholesale on one Shopify store needs hard segment boundaries. Test quarterly for leakage — consumer promo to wholesale account is a trust disaster.</p>
+      <p>Report first-order activation by approval cohort over a documented buying-cycle window, alongside access failures, rep workload and repeat orders. Select a reporting cadence with sales leadership; sixty days is not a universal success threshold.</p>
+      <p>Assign rep ownership using relationship needs, open quotes, service complexity and capacity. Document when personal outreach pauses automation and who resumes it; an arbitrary revenue percentile should not decide every account handoff.</p>
+      <p>Hybrid DTC and wholesale operations need explicit buyer-role and catalog boundaries. Test leakage before launch and after mapping changes, including dual-role buyers and revoked access; choose recurring audits based on observed risk.</p>
       <p>ActiveCampaign plus Sequenzy is emerging best practice: AC for pipeline, Sequenzy for account lifecycle email at scale without per-contact tax on dormant accounts.</p>
     </div>
   </section>
@@ -270,7 +270,7 @@ const comparisonApps = [
     <div class="prose-shopify">
       <h2 class="font-serif text-3xl font-black text-slate-950">Bottom line for B2B wholesale on Shopify</h2>
       <p>Account activation and reorder cadence beat promotional broadcasting. Sequenzy for lifecycle email economics on large account lists; ActiveCampaign when reps and pipelines are revenue-critical; Klaviyo for hybrid self-serve wholesale portals; Brevo for budget simplicity at small account counts. Segment wholesale from DTC ruthlessly — mixed messaging destroys both channels.</p>
-      <p>Report account activation rate to leadership monthly. Align rep handoff rules with automation. MOQ and catalog clarity emails reduce support load and accelerate second order. B2B email wins when accounts feel you understand their reorder rhythm, not when they remember your brand colors. Treat dormant approved accounts as sales emergency — they represent pipeline already paid for in acquisition cost.</p>
+      <p>Report account activation rate to leadership monthly. Align rep handoff rules with automation. Test whether MOQ and catalog explanations reduce support requests and improve repeat ordering; do not treat these outcomes as established. B2B email wins when accounts feel you understand their reorder rhythm, not when they remember your brand colors. Investigate inactive accounts against their actual purchasing cadence and reasons for inactivity before escalating to sales.</p>
       <p>Quarterly audit wholesale versus DTC segment leakage. Review MOQ confusion tickets with support — recurring themes signal email gaps. Trade show leads need fast-track onboarding distinct from organic applications.</p>
     </div>
   </section>
