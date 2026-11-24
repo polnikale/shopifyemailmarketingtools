@@ -24,7 +24,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'omnisend', 'drip', 'privy'].map((s
       <p class="editorial-kicker mt-6">Implementation plan</p>
       <h1 class="hero-title mt-5 max-w-5xl">Shopify email implementation plan that does not break on week three</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Most Shopify email programs fail in implementation, not selection. The platform is live, templates look fine, and then welcome discount stacks on cart recovery because nobody sequenced rollout or documented suppression. This plan is an eight-to-twelve week operator schedule — which flows go live in which order, who owns each gate, what gets tested before send, and which metrics prove the foundation is stable before you add winback or BFCM complexity.
+        Implementation needs explicit operating gates as well as platform selection. The platform is live, templates look fine, and then welcome discount stacks on cart recovery because nobody sequenced rollout or documented suppression. This plan is an illustrative eight-to-twelve week operator schedule — which flows go live in which order, who owns each gate, what gets tested before send, and which metrics prove the foundation is stable before you add winback or BFCM complexity.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Sequenzy teams often compress timeline via agent-first flow builds. Klaviyo teams need longer for segment hygiene and boolean documentation. Omnisend teams go live faster on prebuilt templates but hit collision walls sooner — plan manual suppression tags from week one. Platform changes schedule, not sequence discipline.
@@ -41,37 +41,34 @@ const featuredApps = ['sequenzy', 'klaviyo', 'omnisend', 'drip', 'privy'].map((s
     <TldrBox
       title="Implementation sequence"
       picks={[
-        { label: 'Weeks 1–2', tool: 'Post-purchase + deliverability', reason: 'Protect every order and inbox placement before acquisition flows add volume.' },
+        { label: 'Weeks 1–2', tool: 'Post-purchase + deliverability', reason: 'Validate purpose, order state and sender controls before acquisition flows add volume.' },
         { label: 'Weeks 3–4', tool: 'Welcome series', reason: 'Source branching for popup vs product-page opt-ins; no discount email one by default.' },
         { label: 'Weeks 5–6', tool: 'Cart + browse', reason: 'Collision rules documented; cart wins priority over browse and welcome offers.' },
         { label: 'Weeks 7–8', tool: 'Vertical retention', reason: 'Replenishment, VIP, or launch — pick primary repeat-revenue workflow for your catalog.' },
-        { label: 'Weeks 9+', tool: 'Winback + peaks', reason: 'Only after foundations stable; BFCM prep starts August, not October panic.' },
+        { label: 'Weeks 9+', tool: 'Winback + peaks', reason: 'Only after foundations pass; choose peak-season lead time from actual validation work.' },
       ]}
     />
 
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-slate-950">Three implementation post-mortems</h2>
-      <p>
-        <strong>Scenario A — Candle brand, Klaviyo, six flows launched same week.</strong> Welcome 15% and cart 10% hit new subscribers who browsed within 24 hours of popup signup. Unsubscribe spike 0.4% to 1.1% in ten days. Rewind to implementation sequence: post-purchase only week one, welcome week three with cart suppression rule, cart week six. Collision guide priority matrix added to ops doc.
-      </p>
+      <p><strong>Scenario A — Illustrative candle-store rollout.</strong> Simulate concurrent welcome and cart eligibility before enabling multiple flows. Record expected messages, current permission and purchase exits, then compare queued and dispatched jobs with the collision matrix. Launch one controlled scope at a time; no observed unsubscribe spike or universal week-three failure is established here.</p>
       <p>
         <strong>Scenario B — Pet food subscription, Sequenzy, disciplined rollout.</strong> Post-purchase with consumption education week one. Replenishment at 80% predicted depletion week four — before cart recovery. Cart recovery week six with subscription SKU branch. Winback deferred to month four. Incremental email revenue rose 34% without discount escalation — sequence respected intent decay curves.
       </p>
-      <p>
-        <strong>Scenario C — Jewelry DTC, Omnisend, fast template deploy.</strong> All prebuilt automations enabled day one. Browse and cart fired simultaneously on high-consideration browsers. Fixed by pausing browse, implementing 7-day delay, and VIP tag exclusion. Lesson: fast go-live without sequence discipline costs list health before revenue materializes.
-      </p>
+      <p><strong>Scenario C — Illustrative jewelry rollout.</strong> Test browse and cart events arriving together, including duplicate and delayed events. Pause overlapping jobs, reconcile current purchase and inventory state, and implement the approved priority before resuming. Choose any delay from measured behavior and risk; seven days is not a universal fix. No merchant outcome or vendor implementation-speed ranking is established here.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Week-by-week plan</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Standard 10-week rollout</h2>
+      <p>Week labels are planning placeholders, not readiness evidence. Name a purpose and sender/queue owner for each message. Before dispatch recheck channel permission, current withdrawals, purchase/refund/subscription state, inventory and active offers. Separate service eligibility from promotional permission. During cutover pause competing queues, reconcile pending jobs and deduplicate replayed events with stable identifiers before resuming.</p>
       <div class="mt-6 space-y-6 text-slate-700">
         <div>
           <h3 class="font-black text-slate-950">Weeks 1–2: Foundation</h3>
           <ul class="mt-3 space-y-2">
             <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span>Deliverability audit: SPF, DKIM, DMARC, dedicated sending domain</li>
             <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span><a class="link" href="/use-cases/post-purchase">Post-purchase</a> flow live — education before cross-sell</li>
-            <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span>Suppression baseline: purchased last 24h, support escalation tag, bounced profiles</li>
+            <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span>Suppression baseline: current withdrawals, purpose/channel permission, purchase/refund state, support restrictions and bounced profiles</li>
             <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span>Staff test accounts created; expected sends documented</li>
           </ul>
         </div>
@@ -81,7 +78,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'omnisend', 'drip', 'privy'].map((s
             <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span><a class="link" href="/use-cases/welcome-series">Welcome series</a> with signup source branches</li>
             <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span>Privy or capture tool feeding tags to ESP — not parallel discount logic</li>
             <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span><a class="link" href="/guides/consent-compliance">Consent audit</a> on popup and checkout</li>
-            <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span>Welcome discount delayed to email 3+ for non-buyers; never email 1</li>
+            <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span>Test a reminder-first welcome policy; finance approves incentive eligibility and depth</li>
           </ul>
         </div>
         <div>
@@ -90,7 +87,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'omnisend', 'drip', 'privy'].map((s
             <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span><a class="link" href="/use-cases/abandoned-cart">Cart recovery</a> with inventory check before send</li>
             <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span><a class="link" href="/use-cases/browse-abandonment">Browse abandonment</a> with softer touch, longer delay</li>
             <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span><a class="link" href="/guides/flow-collision-prevention">Collision matrix</a> signed off by retention lead</li>
-            <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span>SMS branch optional — Postscript at hour 4 if email unopened</li>
+            <li class="flex gap-2 text-[17px] leading-8"><span class="text-cyan-800">→</span>SMS branch optional — verify channel-specific permission and shared queue priority; opens alone do not establish non-engagement</li>
           </ul>
         </div>
         <div>
@@ -117,10 +114,10 @@ const featuredApps = ['sequenzy', 'klaviyo', 'omnisend', 'drip', 'privy'].map((s
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Every flow passes before enable</h2>
       <ul class="mt-6 space-y-3">
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Trigger documented in one sentence — no ambiguous "entered segment"</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Exclusion list includes: purchased, unsubscribed, suppressed flows, support tags</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Eligibility checks include current permission, withdrawals, purchase/refund/subscription/inventory state, suppressed flows and support restrictions</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Staff account test completed — actual sends match expected sequence</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Discount code single-use and capped — finance approved margin floor</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Mobile preview checked — 70%+ opens on mobile for most DTC</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Mobile and desktop preview checked against the actual supported clients</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>UTM parameters standardized for attribution</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Owner assigned for weekly metric review</li>
       </ul>
@@ -147,10 +144,10 @@ const featuredApps = ['sequenzy', 'klaviyo', 'omnisend', 'drip', 'privy'].map((s
       app={featuredApps[1]}
       rank={2}
       paragraphs={[
-        'Klaviyo implementation needs segment hygiene upfront — week zero export engaged profiles, define core segments before first flow. Rushing to enable prebuilt flows without exclusion segments causes week-three list damage.',
-        'Boolean tree documentation is mandatory for Klaviyo rollout. Each flow gets a Lucidchart or Notion page: triggers, splits, suppression joins. Agency-built flows without docs become unmaintainable by month six.',
-        'Klaviyo flow A/B tests belong in week eight+, not week one. Foundation flows need stable baselines before optimization. Predictive segments for cart discount sensitivity — week seven enhancement, not launch blocker.',
-        'Profile count grows with every enabled automation — implementation plan should schedule 90-day inactive profile suppression in week two, not as afterthought when bill spikes.',
+        'For a Klaviyo evaluation, reconcile identity, permission and suppression fields before enabling flows. Test current filters, event ordering and queue cancellation on controlled profiles rather than assuming a calendar week establishes readiness.',
+        'Document triggers, splits, exits, queue ownership and suppression joins in a format the operating team can maintain. Require a handoff demonstration; no universal month-six failure is implied.',
+        'Choose experiment timing after event and eligibility gates pass. Verify current plan fields before relying on predictive segmentation; no discount-sensitivity capability is assumed. Predefine cohort, observation window and decision criteria.',
+        'Forecast billable profiles from the current contract and actual data model; enabling an automation does not by itself prove profile growth. Choose retention and sunset rules from permission evidence, engagement and recordkeeping needs rather than a universal ninety-day deletion rule.',
       ]}
     />
 
@@ -158,8 +155,8 @@ const featuredApps = ['sequenzy', 'klaviyo', 'omnisend', 'drip', 'privy'].map((s
       app={featuredApps[2]}
       rank={3}
       paragraphs={[
-        'Omnisend week-one to week-four is fastest path — prebuilt welcome, cart, post-purchase templates. Implementation plan risk: enabling all templates day one skips sequence discipline. Enable post-purchase week one, welcome week three, cart week five — templates do not replace ordering.',
-        'Omnisend collision visibility weaker than Klaviyo — week five must add manual tags for "in-welcome" and "in-cart" mutual exclusion. Flow collision prevention guide matrix adapted for tag-based suppression.',
+        'For an Omnisend evaluation, inspect current templates and prove one eligible path before adding overlapping journeys. Verify purpose and event contracts; fixed week-one, week-three and week-five launches are illustrative scheduling choices, not product requirements.',
+        'Evaluate current Omnisend filters, state fields and cancellation controls against the collision matrix. Tags may represent state but do not alone establish mutual exclusion across independent senders. Do not infer a vendor ranking without matched tests.',
         'Push notification branch in cart flow: week six optional. Push overuse during implementation testing annoys real subscribers — use staff accounts only until gate checklist passes.',
       ]}
     />
@@ -178,7 +175,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'omnisend', 'drip', 'privy'].map((s
       rank={5}
       paragraphs={[
         'Privy is capture layer in week three, not lifecycle platform. Implementation plan positions Privy popup feeding welcome source tags into Sequenzy or Klaviyo — Privy should not run parallel cart automation at scale.',
-        'Under 300 orders/month, Privy basic welcome plus cart acceptable weeks three through six. Graduate to dedicated ESP when collision rules and replenishment exceed Privy automation depth.',
+        'For a Privy evaluation, test the current plan against required capture, consent export, welcome, cart and queue controls. Order count alone does not establish suitability. Model matched all-in costs for software, sends, services, migration and operator time before choosing a successor.',
       ]}
     />
   </section>
@@ -188,9 +185,9 @@ const featuredApps = ['sequenzy', 'klaviyo', 'omnisend', 'drip', 'privy'].map((s
       <p class="editorial-kicker">Common mistakes</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Implementation failures we see repeatedly</h2>
       <ul class="mt-6 space-y-4 text-[17px] leading-8 text-slate-700">
-        <li><strong>Parallel flow launch.</strong> Six automations enabled in one sprint. Collision incidents within 72 hours. Sequence exists for a reason.</li>
+        <li><strong>Parallel flow launch.</strong> Six automations enabled in one sprint. Test overlap and queued messages before expansion.</li>
         <li><strong>Discount before trust.</strong> Welcome email one with 20% off trains coupon hunters before brand story. Delay incentives.</li>
-        <li><strong>No staff testing.</strong> Flows go live on production logic without 14-day test accounts. First real casualty is a VIP customer.</li>
+        <li><strong>No staff testing.</strong> Flows go live without representative controlled-profile tests, including withdrawals, purchases, retries and stale queues.</li>
         <li><strong>BFCM before foundation.</strong> Building Black Friday flows when cart and welcome still collide. Peak amplifies broken logic.</li>
         <li><strong>Orphan agency build.</strong> Agency ships flows; internal team cannot edit suppression. Owner must shadow every week of build.</li>
       </ul>
@@ -201,7 +198,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'omnisend', 'drip', 'privy'].map((s
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-slate-950">Operating rhythm after go-live</h2>
       <p>
-        Weekly: per-flow revenue, unsubscribes, spam complaints, collision incident log. Monthly: segment hygiene, discount redemption rate, deliverability placement. Quarterly: full collision audit, discount ladder review, attribution methodology check. Implementation plan does not end at week ten — it becomes recurring ops calendar.
+        Weekly: per-flow attributed revenue, unsubscribes, complaints and collision logs, with consistent denominators. Use randomized comparisons where feasible to estimate causal incrementality; attribution alone cannot establish it. Monthly: segment hygiene, discount redemption rate, deliverability placement. Quarterly: full collision audit, discount ladder review, attribution methodology check. Implementation plan does not end at week ten — it becomes recurring ops calendar.
       </p>
       <p>
         Cross-read <a class="link" href="/guides/flow-collision-prevention">flow collision prevention</a> before week five. Cross-read <a class="link" href="/guides/revenue-attribution">revenue attribution</a> before week seven. Store-type guide at <a class="link" href="/for">/for/</a> overrides week-seven vertical pick.
