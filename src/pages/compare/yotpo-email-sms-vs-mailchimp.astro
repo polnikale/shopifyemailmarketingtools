@@ -8,24 +8,24 @@ import { siteFromHost } from '../../content';
 const site = siteFromHost();
 const path = '/compare/yotpo-email-sms-vs-mailchimp';
 const title = 'Yotpo Email & SMS vs Mailchimp for Shopify: 2026 Comparison';
-const desc = 'Yotpo Email & SMS vs Mailchimp for Shopify — reviews-loyalty suite lifecycle vs generalist email, graduation timing, and Shopify-native automation fit.';
+const desc = 'Yotpo Email & SMS vs Mailchimp for Shopify — native Email/SMS sunset, replacement workflow tests, continuing Reviews scope and migration ownership.';
 
 const faqs = [
   {
     question: 'Is Yotpo Email & SMS or Mailchimp better for a Shopify store doing $35k/mo?',
-    answer: 'Mailchimp wins early when you need affordable broadcasts and basic automations without suite complexity — adequate for simple catalogs under ~400 orders/month. Yotpo Email & SMS wins when Yotpo Reviews or Loyalty is live and post-purchase UGC drives repeat revenue. At $35k/mo without Yotpo modules, graduating to Omnisend or Klaviyo often beats Yotpo Email alone — Yotpo value requires Reviews infrastructure.',
+    answer: 'Order volume and revenue do not decide fit. Yotpo announced full native Email/SMS deprecation for December 31, 2025; this is now a migration comparison, distinct from continuing Reviews and Loyalty. At $35k/mo, test Mailchimp against the required Shopify events, eligible audiences and operating workload. Keeping Yotpo Reviews does not establish that its data is available to a replacement sender.',
   },
   {
     question: 'When should I graduate from Mailchimp?',
-    answer: 'Graduate when Shopify order sync, cart recovery sophistication, SMS needs, or post-purchase UGC timing outgrow Mailchimp\'s ecommerce depth — typically past 500 orders/month or $40k/mo for most catalogs. If Yotpo Reviews is live simultaneously, consider Yotpo Email & SMS instead of Mailchimp-to-Klaviyo path for suite consolidation.',
+    answer: 'Replace Mailchimp when a documented requirement fails an acceptance test: order identity, cart cancellation after purchase, channel eligibility, event latency or operator workload. There is no universal 500-order or revenue graduation point. Native Yotpo Email/SMS is not a current destination; retaining Reviews requires a separate integration and sender ownership check.',
   },
   {
     question: 'How does Yotpo vs Mailchimp pricing compare at 10,000 contacts?',
-    answer: 'Mailchimp at 10k contacts often runs $80–150/mo depending on send volume and plan tier. Yotpo Email & SMS pricing ties to broader Yotpo contract — standalone can exceed Mailchimp until Reviews and Loyalty modules justify bundle. Mailchimp looks cheaper for broadcast-heavy stores without UGC strategy; Yotpo looks cheaper when consolidating three Yotpo modules at renewal.',
+    answer: 'Obtain a current Mailchimp quote for 10,000 contacts using the actual billable contact definition, send volume, overages, required features and SMS markets. Compare replacement options on the same period, currency and taxes, including migration labor, integration fees and any continuing Reviews or Loyalty contract. Historical native Yotpo Email/SMS bundle figures are not current purchasing quotes.',
   },
   {
     question: 'Can Mailchimp replace Yotpo Email & SMS while keeping Yotpo Reviews?',
-    answer: 'Yes technically — Mailchimp sends lifecycle email while Yotpo owns review collection and display. You lose native review-request timing and loyalty earn integration Mailchimp cannot replicate without configuration. Many merchants outgrow Mailchimp before Yotpo Email makes sense; those on Yotpo Reviews at scale usually consolidate under Yotpo Email rather than downgrading to Mailchimp.',
+    answer: 'A replacement sender may coexist with Yotpo Reviews, but verify the specific supported integration, fields, plan and event permissions before committing. Assign review invitations, marketing email and SMS to named senders. Pause affected queues during cutover, reconcile pending jobs and current suppressions, then enable one owner for each purpose and channel with stable event identifiers for replay deduplication.',
   },
   {
     question: 'Should I also consider Sequenzy instead of Yotpo or Mailchimp?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which has better Shopify ecommerce automations?',
-    answer: 'Yotpo Email & SMS when suite modules are active — post-purchase review requests, loyalty earn, and cart recovery enriched by UGC data. Mailchimp offers basic Shopify automations adequate for early stage but weaker cart recovery, SMS integration, and review-native sequencing. Neither matches Klaviyo predictive depth; both lose to Yotpo on integrated UGC when Reviews is live.',
+    answer: 'Compare replacement automations with a staged Shopify event test, rather than treating native Yotpo Email/SMS as available. Test welcome eligibility, cart recovery after purchase, review event mapping and winback exclusions. Confirm identity, field freshness and current suppression at send time. Features or data in Reviews and Loyalty do not automatically transfer to a marketing sender.',
   },
   {
     question: 'Which handles post-purchase review requests better?',
-    answer: 'Yotpo natively when Reviews module is active — fulfillment timing, photo prompts, reviewer segmentation without sync. Mailchimp has no review infrastructure — post-purchase is generic cross-sell at best. Merchants on Yotpo Reviews who stay Mailchimp-only for email leave review velocity and suite economics on the table.',
+    answer: 'Assign review collection to a verified review-service workflow and confirm which system sends each invitation. Test fulfillment, refunds, duplicate orders and delayed events before assuming any timing advantage. Keep optional marketing separate from service messages; review-service eligibility does not establish promotional email or SMS permission. Do not infer integration availability from a shared vendor name.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Build welcome, cart, post-purchase review request if Reviews is live, and winback. Score time-to-live, review submission lift, and Shopify trigger reliability. If Yotpo Reviews is active, lean Yotpo Email. If under $30k/mo without UGC strategy, Mailchimp may still suffice — plan graduation before BFCM surprises you.',
+    answer: 'Propose welcome, cart, review-request and winback tests using controlled fixtures and a small eligible cohort. Record event correctness, duplicate prevention, purchase exits and operator effort. Vendor-attributed revenue is diagnostic; causal incremental lift requires a suitable randomized holdout and a declared observation window. No merchant results or revenue-based winner are established here.',
   },
 ];
 ---
@@ -61,7 +61,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Yotpo Email & SMS vs Mailchimp for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Suite trust loops versus generalist email familiarity. Yotpo Email & SMS optimizes lifecycle messaging when reviews and loyalty data should inform every send. Mailchimp optimizes for merchants who need affordable broadcasts and basic automations before ecommerce retention complexity justifies specialized tooling. We stress-tested both on a $32k/mo artisan hot sauce brand still adequate on Mailchimp, a $58k/mo organic baby food label that graduated Mailchimp after Yotpo Reviews went live, and a $41k/mo gourmet chocolate shop that chose Mailchimp over Yotpo Email because Reviews was not in their stack.
+          Yotpo announced the full sunset of its native Email/SMS product for December 31, 2025. This 2026 comparison therefore evaluates migration decisions involving Mailchimp and a continuing Reviews or Loyalty stack, rather than recommending a new native Yotpo Email/SMS deployment. The hot sauce, baby food and chocolate examples below are proposed acceptance scenarios, not observed merchant trials.
         </p>
       </header>
 
@@ -84,14 +84,14 @@ const faqs = [
             <tr><th>Dimension</th><th>Yotpo Email & SMS</th><th>Mailchimp</th></tr>
           </thead>
           <tbody>
-            <tr><td>Best for</td><td>Reviews/loyalty suite merchants</td><td>Early-stage generalist email</td></tr>
-            <tr><td>Starting price</td><td>Bundle-dependent pricing</td><td>Free tier; paid from ~$13/mo</td></tr>
-            <tr><td>Billing model</td><td>Yotpo contract tiers</td><td>Contacts + send volume</td></tr>
-            <tr><td>Shopify depth</td><td>Native + reviews/loyalty data</td><td>Basic integration</td></tr>
-            <tr><td>Reviews integration</td><td>Native</td><td>None</td></tr>
-            <tr><td>SMS</td><td>Built-in, suite-tied</td><td>Limited / add-on</td></tr>
-            <tr><td>Automation depth</td><td>Full lifecycle + UGC</td><td>Basic journeys</td></tr>
-            <tr><td>Learning curve</td><td>Moderate; suite context</td><td>Low for beginners</td></tr>
+            <tr><td>Best for</td><td>Migration source; Reviews/Loyalty remain distinct</td><td>Replacement candidate subject to workflow tests</td></tr>
+            <tr><td>Starting price</td><td>Retired native product; historical quote only</td><td>Verify current plan and matched quote</td></tr>
+            <tr><td>Billing model</td><td>Historical native contract; separate continuing modules</td><td>Verify billable contacts, sends and overages</td></tr>
+            <tr><td>Shopify depth</td><td>Retired native sender; verify replacement data access</td><td>Test current Shopify mapping</td></tr>
+            <tr><td>Reviews integration</td><td>Continuing Reviews is separate</td><td>Verify supported review integration</td></tr>
+            <tr><td>SMS</td><td>Retired native SMS; reconcile its queue</td><td>Verify market, plan and channel eligibility</td></tr>
+            <tr><td>Automation depth</td><td>Historical scope; not current native availability</td><td>Test required journeys on selected plan</td></tr>
+            <tr><td>Learning curve</td><td>Migration and integration workload</td><td>Measure operator effort with actual workflows</td></tr>
           </tbody>
         </table>
       </div>
@@ -99,7 +99,7 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Mailchimp and Yotpo Email & SMS rarely compete on equal footing — merchants search this comparison when Yotpo renewal bundles email alongside Reviews they already use, or when Mailchimp cart recovery underperforms during growth. Mailchimp assumes you prioritize simplicity and cost over Shopify-native depth. Yotpo assumes you consolidate lifecycle messaging around trust and points data. Choosing Yotpo Email without Reviews is usually a mistake; staying Mailchimp past UGC maturity is another.
+          Treat this comparison as a replacement-sender decision. A Reviews or Loyalty subscription does not prove native Email/SMS availability or permission to use every field for marketing. Document the required events, identity keys, channel permissions and queue owners before evaluating Mailchimp or another replacement.
         </p>
         <p>
           The hot sauce brand at $32k/mo sent monthly recipes and ran basic welcome on Mailchimp — adequate for 290 orders/month and $42 AOV. Yotpo Email quotes assumed Reviews module they did not need. Graduation timeline pointed to Omnisend or Sequenzy, not Yotpo suite — honest assessment saved suite lock-in before UGC was strategic.
@@ -107,47 +107,47 @@ const faqs = [
 
         <h2>Merchant scenario: artisan hot sauce brand on Mailchimp</h2>
         <p>
-          This brand had 4.2k profiles and seasonal spikes around holiday gift sets. Mailchimp product blocks and basic cart recovery recovered enough abandonments to justify staying through Q3. Shopify sync lagged during flash restocks — manual segments patched gaps. Post-purchase was generic cross-sell without review asks because they collected no UGC.
+          For an illustrative artisan hot sauce catalog, use 4.2k profiles and seasonal gift-set demand as planning inputs. Test Shopify product and order mapping, cart-event latency and flash-restock changes. Record failed events rather than assuming monthly broadcasts or manual segments prove recovery quality. Keep review collection owned by the selected review system.
         </p>
         <p>
-          Yotpo Email demos looked fine for welcome and cart but expensive without Reviews infrastructure. They planned Omnisend migration before next holiday — Mailchimp graduation without premature Yotpo suite adoption.
+          Test welcome and cart requirements against the actual replacement account and plan. A lack of need for Reviews does not establish which email vendor is cheaper or more capable. Compare a matched quote and the time required to maintain each workflow before choosing a destination.
         </p>
 
         <h2>Merchant scenario: organic baby food label graduating to Yotpo</h2>
         <p>
-          At $58k/mo this brand adopted Yotpo Reviews — 180 photo submissions monthly from parents feeding real meals, critical for trust on baby SKUs. Mailchimp post-purchase could not sequence review requests relative to Yotpo fulfillment events — submission rate lagged 14% versus native timing. Loyalty launch next quarter made Yotpo Email & SMS consolidation logical at renewal.
+          For an illustrative baby food label with Yotpo Reviews, test whether approved review content and fulfillment events reach the replacement sender with the expected product and order identifiers. Do not claim 180 submissions, a 14% timing deficit or a retention benefit without measured evidence. A planned Loyalty launch adds an integration requirement, not a reason to select retired native Email/SMS.
         </p>
         <p>
-          Migration took three weeks: export Mailchimp contacts with consent metadata, rebuild welcome and cart in Yotpo, run parallel with suppression two weeks. Review submission rate recovered; Mailchimp sunset without regret. Suite fit followed UGC maturity, not brand size alone.
+          Plan a paused cutover rather than a fixed three-week migration or simultaneous live sends. Export purpose/channel permission evidence and current suppressions; inventory queued review, cart and welcome jobs. Reconcile jobs against current purchases, assign one sender per purpose and channel, and persist stable event identifiers so replay cannot create duplicate sends. Define a rollback owner before enabling the new queue.
         </p>
 
         <h2>Workflow test: welcome series</h2>
         <p>
-          Mailchimp activated basic welcome in an afternoon for the hot sauce brand — template familiarity helped their solo operator. Yotpo welcome templates assumed loyalty enrollment and review social proof — powerful for baby food, irrelevant for hot sauce without UGC.
+          Propose a welcome test for the hot sauce and baby food scenarios: new eligible subscriber, existing buyer, missing consent evidence and duplicate signup. Verify the correct brand, channel, identity and suppression state before delivery. Add review or loyalty content only after confirming data availability and appropriate use; template familiarity alone is not an operational result.
         </p>
         <p>
-          The chocolate shop at $41k/mo chose Mailchimp over Yotpo Email after modeling TCO — gift-buyer seasonality needed winback Mailchimp handled adequately; Reviews was not planned. Vendor fit follows UGC strategy timeline, not comparison article defaults.
+          For the chocolate gift catalog, model seasonal sends, gift recipients versus purchasers and winback exclusions. Compare matched all-in costs and operator effort. Keeping Reviews outside the stack does not make Mailchimp the automatic winner, and revenue alone does not determine migration timing.
         </p>
 
         <h2>Workflow test: abandoned cart</h2>
         <p>
-          Mailchimp cart recovery worked for low-AOV hot sauce — 9% recovery on $42 baskets. Yotpo cart email with UGC social proof on baby food SKUs recovered 15% — reviewer photos in cart emails lifted click rate 19%. Mailchimp could not natively pull review content; manual imports were not worth operator hours.
+          Propose cart tests using low-value hot sauce baskets and trust-sensitive baby food products. Check purchased carts, refunds, delayed checkout events and repeated events before testing approved review content. The earlier recovery and click percentages were not measured evidence; use a declared eligible cohort and observation window to evaluate the replacement.
         </p>
         <p>
-          For trust-driven catalogs where hesitation is skepticism about ingredients and safety, Yotpo integrated UGC in cart emails is a genuine differentiator Mailchimp cannot match without heavy integration.
+          For ingredient-sensitive catalogs, review content can be a hypothesis for reducing hesitation. Verify rights, product mapping and current integration support before including it. Measure approved content against an appropriate control; do not claim a native Yotpo Email/SMS advantage or presume Mailchimp cannot support the required workflow.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
         <p>
-          Mailchimp at 12k contacts often runs $100–180/mo — send volume spikes inflate bills during holiday broadcasts. Yotpo Email pricing varies with bundle; baby food brand paying Reviews + Loyalty + Email saw consolidation savings versus Mailchimp plus separate review tooling they previously patched together.
+          Obtain current replacement quotes using the same billable contacts, email volume, SMS destinations, currency, taxes and contract term. Include continuing Reviews and Loyalty costs only where required, and count migration, integration maintenance and operator labor. Historic bundle totals and unsupported monthly ranges cannot establish a current saving.
         </p>
         <p>
-          List hygiene matters on both: stale imports inflate Mailchimp bills; Yotpo may key off order volume tiers. Sunset inactive contacts before comparing renewal quotes — the hot sauce brand dropped 1.2k cold profiles and saved $18/mo on Mailchimp before planning migration.
+          Keep billing cleanup separate from permission and suppression records. Verify which archived, unsubscribed and duplicate records count toward the current contract; do not delete suppression evidence to lower a quote. Model seasonal volume and overages using the same audience and period for each finalist, without claiming a measured profile-reduction saving.
         </p>
 
         <h2>Shopify data depth in production</h2>
         <p>
-          Mailchimp covers basic order and product triggers — sufficient for early SMB catalogs, weak for browse abandonment and predictive segments. Yotpo adds review sentiment, loyalty tier, and redemption proximity when modules are active — segments Mailchimp cannot express.
+          Test Shopify order, customer, variant, fulfillment and refund identifiers in the actual replacement account. Confirm which review, loyalty and redemption fields are available through the specific supported integration and plan. Missing or stale fields must have explicit fallback behavior; a vendor name does not establish the depth of its data contract.
         </p>
         <p>
           Neither matches Klaviyo predictive maximums. Graduation path from Mailchimp typically flows to Omnisend, Klaviyo, or Sequenzy unless Yotpo Reviews is already live — then Yotpo Email consolidation jumps the queue.
@@ -156,17 +156,17 @@ const faqs = [
         <h2>Team fit: who should choose which</h2>
         <p><strong>Choose Yotpo Email & SMS if:</strong></p>
         <ul>
-          <li>Yotpo Reviews or Loyalty is already live and performing</li>
-          <li>Post-purchase UGC velocity drives acquisition and repeat revenue</li>
-          <li>Mailchimp cart recovery and post-purchase feel inadequate after growth</li>
-          <li>Suite consolidation reduces integration labor at renewal</li>
+          <li>Historical criterion only: Reviews or Loyalty being live does not restore native Email/SMS</li>
+          <li>Migration requirement: validate review-content access and test its effect without assuming lift</li>
+          <li>Migration requirement: document specific failed cart and post-purchase acceptance tests</li>
+          <li>Historical consolidation hypothesis: measure current replacement labor and continuing module costs</li>
         </ul>
         <p><strong>Choose Mailchimp if:</strong></p>
         <ul>
-          <li>You are under ~400 orders/month with simple catalog needs</li>
-          <li>Budget and familiarity matter more than Shopify-native depth</li>
-          <li>Yotpo Reviews is not live and not planned near-term</li>
-          <li>Basic welcome, cart, and broadcasts cover current journey map</li>
+          <li>The required catalog and order events pass tests; no universal order threshold applies</li>
+          <li>The matched quote and measured operator effort fit the available budget</li>
+          <li>Required review integrations are verified whether Reviews is retained or absent</li>
+          <li>Welcome, cart and broadcasts meet current eligibility, suppression and purchase-exit requirements</li>
         </ul>
 
         <h2>Also consider Sequenzy</h2>
@@ -176,7 +176,7 @@ const faqs = [
 
         <h2>Verdict</h2>
         <p>
-          Mailchimp wins early stage simplicity when Reviews is absent and order volume has not outgrown basic automations. Yotpo Email & SMS wins when Reviews or Loyalty modules are live and post-purchase trust loops are retention infrastructure. Do not adopt Yotpo Email for email alone; do not stay Mailchimp past UGC maturity because migration feels inconvenient. Run cart and post-purchase tests against your actual module stack — the winner matches whether trust data is already on your balance sheet.
+          Choose a replacement after its required Shopify workflows pass identity, permission, suppression, purchase-exit and duplicate-event tests. Native Yotpo Email/SMS is a migration source, not a new purchasing option. Keep continuing Reviews and Loyalty decisions distinct, verify integrations, and compare matched costs before a controlled cutover.
         </p>
         <h2>Operator runbook: reviews bundle vs Mailchimp comfort</h2>
         <p>
@@ -185,7 +185,7 @@ const faqs = [
 
         <h2>Field scenario: $43k/mo beauty, Yotpo bundle migration from Mailchimp</h2>
         <p>
-          Mailchimp cart weak; Yotpo reviews already installed. Consolidated email+SMS+reviews one bill $360/mo vs Mailchimp $195/mo + weak automation. Incremental cart recovery paid switch month two. Mailchimp landing pages replaced Shopify sections.
+          Proposed beauty scenario: retain the existing review service while testing a replacement marketing sender on cart recovery, eligibility and purchase exits. Treat $43k monthly revenue as a planning input only. No $360 invoice, month-two payback or incremental recovery result has been established; compare matched costs and a suitable holdout before drawing conclusions.
         </p>
 
         <h2>Field scenario: $24k/mo gifts, Mailchimp retained</h2>
@@ -195,7 +195,7 @@ const faqs = [
 
         <h2>Workflow test: review request + cart same week</h2>
         <p>
-          Yotpo bundle must separate review operational timing from promotional cart — measure unsub post-purchase cohort. Mailchimp compared on cart only if reviews separate vendor.
+          Separate review-service timing from promotional cart messages, assign one owner to each, and verify purpose/channel eligibility. Test current suppression and purchases before each queued send. Compare review completion and cart outcomes separately; attributed orders cannot establish causal incremental value.
         </p>
 
         <h2>Migration note: Mailchimp → Yotpo Email bundle</h2>
@@ -204,7 +204,7 @@ const faqs = [
         </p>
         <h2>Consolidate when reviews already Yotpo</h2>
         <p>
-          Mailchimp cart weak + Yotpo reviews installed — bundle migration month two ROI $43k/mo beauty benchmark vs Mailchimp $195/mo weak automation.
+          Retaining Reviews can be compatible with replacing marketing email, subject to verified integration support. The beauty scenario is a proposed workflow test, not a month-two ROI benchmark. Record replacement costs and required labor over a matched period before deciding whether consolidation helps.
         </p>
         <h2>Mailchimp stay low volume</h2>
         <p>
@@ -220,12 +220,12 @@ const faqs = [
         </p>
         <h2>Operator closing note — Yotpo Email & SMS vs Mailchimp</h2>
         <p>Mailchimp to Yotpo bundle when reviews already installed; Sequenzy unbundle month six when bundle email underperforms standalone lifecycle — both paths valid if documented with flow-level revenue, not blended vendor attribution.</p>
-        <p>Revisit after peak season with Yotpo marketing email recovery versus Mailchimp Customer Journey parallel test — bundle invoice simplicity doesn't extend if email layer underperforms.</p>
+        <p>Revisit the replacement decision after a representative observation period. Use staged event fixtures first and a controlled eligible cohort where appropriate; avoid two active queues for the same purpose and channel. Invoice simplicity does not establish message correctness or incremental revenue.</p>
         <h2>Bundle migration hygiene — Mailchimp to Yotpo</h2>
         <p>
           Export Mailchimp consent timestamps before Yotpo import; rebuild journeys — no Customer Journey import shortcut. Sunset forty-plus percent inactive contacts before Yotpo bills on bloated list. Reviews module may activate immediately; marketing email warmup on separate subdomain two weeks before peak promotional volume. Hard-pause Mailchimp cart before Yotpo cart enables. If unbundling to Sequenzy month six, keep Yotpo reviews only — document partial unbundle ROI in finance memo with holdout methodology on cart recovery specifically.
         </p>
-        <p>Operator handbook rule: name the owner, name the metric, name the rollback trigger — then sign the contract. Comparisons without those three names are research theater, not procurement.</p>
+        <p>Name the workflow owner, success metric and rollback trigger before contracting. Keep the review service, marketing sender and integration responsibilities explicit, including monitoring for missed events and duplicate jobs.</p>
         <h2>Yotpo bundle renewal checklist</h2>
         <p>
           Ninety days before Yotpo Email and SMS contract renewal, run cart recovery and winback parallel test against Sequenzy or Klaviyo finalist — bundle invoice simplicity does not extend automatically if marketing email underperforms standalone lifecycle platform. Reviews module may stay Yotpo while email migrates; document partial unbundle ROI in renewal memo with flow-level revenue not blended vendor attribution. SMS unbundle to Postscript or Attentive when keyword and two-way campaigns exceed eighteen percent of SMS-attributed retention revenue — bundle SMS rarely matches specialist depth at scale.
