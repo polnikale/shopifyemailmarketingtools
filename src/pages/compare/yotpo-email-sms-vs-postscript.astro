@@ -8,24 +8,24 @@ import { siteFromHost } from '../../content';
 const site = siteFromHost();
 const path = '/compare/yotpo-email-sms-vs-postscript';
 const title = 'Yotpo Email & SMS vs Postscript for Shopify: 2026 Comparison';
-const desc = 'Yotpo Email & SMS vs Postscript for Shopify — suite email plus SMS vs SMS-first specialization, reviews integration, and lean DTC stack pairing.';
+const desc = 'Yotpo Email & SMS vs Postscript for Shopify — migration from retired native Yotpo Email/SMS, SMS workflow tests, reviews coordination, and matched costs.';
 
 const faqs = [
   {
     question: 'Is Yotpo Email & SMS or Postscript better for Shopify SMS?',
-    answer: 'Postscript wins for SMS-first DTC programs — keyword opt-in, two-way replies, cart triggers, and TCPA tooling tuned for independent brands. Yotpo Email & SMS wins when you already run Yotpo Reviews or Loyalty and want email and SMS unified with post-purchase UGC and points data. Many merchants pair Postscript SMS with a dedicated email platform rather than forcing Yotpo when SMS is 40%+ of retention revenue.',
+    answer: 'Yotpo retired native Email/SMS at the end of 2025; this is a migration comparison, not a current two-vendor purchase contest. Reviews and Loyalty are distinct continuing products. Evaluate a replacement SMS sender against your actual keyword capture, reply handling, recovery and suppression requirements, with an explicit email owner. A revenue-share threshold cannot establish fit or lawful eligibility.',
   },
   {
     question: 'Can Postscript replace Yotpo Email & SMS entirely?',
-    answer: 'Postscript replaces Yotpo SMS for text programs but does not replace Yotpo email depth or native review-request sequencing. Stores on Yotpo Reviews often keep Yotpo Email for post-purchase UGC and add Postscript when SMS sophistication exceeds Yotpo text features. Replacing both with Postscript alone leaves email and review loops underserved unless another email owner exists.',
+    answer: 'Inventory email campaigns, recovery, review requests and text conversations separately before replacing a sender. Do not assume one destination covers every job. Confirm current Postscript product scope and integration availability for your account, and assign each email and SMS trigger to one owner. Continuing Yotpo Reviews or Loyalty does not imply native Yotpo Email/SMS remains available.',
   },
   {
     question: 'How does Yotpo vs Postscript pricing compare for SMS-heavy stores?',
-    answer: 'Postscript uses plan plus per-message usage — costs spike during drops but stay transparent for moderate volume. Yotpo SMS pricing ties to broader Yotpo contract — bundle economics improve when Reviews and Loyalty are already line items. Model BFCM SMS volume on both; a 45k-subscriber flash sale can swing total cost of ownership.',
+    answer: 'Compare a current destination quote with the actual historical Yotpo bill and migration obligations. Match eligible recipients, countries, message segments, carrier fees, minimums, credits, support, integration work and the separate email service. Include peak and ordinary periods plus one-time reconciliation labor. Neither a bundle discount nor a per-message label proves a lower all-in cost.',
   },
   {
     question: 'Which handles two-way SMS and conversational commerce better?',
-    answer: 'Postscript treats two-way SMS as core — sizing questions, shade matching, and VIP reply routing are daily workflows for beauty and apparel DTC. Yotpo SMS supports broadcasts and basic journeys but conversational depth and Shopify-native polish favor Postscript for text-primary operators.',
+    answer: 'Use proposed test conversations for sizing, shade matching and subscription questions. Check routing, identity matching, opt-out handling, response ownership, availability and audit history in the destination account. Measure staff effort and resolution quality rather than asserting a universal winner. Retired Yotpo SMS is a historical workflow to inventory, not an alternative to activate.',
   },
   {
     question: 'Should I also consider Sequenzy with Yotpo or Postscript?',
@@ -33,15 +33,15 @@ const faqs = [
   },
   {
     question: 'Which integrates better with Yotpo Reviews for post-purchase?',
-    answer: 'Yotpo Email & SMS natively — review requests, photo prompts, and reviewer segmentation share one customer graph. Postscript can follow review collection with SMS nudges but requires coordination to avoid duplicate post-purchase touches across email and text. Document trigger ownership explicitly on hybrid stacks.',
+    answer: 'Keep Yotpo Reviews distinct from retired native Email/SMS. Confirm whether the destination integration exposes the required review events, identifiers and permissions on your plan. Test collection after delivery, a late event, a refund and an opt-out. Assign one request owner and reconcile pending requests so email and text do not independently ask the same customer.',
   },
   {
     question: 'Does Yotpo SMS depth trail Postscript meaningfully?',
-    answer: 'Yes for SMS-primary programs. Postscript leads on keyword campaigns, quiet hours, compliance guardrails, and two-way workflows tuned for Shopify DTC. Yotpo SMS is adequate for loyalty earn reminders and cart recovery when suite consolidation matters more than text specialization.',
+    answer: 'Historical feature comparisons do not establish current purchasing guidance after the native Yotpo Email/SMS sunset. Test the destination against documented requirements for keywords, replies, scheduling and recovery. Verify recipient-local scheduling and applicable channel rules; a vendor setting is not proof that a message is permitted. Continuing Reviews and Loyalty should be evaluated separately.',
   },
   {
     question: 'What workflow test should decide the winner?',
-    answer: 'Run keyword opt-in from Shopify popup, cart abandonment SMS with quiet hours, flash broadcast to 30k+ opted-in subs, and post-purchase review request coordination. If SMS is 35%+ of retention revenue and Yotpo Reviews is not live, lean Postscript plus dedicated email. If Reviews and Loyalty are live and SMS is supporting actor, lean Yotpo suite.',
+    answer: 'Propose a controlled keyword-capture, cart-recovery and broadcast rehearsal with test identities. Check purpose-specific email and SMS permission independently, current opt-outs and purchases at dispatch, timezone handling and reply ownership. Pause old queues before enabling new ones, reconcile pending work and deduplicate replays by stable event and recipient keys. Evaluate matched costs and operational reliability without a retention-revenue cutoff.',
   },
 ];
 ---
@@ -61,7 +61,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Yotpo Email & SMS vs Postscript for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          Suite consolidation versus SMS specialization. Yotpo Email & SMS bundles lifecycle email and text with reviews and loyalty context when those modules are live. Postscript is built for Shopify DTC operators who treat SMS as a primary revenue channel — keywords, two-way replies, and flash broadcasts without suite overhead. We evaluated both through a $92k/mo probiotic supplement brand where SMS drives 38% of retention revenue, a $61k/mo skincare label on Yotpo Reviews debating whether Postscript SMS beats Yotpo text, and a $44k/mo fitness apparel shop that overpaid for Yotpo SMS features it never activated.
+          Yotpo retired native Email/SMS at the end of 2025, while Reviews and Loyalty continue separately. Use this comparison to inventory a former sender and evaluate a replacement SMS workflow. The supplement, skincare and fitness scenarios below are proposed tests, not observed merchant accounts or measured outcomes. Confirm current destination capabilities and account access before committing to a migration.
         </p>
       </header>
 
@@ -84,14 +84,14 @@ const faqs = [
             <tr><th>Dimension</th><th>Yotpo Email & SMS</th><th>Postscript</th></tr>
           </thead>
           <tbody>
-            <tr><td>Best for</td><td>Reviews/loyalty suite merchants</td><td>Shopify DTC SMS specialization</td></tr>
-            <tr><td>Starting price</td><td>Bundle-dependent pricing</td><td>Usage-based plans</td></tr>
-            <tr><td>Billing model</td><td>Yotpo contract tiers</td><td>Plan + per-message</td></tr>
-            <tr><td>Email depth</td><td>Full lifecycle + UGC</td><td>Not primary — SMS-first</td></tr>
-            <tr><td>Two-way SMS</td><td>Basic journeys</td><td>Core daily workflow</td></tr>
-            <tr><td>Reviews integration</td><td>Native</td><td>Via coordination</td></tr>
-            <tr><td>Keyword opt-in</td><td>Supported</td><td>Core strength</td></tr>
-            <tr><td>Typical stack role</td><td>Suite email + SMS</td><td>SMS owner; email elsewhere</td></tr>
+            <tr><td>Best for</td><td>Retired native sender: migration inventory</td><td>Destination SMS workflow evaluation</td></tr>
+            <tr><td>Starting price</td><td>Historical invoices only</td><td>Verify current quote and availability</td></tr>
+            <tr><td>Billing model</td><td>Historical contract obligations</td><td>Match plan, usage and carrier charges</td></tr>
+            <tr><td>Email depth</td><td>Inventory former email triggers</td><td>Verify current email scope separately</td></tr>
+            <tr><td>Two-way SMS</td><td>Inventory former reply handling</td><td>Test reply routing and staffing</td></tr>
+            <tr><td>Reviews integration</td><td>Continuing Reviews is distinct</td><td>Verify destination review-event path</td></tr>
+            <tr><td>Keyword opt-in</td><td>Historical capture records</td><td>Test permission and identity mapping</td></tr>
+            <tr><td>Typical stack role</td><td>Migration source</td><td>Assign each destination sender explicitly</td></tr>
           </tbody>
         </table>
       </div>
@@ -99,73 +99,73 @@ const faqs = [
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why this comparison matters for Shopify merchants</h2>
         <p>
-          Merchants search Yotpo vs Postscript when SMS revenue justifies a specialized tool — or when Yotpo renewal bundles text with reviews and loyalty they already pay for. Yotpo Email & SMS is not Postscript with reviews bolted on; Postscript is not a full email platform. The decision is whether suite SMS adequacy beats text-native depth, often while a separate email owner handles lifecycle beyond cart and broadcast.
+          The decision now concerns migration scope and sender ownership. Inventory historical Yotpo campaigns, email and SMS journeys, review requests, reply handling and queued messages. Continuing Reviews or Loyalty does not make retired native Email/SMS a current suite option. Document what a destination must do and which service will own email.
         </p>
         <p>
-          The probiotic brand treated SMS as 38% of retention revenue — influencer keyword codes, replenishment nudges, and two-way dosing questions. Postscript keyword campaigns and reply routing justified SMS specialization. Yotpo demos showed unified dashboards; text workflows felt secondary to review and loyalty cross-sells they did not need because Reviews lived in another tool entirely.
+          For a proposed probiotic brand scenario, separate replenishment promotion, subscription service messages and customer replies. Product ownership or an influencer keyword does not establish permission for every channel or purpose. Check the actual capture record, identity mapping and current suppression before a text can enter the dispatch queue.
         </p>
 
         <h2>Merchant scenario: probiotic supplement brand on Postscript</h2>
         <p>
-          At $92k/mo this brand had 41k SMS subscribers and 28k email profiles on Klaviyo — deliberate best-of-breed split. Postscript keyword "GUT" from TikTok traffic converted at 9% opt-in on mobile. Two-way replies handled subscription timing questions without ticket volume spiking. Yotpo Email & SMS would have consolidated vendors but not improved SMS outcomes; Klaviyo owned email segmentation Postscript does not attempt.
+          For a proposed $92k monthly supplement store with 41k SMS records and 28k email profiles, treat these figures as planning inputs rather than verified results. Test a keyword such as GUT against mobile capture records, duplicate numbers, existing subscribers and unsubscribed customers. Verify reply routing for subscription questions while a separately assigned email sender owns lifecycle email.
         </p>
         <p>
-          They modeled Yotpo suite pricing including Reviews they did not use — TCO favored Postscript plus Klaviyo until UGC became strategic. SMS specialization won because text was the binding constraint, not post-purchase review velocity.
+          Compare destination SMS plus the chosen email service against matched historical spend. Include unused minimums, carrier charges, support, integration maintenance and migration labor. Reviews spending belongs in the comparison only where the same review service is required in both options; do not count an unused bundle as an automatic saving.
         </p>
 
         <h2>Merchant scenario: skincare label on Yotpo Reviews evaluating SMS split</h2>
         <p>
-          This brand at $61k/mo ran Yotpo Reviews and Email with moderate SMS through Yotpo bundle. Post-purchase review requests and loyalty earn emails shared suppression natively — non-negotiable for their UGC flywheel. Postscript tests on flash drops showed 12% higher click-through on keyword segments and faster two-way shade-matching replies.
+          For a proposed $61k monthly skincare store keeping Yotpo Reviews, inventory historical review and loyalty triggers before selecting a new SMS sender. Test shade-matching replies and drop announcements with seeded identities. No click-through uplift, shared suppression behavior or native integration is established by this scenario.
         </p>
         <p>
-          They moved flash SMS to Postscript while Yotpo Email owned post-purchase and loyalty — documented quiet hours and suppression so review request email never collided with drop broadcast texts within six hours. Hybrid stack with explicit trigger ownership beat forcing all SMS through Yotpo when text sophistication mattered only for drops.
+          Keep review collection and promotion as separately owned workflows. Define the purpose, permitted channel, timing policy and current suppression for each. Pause legacy queues, reconcile already sent and pending requests, then enable the destination once stable event and recipient keys prevent a replay from generating duplicate contact. A fixed six-hour gap is not a substitute for eligibility or deduplication.
         </p>
 
         <h2>Workflow test: keyword opt-in from Shopify popup</h2>
         <p>
-          Postscript connected popup submission to double opt-in keyword flow in under an hour — compliant language, quiet hours, segment tagging by collection interest. The probiotic brand A/B tested "TEXT GUT" vs "TEXT VIP" and saw 9% opt-in on mobile traffic. Yotpo keyword flows existed but configuration felt secondary to loyalty modules in admin hierarchy.
+          Propose a keyword-capture test from the actual Shopify popup. Retain the disclosure version, timestamp, destination number, purpose and channel choice; test confirmation where required, an invalid number and an opt-out before the welcome message dispatches. Verify current destination support and regional rules rather than reporting an observed setup time or conversion rate.
         </p>
         <p>
-          The fitness apparel shop signed Yotpo Email & SMS during suite upsell — three months later advanced SMS experiments sat unconfigured while they sent basic broadcasts Postscript would have handled in days. Paying for text in a suite without activating text workflows is a common renewal trap.
+          For a fitness store with unconfigured historical journeys, record which workflows were actually used and which were merely included in a contract. Test one configured destination journey before expanding scope. Compare operator effort, error recovery and ownership; a suite label or promised speed does not establish a better result.
         </p>
 
         <h2>Workflow test: flash sale broadcast at scale</h2>
         <p>
-          Postscript broadcast to 38k opted-in subscribers for a six-hour probiotic restock — quiet hours respected, real-time opt-out processing, segment by last purchase within 90 days. Message fees: $2,400; attributed SMS revenue: $36k. Transparent per-message economics matched finance attribution models.
+          Propose a restock rehearsal using a representative eligible audience and test identities before any live broadcast. Check timezone boundaries, current opt-outs, recent purchases, stock changes and cancellation of delayed messages. Estimate message segments and country-specific charges from a current quote; no $2,400 fee or $36k revenue result has been observed here.
         </p>
         <p>
-          Yotpo SMS broadcast on the skincare brand's smaller drop worked adequately — loyalty earn messaging in the same send lifted conversion on repurchase SKUs. For pure urgency drops without loyalty context, Postscript segmentation and send infrastructure felt sharper.
+          If loyalty context matters, verify event availability, customer matching and freshness in the destination account. Compare a loyalty-aware message with a baseline using a suitable holdout only after eligibility checks. Vendor-attributed sales describe an attribution model, not causal lift from the message.
         </p>
 
         <h2>Pricing reality at growing list sizes</h2>
         <p>
-          Postscript costs scale with send volume — predictable for moderate cadence, spiky during influencer spikes. Yotpo SMS pricing varies with bundle; skincare brand paying Reviews + Loyalty + Email + SMS saw per-channel economics improve versus four point solutions only when all modules were active.
+          Model ordinary and peak-period SMS traffic with the same recipients, countries, message lengths and cadence. Include subscription fees, carrier charges, credits, minimums, email, required review or loyalty services and support. Use current destination terms and historical Yotpo invoices; retired native Yotpo pricing is not a current purchasable alternative.
         </p>
         <p>
-          Model BFCM SMS volume explicitly. The fitness apparel shop's Yotpo contract included SMS credits they never consumed — wasted line item versus Postscript pay-for-what-you-send during three annual drops.
+          List remaining contract obligations and unused credits explicitly. A hypothetical fitness shop with three annual drops may value different billing terms from a frequent sender, but unused credits alone do not prove another supplier is cheaper. Include migration, staffing and duplicate-send prevention in the cost model.
         </p>
 
         <h2>Shopify data depth in production</h2>
         <p>
-          Yotpo adds review and loyalty context to email and SMS when modules are active — reviewer vs non-reviewer segments, points-to-next-tier. Postscript segments by purchase behavior, keyword source, and conversational tags — richer for text-primary programs, thinner for UGC-native post-purchase unless coordinated with Yotpo Email.
+          List each required Shopify event and field: customer ID, order ID, product variant, purchase time, cancellation and channel eligibility. Review and loyalty events require their own verified integration path, identity mapping and availability check. Do not infer a destination feature or integration from historical suite descriptions.
         </p>
         <p>
-          Best-of-breed splits work when documented. Worst case: duplicate post-purchase review ask via Yotpo email and Postscript SMS within the same hour — support inbox chaos the skincare brand avoided with explicit suppression rules.
+          Test late, duplicated and out-of-order events alongside an opt-out and purchase arriving after scheduling. Assign one sender per trigger and purpose, check current state at dispatch, and keep an audit trail of skipped messages. A shared segment label alone does not prevent duplicate review asks or recovery after purchase.
         </p>
 
         <h2>Team fit: who should choose which</h2>
-        <p><strong>Choose Yotpo Email & SMS if:</strong></p>
+        <p><strong>Inventory historical Yotpo Email & SMS when:</strong></p>
         <ul>
-          <li>Yotpo Reviews or Loyalty is already live and SMS is supporting actor</li>
-          <li>Post-purchase UGC and loyalty earn should inform text and email together</li>
-          <li>Vendor consolidation beats SMS specialization for your team size</li>
-          <li>Text volume is moderate — cart, loyalty reminders, occasional broadcasts</li>
+          <li>Reviews or Loyalty continues, but native Email/SMS requires a separate migration plan</li>
+          <li>Review requests, points events and promotional messages need distinct purpose and sender ownership</li>
+          <li>Historical exports and pending queues need reconciliation with a verified destination</li>
+          <li>Cart, loyalty and broadcast triggers each need current dispatch eligibility checks</li>
         </ul>
         <p><strong>Choose Postscript if:</strong></p>
         <ul>
-          <li>SMS drives 30%+ of retention revenue with keyword and two-way workflows</li>
-          <li>You need DTC-native TCPA guardrails without suite overhead</li>
-          <li>Flash broadcasts and conversational commerce are daily operations</li>
+          <li>Your documented SMS requirements include keyword capture and reply handling</li>
+          <li>You can verify regional scheduling, permission records and opt-out handling in your account</li>
+          <li>Your team can own broadcast cancellations and customer reply routing</li>
           <li>Email lives elsewhere — Klaviyo, Omnisend, or Sequenzy — by design</li>
         </ul>
 
@@ -176,25 +176,25 @@ const faqs = [
 
         <h2>Verdict</h2>
         <p>
-          Yotpo Email & SMS wins when Reviews or Loyalty modules are live and SMS should share suppression and context with email trust loops. Postscript wins when SMS is a primary channel with keyword, two-way, and flash broadcast sophistication suite text does not match. Many scaled merchants run hybrid — Yotpo Email for UGC post-purchase, Postscript for text revenue — with documented trigger ownership. Run keyword opt-in and flash broadcast tests at your actual send volume; the winner matches where SMS sits in your retention P&L.
+          Treat retired native Yotpo Email/SMS as the migration source. Evaluate the destination against tested SMS requirements and an explicitly assigned email owner. Keep continuing Reviews and Loyalty separate, verify integrations, and reconcile pending queues before cutover. A vendor win cannot be inferred from revenue share or suite membership.
         </p>
       
         <h2>Operator handbook: running the Yotpo Email & SMS vs Postscript decision</h2>
         <p>
-          Treat this comparison as a workflow audition, not a feature spreadsheet. Assign one owner, pick one real customer scenario from your Shopify store — welcome from a popup, cart with two SKUs, post-purchase for a consumable, winback at 120 days — and rebuild it in both tools on paper before you pay for migration labor. Document trigger, audience, suppression, offer policy, product fields, and the metric you will review next Monday. If either platform needs a CSV export or a Zapier patch to complete the scenario, that friction will repeat every week.
+          Treat this as a proposed migration rehearsal. Assign an owner and model a welcome capture, a two-SKU cart and a consumable purchase. Document identifiers, event freshness, purpose and channel permission, purchase exits and the sender responsible for each dispatch. Verify integration availability in the destination account before migrating records.
         </p>
         <p>
-          Pricing math belongs in the same worksheet. Model contacts, sends, SMS volume, and profile growth at six and twelve months — not today's list size. Yotpo Email & SMS and Postscript often look close on entry tiers and diverge once automations multiply or Black Friday volume spikes. Include operator time: a cheaper tool that requires three hours of list hygiene per campaign loses to a slightly pricier tool your team can edit safely during a sale window.
+          Model ordinary and peak periods with matched eligible profiles, message segments, recipient countries and volumes. Include minimums, carrier fees, email, required integrations, support, operator time and one-time migration work. Use a current destination quote and historical Yotpo invoices without implying retired Email/SMS can be renewed as a new option.
         </p>
         <p>
-          Stack boundaries matter as much as the winner. Capture tools, SMS specialists, reviews, and loyalty modules should have explicit handoffs and shared suppression rules. The comparison winner should become the lifecycle source of truth for consent state and send history — not another silo that duplicates welcome or cart messages because two apps both think they own recovery.
+          Assign an authoritative source for permission and purchase state and one sender per purpose and trigger. Pause legacy schedules, export sent and pending ledgers, reconcile them against current purchases and opt-outs, and then activate destination queues. Preserve stable event and recipient deduplication keys across replay and rollback; do not run both recovery senders in parallel.
         </p>
         <h2>Monday metrics after you choose</h2>
         <p>
-          Track revenue per recipient on lifecycle flows, margin after discounts, repeat purchase within 60 days, unsubscribe and spam complaint rate, and deliverability placement on Gmail and Yahoo. Compare flow-attributed revenue week over week; if Yotpo Email & SMS or Postscript cannot attribute at the flow level, downgrade its role in executive reporting. Incremental lift beats vanity attribution — hold out a small segment when testing a new cart or winback branch.
+          Track eligible recipients, sends, opt-outs, complaints, reply workload, margin after discounts and duplicate or skipped messages. Keep attribution windows consistent and distinguish attributed sales from incremental profit. A suitably designed holdout can estimate causal lift; week-over-week attributed revenue alone cannot.
         </p>
         <p>
-          Revisit the decision quarterly. Catalog complexity, order volume, and team skill change faster than vendor roadmaps. A platform that wins at 400 orders per month may lose at 4,000 if segmentation and collision control lag. Keep a one-page migration rollback plan until the new tool survives a peak season without duplicate sends or list burnout.
+          Revisit the decision when catalog, order patterns or staffing changes. Keep a rollback ledger recording what was already sent and what remains eligible. A rollback must disable destination dispatch before any reconciled legacy work is restored; it must not replay completed messages or reactivate retired Yotpo services.
         </p>
 
       </article>
