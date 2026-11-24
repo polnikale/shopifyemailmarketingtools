@@ -32,10 +32,10 @@ const comparisonApps = [
       <p class="editorial-kicker mt-6">Holiday gifting · SOP 11</p>
       <h1 class="hero-title mt-5 max-w-5xl">Best Shopify email marketing tools for holiday gifting campaigns</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Holiday gifting email is carrier deadline operations with a subject line — not a November discount blast repurposed with snowflake GIFs. Gift buyers need arrival certainty, separate ship-to handling, and extended return windows spelled out before cutoff panic. Self-purchasers on replenishment timers need exclusion from "order by Friday for Christmas" urgency they do not need. Ops that merges both cohorts trains everyone to ignore deadline emails the same way pick floor ignores unprioritized rush orders.
+        Holiday gifting email is carrier deadline operations with a subject line — not a November discount blast repurposed with snowflake GIFs. Gift buyers need current arrival estimates with clear limits, separate ship-to handling, and extended return windows spelled out before cutoff panic. Self-purchasers on replenishment timers need exclusion from "order by Friday for Christmas" urgency they do not need. Ops that merges both cohorts trains everyone to ignore deadline emails the same way pick floor ignores unprioritized rush orders.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        This runbook ranks Shopify email marketing tools for {uc.job}. We evaluated gift property branching, market-specific carrier cutoffs, gift card pivot logic, and collision with <a class="link" href="/use-cases/black-friday">BFCM</a> — the Q4 sequence ops should document before October pick ramps.
+        This runbook ranks Shopify email marketing tools for {uc.job}. Evaluate gift property branching, market-specific carrier cutoffs, gift card pivot logic, and collision with <a class="link" href="/use-cases/black-friday">BFCM</a> — a proposed Q4 assessment, not a documented platform test; record the sequence before October pick ramps.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Full app rankings</a>
@@ -63,10 +63,10 @@ const comparisonApps = [
         <strong>Scenario A — Home goods, gift-heavy Q4, two warehouses.</strong> Sequenzy gift guide series started T-28 days domestic. Gift property at checkout branched post-purchase: gift buyers got packaging and ship-to messaging; self-purchasers got standard education. Carrier cutoff table updated daily final week — dynamic copy in email, not manual resend. Post-cutoff pivot to gift card creative converted 6.8% of engaged non-buyers.
       </p>
       <p>
-        <strong>Scenario B — Jewelry DTC, long consideration gifts.</strong> Klaviyo segmented gift guide engagers separately from self-purchase VIPs. Deadline emails emphasized delivery certainty and gift packaging — discount minimal. Appointment CTA for custom pieces. Extended return window in email body reduced post-holiday support tickets 19%.
+        <strong>Scenario B — Jewelry DTC, long consideration gifts.</strong> Illustrative plan: segment gift guide engagers separately from self-purchase VIPs. Use dated shipping estimates with service and market limits, explain gift packaging and test an appointment CTA for custom pieces. State the approved return window; no reduction in support tickets is documented.
       </p>
       <p>
-        <strong>Scenario C — Food gift bundles, cold-chain cutoff.</strong> Omnisend market-specific: East Coast cutoff 3 days earlier than West for ground shipping. Ice-pack SKUs suppressed from gift guide after perishable cutoff. BFCM purchasers suppressed from duplicate December gift discount — collision matrix documented. Gift card email final 48 hours highest revenue-per-send of Q4.
+        <strong>Scenario C — Food gift bundles, cold-chain cutoff.</strong> Illustrative plan: set market-specific cutoffs from the actual fulfillment origin, carrier, service and current capacity, rather than assume one coast is always earlier. Test suppression of ice-pack SKUs after perishable cutoff and recent BFCM purchasers from duplicate discounts. Compare the final 48-hour gift card branch using matched eligible cohorts; no Q4 revenue ranking is documented.
       </p>
       <p>
         Build carrier cutoff calendar in ops wiki: market, carrier, service level, last ship date, email send date. Update when 3PL changes cutoff policy — same change control as pick-line holiday staffing plan.
@@ -125,7 +125,7 @@ const comparisonApps = [
 
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Klaviyo gift order properties and Shopify Markets segmentation scale holiday gifting across regions and carrier matrices.',
-      'Dynamic content blocks pull cutoff dates from custom properties — ops updates property, emails reflect without template rebuild.',
+      'Verify how custom cutoff properties populate content at render time. Updating a property cannot revise an already delivered email; cancel stale queued jobs and test the current value before dispatch.',
       'Flow analytics separate gift versus self-purchase revenue — informs next year cutoff calendar planning.',
       'Complexity requires dedicated ops attention during Q4 — not set-and-forget.',
     ]} />
@@ -155,7 +155,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Q4 calendar</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Gift email sequence timeline</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        T-28: gift guide inspiration, bundles, price tiers. T-14: curated picks by recipient type. T-7: first deadline urgency with carrier names. T-3: final ground shipping. T-1: express and gift card. Post-cutoff: digital only. Parallel: suppress BFCM recent buyers from gift discount stack. Log send dates in ops calendar adjacent to warehouse holiday staffing.
+        Illustrative schedule, relative to an ops-approved destination and service cutoff rather than a universal holiday deadline: T-28: gift guide inspiration, bundles, price tiers. T-14: curated picks by recipient type. T-7: first deadline urgency with carrier names. T-3: final ground shipping. T-1: express and gift card. Post-cutoff: digital only. Parallel: suppress BFCM recent buyers from gift discount stack. Log send dates in ops calendar adjacent to warehouse holiday staffing.
       </p>
     </div>
   </section>
@@ -165,7 +165,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Gift card pivot</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">After physical cutoff</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Dedicated template: instant delivery, large CTA, no product grid. Separate analytics flow. Often highest December ROI per send. Suppress physical product urgency — clicking through to OOS or unshippable PDP destroys trust final week.
+        Dedicated template: state verified digital fulfillment timing, use a large CTA and omit the physical product grid. Keep a separate analytics flow. Attributed revenue per send is not incremental ROI: use randomized eligible holdouts with uncertainty and matched all-in platform, messaging, integration, labor and fulfillment costs; avoid counting discounts twice when using net sales. Suppress physical product urgency — clicking through to OOS or unshippable PDP destroys trust final week.
       </p>
     </div>
   </section>
@@ -173,8 +173,8 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-slate-950">Post-holiday gift buyer winback</h2>
-      <p>Gift purchasers are separate cohort in January — self-purchase angle for gifters, standard product winback for recipients who experienced product. Order gift property detection required. See <a class="link" href="/use-cases/winback">winback runbook</a> gift buyer section. Do not blast gift buyers with same creative as lapsed self-purchasers.</p>
-      <p>Returns surge post-holiday — gift return policy clarity in deadline emails reduces warehouse returns line load. Track gift purchase return rate separately from self-purchase in <a class="link" href="/use-cases/analytics">analytics</a>.</p>
+      <p>Gift purchasers and recipients are separate cohorts. A buyer-supplied recipient address does not authorize marketing to the recipient. Use a self-purchase angle only for eligible gifters and recipient winback only where independent purpose-specific channel permission exists; recheck current withdrawal, suppression and purchase state at dispatch. Order gift properties describe the order, not consent. See <a class="link" href="/use-cases/winback">winback runbook</a> gift buyer section. Do not blast gift buyers with same creative as lapsed self-purchasers.</p>
+      <p>Explain the approved gift return policy in deadline emails and measure support and returns outcomes rather than assume a reduction. Track gift purchase return rate separately from self-purchase in <a class="link" href="/use-cases/analytics">analytics</a>.</p>
     </div>
   </section>
 
@@ -183,7 +183,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Warehouse coordination</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Gift email must match pick capacity</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Marketing promises "order by midnight for Christmas delivery" while pick floor is at 140% capacity — you generate refunds, not revenue. Sync gift deadline emails with warehouse daily capacity plan. If 3PL imposes order cap, throttle gift urgency segment size or shift to gift card earlier. AfterShip or native Shopify fulfillment queue depth is a legitimate input to email send volume final week.
+        Marketing promises "order by midnight for Christmas delivery" while pick floor is at 140% capacity — you generate refunds, not revenue. Sync gift deadline emails with warehouse daily capacity plan. If 3PL imposes order cap, throttle gift urgency segment size or shift to gift card earlier. Use verified fulfillment capacity data as an input; do not assume an email integration exposes live warehouse queue depth. Assign one sender and queue owner, cancel stale deadline jobs after capacity changes, and deduplicate replayed order or carrier events.
       </p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
         Gift bundle SKUs with component OOS: suppress bundle from gift guide dynamic blocks same as cart recovery inventory check. Recommending unavailable gift set Christmas Eve is worse than no email.
