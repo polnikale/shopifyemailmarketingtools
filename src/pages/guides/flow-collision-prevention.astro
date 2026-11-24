@@ -24,7 +24,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
       <p class="editorial-kicker mt-6">Flow collision prevention</p>
       <h1 class="hero-title mt-5 max-w-5xl">Stop Shopify email flows from stacking three discounts on one customer</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Flow collision is the silent margin killer — welcome 15%, cart 10%, browse 20% within 72 hours because each automation was built in isolation. Nobody documented priority. Support tickets ask which code works. VIP customers feel spammed. This playbook defines the priority matrix, suppression tags, staff testing protocol, SMS coordination, and BFCM peak rules that keep Shopify lifecycle programs from eating their own revenue.
+        Flow collision is the silent margin killer — welcome 15%, cart 10%, browse 20% within a short period because each automation was built in isolation. Nobody documented priority. Support tickets ask which code works. VIP customers feel spammed. This playbook defines the priority matrix, suppression tags, staff testing protocol, SMS coordination, and BFCM peak rules that keep Shopify lifecycle programs from eating their own revenue.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Sequenzy playbooks encode collision defaults in cart and welcome templates. Klaviyo needs explicit exclusion segments plus flow priority. Omnisend needs manual tags at SMB scale. Platform differs; discipline is universal.
@@ -41,7 +41,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
     <TldrBox
       title="Priority matrix summary"
       picks={[
-        { label: 'Highest', tool: 'Post-purchase transactional', reason: 'Order education — never blocked by promotional suppression except unsubscribed.' },
+        { label: 'Highest', tool: 'Post-purchase transactional', reason: 'Classify service and promotional purposes separately; marketing withdrawal does not alone determine service eligibility.' },
         { label: 'High', tool: 'Cart recovery', reason: 'Suppresses welcome promo and browse discount while active.' },
         { label: 'Medium', tool: 'Browse abandonment', reason: 'Suppresses welcome promo; yields to cart.' },
         { label: 'Lower', tool: 'Welcome promotional', reason: 'Delayed discount; suppressed when cart or browse intent active.' },
@@ -51,20 +51,15 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
 
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-slate-950">Three collision incidents — fixes applied</h2>
-      <p>
-        <strong>Incident A — Candle brand, new subscriber cart within 2 hours.</strong> Welcome email 2 (10% off) and cart email 1 (10% off) same afternoon. Customer used cart code; welcome code still active — confusion. Fix: welcome promotional branch excludes "in-cart-flow" tag; cart enrollment sets tag immediately. Staff test monthly.
-      </p>
-      <p>
-        <strong>Incident B — Supplement subscription, winback plus replenishment.</strong> Lapsed tag misfired on active subscriber with skipped box. Winback 20% sent day before replenishment reminder. Fix: winback excludes active-subscriber and replenishment-enrolled segments. Recharge sync audit weekly.
-      </p>
-      <p>
-        <strong>Incident C — BFCM week, lifecycle plus sitewide.</strong> Cart recovery 10% code active during 30% sitewide — customers stacked codes in checkout until Shopify combined discount rules broke. Fix: BFCM calendar rule pauses lifecycle discount branches Nov 15–Dec 2; cart sends reminder-only with sitewide link.
-      </p>
+      <p><strong>Incident A — Illustrative candle-store test.</strong> Trigger welcome and cart offers close together and inspect code validity as well as queued jobs. Apply the documented cart-over-welcome priority, cancel conflicting jobs and recheck current eligibility at dispatch. A tag set at enrollment alone does not handle concurrent events, stale queues or retries. Record the test result rather than claiming an observed customer incident.</p>
+      <p><strong>Incident B — Illustrative subscription test.</strong> Simulate an active subscriber skipping a box while winback and replenishment conditions overlap. Reconcile current subscription, purchase, refund and inventory state with the event payload before dispatch. Check purpose/channel permission and withdrawals separately from subscription status. Pause on unresolved state; no weekly sync audit alone guarantees safety.</p>
+      <p><strong>Incident C — Illustrative sale-overlap test.</strong> Create competing lifecycle and sitewide offers in controlled checkout tests. Inspect actual discount combination settings, eligibility and expiry rather than assuming codes always stack. Give one owner authority over offers and queued sends; pause or replace affected jobs for the actual sale window and reconcile before resuming. No calendar dates or achieved margin outcome are universal.</p>
     </div>
 
     <div class="ledger-card mb-12 overflow-x-auto">
       <p class="editorial-kicker">Collision matrix</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Who suppresses whom</h2>
+      <p>This is an illustrative policy matrix. Recheck eligibility at dispatch, use one owner for each message purpose and queue, and reconcile stale tags, withdrawals, purchases and replayed events before resuming paused senders. Tags alone do not provide a lock across independent platforms.</p>
       <table class="mt-8 w-full min-w-[720px] text-left text-sm text-slate-700">
         <thead>
           <tr class="border-b border-cyan-900/15 text-xs font-black uppercase tracking-wider text-cyan-800">
@@ -75,11 +70,11 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
           </tr>
         </thead>
         <tbody>
-          <tr class="border-b border-cyan-900/8"><td class="py-3 pr-4 font-bold">Cart recovery</td><td class="py-3 pr-4">Welcome promo, browse promo</td><td class="py-3 pr-4">in-cart-flow</td><td class="py-3">Purchase or 72h exit</td></tr>
-          <tr class="border-b border-cyan-900/8"><td class="py-3 pr-4 font-bold">Browse abandonment</td><td class="py-3 pr-4">Welcome promo</td><td class="py-3 pr-4">in-browse-flow</td><td class="py-3">Purchase, cart add, or 7d exit</td></tr>
-          <tr class="border-b border-cyan-900/8"><td class="py-3 pr-4 font-bold">Welcome promo</td><td class="py-3 pr-4">None (lowest promo priority)</td><td class="py-3 pr-4">in-welcome-promo</td><td class="py-3">Purchase or series end</td></tr>
+          <tr class="border-b border-cyan-900/8"><td class="py-3 pr-4 font-bold">Cart recovery</td><td class="py-3 pr-4">Welcome promo, browse promo</td><td class="py-3 pr-4">in-cart-flow</td><td class="py-3">Purchase or verified flow exit; reconcile pending jobs</td></tr>
+          <tr class="border-b border-cyan-900/8"><td class="py-3 pr-4 font-bold">Browse abandonment</td><td class="py-3 pr-4">Welcome promo</td><td class="py-3 pr-4">in-browse-flow</td><td class="py-3">Purchase, cart add, or verified exit</td></tr>
+          <tr class="border-b border-cyan-900/8"><td class="py-3 pr-4 font-bold">Welcome promo</td><td class="py-3 pr-4">Winback where policy defines welcome priority</td><td class="py-3 pr-4">in-welcome-promo</td><td class="py-3">Purchase or series end</td></tr>
           <tr class="border-b border-cyan-900/8"><td class="py-3 pr-4 font-bold">Replenishment</td><td class="py-3 pr-4">Winback discount</td><td class="py-3 pr-4">in-replenishment</td><td class="py-3">Reorder or window end</td></tr>
-          <tr class="border-b border-cyan-900/8"><td class="py-3 pr-4 font-bold">Winback</td><td class="py-3 pr-4">None if alone</td><td class="py-3 pr-4">in-winback</td><td class="py-3">Purchase or 30d exit</td></tr>
+          <tr class="border-b border-cyan-900/8"><td class="py-3 pr-4 font-bold">Winback</td><td class="py-3 pr-4">None if alone</td><td class="py-3 pr-4">in-winback</td><td class="py-3">Purchase or verified exit</td></tr>
           <tr><td class="py-3 pr-4 font-bold">VIP segment</td><td class="py-3 pr-4">All discount branches</td><td class="py-3 pr-4">vip-no-discount</td><td class="py-3">Manual VIP removal only</td></tr>
         </tbody>
       </table>
@@ -89,11 +84,11 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
       <p class="editorial-kicker">Staff test protocol</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Quarterly collision QA</h2>
       <ul class="mt-6 space-y-3">
-        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Test A: popup signup → add cart within 1h → verify no welcome promo while cart active</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Test A: illustrative popup signup → add cart within 1h → verify no welcome promo while cart active</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Test B: browse collection → add cart → verify browse promo suppressed</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Test C: active replenishment profile → enter winback eligibility → verify winback discount blocked</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Test D: VIP tagged profile → abandon cart → verify reminder-only no code</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Test E: SMS cart branch → confirm no email discount in prior 24h unless ladder allows</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Test E: SMS cart branch → confirm no email discount in documented cross-sender window unless policy allows</li>
         <li class="flex gap-2 text-[17px] leading-8 text-slate-700"><span class="text-cyan-800">☐</span>Document results with date and tester name in ops wiki</li>
       </ul>
     </div>
@@ -118,7 +113,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
       app={featuredApps[1]}
       rank={2}
       paragraphs={[
-        'Klaviyo flow priority settings plus exclusion segments — both required. "Has not been in flow X in last Y days" conditions on every promotional automation.',
+        'For a Klaviyo evaluation, verify current flow filters, exclusions and queue behavior against the matrix. Do not assume a global flow-priority setting exists or that a historical enrollment condition proves current eligibility. Test concurrent events and purchase exits.',
         'Smart sending reduces email fatigue but does not replace discount collision logic — fatigue and collision are different problems.',
         'Complex stacks benefit from Klaviyo segment library documenting mutual exclusions — living document updated when flows added.',
       ]}
@@ -128,7 +123,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
       app={featuredApps[2]}
       rank={3}
       paragraphs={[
-        'Drip visual canvas makes collision paths explicit — tag triggers visible on workflow diagram. Good for quarterly audit when boolean trees need human-readable documentation.',
+        'For a Drip evaluation, inspect current branch, tag and cancellation behavior on controlled profiles. A visual workflow is useful documentation but does not prove atomic exclusion across senders or stale queued jobs.',
       ]}
     />
 
@@ -136,7 +131,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
       app={featuredApps[3]}
       rank={4}
       paragraphs={[
-        'Omnisend weakest collision visibility at scale — manual tags in-cart-flow and in-welcome required. Implementation plan must include tag creation week three before cart goes live.',
+        'For an Omnisend evaluation, verify which current fields, filters and queue controls can implement the matrix. Tags are one possible representation, not proof of cross-sender exclusion or a basis for an unsupported vendor ranking.',
         'Prebuilt templates do not know your welcome timing — collision is operator responsibility on Omnisend.',
       ]}
     />
@@ -145,7 +140,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
       app={featuredApps[4]}
       rank={5}
       paragraphs={[
-        'Yotpo multi-module collision risk — email cart plus loyalty reward email plus review request same week. Coordinate across modules with shared customer timeline review.',
+        'Yotpo announced full Email and SMS deprecation for December 31, 2025; this is a legacy migration checkpoint, not a current native messaging recommendation. Reviews and Loyalty continuity is distinct. Inventory every surviving sender and queued review, reward or recovery message, then verify successor integrations and suppression reconciliation independently.',
       ]}
     />
   </section>
@@ -167,11 +162,9 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-4xl font-black text-slate-950">BFCM collision calendar</h2>
+      <p>Choose dates from the actual sale calendar and validation lead time. Before offers change, test the matrix, checkout combinations and pause behavior with controlled profiles. Assign one promotional code authority, document VIP exceptions and cancel or replace conflicting queued jobs. After the sale, reconcile active codes, current permission and purchase state before enabling lifecycle branches. See the <a class="link" href="/use-cases/black-friday">Black Friday use case</a>; the calendar does not establish a safe universal pause interval.</p>
       <p>
-        November 1: audit matrix on staff accounts. November 10: pause lifecycle discount branches or swap to reminder-only. November 15–December 2: single promotional code authority — BFCM campaign wins over cart/winback codes. VIP early access exception documented separately. December 3: re-enable lifecycle discount branches per governance ladder. Read <a class="link" href="/use-cases/black-friday">Black Friday use case</a> for campaign logic.
-      </p>
-      <p>
-        Collision prevention is not one-time setup — new flows, new discounts, new SMS branches reintroduce risk. Quarterly staff tests and <a class="link" href="/guides/discount-discipline">discount discipline</a> audit together.
+        Yotpo’s <a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">official migration announcement</a> documents the Email and SMS sunset. Current provider controls require separate verification. Collision prevention is not one-time setup — new flows, new discounts, new SMS branches reintroduce risk. Quarterly staff tests and <a class="link" href="/guides/discount-discipline">discount discipline</a> audit together.
       </p>
     </div>
   </section>
@@ -188,9 +181,9 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
     <div class="prose-shopify">
       <p class="editorial-kicker">Field notes</p>
       <h2 class="font-serif text-4xl font-black text-slate-950 mt-3">Three collision incidents and fixes</h2>
-      <p><strong>Scenario A — Welcome plus cart overlap.</strong> New subscriber abandoned cart within two hours of signup — received welcome email two and cart email one same afternoon with conflicting offers. Fix: welcome enrollees excluded from cart discount until welcome series completes or seventy-two hours elapse, whichever first.</p>
-      <p><strong>Scenario B — Sale broadcast plus replenishment.</strong> Black Friday promo and replenishment reminder fired same day on consumables buyer — three emails, three different codes. Fix: global promo pause on lifecycle journeys during peak; replenishment suppresses when customer in active sale segment.</p>
-      <p><strong>Scenario C — Email cart plus SMS cart.</strong> Drip email at T+45m, Postscript SMS at T+50m — customer received both before purchase. Fix: four-hour stagger documented in ops wiki SOP-4; duplicate within sixty minutes classified P1 incident.</p>
+      <p><strong>Scenario A — Illustrative welcome plus cart overlap.</strong> Trigger both offers on a controlled profile. Apply the same cart-over-welcome policy as the matrix above; suppress or cancel welcome promotional jobs while cart recovery remains eligible. Time elapsed alone must not reactivate an obsolete offer after purchase or withdrawal.</p>
+      <p><strong>Scenario B — Illustrative broadcast plus replenishment.</strong> Test sale and replenishment overlap, including reminder-only and discount variants. Assign priority by purpose and approved offer policy; preserve eligible service communication separately from promotional pauses. Compare net contribution with matched all-in costs and distinguish attribution from causal incrementality rather than assuming fewer messages produce profit.</p>
+      <p><strong>Scenario C — Illustrative email plus SMS cart.</strong> Simulate close dispatch times across both senders. A four-hour stagger cannot prevent a stale job after purchase. Use current purpose/channel permission, withdrawals and purchase state at dispatch, with shared offer ownership, cancellation evidence and replay deduplication using stable event and message identifiers. Define incident severity from actual risk rather than an invented SOP or universal minute cutoff.</p>
     </div>
   </section>
   <section class="container py-12">
@@ -208,7 +201,7 @@ const featuredApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'yotpo-email-sm
       <h2 class="font-serif text-3xl font-black text-slate-950 mt-3">Guide-to-production handoff</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">No new journey goes live without matrix row documenting what it suppresses and what suppresses it. Flow collision prevention without discount discipline is half a fix — deepest offer still leaks if codes stack.</p>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">Paste collision matrix into Notion with last-reviewed date. New hire onboarding includes matrix walkthrough before builder access.</p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Global promo pause toggle tested sixty days before Black Friday — sale week is wrong time to discover pause doesn't kill cart discount.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Test promotional pauses before the sale with enough time to repair failures. Verify whether pause cancels pending jobs or merely stops new enrollment; reconcile old and new sender queues during paused cutover before resuming.</p>
     </div>
   </section>
 </BaseLayout>
