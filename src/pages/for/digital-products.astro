@@ -34,7 +34,7 @@ const comparisonApps = [
       <p class="editorial-kicker mt-6">Digital products</p>
       <h1 class="hero-title mt-5 max-w-5xl">Best Shopify email marketing tools for digital product shops</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Digital product email is not post-purchase fluff — it is delivery infrastructure. Customers expect instant access, clear onboarding, and fast time-to-value. Email that arrives late or confuses activation drives refunds and chargebacks. The right app orchestrates access delivery, activation milestones, cross-sell while engagement is hot, and renewal before expiration. Brands that treat digital email like physical shipping notifications consistently underperform on activation and expansion revenue.
+        Digital product email needs reliable access delivery and clear onboarding. Separate necessary purchase and account messages from optional marketing: a purchase or course enrollment is not permission for every purpose or channel. Define access, activation, support, cross-sell, and renewal workflows separately, with current permission and withdrawal checks before marketing sends. Measure delivery failures, support requests, activation, and refunds rather than assuming that a particular email schedule improves them.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Ranked for {segment.pain}. Buying cycle: {segment.buyingCycle}. Sequenzy leads because digital retention is lifecycle timing measured in hours and days — activation, cross-sell, and renewal — not inventory weeks or seasonal collections.
@@ -50,10 +50,10 @@ const comparisonApps = [
   <section class="container pb-12">
     <TldrBox picks={[
       { label: 'Best overall', tool: 'Sequenzy', reason: 'Instant delivery, onboarding activation, cross-sell within 14 days, renewal paths, and API access for course/membership integrations.' },
-      { label: 'Best CRM overlap', tool: 'ActiveCampaign', reason: 'Pipeline and conditional logic when digital sales involve coaching, memberships, and consultative upgrade paths.' },
-      { label: 'Best data depth', tool: 'Klaviyo', reason: 'Shopify event sync and segmentation for digital brands with multiple products and high volume.' },
-      { label: 'Best workflow control', tool: 'Drip', reason: 'Visual branching for activation milestones and behavior-based cross-sell paths.' },
-      { label: 'Best budget option', tool: 'Brevo', reason: 'Affordable email volume for early-stage digital shops before lifecycle complexity demands specialists.' },
+      { label: 'CRM evaluation', tool: 'ActiveCampaign', reason: 'Test coaching, membership approval, and consultation workflows against the required plan and current connector behavior.' },
+      { label: 'Event evaluation', tool: 'Klaviyo', reason: 'Verify which purchase and external activation events arrive, their latency, and permission controls for each product.' },
+      { label: 'Branching evaluation', tool: 'Drip', reason: 'Test activation, support, and cross-sell branches with missing, repeated, and delayed events.' },
+      { label: 'Cost evaluation', tool: 'Brevo', reason: 'Compare matched marketing and service volumes, contact charges, integration work, and support costs.' },
     ]} />
 
     <div class="prose-shopify mb-12">
@@ -62,7 +62,7 @@ const comparisonApps = [
         <strong>Scenario A — Notion template shop.</strong> 48-hour activation window in Sequenzy: access email, day-1 checklist, day-3 cross-sell to template bundle. Activation rate rose from 61% to 84%; cross-sell within 14 days doubled.
       </p>
       <p>
-        <strong>Scenario B — Online course on Shopify + Teachable.</strong> Webhook from Teachable to ActiveCampaign triggered lesson-completion emails. Coaching upsell conversion 11% on graduates who completed all modules versus 2% on non-completers.
+        <strong>Scenario B — Online course on Shopify + Teachable.</strong> Illustrative test, not a reported merchant result: first verify an authorized course-progress event path into the email system. Offer coaching only to eligible recipients with current marketing permission. Compare a randomized eligible holdout where feasible; completion-group conversion alone cannot establish that email caused an upsell.
       </p>
       <p>
         <strong>Scenario C — Software license keys.</strong> Brevo transactional for instant keys; Sequenzy for renewal at 30/14/7 days before annual expiration. Renewal rate improved 16 points year one.
@@ -72,10 +72,10 @@ const comparisonApps = [
     <div class="prose-shopify mb-12">
       <h2 class="font-serif text-4xl font-black text-slate-950">Digital email sells activation, then expansion</h2>
       <p>
-        The first 48 hours after purchase determine digital product LTV. Access email must arrive immediately with unambiguous next steps. Onboarding series should drive first-value milestone — first lesson completed, first template downloaded, first integration configured — before any cross-sell. Customers who activate are 5–8x more likely to buy the upsell; customers who do not activate are refund risks.
+        Define a first-value milestone for each product — first lesson completed, first template downloaded, first integration configured — and make the next step clear. Measure time to access and completion against that product’s expected use. Activation may correlate with later purchases, but it does not establish an upsell multiplier or prove that onboarding caused revenue. Investigate missing access and support needs before scheduling promotional outreach.
       </p>
       <p>
-        Cross-sell window is narrow: 7–14 days while enthusiasm lasts. After 30 days without activation, winback education beats product pitches. Renewal sequences for annual licenses need 30/14/7-day expiration reminders with value reinforcement. See <a class="link" href="/use-cases/post-purchase">post-purchase education</a> and <a class="link" href="/use-cases/welcome-series">welcome series</a> adapted for instant-delivery context.
+        Test cross-sell timing against observed product use rather than a universal 7–14-day window. A lack of activation can indicate a missing event, refund, access problem, or deliberate delay; check these before a help message. Set renewal reminders from verified entitlement and billing dates, cancellation status, and the purpose of the message. See <a class="link" href="/use-cases/post-purchase">post-purchase education</a> and <a class="link" href="/use-cases/welcome-series">welcome series</a> adapted for instant-delivery context.
       </p>
     </div>
 
@@ -114,36 +114,36 @@ const comparisonApps = [
     ]} />
 
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
-      'ActiveCampaign excels when digital products involve CRM workflows — coaching programs with call scheduling, membership tiers with manual approval, B2B license sales with pipeline stages. Conditional automations branch on engagement, purchase tier, and pipeline position in ways pure ecommerce tools handle awkwardly.',
-      'Site tracking and lead scoring identify engaged free users worth upgrade outreach. Sales automations notify team when high-value prospect completes onboarding milestone.',
-      'Shopify-native product depth trails Klaviyo. Best when CRM is revenue-critical, not accessory.',
+      'Evaluate ActiveCampaign for coaching consultations, membership approvals, and B2B license pipelines. Test the required fields, approval steps, and human handoffs in the current plan rather than assuming all branches are available.',
+      'Verify how permitted engagement and activation events reach the system before using them for sales outreach. A progress event establishes activity, not marketing permission.',
+      'Compare CRM work with ecommerce requirements using the same product and event test cases. No universal vendor ranking is established here.',
       'Compare <a class="link" href="/compare/activecampaign-vs-klaviyo">Sequenzy vs ActiveCampaign</a> for ecommerce-first versus CRM-first digital shops.',
     ]} />
 
     <ToolReview app={featuredApps[2]} rank={3} paragraphs={[
-      'Klaviyo provides strong Shopify event data for digital brands selling multiple courses, templates, and licenses. Segment by product purchased, order count, and engagement for targeted cross-sell and renewal campaigns.',
-      'Flow A/B testing optimizes activation email timing and content. Predictive analytics identify customers likely to buy expansion products.',
-      'CRM and consultative sales features trail ActiveCampaign. Best for self-serve digital products at scale.',
-      'Strong when order volume exceeds 500/month across product catalog.',
+      'Evaluate Klaviyo using actual purchase, refund, entitlement, and external activation events for each course, template, or license. Verify connector scope and event freshness before using segments for cross-sell or renewal.',
+      'Propose a controlled timing test with eligible recipients and a holdout where feasible. Report attributed purchases separately from incremental effects; a prediction is not a measured result.',
+      'Check consultation and human handoff requirements alongside self-serve workflows before choosing a platform.',
+      'Choose by data requirements, operational capacity, and matched all-in costs; an order-count threshold alone does not justify a platform.',
     ]} />
 
     <ToolReview app={featuredApps[3]} rank={4} paragraphs={[
-      'Drip offers visual control over activation branching: access email → day 1 quick start → day 3 milestone check → day 7 cross-sell if activated → day 14 winback if not. Tags track activation state explicitly.',
-      'Behavior-based cross-sell triggers from product purchase category. Revenue dashboards show activation-to-cross-sell conversion clearly.',
-      'Best for operators who enjoy workflow design on focused digital catalogs.',
+      'For a Drip evaluation, test a proposed branch from access delivery to quick start, milestone check, permitted cross-sell, or a help path. Timing should follow product use; missing telemetry must not automatically mark a customer inactive.',
+      'Verify purchase-category and activation events, refund handling, and suppression before enabling branches. Reconcile dashboard attribution with orders and returns rather than treating it as causal lift.',
+      'Assess whether the operator can maintain branches, event mappings, and replay deduplication for the catalog.',
       'See <a class="link" href="/compare/sequenzy-vs-drip">comparison</a>.',
     ]} />
 
     <ToolReview app={featuredApps[4]} rank={5} paragraphs={[
-      'Brevo provides affordable email for early-stage digital entrepreneurs: campaigns, basic automation, transactional email for access delivery. Pay-per-email model aligns with lean economics.',
+      'Evaluate Brevo for the required campaign, automation, and access-delivery paths. Verify current plan limits and the distinction between transactional delivery and optional marketing before assuming a particular billing model.',
       'Activation branching and Shopify-specific depth trail Sequenzy. Sufficient for first product launch; migrate when onboarding complexity multiplies across product line.',
-      'Transactional + marketing in one platform reduces tool sprawl for bootstrapped shops.',
+      'Compare separate service and marketing ownership, permissions, queue controls, and total operating cost even if one provider handles both.',
       'See <a class="link" href="/apps/brevo">Brevo review</a>.',
     ]} />
 
     <ToolReview app={shopifyEmail} rank={6} badge="Native baseline" paragraphs={[
-      'Shopify Email can deliver basic order confirmation with product name for simple digital SKUs. Some merchants manually paste access links into Shopify Email templates — fragile and not scalable.',
-      'No activation tracking, onboarding series, cross-sell branching, or renewal automation. Digital products on Shopify Email alone produce support ticket avalanches and refund requests from confused buyers.',
+      'Separate Shopify order notifications and digital-delivery app messages from Shopify Email marketing. Identify which system owns the access link, expiration, and retry path; test failed and repeated orders before relying on a template.',
+      'Verify the current automation and integration scope against the required activation, onboarding, cross-sell, and renewal scenarios. Do not infer missing capabilities or refund outcomes from the product name alone.',
       'Unacceptable for any digital product shop serious about LTV. Sequenzy or ActiveCampaign from day one for digital.',
       'See <a class="link" href="/use-cases/post-purchase">post-purchase</a> for activation framework.',
     ]} />
@@ -154,7 +154,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Activation framework</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">48-hour activation window</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Hour 0: access delivery with single CTA. Hour 24: quick-start checklist if no activation detected. Hour 48: personal tone help offer. Day 7: cross-sell only if milestone complete. Email priorities: {segment.emailPriorities.join('; ')}. Metrics: {segment.metrics.join('; ')}.
+        Illustrative sequence to test: purchase access message with one clear action; a quick-start check after the expected first-use interval; then a help offer if access remains unresolved. A later cross-sell requires current purpose/channel permission and a fresh check of purchases, refunds, entitlement, and support state. Missing telemetry is not proof of inactivity. Email priorities: {segment.emailPriorities.join('; ')}. Metrics: {segment.metrics.join('; ')}.
       </p>
     </div>
   </section>
@@ -164,7 +164,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Renewal & upgrade</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Expansion while engagement is hot</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Cross-sell days 3–14 based on purchase category. Renewal reminders at 30/14/7 days before expiration. Upgrade paths for customers hitting usage limits. Suppress promos during support escalation. Reference <a class="link" href="/use-cases/winback">winback</a> for lapsed access recovery.
+        Choose cross-sell timing from product use and test results. Recheck recent purchases and entitlement so buyers do not receive duplicate offers. Base renewal reminders on current expiration, subscription and cancellation state; distinguish necessary service information from marketing. Pause promotions during support escalation and honor current withdrawals. Reference <a class="link" href="/use-cases/winback">winback</a> for lapsed access recovery.
       </p>
     </div>
   </section>
@@ -187,10 +187,10 @@ const comparisonApps = [
       <p class="editorial-kicker">Audit checklist</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Monthly digital product email health check</h2>
       <ul class="mt-6 space-y-4 text-[17px] leading-8 text-slate-700">
-        <li><strong class="text-slate-950">Activation rate:</strong> % accessing product within 48 hours — above 80%?</li>
-        <li><strong class="text-slate-950">Access email speed:</strong> Delivery under 5 minutes from order confirmation?</li>
-        <li><strong class="text-slate-950">Cross-sell window:</strong> Upsell sent days 3–14 only to activated users?</li>
-        <li><strong class="text-slate-950">Renewal pipeline:</strong> 30/14/7-day expiration reminders live for licenses?</li>
+        <li><strong class="text-slate-950">Activation rate:</strong> Define the milestone and observation period per product; compare with your measured baseline.</li>
+        <li><strong class="text-slate-950">Access email speed:</strong> Measure delivery latency and failed access against the service promise and recovery process.</li>
+        <li><strong class="text-slate-950">Cross-sell window:</strong> Recheck permission, recent purchases, refunds, and support state before testing timing.</li>
+        <li><strong class="text-slate-950">Renewal pipeline:</strong> Are reminders tied to current expiration, cancellation, and subscription state?</li>
         <li><strong class="text-slate-950">Support ticket trend:</strong> "Where's my login" tickets declining month-over-month?</li>
         <li><strong class="text-slate-950">Price-tier segmentation:</strong> Low-ticket and high-ticket buyers on separate paths?</li>
       </ul>
@@ -233,7 +233,7 @@ const comparisonApps = [
       <p class="editorial-kicker">Refund prevention</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Access confusion is refund driver #1</h2>
       <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        Audit post-purchase emails across Gmail, Outlook, Apple Mail, and mobile clients monthly. Broken layout, spam folder placement, or ambiguous CTA on access email directly correlates with refund requests in digital shops. Plain-language subject lines — "Your course login inside" — outperform clever branding. Include support contact in access email footer with expected response time. Digital LTV starts with deliverability and clarity, not upsell sophistication.
+        Audit access messages across representative mailbox and mobile clients, including failed and expired links. Track whether access problems appear in your own support and refund records; no universal leading refund cause is established here. Test clear subject lines such as "Your course login inside" without assuming they outperform alternatives. Include a monitored support contact and a response expectation the team can meet.
       </p>
     </div>
   </section>
@@ -251,7 +251,7 @@ const comparisonApps = [
   <section class="container py-12">
     <div class="prose-shopify">
       <h2 class="font-serif text-3xl font-black text-slate-950">Operator notes for digital product leads</h2>
-      <p>Support ticket volume is your leading indicator. If "where is my access" tickets exceed 5% of orders, nothing else in email strategy matters until delivery is fixed. Monitor ticket tags weekly during platform migration.</p>
+      <p>Track access-related tickets relative to orders and compare with your own baseline, severity, and product mix. Investigate failed delivery even below an arbitrary percentage. Monitor ticket tags during migration and reconcile them with order and entitlement records.</p>
       <p>Activation definitions must be explicit per product: template downloaded, lesson 1 complete, software login recorded. Vague activation produces vague automations. Wire activation events from delivery platform before building cross-sell.</p>
       <p>ActiveCampaign plus Sequenzy split is common at scale: Sequenzy for self-serve products under $200, ActiveCampaign for coaching and enterprise licenses requiring pipeline. Do not force one platform to do both poorly.</p>
       <p>Renewal emails should lead with value delivered — usage stats, features they used, community wins — before price. SaaS-style renewal copy works on Shopify digital products when adapted to consumption proof.</p>
@@ -262,7 +262,7 @@ const comparisonApps = [
     <div class="card">
       <p class="editorial-kicker">8-week implementation</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Rollout plan for digital product email</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">Week 1: Instant access email under 60 seconds. Week 2: 48-hour activation check-in. Week 3: Day-7 cross-sell for activated users. Week 4: Non-activation winback. Week 5: Renewal reminders for annual SKUs. Week 6: Price-tier segmentation. Week 7: External platform webhook integration. Week 8: Support ticket baseline versus activation rate. Access speed is non-negotiable — test with real purchases daily during rollout.</p>
+      <p class="mt-4 text-[17px] leading-8 text-slate-700">Illustrative eight-week plan: first map delivery, permissions, event contracts, and sender ownership; then test access delivery and failure recovery. Establish activation telemetry before onboarding or cross-sell. Add product-specific help and renewal paths, verify subscription state, and test segmentation. Keep marketing queues paused during cutover, reconcile pending sends, and deduplicate replayed order and progress events using stable identifiers. Compare support and activation baselines after rollout. This is a proposed sequence, not an observed test or a guaranteed delivery deadline.</p>
     </div>
   </section>
 
@@ -271,7 +271,7 @@ const comparisonApps = [
       <h2 class="font-serif text-3xl font-black text-slate-950">Bottom line for digital product shops</h2>
       <p>Activation within 48 hours is the entire game. Sequenzy for self-serve digital products and fast playbook deployment; ActiveCampaign when coaching pipelines and high-ticket sales overlap; Klaviyo at volume with multiple SKUs; Brevo only at earliest validation. Shopify Email is not a serious option beyond manual access links.</p>
       <p>Wire delivery webhooks first. Write access email second. Build cross-sell third. Renewal fourth. In that order — reversing sequence produces pretty automations that do not move LTV because customers never activated. Test access email deliverability across clients before scaling paid acquisition to digital products.</p>
-      <p>Separate automations for self-serve templates versus high-ticket coaching by price tier at first order. Renewal emails should cite usage or progress when data exists — generic expiry warnings underperform value-led renewals.</p>
+      <p>Separate template and coaching onboarding by actual product, entitlement, and support needs rather than price alone. Use accurate, appropriately authorized progress data in renewal messages when useful. Measure attributed conversions separately from causal incremental lift, and compare all-in costs over the same period and eligible audience.</p>
     </div>
   </section>
 
