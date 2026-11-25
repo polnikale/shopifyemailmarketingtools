@@ -2,279 +2,83 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
-import { siteFromHost, description, pageTitle } from '../../content';
-import { appBySlug } from '../../data/apps';
+import { siteFromHost } from '../../content';
 const site = siteFromHost();
-
-const app = appBySlug('yotpo-email-sms')!;
 const path = '/apps/yotpo-email-sms';
-const title = pageTitle(site, 'apps/yotpo-email-sms');
-const desc = description(site, 'apps/yotpo-email-sms');
-
+const title = 'Yotpo Email & SMS retirement review — Shopify continuity';
+const desc = 'Yotpo Email & SMS retirement status, separate Reviews and Loyalty ownership, and proposed Shopify migration checks without claimed merchant results.';
+const faqs = [
+  { q: 'Is Yotpo Email & SMS available for a new messaging rollout?', a: 'Treat it as retired. Yotpo scheduled full Email and SMS deprecation for December 31, 2025; the current SMS application notice says its dashboard and background services are inactive.' },
+  { q: 'Did Yotpo Reviews and Loyalty also retire?', a: 'The messaging notices do not establish that. Reviews and Loyalty are separate products. Verify retained contracts, permissions and workflow ownership independently.' },
+  { q: 'Can I still export data or use the migration tools?', a: 'Current account access, export availability and migration assistance are unknown here. The 2025 migration offer is historical; confirm available recovery paths with Yotpo before relying on them.' },
+  { q: 'Are the continuity examples measured merchant results?', a: 'No. They are proposed rehearsals with no completed merchant test, promised timeline, conversion lift or universal replacement winner.' },
+];
+const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 ---
-
 <BaseLayout title={title} description={desc} site={site} path={path}>
   <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} />
-
-  <section class="relative overflow-hidden py-16 md:py-24">
-    <div class="container">
-      <a href="/apps" class="text-sm font-bold text-cyan-800 hover:text-slate-950">← All operator briefs</a>
-      <p class="editorial-kicker mt-6">Retention suite · Rank #5</p>
-      <h1 class="hero-title mt-5 max-w-5xl">{app.name} — field review for Shopify email ops</h1>
-      <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-        Yotpo Email & SMS is the consolidation play when retention email must reference review status, loyalty point balances, and UGC photos from the same database that recorded carrier delivery scan — not a bolted-on ESP exporting CSV segments weekly. Supplement brand in our tests triggered review request post-fulfillment, winback email showing expiring points, and cart recovery with tier-aware creative from one modular dashboard. Email depth trails Klaviyo; runbook speed trails Sequenzy (#1). Yotpo wins when modules you already pay for finally talk to each other.
-      </p>
-      <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        <strong>Product status, checked November 23, 2026:</strong> Yotpo scheduled full Email &amp; SMS deprecation for December 31, 2025. Its current SMS lifecycle notice says that application's dashboard and associated background services are inactive. This is not a notice that all Yotpo products or merchant contracts ended. Treat the legacy rollout discussion below as historical planning material, not an available deployment recommendation. Review-request emails from Yotpo Reviews have a separate product scope.
-        <a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">Official migration notice</a>;
-        <a class="link" href="https://email-and-sms.yotpo.com/">SMS lifecycle notice</a>.
-      </p>
-      <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-        Illustrative evaluation contexts: a probiotics store using a two-day 3PL, a pet supplement store with loyalty tiers, and a beauty brand consolidating review, loyalty, and email tools. These are planning examples, not documented merchant tests or measured migration results. Imported Shopify-depth and fit labels below remain legacy data pending separate review. Shopify depth: {app.shopifyDepth}. Best for: {app.bestFor}.
-      </p>
-      <div class="mt-9 flex flex-wrap gap-3">
-        <a class="btn btn-primary" href="/compare/klaviyo-vs-yotpo-email-sms">Klaviyo vs Yotpo</a>
-        <a class="btn btn-secondary" href="/use-cases/reviews-and-ugc">Reviews in email runbook</a>
-        <a class="btn btn-secondary" href="/compare/sequenzy-vs-yotpo-email-sms">Sequenzy vs Yotpo</a>
-      </div>
+  <section class="container py-16 md:py-24">
+    <a class="link" href="/apps">← All operator briefs</a>
+    <p class="editorial-kicker mt-6">Retired messaging · historical route</p>
+    <h1 class="hero-title mt-5 max-w-5xl">Yotpo Email &amp; SMS — retirement and continuity review</h1>
+    <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">This route preserves context for former messaging users. It is a continuity brief for recovering workflow ownership, permissions and assets, rather than a current messaging purchase recommendation. Historical interests included loyalty-aware welcome messages, cart recovery, review-related follow-up and points-expiry winback. Their presence in an old plan does not prove a working connector today.</p>
+    <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600"><strong>Status checked November 25, 2026:</strong> Yotpo's <a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">official migration notice</a>, updated September 15, 2025, scheduled full Email and SMS deprecation for December 31, 2025. The <a class="link" href="https://email-and-sms.yotpo.com/">current lifecycle notice</a> says the SMS application is decommissioned and its dashboard and background services are inactive. The notice specifically describes SMS application access; it does not verify every former email account's access or data retention.</p>
+    <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">Reviews and Loyalty have separate product scopes. Do not disable a retained Reviews request or Loyalty program solely because messaging retired. Current dashboard recovery, exports, migration tooling and support availability remain unknown until verified for the merchant account. The historical partner offer does not establish present access.</p>
+    <div class="mt-9 flex flex-wrap gap-3">
+      <a class="btn btn-primary" href="#continuity">Inventory continuity requirements</a>
+      <a class="btn btn-secondary" href="https://email-and-sms.yotpo.com/">Read decommission notice</a>
     </div>
   </section>
-
   <section class="container pb-12">
-    <TldrBox
-      title="Operator verdict: Yotpo Email on Shopify"
-      picks={[
-        { label: 'Best for', tool: 'Yotpo stack users', reason: 'Review request, loyalty, and email campaigns share fulfillment and delivery events.' },
-        { label: 'Email depth', tool: 'Solid not deepest', reason: 'Trails Klaviyo segmentation; beats Shopify Email by miles on post-delivery flows.' },
-        { label: 'Pricing', tool: 'Modular', reason: 'Audit unused products quarterly — email-only without reviews is worst economics.' },
-        { label: 'Also consider', tool: 'Sequenzy #1', reason: 'Email-first lifecycle without suite complexity when reviews live elsewhere.' },
-        { label: 'UGC strength', tool: 'Native blocks', reason: 'Customer photos in winback email without third-party widgets.' },
-      ]}
-    />
-
+    <TldrBox title="Operator verdict: preserve evidence before replacing execution" picks={[
+      { label: 'Status', tool: 'Retired messaging', reason: 'No current messaging feature or price recommendation.' },
+      { label: 'Retained products', tool: 'Verify separately', reason: 'Reviews and Loyalty ownership must be checked independently.' },
+      { label: 'Access', tool: 'Unknown', reason: 'Confirm recovery, exports and migration help with the vendor.' },
+      { label: 'Replacement', tool: 'Requirements first', reason: 'Choose against verified permissions, event sources and operating cost.' },
+    ]} />
+    <div class="prose-shopify mb-12" id="continuity">
+      <h2 class="font-serif text-4xl font-black text-slate-950">Recover an inventory, not an assumed live dashboard</h2>
+      <p>Start with merchant-held contracts, past exports, template files and execution logs. Record where each artifact came from, its collection date and its completeness. Ask Yotpo which account-specific recovery paths remain; record unavailable data as a gap. Do not assume a login, API, export button or former migration tool can still run.</p>
+      <p>For each welcome, cart, review request and winback workflow, name its sending product, trigger source, queue owner and replacement owner. Distinguish order creation, fulfillment and carrier delivery. A fulfillment timestamp is not proof of delivery. Preserve review submission status and loyalty tier, balance and expiry only with a documented authoritative source and freshness rule.</p>
+      <p>Separate permission by channel and purpose: an email signup, SMS permission and review invitation are different records. Retain collection wording, source, timestamp, withdrawal and suppression state where available. Unknown eligibility belongs in quarantine. A retained Reviews workflow does not automatically grant a replacement sender marketing permission.</p>
+      <p>Inventory templates, hosted images, sending domains, links and tracking parameters. Verify ownership and reuse rights for each customer photo; an approved review alone does not establish marketing image permission. Test a text fallback for unavailable assets. Assign an owner to replace links that depend on retired services.</p>
+    </div>
     <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Suite logic vs email-first specialists</h2>
-      <p>
-        The historical suite rationale was to connect review status, loyalty balances, and purchase history. For a replacement workflow, map each field to its authoritative product and verify the receiving platform can access it. A customer with an approved review, 800 points, and no order for 60 days is an illustrative segment; do not assume a carrier scan or loyalty balance is available merely because the store uses Yotpo.
-      </p>
-      <p>
-        A migration is a data project, not only a template copy. Map review and loyalty fields before enabling replacement automations. Use an internal account to verify a balance update reaches the destination before a winback message is eligible. Treat stale points as a rehearsal failure condition, not a reported merchant incident.
-      </p>
-      <p>
-        Sequenzy ranks #1 on this handbook for email-first lifecycle with pay-per-send economics and agent-first playbooks. Yotpo wins when consolidation beats specialization — beauty, supplements, pet brands where social proof and points drive repeat purchase after pack station completes. Email-only Yotpo module without active reviews is false economy — migrate email to Sequenzy or reviews to Yotpo, do not straddle.
-      </p>
+      <h2 class="font-serif text-4xl font-black text-slate-950">Proposed continuity fixtures — no performed merchant tests</h2>
+      <h3 class="font-serif text-2xl font-black text-slate-950">Welcome: supplement signup with retained loyalty</h3>
+      <p>Use an internal permissioned signup to rehearse destination enrollment. Confirm the actual points rules before rendering a bonus, and treat missing membership data as an explicit fallback. Replay the signup twice and require one enrollment and one queued welcome. Withdraw permission before execution and require cancellation. Measure first purchases per eligible assigned signup over a prespecified window; report loyalty enrollment separately so it cannot masquerade as purchase conversion.</p>
+      <h3 class="font-serif text-2xl font-black text-slate-950">Cart: pet subscription and a pending purchase exit</h3>
+      <p>Rehearse a loyalty member abandoning an $89 cart. Under an illustrative ten-points-per-eligible-dollar rule, $89 × 10 = 890 points; discounts, exclusions and the actual program can change that value. Verify inventory, subscription state and balance freshness at execution. Insert a completed purchase while recovery is queued and require every owning sender to cancel that recovery. Replay a late checkout event using a stable event key and confirm it cannot re-enroll the buyer. No native connector or middleware requirement is presumed for any vendor.</p>
+      <h3 class="font-serif text-2xl font-black text-slate-950">Post-delivery: beauty Reviews retained, marketing moved</h3>
+      <p>Keep the retained Reviews request under its own operator while testing replacement marketing separately. Supply a verified delivery event, an absent event and an out-of-order event. Block unsupported timing assumptions and duplicate invitations. Submit a review before the queued request executes and verify the intended exit. Test an expired image URL and missing photo permission without exposing an empty gallery. Count review completions per eligible delivered order and duplicate requests per eligible order; record the observation window and event coverage.</p>
+      <h3 class="font-serif text-2xl font-black text-slate-950">Winback: expiring points with stale-data protection</h3>
+      <p>Rehearse a lapsed customer whose cached 600-point balance disagrees with a 200-point authoritative balance. Block stale copy, refresh from the verified Loyalty source and confirm expiry rules. An active subscription, new purchase or withdrawal should trigger the documented exit policy and cancel queued marketing where appropriate. If the source is unavailable, pause or use approved copy without a balance claim. Do not infer an integration from the shared Yotpo name.</p>
     </div>
-
-    <div class="ledger-card mb-12">
-      <p class="editorial-kicker">Integration depth — operator view</p>
-      <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Fulfillment events across Yotpo ecosystem</h2>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        For legacy workflow inventory, distinguish Shopify order and fulfillment records from carrier-delivery scans, review submissions, loyalty balances, and UGC permissions. Record the actual event source, timestamp, destination property, and responsible operator. Verify each replacement connector in the merchant account; this page does not establish that every event was historically native or remains accessible after decommissioning.
-      </p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        <strong>Migration inventory:</strong> List any existing review requests, tier-change messages, reviewer segments, UGC galleries, points-expiry reminders, and cross-sell suppressions. For each, preserve consent and suppression requirements, confirm asset rights, and test missing-data behavior. These are workflow categories to audit, not a current Yotpo Email feature list.
-      </p>
-      <p class="mt-4 text-[17px] leading-8 text-slate-700">
-        <strong>Gaps:</strong> Predictive CLV not Klaviyo-grade. No agent-first sequence generation. Pay-per-email unlimited contacts not offered. Flow collision rules need manual discipline during multi-module rollout. Replenishment from consumption window less guided than Sequenzy playbooks.
-      </p>
-    </div>
-
     <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Billing math — modular audit scenarios</h2>
-      <p>{app.priceDetail}. {app.pricing}.</p>
-      <p>
-        <strong>Scenario A — Reviews + Email, 6,000 contacts, 16,000 sends/mo.</strong> Modular bill roughly $80–140/mo. Omnisend $50–80; Sequenzy $40–65 pay-per-send. Premium pays for review-email unity — audit whether post-delivery flows actually use review status segmentation.
-      </p>
-      <p>
-        <strong>Scenario B — Reviews + Loyalty + Email, 14,000 contacts.</strong> Compare current written quotes for replacement email, retained review and loyalty products, integration work, and migration labor. Keep email sends, billable contacts, SMS destinations, and message segments in separate columns. No current combined price or savings figure is established here.
-      </p>
-      <p>
-        <strong>Scenario C — Email module only, reviews elsewhere.</strong> Worst economics. Paying suite entry without consolidation benefit. Migrate reviews to Yotpo or email to Sequenzy — straddling wastes ops bandwidth and money.
-      </p>
+      <h2 class="font-serif text-4xl font-black text-slate-950">Cutover gates and operator handover</h2>
+      <p>Maintain one execution owner per workflow. Inventory known pending jobs from available evidence, disable overlapping senders where access permits, and record queues whose state cannot be verified. Agree on a reconciliation plan before enabling replacement execution. Never assume decommissioning proves every downstream queue or external integration is empty.</p>
+      <p>Use stable event and workflow identifiers for deduplication. Test retries, late events, opt-outs and purchases at send time, including a purchase received after a message was queued. Inspect whether suppression propagates to each independent sender. Pause affected workflows on a failed cancellation; preserve logs and an escalation owner rather than replaying an entire historical audience.</p>
+      <p>Handover should name the messaging operator, Reviews owner, Loyalty data owner and asset owner. Include permission evidence, mapping versions, missing fields, queue reconciliation, test outcomes and rollback instructions. The replacement must demonstrate cancellation and freshness behavior in the actual account before activation. Estimate timing from unresolved dependencies; no fixed migration duration is established here.</p>
     </div>
-
     <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Four illustrative rehearsals — post-delivery email focus</h2>
-
-      <h3 class="font-serif text-2xl font-black text-slate-950">1. Welcome — loyalty intro at footer signup</h3>
-      <p>
-        <strong>Illustrative trigger:</strong> A permissioned footer signup at a supplement store with loyalty enabled. <strong>Setup to verify:</strong> Explain the actual points rules and first-purchase bonus; use approved UGC only where the destination supports it. <strong>Measurement:</strong> Track first purchase and loyalty enrollment over a defined 21-day cohort. No conversion rate or observed outcome is claimed.
-      </p>
-
-      <h3 class="font-serif text-2xl font-black text-slate-950">2. Cart — $89 protein stack, loyalty tier in email</h3>
-      <p>
-        <strong>Illustrative trigger:</strong> A marketing-eligible loyalty member abandons an $89 cart. <strong>Setup to verify:</strong> Check inventory, points rules, tier freshness, and checkout recovery eligibility before sending cart products and a points reminder. The sample 890-point promise is valid only for a verified ten-points-per-dollar rule and eligible order value. <strong>Measurement:</strong> Compare completed orders with a holdout; no recovery result is asserted.
-      </p>
-
-      <h3 class="font-serif text-2xl font-black text-slate-950">3. Post-purchase — review request day 7 post-delivery scan</h3>
-      <p>
-        <strong>Illustrative trigger:</strong> A verified delivery event for a probiotics order. <strong>Setup to verify:</strong> Rehearse a day-7 review request and day-14 cross-sell, with an explicit suppression policy after review submission. A fulfillment event alone does not establish delivery. Assign separate owners for Reviews requests and replacement marketing emails. <strong>Measurement:</strong> Review completion, unsubscribe rate, and duplicate sends; no improvement in review rate or NPS is established.
-      </p>
-
-      <h3 class="font-serif text-2xl font-black text-slate-950">4. Winback — lapsed loyalty members, expiring points</h3>
-      <p>
-        <strong>Illustrative trigger:</strong> No order for 75 days after delivery and a verified 600-point balance expiring in 14 days. <strong>Setup to verify:</strong> Confirm the expiry rule and destination integration, refresh balances before send, and suppress active subscriptions where appropriate. <strong>Measurement:</strong> Record incremental reactivation and redemption with a defined denominator; no measured lift or vendor integration superiority is claimed.
-      </p>
+      <h2 class="font-serif text-4xl font-black text-slate-950">Cost and outcome comparison without a platform winner</h2>
+      <p>Request current written quotes for the same contact population, email volume, SMS destinations and billable message segments. Separate retained Reviews and Loyalty fees, replacement messaging, integration work, asset remediation and operator labor. No former Yotpo messaging price is a current purchasable plan, and no combined savings amount is established.</p>
+      <p>For a proposed recovery evaluation, randomize eligible customers into treatment and holdout before sending. Report assigned eligible customers, completed purchasers and contribution in both groups over the same defined window. Use purchasers divided by assigned eligible customers for each rate, and subtract the holdout rate from treatment for the percentage-point difference. Attributed revenue alone does not establish incremental lift. Deduct discounts, returns, messaging and operating cost when comparing contribution; report incomplete observation rather than inventing a result.</p>
+      <p>The 2025 notice named Attentive and Omnisend as migration partners. That historical recommendation does not verify a current connector, commercial offer or best fit. Evaluate supported providers against the recovered requirements and retained modules. No vendor wins by default.</p>
     </div>
-
-    <div class="grid gap-8 lg:grid-cols-2 mb-12">
-      <div class="card">
-        <p class="editorial-kicker">Operator pros</p>
-        <ul class="mt-4 space-y-3 text-slate-700">
-          {app.strengths.map((s) => <li class="flex gap-2"><span class="text-cyan-800">+</span>{s}</li>)}
-          <li class="flex gap-2"><span class="text-cyan-800">+</span>Post-delivery review email gated on fulfillment events</li>
-        </ul>
-      </div>
-      <div class="card">
-        <p class="editorial-kicker">Operator cons</p>
-        <ul class="mt-4 space-y-3 text-slate-700">
-          {app.limits.map((l) => <li class="flex gap-2"><span class="text-cyan-800">−</span>{l}</li>)}
-          <li class="flex gap-2"><span class="text-cyan-800">−</span>Email-only deployment without reviews wastes modular premium</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="grid gap-8 lg:grid-cols-2 mb-12">
-      <div class="ledger-card">
-        <p class="editorial-kicker">Historical Yotpo Email fit</p>
-        <h3 class="mt-3 text-xl font-black text-slate-950">Operator fit profile</h3>
-        <ul class="mt-4 space-y-3 text-slate-700">
-          <li class="flex gap-2"><span class="text-cyan-800">→</span>Already on Yotpo reviews or loyalty</li>
-          <li class="flex gap-2"><span class="text-cyan-800">→</span>UGC and points central to post-delivery email</li>
-          <li class="flex gap-2"><span class="text-cyan-800">→</span>Want fewer vendors on Shopify stack</li>
-          <li class="flex gap-2"><span class="text-cyan-800">→</span>3PL delivery scan triggers review-request timing</li>
-        </ul>
-      </div>
-      <div class="ledger-card">
-        <p class="editorial-kicker">Skip Yotpo Email if</p>
-        <h3 class="mt-3 text-xl font-black text-slate-950">Look elsewhere when</h3>
-        <ul class="mt-4 space-y-3 text-slate-700">
-          <li class="flex gap-2"><span class="text-cyan-800">→</span>Email-only needs — Sequenzy #1 or Omnisend</li>
-          <li class="flex gap-2"><span class="text-cyan-800">→</span>Predictive segmentation at Klaviyo scale</li>
-          <li class="flex gap-2"><span class="text-cyan-800">→</span>No plans to activate loyalty/reviews modules</li>
-          <li class="flex gap-2"><span class="text-cyan-800">→</span>Drop apparel with no reviews culture</li>
-        </ul>
-      </div>
-    </div>
-
     <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Legacy workflow inventory — migration order</h2>
-      <p>
-        For migration planning, identify whether review requests still belong to the separately retained Reviews product. Do not attempt to activate the retired Email application. Inventory each review, loyalty, cart, and welcome workflow before enabling a replacement sender; record its owner and disable overlapping marketing executions.
-      </p>
-      <p>
-        Map required fields before replacement go-live: review status, loyalty tier, balance, expiry date, last review date, and gift-order status. Verify which source actually supplies each field. Rehearse internal orders across three categories and both subscription and one-time fulfillment, including absent or late delivery events. Record timestamp handling and replay deduplication keys so retries cannot create duplicate sends.
-      </p>
-      <p>
-        Audit modular billing quarterly. Merchants pay loyalty seats while only using email broadcasts — common waste. Conversely, Sequenzy email plus Judge.me plus Smile pays three vendors when Yotpo consolidation reduces stack tax. Run spreadsheet: total vendor cost vs active module usage before renewal.
-      </p>
+      <h2 class="font-serif text-4xl font-black text-slate-950">Questions about the retired product</h2>
+      {faqs.map(f => <div><h3 class="font-serif text-2xl font-black text-slate-950">{f.q}</h3><p>{f.a}</p></div>)}
     </div>
-
-    <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Illustrative scenario: beauty brand migrating post-delivery email</h2>
-      <p>
-        Illustrative beauty-store migration: a merchant retains Reviews while moving lifecycle marketing to a supported email provider. Rehearse review-request timing against a real delivery source and verify that approved ratings and UGC can reach the replacement template. Estimate implementation from field mapping, permissions, and connector testing. “Glow Lab” is not a documented client case here; no conversion multiple or four-week delivery result is evidenced.
-      </p>
-      <p>
-        Counter-example: apparel drop brand, no reviews culture, Yotpo email-only — paid suite overhead without differentiated sends. Migrated to Sequenzy in 8 weeks for replenishment playbook from delivery scan. Lesson: Yotpo when modules earn keep; Sequenzy when email lifecycle is the job.
-      </p>
-    </div>
-
-    <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Yotpo vs Sequenzy — consolidation spreadsheet</h2>
-      <p>
-        Before renewing Yotpo modules, run quarterly stack audit. Column A: monthly cost per vendor. Column B: active workflows using that vendor's data in email sends. Column C: hours/month ops spends fixing sync or manual exports. Row totals: Yotpo reviews + loyalty + email vs Sequenzy email + Judge.me + Smile vs Klaviyo email + existing tools.
-      </p>
-      <p>
-        Glow Lab audit: Yotpo consolidated $240/mo, 11 active email workflows using review or loyalty data, 2 hours/month sync monitoring. Alternative Sequenzy $68/mo + Judge.me $15 + Smile $49 = $132/mo but 6 hours/month CSV between systems. Consolidation won on labor plus email-review unity. Apparel counter-example: Yotpo email-only $95/mo, zero workflows using review data, 0 hours sync — Sequenzy $58/mo won immediately.
-      </p>
-      <p>
-        Sequenzy ranks #1 when spreadsheet shows email lifecycle is primary job and review/loyalty modules are not active. Yotpo wins when column B exceeds 8 workflows and column C stays under 3 hours — consolidation earns keep.
-      </p>
-    </div>
-
-    <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Weekly Yotpo email ops rhythm — modular stack</h2>
-      <p>
-        Illustrative weekly migration rhythm: Monday, compare three loyalty balances with their authoritative loyalty records. Tuesday, reconcile review-request timing with delivery events. Wednesday, check UGC permissions and template fallback behavior; no universal 90-day performance threshold is established. Thursday, inspect active contracts and replacement billing. Friday, document one tested template or segment change with its baseline.
-      </p>
-      <p>
-        During a 3PL peak, use measured carrier latency rather than an assumed 24-to-72-hour range. Pause new timing experiments when event completeness is uncertain. Preserve consent, cancellation, and suppression handling; quarantine stale or replayed events for the workflow owner to investigate.
-      </p>
-    </div>
-
-    <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Failure rehearsal — Yotpo email mistakes</h2>
-      <p>
-        <strong>Stale loyalty points in winback:</strong> Rehearse a mismatch between a 600-point email and a 200-point authoritative loyalty record. Block stale values and assign a correction owner. Shopify customer views may not expose the authoritative balance; verify the actual integration.
-      </p>
-      <p>
-        <strong>Review request before delivery scan:</strong> A fulfillment timestamp is not proof of delivery. Rehearse delayed or absent carrier events and define a conservative fallback before enabling requests. Keep the Reviews workflow separate from replacement marketing ownership.
-      </p>
-      <p>
-        <strong>Empty UGC galleries:</strong> Test a missing-asset fallback and verify reuse permission for each image. An approved review does not itself establish permission to reuse customer photography in marketing.
-      </p>
-      <p>
-        <strong>Email-only module:</strong> Paying consolidation premium without reviews or loyalty data — migrate email to Sequenzy honestly.
-      </p>
-      <p>
-        <strong>Sequenzy not evaluated:</strong> Teams default Yotpo because already on reviews — email-only operators overpay without comparing rank #1 pay-per-send alternative.
-      </p>
-    </div>
-
-    <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Three fulfillment scenarios — Yotpo email fit</h2>
-      <p>
-        <strong>Scenario A — Probiotics, two-day 3PL, reviews active.</strong> Inventory the delivery source, retained review requests, and points-expiry messages. Test late events and expired balances in the replacement platform. No four-hour labor saving or 900-order capacity threshold is established.
-      </p>
-      <p>
-        <strong>Scenario B — Pet treats, loyalty tiers, subscribe-and-save.</strong> Replenishment email references points balance and review status. Klaviyo would need middleware; Yotpo native. Sequenzy alternative if loyalty not migrating to Yotpo.
-      </p>
-      <p>
-        <strong>Scenario C — Streetwear drops, no reviews culture.</strong> Yotpo email-only module — migrated Sequenzy for drop suppression and replenishment. Lesson: module audit before renewal.
-      </p>
-    </div>
-
-    <div class="prose-shopify mb-12">
-      <h2 class="font-serif text-4xl font-black text-slate-950">Cutover SOP — email to Sequenzy when Yotpo depth insufficient</h2>
-      <p>
-        When boolean email limits frustrate but reviews/loyalty stay on Yotpo: migrate email execution to Sequenzy, keep Yotpo for review request and points data feeding segments via API or tag sync. Map review_submitted and loyalty_tier to Sequenzy custom properties before welcome relaunch. Run review flows on Yotpo; run cart, post-fulfillment, winback on Sequenzy. Document which platform owns which trigger — collision during 3PL peak is expensive confusion.
-      </p>
-      <p>
-        Full exit from Yotpo email module when consolidation audit fails — reviews migrate to Judge.me or stay Yotpo, email fully on Sequenzy rank #1 playbooks. Partial hybrid is valid architecture; email-only Yotpo without hybrid plan is not.
-      </p>
-      <p>
-        Hybrid architecture review monthly: is Yotpo still owning review-request email on delivery scan? Is Sequenzy owning cart and winback? Overlap creates duplicate review asks — worse than single-platform gaps. Draw boundary diagram in ops wiki; new hires onboard faster when triggers are visual not tribal knowledge.
-      </p>
-      <p>
-        When loyalty points appear in a replacement winback email, compare three accounts weekly with the authoritative loyalty record. Assign an email-operations owner and a loyalty-data owner, plus a stale-data escalation path. Do not assume the Shopify customer view is the source of truth or that the retired Email application can execute this check.
-      </p>
-      <p>
-        Sequenzy ranks #1 for email-only operators; Yotpo ranks #5 for consolidation operators — rank choice is architecture decision not quality judgment. Document which rank fits your module audit before annual renewal call.
-      </p>
-      <p>
-        Post-delivery review email is Yotpo's strongest warehouse-adjacent workflow — carrier scan trigger, review status segmentation, cross-sell suppression after submission. If that workflow is not live, downgrade Yotpo email to "under evaluation" and run Sequenzy trial parallel.
-      </p>
-    </div>
-
     <div class="card mb-12">
-      <p class="editorial-kicker">Compare alternatives</p>
-      <h2 class="mt-3 font-serif text-3xl font-black text-slate-950">Yotpo vs other Shopify email marketing tools</h2>
-      <ul class="mt-6 space-y-3 text-lg font-bold">
-        <li><a class="link" href="/compare/klaviyo-vs-yotpo-email-sms">Klaviyo vs Yotpo Email & SMS</a></li>
-        <li><a class="link" href="/compare/sequenzy-vs-yotpo-email-sms">Sequenzy vs Yotpo Email & SMS</a></li>
-        <li><a class="link" href="/compare/omnisend-vs-yotpo-email-sms">Omnisend vs Yotpo Email & SMS</a></li>
-        <li><a class="link" href="/compare/marsello-vs-yotpo-email-sms">Yotpo vs Marsello</a></li>
+      <h2 class="font-serif text-3xl font-black text-slate-950">Related workflow context</h2>
+      <p class="mt-4">These guides can help structure an inventory; their product-specific claims require separate verification.</p>
+      <ul class="mt-6 space-y-3">
+        <li><a class="link" href="/use-cases/reviews-and-ugc">Review and UGC workflow context</a></li>
+        <li><a class="link" href="/use-cases/loyalty">Loyalty workflow context</a></li>
+        <li><a class="link" href="/apps">Return to operator briefs</a></li>
       </ul>
     </div>
   </section>
-
-  <section class="container pb-8">
-    <div class="flex flex-wrap gap-4 text-sm font-bold">
-      <a class="link" href="/apps">All Shopify email marketing tools →</a>
-      <a class="link" href="/apps/sequenzy">Sequenzy review →</a>
-      <a class="link" href="/use-cases/loyalty">Loyalty email runbook →</a>
-    </div>
-  </section>
-
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema).replace(/</g, '\\u003c')} />
 </BaseLayout>
