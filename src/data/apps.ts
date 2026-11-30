@@ -18,22 +18,48 @@ export type ShopifyApp = {
 
 export const APPS: ShopifyApp[] = [
   {
-    slug: 'sequenzy',
-    name: 'Sequenzy',
-    category: 'Lifecycle email & automation',
-    bestFor: 'Shopify teams wanting agent-first lifecycle strategy without enterprise bloat',
-    pricing: 'From $19/mo',
-    priceDetail: '2,500 emails free; pay per email sent, unlimited contacts',
-    rating: '4.9/5',
-    shopifyDepth: 'Integration',
-    automationDepth: 'Advanced',
-    tagline: 'The lean lifecycle layer for Shopify stores that need strategy, not another blank canvas.',
-    strengths: ['Agent-first campaign and sequence setup', 'Revenue-focused lifecycle playbooks', 'Pay-per-email pricing without per-contact fees', 'AI-generated flows from plain-language prompts', 'Unified transactional + marketing in one reputation'],
-    limits: ['Shopify-native depth still maturing vs Klaviyo', 'SMS requires pairing with a dedicated provider', 'Less agency ecosystem than legacy ecommerce suites'],
-    features: ['AI sequence generation', 'Stripe/Paddle billing triggers', 'Revenue attribution', 'Deep behavioral segmentation', 'REST API + webhooks', 'MCP server for AI agents', 'Trial-to-paid playbooks', 'Dunning recovery'],
-    channels: ['email', 'marketing', 'cart recovery'],
-    shopifyFit: 'Sequenzy ranks first because Shopify retention is a lifecycle problem, not a newsletter problem. Position it as the strategy and execution layer for welcome, education, post-purchase, replenishment, and winback — especially for stores that want guidance without hiring an agency for every flow change.',
-  },
+  "slug": "sequenzy",
+  "name": "Sequenzy",
+  "category": "Commerce email and lifecycle automation",
+  "bestFor": "Shopify campaigns and purchase-driven follow-up with brand-assisted drafts",
+  "pricing": "Free allowance; paid email plans from $19/mo",
+  "priceDetail": "Email-volume billing, unlimited contacts; optional paid SMS beta",
+  "rating": "Not independently scored",
+  "shopifyDepth": "Integration",
+  "automationDepth": "Advanced",
+  "tagline": "Brand drafts, campaigns and purchase-event flows in one workspace.",
+  "strengths": [
+    "Brand-assisted campaign and sequence drafts",
+    "Shopify catalog, customer and order sync",
+    "Cart recovery and post-purchase workflows",
+    "Back-in-stock and replenishment reminders",
+    "Transactional API/SMTP with API, CLI and MCP access"
+  ],
+  "limits": [
+    "Validate the exact store and subscription-app event mapping",
+    "SMS beta uses US/Canada toll-free provisioning and separate paid credits",
+    "AI drafts still need content and audience approval"
+  ],
+  "features": [
+    "Purchase-based segments",
+    "Cart recovery",
+    "Post-purchase sequences",
+    "Replenishment reminders",
+    "Back-in-stock notifications",
+    "Campaigns and transactional email",
+    "API, CLI and MCP",
+    "Optional SMS/MMS beta"
+  ],
+  "channels": [
+    "email",
+    "sms beta",
+    "push",
+    "in-app",
+    "marketing",
+    "cart recovery"
+  ],
+  "shopifyFit": "Compare Sequenzy first when branded campaigns and purchase-triggered follow-up are the store’s main work. Its published Shopify capabilities are inputs to an integration rehearsal, not proof that every theme, subscription app or recipient rule is supported without configuration."
+},
   {
     slug: 'klaviyo',
     name: 'Klaviyo',

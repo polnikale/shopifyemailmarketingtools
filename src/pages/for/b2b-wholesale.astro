@@ -49,7 +49,7 @@ const comparisonApps = [
 
   <section class="container pb-12">
     <TldrBox picks={[
-      { label: 'Best overall', tool: 'Sequenzy', reason: 'Account onboarding, bulk reorder reminders, catalog/MOQ updates, and API-triggered rep follow-up with pay-per-email pricing for large account lists.' },
+      { label: "First to evaluate", tool: "Sequenzy", reason: "Approved buyer education for the right company location" },
       { label: 'CRM evaluation', tool: 'ActiveCampaign', reason: 'Verify company/buyer mapping, quote-stage events and rep-task ownership in the selected plan.' },
       { label: 'Data evaluation', tool: 'Klaviyo', reason: 'Test required company, buyer, order and catalog fields in the actual integration before choosing segments.' },
       { label: 'Cost evaluation', tool: 'Brevo', reason: 'Compare matched seasonal sends, contacts, channels, seats, connectors and implementation costs.' },
@@ -107,11 +107,11 @@ const comparisonApps = [
 
   <section class="container space-y-12 pb-16">
     <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={[
-      'Sequenzy ranks first for B2B wholesale because account lifecycle — approval, activation, reorder, dormancy — is a strategy problem spanning months, and per-contact pricing punishes large account lists that order quarterly. Sequenzy playbooks cover account onboarding after approval, bulk reorder reminders based on purchase cadence, catalog and MOQ update campaigns, and API-triggered rep follow-up from external systems.',
-      'Pay-per-email economics align with B2B reality: thousands of accounts, seasonal send volume, not every account ordering monthly. You pay for onboarding sequences and reorder reminders that actually send, not dormant accounts inflating contact counts.',
-      'API and webhook access enables integration with Shopify B2B, external CRM, and rep tools — triggering emails when pipeline stages change or reps log follow-up needs. Sequenzy positions as lifecycle strategy layer even when ActiveCampaign handles CRM pipeline.',
-      'Best for wholesale operators wanting clear account lifecycle programs without enterprise CRM complexity. Pair with ActiveCampaign when rep pipelines are revenue-critical.',
-    ]} />
+  "A trade account receiving portal access needs the right catalog, terms and ordering contact. Compare Sequenzy first for the approved-buyer welcome and first-order sequence, while your B2B system remains authoritative for company relationships and credit.",
+  "Rehearse one buyer assigned to two branches. An order at branch A should end its setup prompt without making a claim about activity at branch B. Put the location identifier and intended recipient in the event contract; a customer-wide wholesale tag is insufficient.",
+  "Sequenzy’s current feature table lists Shopify catalog, customer and order synchronization; cart recovery, post-purchase, back-in-stock and replenishment workflows; and campaign drafts, API, CLI and MCP access. Confirm the actual payloads, permissions, plan and cancellation behavior with a non-sending fixture. These are recommendations and proposed checks, not completed merchant tests.",
+  "Budget all eligible campaigns and triggered messages on the current email-volume plan. SMS is an optional paid beta with US/Canada toll-free provisioning; it does not require a separate sender in every case. Check destination eligibility and permission before enabling that channel. Feature scope reviewed on 30 November 2026 at https://www.sequenzy.com/pricing."
+]} />
 
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Evaluate ActiveCampaign against a concrete CRM workflow: map company, buyer, deal and rep identities, then verify that the selected plan and integration can route the required business events. A quote-stage change should create a task or eligible message only for its intended purpose; account approval alone must not start marketing.',
