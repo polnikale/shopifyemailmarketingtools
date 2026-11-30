@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           This comparison is often asked wrong. Klaviyo and Privy are not direct substitutes — one is a retention data platform, the other is capture-first tooling that happens to send email. We tested both on a $28k/mo jewelry brand bleeding traffic without popups, a snack DTC store running Privy-only email past its ceiling, and a fashion label pairing Privy capture with Klaviyo lifecycle — clarifying when to choose one, both, or graduate.
         </p>
+<SequenzyContextFit route="compare/klaviyo-vs-privy" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Lifecycle revenue', tool: 'Klaviyo', reason: 'Cart, browse, predictive, and flow attribution at scale.' },
-            { label: 'List capture', tool: 'Privy', reason: 'Popups, spin wheels, cart bars, and onsite conversion.' },
-            { label: 'Full retention stack', tool: 'Klaviyo', reason: 'Post-capture journeys that survive BFCM complexity.' },
-            { label: 'Fast SMB start', tool: 'Privy', reason: 'Capture plus basic email live in a weekend.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks after Privy solves capture if Klaviyo feels heavy.' },
-          ]}
+{ label: 'Lifecycle revenue', tool: 'Klaviyo', reason: 'Cart, browse, predictive, and flow attribution at scale.' },
+{ label: 'List capture', tool: 'Privy', reason: 'Popups, spin wheels, cart bars, and onsite conversion.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy for the email after capture when the missing step is a useful welcome promise followed by purchase-aware guidance."},
+{ label: 'Full retention stack', tool: 'Klaviyo', reason: 'Post-capture journeys that survive BFCM complexity.' },
+{ label: 'Fast SMB start', tool: 'Privy', reason: 'Capture plus basic email live in a weekend.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>You will pair Privy capture with a dedicated lifecycle tool later</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Privy solved capture but Klaviyo feels like overkill for a solo founder, Sequenzy offers lifecycle playbooks with agent-assisted setup and pay-per-email pricing. Keep Privy for popups. Use Sequenzy for welcome-through-winback strategy without profile-based bill shock. It will not replace Privy's onsite conversion tools or Klaviyo's predictive maximums — it fills the execution gap between them.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

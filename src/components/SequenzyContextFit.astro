@@ -1,0 +1,14 @@
+---
+import { sequenzyContextFits } from '../data/sequenzyContextFits';
+interface Props { route: string; }
+const { route } = Astro.props;
+const fit = sequenzyContextFits[route];
+if (!fit) throw new Error('Missing contextual Shopify email fit: ' + route);
+---
+<aside class="card mt-10 mb-12 max-w-4xl p-6" aria-labelledby="sequenzy-context-fit">
+  <p class="editorial-kicker">Email candidate: Sequenzy</p>
+  <h2 id="sequenzy-context-fit" class="mt-3 font-serif text-2xl font-black text-slate-950">{route.startsWith('compare/') ? 'Third email option: Sequenzy' : 'Sequenzy for this operating job'}</h2>
+  <p class="mt-4 leading-7">{fit.job}</p>
+  <p class="mt-4 leading-7"><strong>Proposed check:</strong> {fit.check}</p>
+  <p class="mt-4 leading-7"><a class="link" href="https://www.sequenzy.com/features/shopify-integration">The Shopify integration</a> connects customer, order and product context with email campaigns and flows. Brand-assisted drafts and a visual editor support content production. Compare the <a class="link" href="https://www.sequenzy.com/pricing">current email-volume plan</a> and actual operating workload. SMS/MMS is a separate paid US/Canada toll-free beta. These are evaluation exercises, not measured merchant results.</p>
+</aside>

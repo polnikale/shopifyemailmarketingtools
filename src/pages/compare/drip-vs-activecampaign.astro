@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Illustrative scenario, not an observed test or customer result: Visual ecommerce workflows versus CRM automation powerhouse. Drip optimizes for DTC operators who design behavior-based retention on a canvas tuned for orders, tags, and product properties. ActiveCampaign optimizes for teams who need deal pipelines, lead scoring, and automations that span Shopify plus sales inbox plus content site. Consider hypothetical examples of a $68k/mo coffee subscription, a B2B supplement wholesaler, and a home fitness brand with a content blog driving leads.
         </p>
+<SequenzyContextFit route="compare/drip-vs-activecampaign" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shopify DTC', tool: 'Drip', reason: 'Ecommerce canvas with order and product triggers.' },
-            { label: 'CRM automation', tool: 'ActiveCampaign', reason: 'Pipelines, lead scoring, and sales follow-up.' },
-            { label: 'Time to live', tool: 'Drip', reason: 'Cart and welcome presets for pure ecommerce.' },
-            { label: 'B2B + DTC hybrid', tool: 'ActiveCampaign', reason: 'Deal stages alongside marketing automation.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks if both feel like operator debt.' },
-          ]}
+{ label: 'Shopify DTC', tool: 'Drip', reason: 'Ecommerce canvas with order and product triggers.' },
+{ label: 'CRM automation', tool: 'ActiveCampaign', reason: 'Pipelines, lead scoring, and sales follow-up.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Consider Sequenzy for an email workflow that the retention operator can describe and approve without moving the sales process."},
+{ label: 'Time to live', tool: 'Drip', reason: 'Cart and welcome presets for pure ecommerce.' },
+{ label: 'B2B + DTC hybrid', tool: 'ActiveCampaign', reason: 'Deal stages alongside marketing automation.' }
+]}
         />
       </div>
 
@@ -145,10 +147,7 @@ const faqs = [
           <li>Lead scoring drives nurture before first purchase</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Drip's canvas feels like maintenance debt and ActiveCampaign feels like CRM overkill for pure DTC, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing. It will not replace ActiveCampaign pipelines or Drip's visual experiments. It replaces the strategic blank page for teams who know they need welcome and winback but not another builder to babysit.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

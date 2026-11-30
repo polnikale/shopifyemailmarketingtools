@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Privy and ActiveCampaign invite different operational questions: how storefront visitors become eligible subscribers, and how inquiries and customers move through marketing and sales follow-up. The stationery, course-bundle and hobby-store examples below are proposed evaluation scenarios, not documented merchant tests. Revenue figures identify hypothetical workloads rather than performance evidence. Confirm current plan access before assigning either platform a job.
         </p>
+<SequenzyContextFit route="compare/privy-vs-activecampaign" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shopify popups', tool: 'Privy', reason: 'Exit intent, gamification, and storefront capture.' },
-            { label: 'CRM automation', tool: 'ActiveCampaign', reason: 'Pipelines, lead scoring, and sales follow-up.' },
-            { label: 'Fast capture', tool: 'Privy', reason: 'Trial the required placements and setup effort.' },
-            { label: 'B2B + DTC hybrid', tool: 'ActiveCampaign', reason: 'Deal stages alongside marketing automation.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks for pure DTC when ActiveCampaign feels like overkill.' },
-          ]}
+{ label: 'Shopify popups', tool: 'Privy', reason: 'Exit intent, gamification, and storefront capture.' },
+{ label: 'CRM automation', tool: 'ActiveCampaign', reason: 'Pipelines, lead scoring, and sales follow-up.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Consider Sequenzy for the sending job when capture and sales management already have suitable systems."},
+{ label: 'Fast capture', tool: 'Privy', reason: 'Trial the required placements and setup effort.' },
+{ label: 'B2B + DTC hybrid', tool: 'ActiveCampaign', reason: 'Deal stages alongside marketing automation.' }
+]}
         />
       </div>
 
@@ -160,10 +162,7 @@ const faqs = [
           <li>You will keep Privy for capture and ActiveCampaign for lifecycle</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Pure DTC merchants who outgrow Privy email but do not need CRM pipelines should consider Sequenzy before ActiveCampaign — guided lifecycle playbooks with pay-per-email pricing without deal-stage complexity. Keep Privy for capture. ActiveCampaign wins when sales pipelines are real revenue lines, not hypothetical future features.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

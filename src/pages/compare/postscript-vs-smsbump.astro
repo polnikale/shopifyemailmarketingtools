@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Yotpo scheduled full deprecation of its Email and SMS products for December 31, 2025. Its SMS service now displays a decommissioning notice. This comparison therefore supports a legacy SMSBump migration, not a new purchase of SMSBump. The jewelry, candle and sports-nutrition examples below are proposed planning scenarios, not merchant results or observed platform tests.
         </p>
+<SequenzyContextFit route="compare/postscript-vs-smsbump" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'SMS specialization', tool: 'Postscript', reason: 'Evaluate consent handling, replies, and drop workflows.' },
-            { label: 'Yotpo stack bundle', tool: 'Legacy SMSBump', reason: 'Email and SMS retired; retained Reviews and Loyalty require separate planning.' },
-            { label: 'Flash sale execution', tool: 'Postscript', reason: 'Test quiet hours, segment eligibility, and reply routing.' },
-            { label: 'Loyalty-triggered SMS', tool: 'Active destination', reason: 'Verify loyalty events and integration ownership before migration.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email lifecycle outside Yotpo — pair with whichever SMS wins.' },
-          ]}
+{ label: 'SMS specialization', tool: 'Postscript', reason: 'Evaluate consent handling, replies, and drop workflows.' },
+{ label: 'Yotpo stack bundle', tool: 'Legacy SMSBump', reason: 'Email and SMS retired; retained Reviews and Loyalty require separate planning.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy for current email while reconstructing the phone program after retired SMSBump/Yotpo messaging."},
+{ label: 'Flash sale execution', tool: 'Postscript', reason: 'Test quiet hours, segment eligibility, and reply routing.' },
+{ label: 'Loyalty-triggered SMS', tool: 'Active destination', reason: 'Verify loyalty events and integration ownership before migration.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>Your team has named queue, reply and suppression owners</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Yotpo Email exists, but many brands pair Yotpo reviews with Klaviyo or another ESP for lifecycle depth. Sequenzy offers guided email playbooks with pay-per-email economics — stack with SMSBump if you consolidate SMS inside Yotpo, or with Postscript if SMS stays specialized. Sequenzy simplifies email strategy without forcing Yotpo Email migration. Document suppression between email and whichever SMS platform you choose.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

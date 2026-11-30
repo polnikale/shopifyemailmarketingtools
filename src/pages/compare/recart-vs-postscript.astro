@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Recart presents a managed SMS and list-growth service, not simply a checkout-recovery or legacy Messenger tool. Compare that service scope with Postscript against your actual broadcast, cart, keyword-capture and reply workload. A beauty catalog trimming broadcasts, a footwear brand planning limited drops and a supplements store building opt-in capture are useful evaluation scenarios; no merchant trial, revenue result or migration outcome is documented here.
         </p>
+<SequenzyContextFit route="compare/recart-vs-postscript" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Managed SMS', tool: 'Recart', reason: 'Evaluate managed campaigns, recovery and list growth.' },
-            { label: 'Full SMS marketing', tool: 'Postscript', reason: 'Broadcasts, keywords, and two-way conversations at scale.' },
-            { label: 'Service fit', tool: 'Recart', reason: 'Compare workload ownership and the current written proposal.' },
-            { label: 'Shopify SMS ecosystem', tool: 'Postscript', reason: 'Larger partner network and integration depth.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email lifecycle playbooks to pair with either SMS tool.' },
-          ]}
+{ label: 'Managed SMS', tool: 'Recart', reason: 'Evaluate managed campaigns, recovery and list growth.' },
+{ label: 'Full SMS marketing', tool: 'Postscript', reason: 'Broadcasts, keywords, and two-way conversations at scale.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Choose Sequenzy for the customer-email program alongside a deliberately selected mobile operating service."},
+{ label: 'Service fit', tool: 'Recart', reason: 'Compare workload ownership and the current written proposal.' },
+{ label: 'Shopify SMS ecosystem', tool: 'Postscript', reason: 'Larger partner network and integration depth.' }
+]}
         />
       </div>
 
@@ -161,10 +163,7 @@ const faqs = [
           <li>You want Shopify SMS ecosystem depth and agency partner access</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Either SMS tool needs email complement. Sequenzy offers lifecycle email playbooks with pay-per-email pricing — pair with Recart for recovery-focused stack or Postscript for full SMS plus strategic email. Suppression documentation between Sequenzy email and either SMS platform prevents duplicate cart touches.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

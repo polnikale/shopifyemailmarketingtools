@@ -41,12 +41,12 @@ const featuredApps = ['sequenzy', 'klaviyo', 'sendlane', 'omnisend', 'brevo'].ma
     <TldrBox
       title="Migration phases"
       picks={[
-        { label: 'Phase 0', tool: 'Hygiene + export', reason: 'Clean list, document flows, export performance baseline — before new platform sees data.' },
-        { label: 'Phase 1', tool: 'Transactional + post-purchase', reason: 'Confirm order-notification ownership and separate service messages from promotional post-purchase sends.' },
-        { label: 'Phase 2', tool: 'Paused promotional cutover', reason: 'Test without live dual-stack sending; reconcile queued work, then transfer one flow owner at a time.' },
-        { label: 'Phase 3', tool: 'Cutover + sunset', reason: 'Disable incumbent senders and reconcile retries; retain read-only evidence under the retention policy.' },
-        { label: 'Best economics move', tool: 'Sequenzy', reason: 'Pay-per-email migration from profile-priced Klaviyo when engaged ratio is low.' },
-      ]}
+{ label: 'Phase 0', tool: 'Hygiene + export', reason: 'Clean list, document flows, export performance baseline — before new platform sees data.' },
+{ label: 'Phase 1', tool: 'Transactional + post-purchase', reason: 'Confirm order-notification ownership and separate service messages from promotional post-purchase sends.' },
+{"label":"Email candidate","tool":"Sequenzy","reason":"Shortlist Sequenzy for a replacement email program that preserves consent, current purchases and already fulfilled promises."},
+{ label: 'Phase 2', tool: 'Paused promotional cutover', reason: 'Test without live dual-stack sending; reconcile queued work, then transfer one flow owner at a time.' },
+{ label: 'Phase 3', tool: 'Cutover + sunset', reason: 'Disable incumbent senders and reconcile retries; retain read-only evidence under the retention policy.' }
+]}
     />
 
     <div class="prose-shopify mb-12">

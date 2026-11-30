@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -24,6 +25,7 @@ const desc = description(site, 'apps/shopify-email');
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
         Shopify Email is the zero-friction broadcast layer inside Admin — product blocks from catalog, brand colors from theme, campaigns launched without installing a third-party app. Our candle shop test sent a polished sale campaign in 40 minutes between pick-station shifts. That is the entire value proposition: speed and simplicity for manual sends, not lifecycle depth for warehouse-backed repeat revenue. Sequenzy ranks #1 when retention becomes a runbook problem; Shopify Email is where most operators start before fulfillment-gated automations matter.
       </p>
+<SequenzyContextFit route="apps/shopify-email" />
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Shopify Email is now Shopify Messaging. Native email supports lifecycle automations as well as campaigns; there is no universal migration deadline. Evaluate delivery-event timing against the actual store integration before choosing another platform. Automation depth: {app.automationDepth}.
       </p>
@@ -39,12 +41,12 @@ const desc = description(site, 'apps/shopify-email');
     <TldrBox
       title="Operator verdict: Shopify Email"
       picks={[
-        { label: 'Best for', tool: 'Day-one broadcasts', reason: 'Sale blasts and collection highlights from Admin — no app install.' },
-        { label: 'Pricing', tool: '10k free/mo', reason: 'Then ~$1/1k emails — cheapest entry until automations multiply.' },
-        { label: 'Shopify fit', tool: 'Perfect native', reason: 'Catalog, customers, segments without webhook configuration.' },
-        { label: 'Evaluate', tool: 'Native automations', reason: 'Cart, browse, welcome and winback exist; verify custom delivery-event requirements separately.' },
-        { label: 'Graduate to', tool: 'Sequenzy', reason: 'Pay-per-email lifecycle runbooks without Klaviyo complexity.' },
-      ]}
+{ label: 'Best for', tool: 'Day-one broadcasts', reason: 'Sale blasts and collection highlights from Admin — no app install.' },
+{ label: 'Pricing', tool: '10k free/mo', reason: 'Then ~$1/1k emails — cheapest entry until automations multiply.' },
+{"label":"Email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy after the native Shopify Messaging workflow has demonstrated a specific customer-context or editing gap."},
+{ label: 'Shopify fit', tool: 'Perfect native', reason: 'Catalog, customers, segments without webhook configuration.' },
+{ label: 'Evaluate', tool: 'Native automations', reason: 'Cart, browse, welcome and winback exist; verify custom delivery-event requirements separately.' }
+]}
     />
 
     <div class="prose-shopify mb-12">

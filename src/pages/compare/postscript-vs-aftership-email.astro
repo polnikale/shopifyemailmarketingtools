@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Compare Postscript with AfterShip Marketing for promotional recovery workflows. Assess AfterShip Tracking separately for shipment notifications. The electronics, consumables and luggage examples below are proposed planning exercises; no completed merchant evaluation or revenue outcome is documented here.
         </p>
+<SequenzyContextFit route="compare/postscript-vs-aftership-email" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Marketing SMS', tool: 'Postscript', reason: 'Drops, cart recovery, keyword growth, and TCPA tooling.' },
-            { label: 'Shipping notifications', tool: 'Assess Tracking', reason: 'Separate shipment requirements from Marketing recovery.' },
-            { label: 'Cart abandonment SMS', tool: 'Test both', reason: 'Compare eligible Marketing and Postscript workflows.' },
-            { label: 'Post-delivery review asks', tool: 'Verify integrations', reason: 'Test delivery events, review links and recipient eligibility.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Marketing email lifecycle separate from shipping operational email.' },
-          ]}
+{ label: 'Marketing SMS', tool: 'Postscript', reason: 'Drops, cart recovery, keyword growth, and TCPA tooling.' },
+{ label: 'Shipping notifications', tool: 'Assess Tracking', reason: 'Separate shipment requirements from Marketing recovery.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for marketing email when shipment or support communication must remain independently owned."},
+{ label: 'Cart abandonment SMS', tool: 'Test both', reason: 'Compare eligible Marketing and Postscript workflows.' },
+{ label: 'Post-delivery review asks', tool: 'Verify integrations', reason: 'Test delivery events, review links and recipient eligibility.' }
+]}
         />
       </div>
 
@@ -161,10 +163,7 @@ const faqs = [
           <li>You have assigned shipment and marketing triggers to explicit owners</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          AfterShip Email owns operational shipping touchpoints; it does not replace welcome series, browse abandonment, or winback marketing email. Sequenzy offers guided lifecycle email with pay-per-email economics — stack with AfterShip for post-purchase operations and Postscript for marketing SMS. Klaviyo or Omnisend remain alternatives for unified marketing email; Sequenzy targets teams wanting playbook guidance without shipping-email confusion. Three-layer clarity beats one vendor pretending to cover all post-checkout moments.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

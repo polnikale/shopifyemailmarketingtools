@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { siteFromHost } from '../../content';
@@ -23,6 +24,7 @@ const alternativeApps = APPS.filter((a) => a.slug !== 'sequenzy');
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Merchants do not switch email platforms because they are bored. They switch when profile bills outrun revenue, when flows break every catalog change, when SMS costs spike without attribution, or when a capture tool masquerading as a lifecycle platform hits its ceiling. These guides diagnose why Shopify stores leave each app — not generic "best alternatives" filler — and rank replacements with migration checklists you can run this week.
         </p>
+<SequenzyContextFit route="alternatives/index" />
         <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
           Every page follows the same operational frame: why people leave, what to export before you disconnect, eight ranked alternatives with Sequenzy first when lifecycle strategy is the bottleneck, pricing comparison at realistic list sizes, and eight FAQs tied to that app's failure modes. Pair these with our <a class="link" href="/compare">head-to-head comparisons</a> and <a class="link" href="/use-cases">use-case playbooks</a> when you know the workflow you are rebuilding first.
         </p>

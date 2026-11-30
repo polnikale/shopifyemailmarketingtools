@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Mailchimp is the legacy comfort zone. Drip is the operator's ecommerce automation platform — visual workflows, behavior triggers, revenue focus. We compared both on a $44k/mo gourmet food shop still on Customer Journeys, a boutique agency client that migrated to Drip in twelve days, and a home goods store that chose Mailchimp for landing pages while leaking cart revenue for eight months.
         </p>
+<SequenzyContextFit route="compare/drip-vs-mailchimp" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Ecommerce automation', tool: 'Drip', reason: 'Visual workflows, tags, and behavior triggers for Shopify.' },
-            { label: 'Familiar campaigns', tool: 'Mailchimp', reason: 'Known editor, landing pages, surveys, social tools.' },
-            { label: 'Workflow control', tool: 'Drip', reason: 'Canvas visibility for branching and experiments.' },
-            { label: 'Low-volume simplicity', tool: 'Mailchimp', reason: 'Newsletters before lifecycle complexity arrives.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks if Drip canvas is overkill vs Mailchimp limits.' },
-          ]}
+{ label: 'Ecommerce automation', tool: 'Drip', reason: 'Visual workflows, tags, and behavior triggers for Shopify.' },
+{ label: 'Familiar campaigns', tool: 'Mailchimp', reason: 'Known editor, landing pages, surveys, social tools.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Shortlist Sequenzy for a newsletter audience moving into more relevant customer education after purchase."},
+{ label: 'Workflow control', tool: 'Drip', reason: 'Canvas visibility for branching and experiments.' },
+{ label: 'Low-volume simplicity', tool: 'Mailchimp', reason: 'Newsletters before lifecycle complexity arrives.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>Migration bandwidth is unavailable despite known gaps</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Drip demands canvas maintenance. Mailchimp demands accepting shallow automation. Sequenzy offers a third path — agent-guided lifecycle playbooks with pay-per-email pricing for stores that know Mailchimp failed but fear Drip becoming a part-time job. Trial Sequenzy when migration motivation is high but operator hours are scarce.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Visual ecommerce automation versus generalist marketing suite. Drip serves operators who design behavior-based journeys on a canvas with every branch visible. Brevo (formerly Sendinblue) serves merchants who need CRM pipelines, transactional email API, and campaigns across channels beyond a single Shopify storefront. We tested both on a $61k/mo candle brand running Shopify plus Etsy wholesale, a European skincare shop needing GDPR tooling and transactional reliability, and a US outdoor gear store whose retention owner migrated from Brevo to Drip for workflow visibility.
         </p>
+<SequenzyContextFit route="compare/drip-vs-brevo" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Ecommerce workflows', tool: 'Drip', reason: 'Visual canvas for branching, tags, and behavior triggers.' },
-            { label: 'CRM + transactional', tool: 'Brevo', reason: 'Pipelines, API email, and multichannel breadth.' },
-            { label: 'Operator control', tool: 'Drip', reason: 'Canvas visibility for experiments and suppression.' },
-            { label: 'Multi-channel commerce', tool: 'Brevo', reason: 'Shopify plus wholesale, marketplace, or B2B.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks if both feel like wrong-fit extremes.' },
-          ]}
+{ label: 'Ecommerce workflows', tool: 'Drip', reason: 'Visual canvas for branching, tags, and behavior triggers.' },
+{ label: 'CRM + transactional', tool: 'Brevo', reason: 'Pipelines, API email, and multichannel breadth.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Compare Sequenzy for selective product email whose cost model follows the planned sends and current store context."},
+{ label: 'Operator control', tool: 'Drip', reason: 'Canvas visibility for experiments and suppression.' },
+{ label: 'Multi-channel commerce', tool: 'Brevo', reason: 'Shopify plus wholesale, marketplace, or B2B.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>Your team prefers campaign-centric automation over canvas building</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Drip's canvas feels like maintenance debt and Brevo's horizontal suite feels overwhelming, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing and unlimited contacts. It will not replace Brevo's CRM or Drip's visual workflow purism. It can replace the strategic blank page — what flows to run, in what order, with what suppression rules — that both platforms still leave to you.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

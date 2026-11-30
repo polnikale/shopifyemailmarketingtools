@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           A category mismatch merchants still search. Omnisend is SMB multichannel automation — email, SMS, push in one interface. Attentive offers email as well as SMS; a separate email provider is an architectural choice, not a universal requirement. We evaluated both through a $48k/mo accessories brand outgrowing Omnisend SMS limits, a $2.1M/mo apparel label on Attentive plus Klaviyo email, and a food subscription box that mistakenly evaluated Attentive as its only marketing platform.
         </p>
+<SequenzyContextFit route="compare/omnisend-vs-attentive" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'SMB multichannel', tool: 'Omnisend', reason: 'Email, SMS, push without enterprise contracts.' },
-            { label: 'Enterprise SMS', tool: 'Attentive', reason: 'Personalization, compliance, and scale for text-first brands.' },
-            { label: 'Email depth', tool: 'Omnisend', reason: 'Full email lifecycle without pairing another ESP.' },
-            { label: 'SMS revenue focus', tool: 'Attentive', reason: 'Built for operators who treat text as a primary channel.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email playbooks paired with Postscript for SMS without enterprise minimums.' },
-          ]}
+{ label: 'SMB multichannel', tool: 'Omnisend', reason: 'Email, SMS, push without enterprise contracts.' },
+{ label: 'Enterprise SMS', tool: 'Attentive', reason: 'Personalization, compliance, and scale for text-first brands.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy third for email when acquisition service and cross-channel operations are distinct purchasing choices."},
+{ label: 'Email depth', tool: 'Omnisend', reason: 'Full email lifecycle without pairing another ESP.' },
+{ label: 'SMS revenue focus', tool: 'Attentive', reason: 'Built for operators who treat text as a primary channel.' }
+]}
         />
       </div>
 
@@ -158,10 +160,7 @@ const faqs = [
           <li>Contract minimums are rounding error on your marketing budget</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          A lean alternative: Sequenzy for email lifecycle playbooks with pay-per-email economics, Postscript for SMS before Attentive contract economics make sense. Omnisend remains the default SMB multichannel platform. Teams drowning in Omnisend template limits while not ready for Attentive should evaluate whether Sequenzy simplifies email strategy without sacrificing SMS in a paired tool.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

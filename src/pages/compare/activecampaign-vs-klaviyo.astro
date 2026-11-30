@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -65,19 +66,20 @@ const faqs = [
         <p class="editorial-kicker">Two-product Shopify comparison</p>
         <h1 class="hero-title mt-5">{title}</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
-          ActiveCampaign and Klaviyo can both support Shopify lifecycle marketing, but one centers CRM and sales context while the other centers commerce data and merchandising. This page compares only those two products.
+          ActiveCampaign and Klaviyo can both support Shopify lifecycle marketing, but one centers CRM and sales context while the other centers commerce data and merchandising. The main matrix compares the named pair; Sequenzy is a third email candidate in the shortlist.
         </p>
+<SequenzyContextFit route="compare/activecampaign-vs-klaviyo" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Commerce data depth', tool: 'Klaviyo', reason: 'Catalog, browse, cart, and predictive customer value drive segments natively.' },
-            { label: 'CRM and sales context', tool: 'ActiveCampaign', reason: 'Deals, lead scoring, ownership, and conditional automation beside Shopify orders.' },
-            { label: 'Pure DTC simplicity', tool: 'Klaviyo', reason: 'Fewer moving parts when no sales pipeline needs to influence email.' },
-            { label: 'Wholesale hybrid', tool: 'ActiveCampaign', reason: 'When purchase history must hand off to account owners and deal stages.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Pay-per-email lifecycle playbooks when both platforms feel heavier than the team needs.' },
-          ]}
+{ label: 'Commerce data depth', tool: 'Klaviyo', reason: 'Catalog, browse, cart, and predictive customer value drive segments natively.' },
+{ label: 'CRM and sales context', tool: 'ActiveCampaign', reason: 'Deals, lead scoring, ownership, and conditional automation beside Shopify orders.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Put Sequenzy third for routine customer email when the industrial-supply store needs product guidance and purchase follow-up rather than another account pipeline."},
+{ label: 'Pure DTC simplicity', tool: 'Klaviyo', reason: 'Fewer moving parts when no sales pipeline needs to influence email.' },
+{ label: 'Wholesale hybrid', tool: 'ActiveCampaign', reason: 'When purchase history must hand off to account owners and deal stages.' }
+]}
         />
       </div>
 

@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Marsello treats retention as a loyalty problem first — points, tiers, referrals, and email triggered by earn-and-burn behavior across online and POS. Klaviyo treats retention as a data platform problem — every browse and order feeds segmentation for the next campaign. We evaluated both through a coffee roaster with three retail locations and Shopify POS, a pure DTC skincare brand with no stores, and a boutique apparel chain where in-store staff manually looked up customer points at checkout.
         </p>
+<SequenzyContextFit route="compare/marsello-vs-klaviyo" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Loyalty + email unified', tool: 'Marsello', reason: 'Points, tiers, and email triggers in one retail-native stack.' },
-            { label: 'Shopify data depth', tool: 'Klaviyo', reason: 'Predictive CLV, browse events, and flow sophistication.' },
-            { label: 'POS integration', tool: 'Marsello', reason: 'In-store earn-and-burn without third-party tag sync.' },
-            { label: 'Pure DTC segmentation', tool: 'Klaviyo', reason: 'Browse abandonment and CLV deciles without loyalty overhead.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks if loyalty is handled elsewhere.' },
-          ]}
+{ label: 'Loyalty + email unified', tool: 'Marsello', reason: 'Points, tiers, and email triggers in one retail-native stack.' },
+{ label: 'Shopify data depth', tool: 'Klaviyo', reason: 'Predictive CLV, browse events, and flow sophistication.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Consider Sequenzy for the email layer when POS, loyalty and online orders need clearly assigned sources of truth."},
+{ label: 'POS integration', tool: 'Marsello', reason: 'In-store earn-and-burn without third-party tag sync.' },
+{ label: 'Pure DTC segmentation', tool: 'Klaviyo', reason: 'Browse abandonment and CLV deciles without loyalty overhead.' }
+]}
         />
       </div>
 
@@ -158,10 +160,7 @@ const faqs = [
           <li>Native SMS plus email with shared suppression is non-negotiable</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Marsello feels like paying for loyalty you have not launched and Klaviyo feels like CDP overhead, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing. Keep Marsello for loyalty when POS integration is live. Sequenzy layers email strategy without replacing either platform's core strength.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

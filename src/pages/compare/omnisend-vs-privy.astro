@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Compare capture and lifecycle requirements using proposed briefs for an accessories store improving signup quality, a food store evaluating reorder messages and a skincare store considering a split stack. These are illustrative evaluation scenarios; no merchant experiment or migration result is documented here.
         </p>
+<SequenzyContextFit route="compare/omnisend-vs-privy" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Post-capture lifecycle', tool: 'Omnisend', reason: 'Prebuilt cart, welcome, SMS, and push journeys.' },
-            { label: 'List capture', tool: 'Privy', reason: 'Popups, spin wheels, and onsite conversion.' },
-            { label: 'Multichannel', tool: 'Omnisend', reason: 'Email + SMS + push in one builder.' },
-            { label: 'Fast top-of-funnel', tool: 'Privy', reason: 'Evaluate capture setup and operator effort.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks after Privy solves capture.' },
-          ]}
+{ label: 'Post-capture lifecycle', tool: 'Omnisend', reason: 'Prebuilt cart, welcome, SMS, and push journeys.' },
+{ label: 'List capture', tool: 'Privy', reason: 'Popups, spin wheels, and onsite conversion.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy as the third sending candidate when a useful capture experience should be retained."},
+{ label: 'Multichannel', tool: 'Omnisend', reason: 'Email + SMS + push in one builder.' },
+{ label: 'Fast top-of-funnel', tool: 'Privy', reason: 'Evaluate capture setup and operator effort.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>A documented lifecycle requirement justifies evaluating a second provider</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Privy plus Omnisend is a solid SMB stack. If Omnisend's canvas still feels blank for strategy — what to say, when to suppress discounts — add Sequenzy as the lifecycle brain with pay-per-email economics. Keep Privy for capture. Sequenzy will not replace Omnisend's push channel or Privy's popups; it accelerates email execution with guided playbooks.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

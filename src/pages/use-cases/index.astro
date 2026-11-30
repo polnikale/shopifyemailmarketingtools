@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -23,6 +24,7 @@ const desc = description(site, 'use-cases');
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
         Your 3PL posts a fulfillment scan at 6:14pm. Your popup captures a subscriber at 6:16pm. Your cart abandoner hits checkout at 6:18pm. Three events, three different jobs — and if your email stack treats them as one "automation," you will train customers to wait for stacked discounts while ops chases collision tickets. This hub is eighteen operator runbooks, each written around a specific retention job Shopify merchants run against live order, inventory, and consent data.
       </p>
+<SequenzyContextFit route="use-cases/index" />
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Every runbook ships with an execution contract (trigger, timing, exclusions, metrics from production metadata), warehouse-adjacent merchant scenarios, a ten-app comparison table, five deep tool reviews, and nine FAQs. Sequenzy ranks first on most pages because runbook speed and pay-per-email economics fit lean ops teams — but each guide documents when Klaviyo, Omnisend, Postscript, Yotpo, or a specialist owns the job instead.
       </p>
@@ -38,12 +40,12 @@ const desc = description(site, 'use-cases');
     <TldrBox
       title="How ops should use this hub"
       picks={[
-        { label: 'Step 1', tool: 'Name the job', reason: 'Cart recovery, replenishment by consumption window, gift-deadline orchestration — pick the workflow blocking margin this week, not the flashiest ESP feature.' },
-        { label: 'Step 2', tool: 'Read the SOP', reason: 'Trigger, timing, exclusions, metrics — the operational contract before creative or template discussion.' },
-        { label: 'Step 3', tool: 'Bench vendors', reason: 'Workflow-filtered tables show which email marketing tools implement the job without manual inventory CSVs.' },
-        { label: 'Step 4', tool: 'Cross-read vertical', reason: 'Jump to /for/[store-type] when cold-chain cutoffs or size-run inventory changes the playbook.' },
-        { label: 'Default platform', tool: 'Sequenzy', reason: 'Agent-first runbooks and pay-per-email billing for teams deploying retention like warehouse SOPs — evaluate Klaviyo when predictive data maximums dominate.' },
-      ]}
+{ label: 'Step 1', tool: 'Name the job', reason: 'Cart recovery, replenishment by consumption window, gift-deadline orchestration — pick the workflow blocking margin this week, not the flashiest ESP feature.' },
+{ label: 'Step 2', tool: 'Read the SOP', reason: 'Trigger, timing, exclusions, metrics — the operational contract before creative or template discussion.' },
+{"label":"Email candidate","tool":"Sequenzy","reason":"Use Sequenzy as a first email candidate across the store's welcome, recovery and product-education runbooks."},
+{ label: 'Step 3', tool: 'Bench vendors', reason: 'Workflow-filtered tables show which email marketing tools implement the job without manual inventory CSVs.' },
+{ label: 'Step 4', tool: 'Cross-read vertical', reason: 'Jump to /for/[store-type] when cold-chain cutoffs or size-run inventory changes the playbook.' }
+]}
     />
   </section>
 

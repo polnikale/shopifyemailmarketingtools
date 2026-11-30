@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,18 +64,19 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Compare the journeys your store needs, the data each setup can use and the team that will maintain it. Shopify Email is discussed here as part of current Shopify Messaging, which includes campaigns and native automations. Klaviyo adds a separate integration and flow workspace. The handmade goods, apparel and ceramics examples below are prospective fixtures, not merchant tests or achieved results.
         </p>
+<SequenzyContextFit route="compare/klaviyo-vs-shopify-email" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           title="Requirements to verify"
           picks={[
-            { label: 'Native workflows', tool: 'Shopify Messaging', reason: 'Evaluate welcome, browse, cart and checkout automations plus custom Flow workflows.' },
-            { label: 'Behavioral branching', tool: 'Klaviyo', reason: 'Useful when required events, filters and segments can be configured and maintained.' },
-            { label: 'Channel fit', tool: 'Both', reason: 'Check email and eligible SMS availability, consent and regional requirements.' },
-            { label: 'Operating cost', tool: 'Both', reason: 'Compare current quotes and operator effort for the same workload.' },
-            { label: 'Also evaluate', tool: 'Sequenzy', reason: 'AI-assisted email and sequences; independently verify Shopify workflow requirements.' },
-          ]}
+{ label: 'Native workflows', tool: 'Shopify Messaging', reason: 'Evaluate welcome, browse, cart and checkout automations plus custom Flow workflows.' },
+{ label: 'Behavioral branching', tool: 'Klaviyo', reason: 'Useful when required events, filters and segments can be configured and maintained.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy after identifying a concrete gap in the native Shopify Messaging journey."},
+{ label: 'Channel fit', tool: 'Both', reason: 'Check email and eligible SMS availability, consent and regional requirements.' },
+{ label: 'Operating cost', tool: 'Both', reason: 'Compare current quotes and operator effort for the same workload.' }
+]}
         />
       </div>
 
@@ -113,8 +115,7 @@ const faqs = [
         <p>A prospective ceramics shop needs gift-order exclusions and fulfillment-aware follow-up. Verify how gift status and fulfillment events reach each platform and test an order amended after enrollment. Keep the native setup if it passes; consider Klaviyo if its configured filters and segments solve a documented gap at acceptable cost. A subscription is not justified by a hypothetical cart-recovery estimate.</p>
         <h2>Side-business fixture: retain a working setup</h2>
         <p>A prospective owner sending a monthly newsletter can retain native campaigns and add eligible native workflows as needed. Low order volume does not make automation pointless, and higher volume does not force migration. Record unmet requirements, operator availability and the evidence that would justify reconsideration.</p>
-        <h2>Also consider Sequenzy</h2>
-        <p>AI-assisted drafting and event-driven sequences may fit a team that needs those jobs. Verify Shopify event delivery, dynamic product rendering, identity, consent, purchase exits, queue cancellation and reporting before assigning welcome or cart traffic to Sequenzy. No guided migration timeline, contact-pricing advantage or equivalent Shopify capability is established by this comparison. See the <a class="link" href="/compare/sequenzy-vs-klaviyo">Sequenzy vs Klaviyo comparison</a> for a separate evaluation; linked claims require their own checks.</p>
+
         <h2>Migration and handover</h2>
         <p>Inventory native, app and transactional senders. Assign one owner per campaign and journey. Transfer only permitted contacts with channel-specific consent provenance, unsubscribes and suppression state; a customer export alone does not grant marketing permission. Map profile identities without reactivating suppressed profiles. Pause old enrollment, reconcile in-flight queues and prove cancellation before activating replacement journeys. Test purchase exits across systems and keep required transactional messages separately owned. Hand over trigger mappings, exclusion rules, credentials ownership, monitoring and rollback steps to a named operator.</p>
         <h2>Operator scoring and procurement fixture</h2>

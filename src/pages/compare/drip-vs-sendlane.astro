@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Self-serve visual automation versus guided ecommerce retention platform. Drip serves operators who design behavior-based journeys on a canvas and maintain them without external help. Sendlane serves DTC brands with enough order volume to justify migration support, deliverability consultation, and ecommerce-first templates with human onboarding. We compared both on a $135k/mo home goods store migrating off Klaviyo with Sendlane guidance, a $78k/mo pet supplies brand whose operator built custom replenishment logic in Drip, and a high-end audio retailer that chose Sendlane for guided setup when internal bandwidth could not support a self-serve rebuild.
         </p>
+<SequenzyContextFit route="compare/drip-vs-sendlane" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Self-serve control', tool: 'Drip', reason: 'Visual canvas for operators who maintain workflows independently.' },
-            { label: 'Guided migration', tool: 'Sendlane', reason: 'White-glove onboarding and flow recreation for complex cutovers.' },
-            { label: 'Workflow transparency', tool: 'Drip', reason: 'Every branch visible for audit and sale-week edits.' },
-            { label: 'Retention investment', tool: 'Sendlane', reason: 'Human support when team bandwidth is the constraint.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks if Drip maintenance and Sendlane pricing both feel heavy.' },
-          ]}
+{ label: 'Self-serve control', tool: 'Drip', reason: 'Visual canvas for operators who maintain workflows independently.' },
+{ label: 'Guided migration', tool: 'Sendlane', reason: 'White-glove onboarding and flow recreation for complex cutovers.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy when a current account review calls for a fresh store-email implementation with explicit editing ownership."},
+{ label: 'Workflow transparency', tool: 'Drip', reason: 'Every branch visible for audit and sale-week edits.' },
+{ label: 'Retention investment', tool: 'Sendlane', reason: 'Human support when team bandwidth is the constraint.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>You will use guided onboarding, deliverability review, and quarterly audits</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Drip's canvas feels like maintenance debt and Sendlane's package pricing feels heavy for your order volume, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing and unlimited contacts. It will not replace Sendlane's white-glove migration or Drip's visual workflow purism. It can replace the strategic blank page and reduce rebuild tax for teams between self-serve and guided platform extremes.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

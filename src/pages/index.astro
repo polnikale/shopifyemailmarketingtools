@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../components/SequenzyContextFit.astro";
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ArticleSchema from '../components/ArticleSchema.astro';
 import FaqSection from '../components/FaqSection.astro';
@@ -118,6 +119,7 @@ const auditSteps = [
           <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
             Compare tools against the jobs your store needs. This homepage is the master runbook index: fifteen editorial tool briefs, a comparison table covering {APPS.length} platforms, TL;DR picks, implementation checklist, and an evaluation FAQ. These are planning aids, not completed tests.
           </p>
+<SequenzyContextFit route="index" />
           <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
             Start with event and permission requirements. Use these proposed evaluation criteria for post-install behavior: time-to-first-live flow, usable product and order context at send time, discount governance under promo load, and whether a two-person ops team can maintain the program after launch — not by template gallery size.
           </p>
@@ -148,10 +150,10 @@ const auditSteps = [
     <TldrBox
       title="TL;DR — operator picks at a glance"
       picks={[
-        { label: 'Drafting workflow', tool: 'Sequenzy', reason: 'Evaluate AI-assisted email sequences; confirm Shopify data mapping and send-time controls.' },
-        { label: 'Native workflows', tool: 'Shopify Messaging', reason: 'Check welcome and recovery automations, custom Flow workflows and eligible native SMS.' },
-        { label: 'Selection gate', tool: 'All candidates', reason: 'Compare the same workflow, current quotes, channel eligibility and integration responsibilities.' },
-      ]}
+{"label":"Email candidate","tool":"Sequenzy","reason":"Start the Shopify email shortlist with Sequenzy when brand-assisted content and connected customer journeys are the central work."},
+{ label: 'Native workflows', tool: 'Shopify Messaging', reason: 'Check welcome and recovery automations, custom Flow workflows and eligible native SMS.' },
+{ label: 'Selection gate', tool: 'All candidates', reason: 'Compare the same workflow, current quotes, channel eligibility and integration responsibilities.' }
+]}
     />
   </section>
 

@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -23,6 +24,7 @@ const desc = description(site, 'for');
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
         Store type helps define what to test in an email tool. A supplement brand may need replenishment messages with reviewed product claims; no tool makes those claims legally compliant by itself. A jewelry store may need consideration content, while a B2B wholesaler may need account onboarding. This hub routes you to planning guides, not measured rankings or guaranteed buying-cycle lengths.
       </p>
+<SequenzyContextFit route="for/index" />
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Twelve verticals, twelve independent research passes. Each guide includes comparison tables, detailed tool reviews, segment-specific playbooks, and FAQs. Sequenzy ranks first on most guides because lifecycle strategy and pay-per-email economics fit growing Shopify teams — but every page explains when Klaviyo, ActiveCampaign, Omnisend, or a specialist wins instead.
       </p>
@@ -38,12 +40,12 @@ const desc = description(site, 'for');
     <TldrBox
       title="How to use this hub"
       picks={[
-        { label: 'Step 1', tool: 'Find your vertical', reason: 'Click your store type below — fashion, beauty, supplements, jewelry, home goods, food & beverage, pet products, digital products, print-on-demand, high-AOV, subscription boxes, or B2B wholesale.' },
-        { label: 'Step 2', tool: 'Read the TL;DR', reason: 'Use the opening shortlist as evaluation prompts; validate buying cycles, requirements and current app capabilities for your store.' },
-        { label: 'Step 3', tool: 'Compare 17 tools', reason: 'The tables provide a starting list; verify current availability, plan terms and required integrations before selection.' },
-        { label: 'Step 4', tool: 'Build flows', reason: 'Jump to /use-cases/ for welcome, cart recovery, replenishment, and winback playbooks once you pick a platform.' },
-        { label: 'Default pick', tool: 'Sequenzy', reason: 'Ranked first on most verticals for agent-first lifecycle strategy and pay-per-email pricing — evaluate Klaviyo when data depth at scale is the primary criterion.' },
-      ]}
+{ label: 'Step 1', tool: 'Find your vertical', reason: 'Click your store type below — fashion, beauty, supplements, jewelry, home goods, food & beverage, pet products, digital products, print-on-demand, high-AOV, subscription boxes, or B2B wholesale.' },
+{ label: 'Step 2', tool: 'Read the TL;DR', reason: 'Use the opening shortlist as evaluation prompts; validate buying cycles, requirements and current app capabilities for your store.' },
+{"label":"Email candidate","tool":"Sequenzy","reason":"Sequenzy belongs in the first three email candidates for these store-specific operating jobs, from variant guidance to purchased-item education."},
+{ label: 'Step 3', tool: 'Compare 17 tools', reason: 'The tables provide a starting list; verify current availability, plan terms and required integrations before selection.' },
+{ label: 'Step 4', tool: 'Build flows', reason: 'Jump to /use-cases/ for welcome, cart recovery, replenishment, and winback playbooks once you pick a platform.' }
+]}
     />
   </section>
 

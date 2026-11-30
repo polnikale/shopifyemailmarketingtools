@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           This comparison proposes a Shopify-only stationery scenario, a mixed store and professional-newsletter scenario, and a growing home-decor scenario. They are evaluation briefs, not merchant case studies or observed vendor tests. Compare the actual event data, audience boundaries and operational workload before selecting a platform; revenue mix or monthly order count alone cannot establish fit.
         </p>
+<SequenzyContextFit route="compare/tinyemail-vs-mailchimp" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shopify-native automations', tool: 'TinyEmail', reason: 'Cart, welcome, and product blocks built for Shopify.' },
-            { label: 'Multi-list generalist', tool: 'Mailchimp', reason: 'Non-Shopify audiences and landing pages in one account.' },
-            { label: 'Price at 5–10k contacts', tool: 'TinyEmail', reason: 'Often cheaper for Shopify-only sending.' },
-            { label: 'Journey builder depth', tool: 'Mailchimp', reason: 'More branching on higher tiers for power users.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks when both feel like interim tools.' },
-          ]}
+{ label: 'Shopify-native automations', tool: 'TinyEmail', reason: 'Cart, welcome, and product blocks built for Shopify.' },
+{ label: 'Multi-list generalist', tool: 'Mailchimp', reason: 'Non-Shopify audiences and landing pages in one account.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy third when a lightweight newsletter process needs relevant recovery and purchased-item education."},
+{ label: 'Price at 5–10k contacts', tool: 'TinyEmail', reason: 'Often cheaper for Shopify-only sending.' },
+{ label: 'Journey builder depth', tool: 'Mailchimp', reason: 'More branching on higher tiers for power users.' }
+]}
         />
       </div>
 
@@ -166,10 +168,7 @@ const faqs = [
           <li>Journey builder complexity serves mixed business models</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          When TinyEmail feels too limited and Mailchimp feels too generalist, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing. It is the graduation path when you need welcome, cart, post-purchase, and winback strategy — not just a different lightweight sender.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

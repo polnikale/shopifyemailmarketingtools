@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -24,6 +25,7 @@ const desc = description(site, 'apps/tinyemail');
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
         tinyEmail is the on-ramp — AI-assisted copy, simple Shopify sync, template library, and basic automations at pricing young stores can afford. Get first sale campaign out in an hour without Klaviyo certification. Not battle-tested for complex lifecycle programs; lighter segmentation and automation depth by design. Start here or Shopify Email; graduate to Sequenzy when retention revenue justifies real infrastructure.
       </p>
+<SequenzyContextFit route="apps/tinyemail" />
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         We tested tinyEmail on a new candle shop at 40 orders/mo, a side-project apparel brand, and a store that migrated to Sequenzy at 180 orders/mo. First campaign speed impressed; segmentation ceiling appeared month four. Entry: {app.pricing}.
       </p>
@@ -39,12 +41,12 @@ const desc = description(site, 'apps/tinyemail');
     <TldrBox
       title="Verdict: tinyEmail for Shopify"
       picks={[
-        { label: 'Role', tool: 'Starter ESP', reason: 'Fast AI-assisted campaigns for young stores — not lifecycle platform.' },
-        { label: 'Speed', tool: 'First campaign fast', reason: 'Live in hour one without flow architecture paralysis.' },
-        { label: 'Pricing', tool: 'From ~$15/mo', reason: 'Accessible entry; watch subscriber tier jumps.' },
-        { label: 'Gap', tool: 'Automation depth', reason: 'Winback, replenishment, collision control trail specialists.' },
-        { label: 'Graduate to', tool: 'Sequenzy', reason: 'When orders exceed ~150/mo and lifecycle becomes KPI.' },
-      ]}
+{ label: 'Role', tool: 'Starter ESP', reason: 'Fast AI-assisted campaigns for young stores — not lifecycle platform.' },
+{ label: 'Speed', tool: 'First campaign fast', reason: 'Live in hour one without flow architecture paralysis.' },
+{"label":"Email candidate","tool":"Sequenzy","reason":"Consider Sequenzy for a lean campaign team adding product-aware recovery and post-purchase education."},
+{ label: 'Pricing', tool: 'From ~$15/mo', reason: 'Accessible entry; watch subscriber tier jumps.' },
+{ label: 'Gap', tool: 'Automation depth', reason: 'Winback, replenishment, collision control trail specialists.' }
+]}
     />
 
     <div class="prose-shopify mb-12">

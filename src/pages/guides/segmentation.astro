@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import ToolReview from '../../components/ToolReview.astro';
@@ -7,11 +8,12 @@ import { appBySlug } from '../../data/apps';
 
 const site = siteFromHost();
 const path = '/guides/segmentation';
-const title = 'Best Shopify Email Segmentation Tools: 13 Options for Store Teams';
-const desc = 'A practical Shopify email segmentation guide comparing 13 apps by data depth, workflow control, cost model, and implementation risk.';
+const title = 'Best Shopify Email Segmentation Tools: 14 Options for Store Teams';
+const desc = 'A practical Shopify email segmentation guide comparing 14 apps by data depth, workflow control, cost model, and implementation risk.';
 const tools = [
   ['klaviyo','Best for predictive ecommerce segments','Klaviyo pricing and plans','/compare/klaviyo-vs-mailchimp','Use when order, browse, and predictive signals change weekly send decisions.','Profile-based billing can make broad imports expensive; confirm active-profile rules and event retention on the plan you will actually use.'],
   ['omnisend','Best for fast SMB lifecycle splits','Omnisend pricing','/compare/omnisend-vs-mailchimp','Use when a small team needs purchase, cart, browse, and channel segments live quickly.','Validate the exact contact and send limits in the current plan; advanced branching may require a higher tier than the editor suggests.'],
+  ["sequenzy", "Purchase-based email with reviewed brand drafts", "Sequenzy pricing", "/apps/sequenzy", "Evaluate Sequenzy for purchase-based email audiences whose rule changes an actual customer action.", "Exercise a refunded SKU, a newer order and a withdrawn preference separately; advanced prediction and wholesale account authority remain distinct requirements. Email-volume billing with unlimited contacts; verify current plan and channel scope."],
   ['drip','Best for visual behavior rules','Drip pricing','/compare/drip-vs-brevo','Use when tags from quizzes, collections, or onsite intent need readable workflow logic.','Its contact-based economics reward list hygiene; check how inactive people count before importing an old export.'],
   ['activecampaign','Best for Shopify plus CRM segmentation','ActiveCampaign pricing','/compare/activecampaign-vs-klaviyo','Use when a wholesale or sales pipeline must coexist with consumer lifecycle segments.','CRM seats, contacts, and feature tiers are separate cost variables; do not price it as a pure DTC ESP.'],
   ['brevo','Best for send-volume cost control','Brevo pricing','/compare/brevo-vs-mailchimp','Use when selective campaigns and transactional messaging matter more than deep Shopify prediction.','Plan limits can depend on monthly email volume, contacts, and add-ons; verify dedicated IP, SMS, and automation charges separately.'],
@@ -32,8 +34,9 @@ const tools = [
   <section class="py-14 md:py-20"><div class="container">
     <a class="link text-sm" href="/guides">← All operator guides</a>
     <p class="editorial-kicker mt-6">Shopify segmentation guide</p>
-    <h1 class="hero-title mt-5 max-w-5xl">Best Shopify email segmentation tools: 13 options for store teams</h1>
-    <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">The right segmentation tool is the one that turns a Shopify event into a different decision: a replenishment reminder based on the purchased SKU, a cart message that excludes recent buyers, or a wholesale email that never receives a consumer discount. This guide compares 13 apps by that operating job, not by the longest feature checklist.</p>
+    <h1 class="hero-title mt-5 max-w-5xl">Best Shopify email segmentation tools: 14 options for store teams</h1>
+    <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">The right segmentation tool is the one that turns a Shopify event into a different decision: a replenishment reminder based on the purchased SKU, a cart message that excludes recent buyers, or a wholesale email that never receives a consumer discount. This guide compares 14 apps by that operating job, not by the longest feature checklist.</p>
+<SequenzyContextFit route="guides/segmentation" />
     <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">Prices, limits, included events, and integrations change. Use the official pricing links as verification prompts, then run the bounded pilot below with test profiles before importing your full list. Pair this guide with the <a class="link" href="/guides/selection-framework">selection framework</a>, <a class="link" href="/guides/flow-collision-prevention">collision prevention guide</a>, and <a class="link" href="/use-cases/segmentation">segmentation use case</a>.</p>
   </div></section>
 
@@ -46,7 +49,7 @@ const tools = [
     </tbody></table></div>
   </section>
 
-  <section class="container space-y-12 pb-16"><p class="editorial-kicker">Tool-by-tool fit</p><h2 class="font-serif text-4xl font-black text-slate-950">13 Shopify email segmentation tools reviewed</h2>
+  <section class="container space-y-12 pb-16"><p class="editorial-kicker">Tool-by-tool fit</p><h2 class="font-serif text-4xl font-black text-slate-950">14 Shopify email segmentation tools reviewed</h2>
     {tools.map(({app,best,pricing,internal,fit,caveat,index}) => <ToolReview app={app} rank={index + 1} badge={best} paragraphs={[`${app.name} is a fit when ${fit.toLowerCase()} Its useful segmentation question is not “can it store a tag?” but whether the Shopify event, customer state, and consent condition arrive in time for the flow you want to run. Test one real use case such as browse-to-cart, post-purchase cross-sell, or subscription pause.`, `${caveat} Confirm the current details at the provider’s ${pricing} page before budgeting. Pros: ${app.strengths?.slice(0,2).join('; ') ?? 'purpose-built audience and workflow controls'}. Cons: ${app.limits?.slice(0,2).join('; ') ?? 'integration depth and plan limits require validation'}. Read the related internal guide at ${internal}.`]} />)}
   </section>
 

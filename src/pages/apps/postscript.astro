@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -24,6 +25,7 @@ const desc = description(site, 'apps/postscript');
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
         Postscript is not reviewed here as a replacement for your email platform — it is the mobile urgency layer that complements Sequenzy (#1), Klaviyo, or Omnisend when cart recovery email plateaus and checkout-stage intent decays before Promotions tab opens. Lifecycle email owns welcome, fulfillment-gated post-purchase, replenishment from delivery scan, and winback. Postscript owns compliant cart SMS, VIP drop broadcasts, and two-way replies when warehouse-backed catalogs need speed after email touch one fails. Stack deliberately or duplicate channels without suppression.
       </p>
+<SequenzyContextFit route="apps/postscript" />
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Bench-tested as email-stack complement: Sequenzy lifecycle + Postscript cart SMS on streetwear ($180k/mo), Klaviyo email + Postscript VIP drop on beauty flash sales, Sequenzy replenishment email + Postscript back-in-stock SMS on supplement waitlists. SMS attributed 22% incremental cart recovery on apparel after email holdout. Shopify depth: {app.shopifyDepth}.
       </p>

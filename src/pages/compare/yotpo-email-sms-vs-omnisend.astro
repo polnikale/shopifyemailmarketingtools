@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -59,16 +60,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Yotpo announced the full native Email/SMS sunset for December 31, 2025. This comparison now considers Omnisend as a replacement candidate while treating continuing Yotpo Reviews and Loyalty separately. Candle, streetwear and wellness tea examples below are proposed acceptance scenarios, not observed merchant trials. Verify current channel and integration availability before contracting.
         </p>
+<SequenzyContextFit route="compare/yotpo-email-sms-vs-omnisend" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Reviews + loyalty loops', tool: 'Yotpo', reason: 'Retired native Email/SMS; verify replacement event access.' },
-            { label: 'Standalone automation', tool: 'Omnisend', reason: 'Verify required channels, markets, plan and eligibility.' },
-            { label: 'Push recovery', tool: 'Omnisend', reason: 'Test supported push delivery, purchase exits and matched cost.' },
-            { label: 'Suite consolidation', tool: 'Yotpo', reason: 'Continuing Reviews/Loyalty do not restore native Email/SMS.' },
-          ]}
+{ label: 'Reviews + loyalty loops', tool: 'Yotpo', reason: 'Retired native Email/SMS; verify replacement event access.' },
+{ label: 'Standalone automation', tool: 'Omnisend', reason: 'Verify required channels, markets, plan and eligibility.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy third as a current email replacement, preserving Yotpo Reviews and Loyalty only where they still have a supported role."},
+{ label: 'Push recovery', tool: 'Omnisend', reason: 'Test supported push delivery, purchase exits and matched cost.' },
+{ label: 'Suite consolidation', tool: 'Yotpo', reason: 'Continuing Reviews/Loyalty do not restore native Email/SMS.' }
+]}
         />
       </div>
 

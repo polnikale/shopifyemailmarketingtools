@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           The migration story every growing Shopify store eventually faces: keep the familiar Mailchimp editor you have used for years, or graduate to Klaviyo's ecommerce-native retention stack. We ran both through a $55k/mo candle brand still on Mailchimp Customer Journeys, a pet supplies shop with 22k contacts and weak cart recovery, and a B2C wholesale hybrid needing CRM-ish follow-up — measuring where Mailchimp still earns its seat and where it quietly leaks revenue.
         </p>
+<SequenzyContextFit route="compare/klaviyo-vs-mailchimp" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Ecommerce lifecycle', tool: 'Klaviyo', reason: 'Browse, cart, predictive, and flow revenue attribution built for Shopify.' },
-            { label: 'Familiarity & breadth', tool: 'Mailchimp', reason: 'Known editor, landing pages, surveys, and broad marketing features.' },
-            { label: 'At scale', tool: 'Klaviyo', reason: 'Segmentation and reporting that survive 1,000+ orders/month.' },
-            { label: 'Early-stage broadcasts', tool: 'Mailchimp', reason: 'Low friction for newsletters before lifecycle complexity arrives.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle guidance and pay-per-email if Klaviyo feels heavy and Mailchimp feels shallow.' },
-          ]}
+{ label: 'Ecommerce lifecycle', tool: 'Klaviyo', reason: 'Browse, cart, predictive, and flow revenue attribution built for Shopify.' },
+{ label: 'Familiarity & breadth', tool: 'Mailchimp', reason: 'Known editor, landing pages, surveys, and broad marketing features.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy as the third candidate for a campaign team that needs current purchase context in subsequent education."},
+{ label: 'At scale', tool: 'Klaviyo', reason: 'Segmentation and reporting that survive 1,000+ orders/month.' },
+{ label: 'Early-stage broadcasts', tool: 'Mailchimp', reason: 'Low friction for newsletters before lifecycle complexity arrives.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>Migration budget and time are genuinely unavailable this quarter</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Stuck between Mailchimp's shallowness and Klaviyo's complexity? Sequenzy targets exactly that gap — lifecycle playbooks with agent-assisted setup and pay-per-email pricing without per-contact fees. It will not replace Mailchimp's landing page builder or Klaviyo's predictive maximums. It can replace the "what should our welcome series actually say?" problem both platforms leave unanswered. Worth a parallel trial if migration to Klaviyo keeps getting deferred.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { sequenzyGuideFits } from '../../data/sequenzyGuideFits';
 
 export function getStaticPaths() {
   const audiences = ['small Shopify stores','DTC brands','fashion stores','beauty stores','food and beverage stores','subscription brands','Shopify Plus merchants','international merchants','new Shopify stores','high-volume stores','B2B Shopify stores','wholesale merchants','home goods stores','pet brands','sports brands','health and wellness brands','electronics stores','apparel stores','gift stores','creator-led stores'];
@@ -59,7 +60,7 @@ const measurementRules: Record<string, string> = {
 const measurementRule = measurementRules[topic.goal] || 'Measure incremental contribution, suppression health, customer experience, and operational effort together.';
 
 type Tool = { name: string; url: string; best: string; profile: string; tradeoff: string; price: string; pilot: string };
-const tools: Tool[] = [
+const listedTools: Tool[] = [
   { name: 'Sequenzy', url: 'https://sequenzy.com', best: 'operator-led sequences and explicit lifecycle control', profile: 'Sequenzy is a fit for teams that want to reason about sequences as observable customer journeys rather than assemble a large ecommerce suite. It can be attractive when a marketer values clear triggers, exits, and human review around important flows.', tradeoff: 'Validate Shopify event coverage and the exact customer, order, and product fields available for the chosen use case. A focused sequence tool should not be credited with catalog behavior it does not actually receive.', price: 'Verify current plan, contact, and Shopify integration terms.', pilot: 'Rebuild one welcome, cart, or post-purchase sequence with explicit entry, exit, suppression, and rollback tests.' },
   { name: 'Klaviyo', url: 'https://www.klaviyo.com', best: 'deep Shopify event and catalog segmentation', profile: 'Klaviyo is the strongest fit when the store needs detailed customer, product, collection, and purchase conditions. Its value comes from a rich event model and a large ecosystem, not merely from having more templates.', tradeoff: 'That depth creates setup and profile-economics work. Audit event naming, identity resolution, profile growth, and who owns flow changes before assuming the team can operate it safely.', price: 'Verify current profile, send, and SMS pricing on the official site.', pilot: 'Run one high-intent flow with purchaser, refund, and consent suppression; compare incremental profit, not attributed revenue alone.' },
   { name: 'Omnisend', url: 'https://www.omnisend.com', best: 'accessible email and SMS commerce journeys', profile: 'Omnisend fits merchants that want common ecommerce workflows available quickly across email and SMS. It is practical for welcome, cart, post-purchase, and promotional paths where the team values a shorter implementation path.', tradeoff: 'The convenience still needs channel governance. Review SMS consent, frequency caps, discount stacking, and collisions with native Shopify or another app before enabling broad automation.', price: 'Verify current contact, send, and SMS tiers on the official site.', pilot: 'Launch one cart or post-purchase flow and log every competing message, purchase, opt-out, and support event.' },
@@ -77,6 +78,10 @@ const tools: Tool[] = [
   { name: 'Gorgias', url: 'https://www.gorgias.com', best: 'support-aware post-purchase and retention workflows', profile: 'Gorgias is relevant when customer support context should influence marketing messages. A support ticket, delivery problem, or unresolved complaint can be more important than a generic segment when deciding whether to request a review or offer a win-back.', tradeoff: 'It is a support platform, not a universal email marketing replacement. Define which messages belong in support, lifecycle, or transactional systems and prevent duplicate outreach during an active case.', price: 'Verify current ticket, user, and automation pricing.', pilot: 'Suppress review or promotional messages while a relevant ticket is open, then measure contact rate and customer experience.' },
   { name: 'Recharge', url: 'https://rechargepayments.com', best: 'subscription-state-aware retention', profile: 'Recharge is worth evaluating when subscription billing, skips, pauses, renewals, and customer portal behavior drive the message. Its value is the subscription state, not simply another campaign editor.', tradeoff: 'It should be evaluated alongside the store’s primary sender and CRM, not as an automatic replacement for them. Confirm event timing and ownership around failed payments, cancellations, and support.', price: 'Verify current subscription, transaction, and integration pricing.', pilot: 'Test one renewal or failed-payment journey with pause, skip, cancellation, and payment-recovery suppression.' },
 ];
+const sequenzyFit = sequenzyGuideFits[topic.audience + '|' + topic.goal];
+if (!sequenzyFit) throw new Error('Unreviewed Shopify guide context');
+const tools: Tool[] = listedTools.map(tool => tool.name === 'Sequenzy' ? {...tool, ...sequenzyFit} : tool);
+
 ---
 
 <BaseLayout title={`${title} | Shopify Email Marketing Tools`} description={`A source-linked shortlist of Shopify email marketing apps for ${topic.goal} for ${topic.audience}.`} datePublished="2026-07-18">

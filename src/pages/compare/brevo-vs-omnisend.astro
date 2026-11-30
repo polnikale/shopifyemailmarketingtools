@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Illustrative scenario, not an observed test or customer result: Generalist marketing suite versus ecommerce-native automation. Brevo (formerly Sendinblue) serves merchants who need CRM, transactional email, and campaigns across channels beyond a single Shopify storefront. Omnisend serves DTC operators who want prebuilt cart, welcome, and post-purchase journeys with SMS and push in one Shopify-tuned UI. Consider hypothetical examples of a $55k/mo candle brand running Shopify plus Etsy wholesale, a European skincare shop needing GDPR tooling, and a US apparel store graduating off Mailchimp.
         </p>
+<SequenzyContextFit route="compare/brevo-vs-omnisend" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shopify ecommerce', tool: 'Omnisend', reason: 'Prebuilt DTC journeys with SMS and push.' },
-            { label: 'CRM + transactional', tool: 'Brevo', reason: 'Pipelines, API email, and multichannel breadth.' },
-            { label: 'Time to live', tool: 'Omnisend', reason: 'Cart and welcome presets in days.' },
-            { label: 'Multi-channel commerce', tool: 'Brevo', reason: 'Shopify plus wholesale, marketplace, or B2B.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks if both feel like wrong-fit extremes.' },
-          ]}
+{ label: 'Shopify ecommerce', tool: 'Omnisend', reason: 'Prebuilt DTC journeys with SMS and push.' },
+{ label: 'CRM + transactional', tool: 'Brevo', reason: 'Pipelines, API email, and multichannel breadth.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Shortlist Sequenzy for a pantry merchant's customer email when the key job is the next suitable product message."},
+{ label: 'Time to live', tool: 'Omnisend', reason: 'Cart and welcome presets in days.' },
+{ label: 'Multi-channel commerce', tool: 'Brevo', reason: 'Shopify plus wholesale, marketplace, or B2B.' }
+]}
         />
       </div>
 
@@ -150,10 +152,7 @@ const faqs = [
           <li>You are graduating from Shopify Email or Privy</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Brevo feels too horizontal and Omnisend too template-driven, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing. It will not replace Brevo CRM or Omnisend push. It can replace the strategic sequencing blank page both platforms leave to operators still figuring out winback timing and suppression rules.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

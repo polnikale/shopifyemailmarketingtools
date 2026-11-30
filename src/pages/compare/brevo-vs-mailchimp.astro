@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Brevo and Mailchimp are candidates for a Shopify shortlist when a team needs campaigns alongside other business workflows. Compare CRM requirements, transactional delivery, creative editing, and the actual Shopify events available in your account. The pottery, outdoor gear, and meal-kit examples below are hypothetical decision exercises, not customers we tested or observed. Prices, setup times, legal approval, and recovery results require account-specific verification.
         </p>
+<SequenzyContextFit route="compare/brevo-vs-mailchimp" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'List pricing', tool: 'Brevo', reason: 'Compare dated quotes at the same contact count and email volume.' },
-            { label: 'Team familiarity', tool: 'Mailchimp', reason: 'Lower training cost when staff already knows the UI.' },
-            { label: 'CRM + transactional', tool: 'Brevo', reason: 'Pipelines and API email without Mandrill add-on.' },
-            { label: 'Creative campaigns', tool: 'Mailchimp', reason: 'Template gallery and Content Studio depth.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Shopify lifecycle playbooks when both feel like legacy broadcast tools.' },
-          ]}
+{ label: 'List pricing', tool: 'Brevo', reason: 'Compare dated quotes at the same contact count and email volume.' },
+{ label: 'Team familiarity', tool: 'Mailchimp', reason: 'Lower training cost when staff already knows the UI.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for a reconciled Shopify customer audience with a forecast based on emails actually sent."},
+{ label: 'CRM + transactional', tool: 'Brevo', reason: 'Pipelines and API email without Mandrill add-on.' },
+{ label: 'Creative campaigns', tool: 'Mailchimp', reason: 'Template gallery and Content Studio depth.' }
+]}
         />
       </div>
 
@@ -149,10 +151,7 @@ const faqs = [
           <li>CRM and transactional are handled elsewhere</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Brevo and Mailchimp are stepping stones, not destinations, for Shopify retention at scale. Sequenzy offers guided lifecycle playbooks with pay-per-email pricing — the graduation path when you have outgrown broadcast tools but Klaviyo profile pricing feels premature. Keep Brevo CRM if sales teams depend on it; move DTC lifecycle to Sequenzy.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

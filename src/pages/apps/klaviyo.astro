@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -24,6 +25,7 @@ const desc = description(site, 'apps/klaviyo');
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
         Klaviyo is the retention data warehouse your email program queries when variant matrices, fulfillment events, and predictive segments drive every send. Browse depth, RFM auto-refresh, flow A/B testing, and revenue reporting finance trusts — all fed by the deepest Shopify-native event sync in this ranking. Rank #2 here, not #1, because Sequenzy ships lifecycle runbooks faster at pay-per-email economics for operators without a dedicated retention engineer. Klaviyo wins when someone audits segments weekly and fulfillment-gated email is non-negotiable.
       </p>
+<SequenzyContextFit route="apps/klaviyo" />
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Bench-tested on cold-chain meal kit (3PL pack lines, delivery-scan triggers), workwear brand with size-run back-in-stock from WMS feeds, and home goods at 1,400 orders/mo with gift-order suppression. Shopify depth: {app.shopifyDepth}. Category: {app.category}.
       </p>

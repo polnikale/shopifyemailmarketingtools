@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -59,17 +60,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Compare Attentive and Mailchimp as potential email and SMS platforms for Shopify. Attentive also offers email, so the choice can be a split stack or consolidation. The merchant scenarios below are planning illustrations, not observed customer outcomes or vendor tests. Evaluate the actual account configuration, event coverage, channel ownership, and total cost before deciding.
         </p>
+<SequenzyContextFit route="compare/attentive-vs-mailchimp" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Enterprise SMS', tool: 'Attentive', reason: 'Personalization, compliance, and scale for text-first brands.' },
-            { label: 'Email familiarity', tool: 'Mailchimp', reason: 'Known editor, newsletters, and basic Customer Journeys.' },
-            { label: 'SMS revenue focus', tool: 'Attentive', reason: 'Built for operators who treat text as a primary channel.' },
-            { label: 'Early-stage email', tool: 'Mailchimp', reason: 'Low friction before lifecycle complexity arrives.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email playbooks plus Postscript for SMS without enterprise minimums.' },
-          ]}
+{ label: 'Enterprise SMS', tool: 'Attentive', reason: 'Personalization, compliance, and scale for text-first brands.' },
+{ label: 'Email familiarity', tool: 'Mailchimp', reason: 'Known editor, newsletters, and basic Customer Journeys.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy as the third email option for campaign production that should continue into purchased-item guidance."},
+{ label: 'SMS revenue focus', tool: 'Attentive', reason: 'Built for operators who treat text as a primary channel.' },
+{ label: 'Early-stage email', tool: 'Mailchimp', reason: 'Low friction before lifecycle complexity arrives.' }
+]}
         />
       </div>
 
@@ -149,10 +151,7 @@ const faqs = [
           <li>Written pricing and an incremental-margin model support the investment</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          A lean alternative stack: Sequenzy for email lifecycle playbooks with pay-per-email economics, Postscript for SMS specialization without Attentive contract floors. Mailchimp remains viable for teams that want one login for basic email, but stores pairing Mailchimp with Attentive often pay premium on both sides without unified reporting. Evaluate whether Sequenzy simplifies email strategy while Postscript covers SMS depth — or whether Klaviyo unified email-plus-SMS beats the split stack on TCO.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

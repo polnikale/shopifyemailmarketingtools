@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Another category mismatch merchants still search. Drip is visual email automation for operators who design behavior-based workflows without enterprise overhead. Attentive is enterprise SMS infrastructure that assumes advanced email and segmentation live elsewhere. The following hypothetical planning examples use a $52k/mo accessories brand outgrowing Drip SMS limits, a $2.4M/mo apparel label running Attentive SMS plus Drip email, and a meal-kit subscription considering Attentive as its only marketing platform. These are illustrations, not actual customer histories, measured tests, vendor quotes, or legal-review outcomes. All numerical outcomes, timings, prices, and channel thresholds below are unverified planning assumptions; they do not establish a vendor ranking.
         </p>
+<SequenzyContextFit route="compare/drip-vs-attentive" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Email workflows', tool: 'Drip', reason: 'Visual canvas for branching, tags, and experiments.' },
-            { label: 'Enterprise SMS', tool: 'Attentive', reason: 'Personalization, compliance, and scale for text-first brands.' },
-            { label: 'Operator economics', tool: 'Drip', reason: 'Predictable contact billing without enterprise minimums.' },
-            { label: 'SMS revenue focus', tool: 'Attentive', reason: 'Built for operators who treat text as a primary channel.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email playbooks paired with Postscript for SMS without enterprise contracts.' },
-          ]}
+{ label: 'Email workflows', tool: 'Drip', reason: 'Visual canvas for branching, tags, and experiments.' },
+{ label: 'Enterprise SMS', tool: 'Attentive', reason: 'Personalization, compliance, and scale for text-first brands.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy for internally owned product-care and recovery email while deciding separately who should operate additional channels."},
+{ label: 'Operator economics', tool: 'Drip', reason: 'Predictable contact billing without enterprise minimums.' },
+{ label: 'SMS revenue focus', tool: 'Attentive', reason: 'Built for operators who treat text as a primary channel.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>Email already lives in Drip, Klaviyo, or another ESP — Attentive is the SMS layer</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Drip's canvas feels like maintenance debt and Attentive's contracts feel like overkill, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing. Pair with Postscript for SMS depth at a fraction of Attentive minimums. Sequenzy will not replace Attentive's enterprise SMS infrastructure or Drip's visual workflow purism — it replaces strategic paralysis with documented playbooks while you decide how serious SMS ownership needs to be.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

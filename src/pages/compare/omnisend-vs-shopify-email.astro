@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Compare native Shopify lifecycle workflows with the Omnisend configuration your store requires. This is a proposed evaluation of welcome, recovery and channel coordination, not a report of merchant trials. Record the requirements that fail in the current setup before treating another subscription as an upgrade.
         </p>
+<SequenzyContextFit route="compare/omnisend-vs-shopify-email" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Lifecycle automation', tool: 'Omnisend', reason: 'Evaluate required recovery and channel branches.' },
-            { label: 'Zero-friction start', tool: 'Shopify Email', reason: 'Test native campaigns and lifecycle workflows.' },
-            { label: 'Graduation path', tool: 'Omnisend', reason: 'Require a demonstrated gap before migrating.' },
-            { label: 'Infrequent blasts', tool: 'Shopify Email', reason: 'Compare current allowances with forecast sends.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided lifecycle if Omnisend templates still feel overwhelming.' },
-          ]}
+{ label: 'Lifecycle automation', tool: 'Omnisend', reason: 'Evaluate required recovery and channel branches.' },
+{ label: 'Zero-friction start', tool: 'Shopify Email', reason: 'Test native campaigns and lifecycle workflows.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Consider Sequenzy for the additional customer-email behavior the native installation cannot demonstrate."},
+{ label: 'Graduation path', tool: 'Omnisend', reason: 'Require a demonstrated gap before migrating.' },
+{ label: 'Infrequent blasts', tool: 'Shopify Email', reason: 'Compare current allowances with forecast sends.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>The cost and risk of migration exceed the demonstrated benefit</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Graduating from Shopify Email does not require immediately mastering Omnisend's full canvas. Sequenzy offers agent-assisted lifecycle playbooks with pay-per-email economics — useful when native email is exhausted but Omnisend onboarding keeps slipping. Run welcome and cart with guidance first; expand to Omnisend multichannel when SMS and push become priorities.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

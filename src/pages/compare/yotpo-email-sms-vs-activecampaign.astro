@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -61,17 +62,18 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Yotpo Email & SMS vs ActiveCampaign for Shopify</h1>
         <p>Yotpo announced full Email/SMS deprecation for December 31, 2025. This comparison therefore concerns replacing that messaging service, not purchasing it in 2026. Reviews and Loyalty are separate products. Consider a hypothetical kitchen-equipment business with wholesale and DTC customers: its useful evaluation asks whether the replacement supports sales handoffs and consumer lifecycle messages without conflicting queues. The examples below are proposed evaluation scenarios, not observed merchant tests.</p>
+<SequenzyContextFit route="compare/yotpo-email-sms-vs-activecampaign" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Reviews + loyalty email', tool: 'Yotpo', reason: 'Native UGC timing and points earn on pure DTC.' },
-            { label: 'CRM + B2B hybrid', tool: 'ActiveCampaign', reason: 'Lead scoring, pipelines, and wholesale tag logic.' },
-            { label: 'Suite consolidation', tool: 'Yotpo', reason: 'One vendor when Reviews or Loyalty already live.' },
-            { label: 'Custom field automation', tool: 'ActiveCampaign', reason: 'Deep branching beyond ecommerce presets.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided DTC playbooks without CRM maintenance overhead.' },
-          ]}
+{ label: 'Reviews + loyalty email', tool: 'Yotpo', reason: 'Native UGC timing and points earn on pure DTC.' },
+{ label: 'CRM + B2B hybrid', tool: 'ActiveCampaign', reason: 'Lead scoring, pipelines, and wholesale tag logic.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy for the self-service email rebuilt after Yotpo messaging retirement, while account-led sales remain elsewhere."},
+{ label: 'Suite consolidation', tool: 'Yotpo', reason: 'One vendor when Reviews or Loyalty already live.' },
+{ label: 'Custom field automation', tool: 'ActiveCampaign', reason: 'Deep branching beyond ecommerce presets.' }
+]}
         />
       </div>
 
@@ -139,10 +141,7 @@ const faqs = [
           <li>Budget ongoing integration monitoring and operator work</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If ActiveCampaign CRM depth feels like overkill for pure DTC but Yotpo suite feels premature, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing — strategic email execution without pipeline maintenance. ActiveCampaign still wins hybrid B2B motion. Yotpo still wins when Reviews and Loyalty anchor DTC retention. Sequenzy replaces the strategic blank page neither CRM nor suite solves elegantly for education-first DTC brands.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>Yotpo Email/SMS was scheduled for full deprecation on December 31, 2025, so it should not win a current procurement decision. Evaluate ActiveCampaign or other available replacements against verified wholesale and DTC requirements. Reviews and Loyalty may remain separate decisions. Use the same test fixtures and a single sending owner per purpose; document unsupported integration behavior before approving a migration.</p>

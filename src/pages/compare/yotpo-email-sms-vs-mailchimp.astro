@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Yotpo announced the full sunset of its native Email/SMS product for December 31, 2025. This 2026 comparison therefore evaluates migration decisions involving Mailchimp and a continuing Reviews or Loyalty stack, rather than recommending a new native Yotpo Email/SMS deployment. The hot sauce, baby food and chocolate examples below are proposed acceptance scenarios, not observed merchant trials.
         </p>
+<SequenzyContextFit route="compare/yotpo-email-sms-vs-mailchimp" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Early stage simplicity', tool: 'Mailchimp', reason: 'Affordable broadcasts and basic automations.' },
-            { label: 'Reviews + loyalty email', tool: 'Yotpo', reason: 'Native UGC timing and points earn sequences.' },
-            { label: 'Suite consolidation', tool: 'Yotpo', reason: 'One vendor when Reviews or Loyalty already live.' },
-            { label: 'Graduation path', tool: 'Mailchimp', reason: 'Fine until Shopify triggers and UGC outgrow it.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks when graduating Mailchimp without suite lock-in.' },
-          ]}
+{ label: 'Early stage simplicity', tool: 'Mailchimp', reason: 'Affordable broadcasts and basic automations.' },
+{ label: 'Reviews + loyalty email', tool: 'Yotpo', reason: 'Native UGC timing and points earn sequences.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Consider Sequenzy for customer-aware email after reconciling the surviving audience and current Shopify purchases."},
+{ label: 'Suite consolidation', tool: 'Yotpo', reason: 'One vendor when Reviews or Loyalty already live.' },
+{ label: 'Graduation path', tool: 'Mailchimp', reason: 'Fine until Shopify triggers and UGC outgrow it.' }
+]}
         />
       </div>
 
@@ -169,10 +171,7 @@ const faqs = [
           <li>Welcome, cart and broadcasts meet current eligibility, suppression and purchase-exit requirements</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Mailchimp feels too shallow but Yotpo suite feels premature for your UGC maturity, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing and unlimited contacts — a graduation path without Klaviyo canvas complexity or Yotpo module lock-in. Sequenzy will not replace Yotpo native review loops; it replaces the strategic blank page Mailchimp leaves open and Yotpo assumes you already solved with suite context.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

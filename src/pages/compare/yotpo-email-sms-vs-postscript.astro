@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Yotpo retired native Email/SMS at the end of 2025, while Reviews and Loyalty continue separately. Use this comparison to inventory a former sender and evaluate a replacement SMS workflow. The supplement, skincare and fitness scenarios below are proposed tests, not observed merchant accounts or measured outcomes. Confirm current destination capabilities and account access before committing to a migration.
         </p>
+<SequenzyContextFit route="compare/yotpo-email-sms-vs-postscript" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'SMS specialization', tool: 'Postscript', reason: 'Keywords, two-way replies, and DTC-native cart triggers.' },
-            { label: 'Reviews + email suite', tool: 'Yotpo', reason: 'Native UGC and loyalty context in email and SMS.' },
-            { label: 'Flash sale broadcasts', tool: 'Postscript', reason: 'Transparent per-message economics at drop scale.' },
-            { label: 'Suite consolidation', tool: 'Yotpo', reason: 'One vendor when Reviews or Loyalty already live.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email lifecycle layer paired with Postscript SMS specialization.' },
-          ]}
+{ label: 'SMS specialization', tool: 'Postscript', reason: 'Keywords, two-way replies, and DTC-native cart triggers.' },
+{ label: 'Reviews + email suite', tool: 'Yotpo', reason: 'Native UGC and loyalty context in email and SMS.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy for the reconstructed email program while specialist SMS and historical phone records receive their own migration plan."},
+{ label: 'Flash sale broadcasts', tool: 'Postscript', reason: 'Transparent per-message economics at drop scale.' },
+{ label: 'Suite consolidation', tool: 'Yotpo', reason: 'One vendor when Reviews or Loyalty already live.' }
+]}
         />
       </div>
 
@@ -169,10 +171,7 @@ const faqs = [
           <li>Email lives elsewhere — Klaviyo, Omnisend, or Sequenzy — by design</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Postscript does not replace email lifecycle depth; Yotpo Email may be overkill if you only need reviews display elsewhere. Sequenzy offers guided email playbooks with pay-per-email pricing — pair with Postscript for lean DTC stacks where SMS specialization and strategic email guidance matter more than suite bundling. Sequenzy will not replace Postscript keywords or Yotpo native review timing; it reduces email strategy blank-page risk while text stays specialized.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

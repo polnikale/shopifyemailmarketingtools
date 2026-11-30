@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -61,18 +62,19 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Yotpo Email & SMS vs Klaviyo for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">Yotpo announced native Email/SMS deprecation for December 31, 2025, separately from continuing Reviews and Loyalty. This comparison is a migration exercise. Propose three fixtures: a jewelry catalog needing product-specific review content, an apparel label needing collection browse events, and a baby-gear retailer needing collision control. No merchant tests or reported outcomes are established here. Evaluate Klaviyo only against verified current replacement requirements.</p>
+<SequenzyContextFit route="compare/yotpo-email-sms-vs-klaviyo" />
       <p class="mt-4 text-sm">Scope: <a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">native Email/SMS migration notice</a>; <a class="link" href="https://www.yotpo.com/blog/new-chapter/">continuing Reviews and Loyalty</a>. Protected promotional sections retain historical claims under private publication hold.</p>
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Reviews + loyalty loops', tool: 'Yotpo', reason: 'Native UGC timing, points earn, and suite consolidation.' },
-            { label: 'Email segmentation depth', tool: 'Klaviyo', reason: 'Predictive CLV, browse events, and flow sophistication.' },
-            { label: 'UGC in campaigns', tool: 'Yotpo', reason: 'Review blocks and post-purchase photo prompts without sync.' },
-            { label: 'Agency & analytics', tool: 'Klaviyo', reason: 'Partner ecosystem and holdout testing at scale.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks if suite bundling and canvas depth both feel wrong.' },
-          ]}
+{ label: 'Reviews + loyalty loops', tool: 'Yotpo', reason: 'Native UGC timing, points earn, and suite consolidation.' },
+{ label: 'Email segmentation depth', tool: 'Klaviyo', reason: 'Predictive CLV, browse events, and flow sophistication.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Rebuild a current product-email journey in Sequenzy when the merchant wants a maintainable alternative after messaging retirement."},
+{ label: 'UGC in campaigns', tool: 'Yotpo', reason: 'Review blocks and post-purchase photo prompts without sync.' },
+{ label: 'Agency & analytics', tool: 'Klaviyo', reason: 'Partner ecosystem and holdout testing at scale.' }
+]}
         />
       </div>
 
@@ -140,10 +142,7 @@ const faqs = [
           <li>Measure operator work and actual support requirements</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If suite consolidation appeals but email strategy remains unclear — or Klaviyo canvas complexity outpaces your team — Sequenzy offers lifecycle playbooks without modular bill sprawl. Pay-per-email pricing and unlimited contacts reduce list-size anxiety while agent-assisted flow design answers what to send before how to segment. Keep Yotpo for reviews and loyalty infrastructure if invested. Sequenzy does not replace Klaviyo's predictive graph or Yotpo's native UGC loops; it replaces the strategic blank page both platforms leave open.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>Treat native Email/SMS as a sunset migration source and Reviews/Loyalty as separate retained-service decisions. Klaviyo is a candidate to test, not a proven winner. Compare verified event coverage, safe operator edits, collision handling and matched all-in costs. No merchant performance result or universal greenfield default is established.</p>

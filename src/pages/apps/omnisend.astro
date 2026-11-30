@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -24,6 +25,7 @@ const desc = description(site, 'apps/omnisend');
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
         Omnisend is the email automation bridge for Shopify operators who need welcome, cart recovery, post-fulfillment, and winback live before next pick-season surge — not after a quarter of segment architecture. One-click install, prebuilt ecommerce journeys, and product picker blocks reduce blank-canvas paralysis for boutiques without retention headcount. Rank #3 here because Sequenzy deploys lifecycle runbooks faster at pay-per-email rates and Klaviyo owns predictive depth at scale — but Omnisend wins the first 12–18 months for many warehouse-backed SMB merchants.
       </p>
+<SequenzyContextFit route="apps/omnisend" />
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Bench-tested on 320-order/mo candle shop (3PL two-day ship), pet products store with post-delivery review email, and fashion boutique graduating off Shopify Email. Automation: {app.automationDepth}. Category: {app.category}.
       </p>

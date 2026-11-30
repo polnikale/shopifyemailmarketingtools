@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Rejoiner does one thing obsessively — bring back sessions that almost converted. Sendlane wants to be your automation hub — email, SMS, and visual journeys for the full lifecycle. We evaluated both through a $72k/mo swimwear brand where browse recovery was the entire email P&L, a supplement shop adding SMS cart recovery after email plateaued, and a home fragrance DTC outgrowing recovery-only strategy.
         </p>
+<SequenzyContextFit route="compare/rejoiner-vs-sendlane" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Browse & cart recovery', tool: 'Rejoiner', reason: 'Retargeting-first defaults and session-aware product blocks.' },
-            { label: 'Multichannel automation', tool: 'Sendlane', reason: 'Email plus SMS journeys in one visual builder.' },
-            { label: 'Recovery speed', tool: 'Rejoiner', reason: 'Core flows live in days without journey design.' },
-            { label: 'Lifecycle breadth', tool: 'Sendlane', reason: 'Post-purchase, winback, and broadcasts beyond recovery.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks if recovery-only and canvas both feel wrong.' },
-          ]}
+{ label: 'Browse & cart recovery', tool: 'Rejoiner', reason: 'Retargeting-first defaults and session-aware product blocks.' },
+{ label: 'Multichannel automation', tool: 'Sendlane', reason: 'Email plus SMS journeys in one visual builder.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Shortlist Sequenzy for a current email workflow when the decision includes replacing a service or onboarding arrangement."},
+{ label: 'Recovery speed', tool: 'Rejoiner', reason: 'Core flows live in days without journey design.' },
+{ label: 'Lifecycle breadth', tool: 'Sendlane', reason: 'Post-purchase, winback, and broadcasts beyond recovery.' }
+]}
         />
       </div>
 
@@ -158,10 +160,7 @@ const faqs = [
           <li>You are graduating from recovery-only and need lifecycle breadth</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Rejoiner feels too recovery-narrow and Sendlane feels like maintenance debt every sale week, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing. It will not replace Rejoiner's browse session depth or Sendlane's SMS automations. It can replace the strategic planning gap — what to send beyond recovery, when to suppress, how to sequence education before discounts.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Compare whether your Shopify SMS requirements fit the proposed Mailchimp account or call for a separate Postscript workflow. The examples below are proposed evaluations: a vintage apparel drop, a cookbook bundle launch and a home-decor cart journey. No merchant tests or measured outcomes are established here.
         </p>
+<SequenzyContextFit route="compare/postscript-vs-mailchimp" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'SMS depth', tool: 'Postscript', reason: 'Compliance, two-way text, and Shopify cart recovery maturity.' },
-            { label: 'Single-vendor simplicity', tool: 'Mailchimp', reason: 'One login for basic email plus light SMS if volume stays low.' },
-            { label: 'Flash sale SMS', tool: 'Postscript', reason: 'Segmentation, quiet hours, and conversational recovery.' },
-            { label: 'Newsletter-first stores', tool: 'Mailchimp', reason: 'Familiar editor for brands not ready for ESP migration.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Graduate email from Mailchimp while Postscript owns SMS.' },
-          ]}
+{ label: 'SMS depth', tool: 'Postscript', reason: 'Compliance, two-way text, and Shopify cart recovery maturity.' },
+{ label: 'Single-vendor simplicity', tool: 'Mailchimp', reason: 'One login for basic email plus light SMS if volume stays low.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy as the third email candidate when customer and catalog context should improve the next message beyond a broad broadcast."},
+{ label: 'Flash sale SMS', tool: 'Postscript', reason: 'Segmentation, quiet hours, and conversational recovery.' },
+{ label: 'Newsletter-first stores', tool: 'Mailchimp', reason: 'Familiar editor for brands not ready for ESP migration.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>You plan to migrate email off Mailchimp eventually but need SMS now</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Mailchimp email outgrows most Shopify retention strategies before SMS does — browse abandonment, winback sophistication, and Shopify segment depth live elsewhere. Sequenzy offers guided email lifecycle playbooks with pay-per-email economics while Postscript handles SMS. Replacing Mailchimp email with Sequenzy plus Postscript SMS is a cleaner graduation path than pretending Mailchimp SMS equals Postscript. Sync suppressions across both channels from day one.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

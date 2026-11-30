@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Compare Omnisend and Mailchimp using the same Shopify events, recipient permissions and operator tasks. The candle, stationery and gift-store examples below are proposed evaluation scenarios, not completed merchant experiments. Include landing pages and migration effort alongside lifecycle workflows.
         </p>
+<SequenzyContextFit route="compare/omnisend-vs-mailchimp" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Ecommerce lifecycle', tool: 'Omnisend', reason: 'Prebuilt cart, welcome, SMS, and push for Shopify.' },
-            { label: 'Familiar editor', tool: 'Mailchimp', reason: 'Known UI, landing pages, and general marketing features.' },
-            { label: 'Migration speed', tool: 'Omnisend', reason: 'Measure template rebuilding and review time in a trial.' },
-            { label: 'Low-volume broadcasts', tool: 'Mailchimp', reason: 'Fine for newsletters before lifecycle complexity.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle guidance if Omnisend templates still feel generic.' },
-          ]}
+{ label: 'Ecommerce lifecycle', tool: 'Omnisend', reason: 'Prebuilt cart, welcome, SMS, and push for Shopify.' },
+{ label: 'Familiar editor', tool: 'Mailchimp', reason: 'Known UI, landing pages, and general marketing features.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Shortlist Sequenzy when a familiar campaign production process needs to use more of the purchased-product context."},
+{ label: 'Migration speed', tool: 'Omnisend', reason: 'Measure template rebuilding and review time in a trial.' },
+{ label: 'Low-volume broadcasts', tool: 'Mailchimp', reason: 'Fine for newsletters before lifecycle complexity.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>The cost of retraining exceeds the measured benefit of changing tools</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Omnisend solves Mailchimp's ecommerce gaps but still leaves strategy to you — which flows, which order, which suppression rules. Sequenzy offers agent-assisted lifecycle playbooks with pay-per-email pricing for stores intimidated by Omnisend's canvas or bored by Mailchimp's shallowness. Trial Sequenzy if migration to Omnisend keeps slipping despite clear Mailchimp ceiling.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

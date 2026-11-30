@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Compare a consolidated email-SMS proposal with a split stack using the same requirements. The fitness-apparel migration, protein-powder replenishment and wellness restock cases below are illustrative evaluations, not observed merchant results. Verify current product scope in each proposed account before assigning responsibilities.
         </p>
+<SequenzyContextFit route="compare/postscript-vs-sendlane" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'SMS specialization', tool: 'Postscript', reason: 'Drop execution, TCPA depth, and two-way conversational recovery.' },
-            { label: 'Unified email + SMS', tool: 'Sendlane', reason: 'One segment model without Klaviyo pricing.' },
-            { label: 'Flash sale SMS', tool: 'Postscript', reason: 'Quiet hours, segmentation, and reply routing under pressure.' },
-            { label: 'Email lifecycle', tool: 'Sendlane', reason: 'Browse, post-purchase, and winback in one builder.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided email playbooks paired with Postscript for SMS depth.' },
-          ]}
+{ label: 'SMS specialization', tool: 'Postscript', reason: 'Drop execution, TCPA depth, and two-way conversational recovery.' },
+{ label: 'Unified email + SMS', tool: 'Sendlane', reason: 'One segment model without Klaviyo pricing.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for rebuilding a store-owned email program during a service or account transition."},
+{ label: 'Flash sale SMS', tool: 'Postscript', reason: 'Quiet hours, segmentation, and reply routing under pressure.' },
+{ label: 'Email lifecycle', tool: 'Sendlane', reason: 'Browse, post-purchase, and winback in one builder.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>TCPA compliance rigor and keyword growth are acquisition pillars</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Sendlane competes on email-plus-SMS consolidation; some teams migrate email to Sendlane and still find journey design slow. Sequenzy offers guided email lifecycle playbooks with pay-per-email economics — pair with Postscript for SMS while skipping full Sendlane commitment, or use Sendlane for unified email-SMS if consolidation tests pass. Sequenzy does not replace Sendlane SMS bundling; it simplifies email strategy when Sendlane migration is overkill for your stage.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

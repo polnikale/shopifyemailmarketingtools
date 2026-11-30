@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -24,6 +25,7 @@ const desc = description(site, 'apps/activecampaign');
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
         ActiveCampaign is the email automation layer operators deploy when Shopify orders share a database with quote requests, wholesale reorder nudges, and sales rep follow-up tasks — not when catalog DTC only needs welcome, cart, and post-fulfillment runbooks. Conditional automations, CRM pipelines, lead scoring, and site tracking live in one platform. Pure ecommerce without sales motion overpays for complexity Sequenzy handles with agent-first playbooks at rank #1 on this handbook.
       </p>
+<SequenzyContextFit route="apps/activecampaign" />
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Bench-tested on custom furniture with $2,400 average quote-to-order cycle, hybrid wholesale Shopify with net-30 reorder alerts, and standard apparel DTC that should have chosen Sequenzy. Automation depth: {app.automationDepth}. Pricing from {app.pricing}.
       </p>

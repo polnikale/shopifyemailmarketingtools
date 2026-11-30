@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Two onsite conversion specialists merchants compare before graduating to full ESP platforms. Privy bundles popup capture with basic email automation — the default Shopify App Store answer for early-stage list growth. Justuno leads with gamification, A/B testing, and advanced onsite targeting for operators who treat popup optimization as a weekly discipline. Use three illustrative evaluation briefs: a $22k/mo jewelry brand, a snack DTC evaluating spin-wheel signup quality, and a sustainable apparel shop assessing capture and lifecycle ownership. These are proposed tests, not observed merchant results.
         </p>
+<SequenzyContextFit route="compare/privy-vs-justuno" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Capture + basic email', tool: 'Privy', reason: 'One app for popups, welcome, and cart at early stage.' },
-            { label: 'Gamification + A/B tests', tool: 'Justuno', reason: 'Spin wheels, scratch cards, and popup multivariate testing.' },
-            { label: 'Shopify familiarity', tool: 'Privy', reason: 'Wider agency adoption and simpler onboarding.' },
-            { label: 'Signup rate optimization', tool: 'Justuno', reason: 'Built for operators who test popup creative weekly.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks when capture tools outgrow their email layer.' },
-          ]}
+{ label: 'Capture + basic email', tool: 'Privy', reason: 'One app for popups, welcome, and cart at early stage.' },
+{ label: 'Gamification + A/B tests', tool: 'Justuno', reason: 'Spin wheels, scratch cards, and popup multivariate testing.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Compare Sequenzy for email after capture when the real purchasing decision concerns form targeting and declared interests."},
+{ label: 'Shopify familiarity', tool: 'Privy', reason: 'Wider agency adoption and simpler onboarding.' },
+{ label: 'Signup rate optimization', tool: 'Justuno', reason: 'Built for operators who test popup creative weekly.' }
+]}
         />
       </div>
 
@@ -146,10 +148,7 @@ const faqs = [
           <li>You have an owner and budget for the connected ESP and its lifecycle journeys</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Privy and Justuno win capture; both outgrow their email layer. Sequenzy is the lifecycle graduation path — welcome, cart, winback playbooks with pay-per-email pricing. Keep Justuno or Privy for onsite conversion; move retention strategy to Sequenzy when email becomes revenue infrastructure, not popup attachment.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

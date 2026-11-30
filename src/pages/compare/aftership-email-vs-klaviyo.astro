@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -59,16 +60,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           AfterShip Email and Klaviyo overlap in marketing email, including cart recovery. AfterShip Tracking is a separate product for shipment visibility and notifications. This comparison separates those decisions so a merchant does not mistake a tracking subscription for a lifecycle marketing replacement. The scenarios below are evaluation exercises, not merchant case studies or hands-on results.
         </p>
+<SequenzyContextFit route="compare/aftership-email-vs-klaviyo" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Marketing workflow fit', tool: 'AfterShip Email', reason: 'Compare required Shopify events, segments and marketing flows.' },
-            { label: 'Marketing lifecycle', tool: 'Klaviyo', reason: 'Cart, winback, replenishment, and broadcast segmentation.' },
-            { label: 'Shipment data', tool: 'AfterShip Tracking', reason: 'Evaluate AfterShip Tracking separately from Email.' },
-            { label: 'Review timing', tool: 'Verify integration', reason: 'Verify the review app, delivered event and sending integration.' },
-          ]}
+{ label: 'Marketing workflow fit', tool: 'AfterShip Email', reason: 'Compare required Shopify events, segments and marketing flows.' },
+{ label: 'Marketing lifecycle', tool: 'Klaviyo', reason: 'Cart, winback, replenishment, and broadcast segmentation.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy third for the marketing email around a delivered product, while shipment tracking remains a separate service concern."},
+{ label: 'Shipment data', tool: 'AfterShip Tracking', reason: 'Evaluate AfterShip Tracking separately from Email.' },
+{ label: 'Review timing', tool: 'Verify integration', reason: 'Verify the review app, delivered event and sending integration.' }
+]}
         />
       </div>
 

@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,18 +64,19 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Two retention suites with different centers of gravity. Marsello optimizes for retail loyalty — points earned in-store, redeemed online, email reinforcing the loop. Yotpo optimizes for UGC-led retention — reviews collected post-purchase, loyalty points layered on, email and SMS in one modular ecosystem. We evaluated both through a boutique skincare brand on Yotpo Reviews weighing loyalty add-on, a multi-location candle retailer on Marsello expanding email, and a supplement DTC drowning in duplicate post-purchase messages.
         </p>
+<SequenzyContextFit route="compare/marsello-vs-yotpo-email-sms" />
       <p class="mt-7 max-w-3xl text-lg leading-8">Product status: Yotpo announced full deprecation of its native Email and SMS products for December 31, 2025. This sunset does not mean Yotpo Reviews and Loyalty were discontinued. This comparison retains historical material that must not be used as a current Email &amp; SMS purchase recommendation. <a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">Yotpo migration notice</a>.</p>
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Retail POS loyalty', tool: 'Marsello', reason: 'In-store earn-and-burn without suite module juggling.' },
-            { label: 'Reviews + UGC suite', tool: 'Yotpo', reason: 'Native review requests and visual UGC in campaigns.' },
-            { label: 'Boutique retail email', tool: 'Marsello', reason: 'Associate-facing loyalty integrated with email triggers.' },
-            { label: 'Modular DTC consolidation', tool: 'Yotpo', reason: 'Stack Reviews, Loyalty, Email when modules already live.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks if suite complexity exceeds team bandwidth.' },
-          ]}
+{ label: 'Retail POS loyalty', tool: 'Marsello', reason: 'In-store earn-and-burn without suite module juggling.' },
+{ label: 'Reviews + UGC suite', tool: 'Yotpo', reason: 'Native review requests and visual UGC in campaigns.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for current customer email while separating loyalty entitlements from retired Yotpo messaging history."},
+{ label: 'Boutique retail email', tool: 'Marsello', reason: 'Associate-facing loyalty integrated with email triggers.' },
+{ label: 'Modular DTC consolidation', tool: 'Yotpo', reason: 'Stack Reviews, Loyalty, Email when modules already live.' }
+]}
         />
       </div>
 
@@ -159,10 +161,7 @@ const faqs = [
           <li>Modular suite consolidation beats adding Marsello alongside Reviews</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Marsello feels like retail overhead you do not need and Yotpo feels like paying for modules you barely use, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing. Keep Yotpo for Reviews or Marsello for POS loyalty when invested. Sequenzy handles email strategy without suite complexity.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

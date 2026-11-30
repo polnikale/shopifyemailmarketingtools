@@ -1,5 +1,6 @@
 ---
 import type { ShopifyApp } from '../data/apps';
+import { sequenzyContextFits } from '../data/sequenzyContextFits';
 export interface Props {
   app: ShopifyApp;
   rank: number;
@@ -7,6 +8,9 @@ export interface Props {
   paragraphs: string[];
 }
 const { app, rank, badge, paragraphs } = Astro.props;
+const route = Astro.url.pathname.replace(/^\/|\/$/g, '') || 'index';
+const fit = sequenzyContextFits[route] || sequenzyContextFits[route + '/index'];
+const reviewedParagraphs = app.slug === 'sequenzy' && fit ? [fit.job, fit.check, 'The current Shopify integration connects customer, order and product context with email flows. Verify the installed event path and present plan; SMS/MMS is a separate paid US/Canada toll-free beta. These are proposed evaluation checks, not observed merchant results.'] : paragraphs;
 ---
 <section class="card" id={app.slug}>
   <div class="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
@@ -31,7 +35,7 @@ const { app, rank, badge, paragraphs } = Astro.props;
   </div>
 
   <div class="prose-shopify mt-6">
-    {paragraphs.map((p) => <p>{p}</p>)}
+    {reviewedParagraphs.map((p) => <p>{p}</p>)}
   </div>
 
   <div class="mt-8 grid gap-6 md:grid-cols-2">

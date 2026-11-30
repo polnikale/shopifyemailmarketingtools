@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Native Yotpo Email/SMS retired at the end of 2025; Reviews and Loyalty continue separately. This comparison now concerns migrating the former sender and evaluating capture-to-sender handoffs. The apparel, skincare and mug-store examples are proposed scenarios, not observed tests or merchant results. Confirm current destination product scope and integration availability in your account.
         </p>
+<SequenzyContextFit route="compare/yotpo-email-sms-vs-privy" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'List capture', tool: 'Privy', reason: 'Popups, exit intent, and spin wheels on storefront.' },
-            { label: 'Reviews + loyalty email', tool: 'Yotpo', reason: 'Native post-purchase UGC and points earn sequences.' },
-            { label: 'Fast top-of-funnel', tool: 'Privy', reason: 'Capture live in days with minimal setup.' },
-            { label: 'Suite lifecycle', tool: 'Yotpo', reason: 'Full journeys when Reviews or Loyalty modules active.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks if Yotpo suite feels heavy for your stage.' },
-          ]}
+{ label: 'List capture', tool: 'Privy', reason: 'Popups, exit intent, and spin wheels on storefront.' },
+{ label: 'Reviews + loyalty email', tool: 'Yotpo', reason: 'Native post-purchase UGC and points earn sequences.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Choose Sequenzy for email after capture when rebuilding the retained signup promise and current purchase journey."},
+{ label: 'Fast top-of-funnel', tool: 'Privy', reason: 'Capture live in days with minimal setup.' },
+{ label: 'Suite lifecycle', tool: 'Yotpo', reason: 'Full journeys when Reviews or Loyalty modules active.' }
+]}
         />
       </div>
 
@@ -169,10 +171,7 @@ const faqs = [
           <li>The selected sender meets your actual lifecycle and suppression requirements</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Privy email is too shallow but Yotpo suite feels like overkill for your UGC maturity, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing. Keep Privy for popups. Sequenzy will not replace Yotpo's native review loops or Privy's capture widgets — it replaces the strategic blank page about what flows to run after someone opts in.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -59,16 +60,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Another comparison that is often framed wrong. Klaviyo is a full retention platform with strong SMS. Postscript is SMS-native infrastructure that assumes email lives elsewhere. We evaluated both through a $110k/mo streetwear label running Klaviyo email plus Postscript SMS, a beauty brand consolidating onto Klaviyo-only to reduce stack sprawl, and a supplement shop that mistakenly tried Postscript as its only marketing tool.
         </p>
+<SequenzyContextFit route="compare/klaviyo-vs-postscript" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Email lifecycle', tool: 'Klaviyo', reason: 'Full flows, browse, predictive, and email revenue attribution.' },
-            { label: 'SMS specialization', tool: 'Postscript', reason: 'Compliance, two-way SMS, and cart recovery via text.' },
-            { label: 'Unified reporting', tool: 'Klaviyo', reason: 'Email and SMS journeys in one segment model.' },
-            { label: 'SMS revenue focus', tool: 'Postscript', reason: 'Built for operators who treat text as a channel, not an add-on.' },
-          ]}
+{ label: 'Email lifecycle', tool: 'Klaviyo', reason: 'Full flows, browse, predictive, and email revenue attribution.' },
+{ label: 'SMS specialization', tool: 'Postscript', reason: 'Compliance, two-way SMS, and cart recovery via text.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Shortlist Sequenzy for email while the specialist SMS decision keeps a named queue and consent owner."},
+{ label: 'Unified reporting', tool: 'Klaviyo', reason: 'Email and SMS journeys in one segment model.' },
+{ label: 'SMS revenue focus', tool: 'Postscript', reason: 'Built for operators who treat text as a channel, not an add-on.' }
+]}
         />
       </div>
 

@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           The most common fork in Shopify retention: pay for Klaviyo's data depth and predictive tooling, or ship faster with Omnisend's prebuilt multichannel journeys. We ran both through the same merchant scenarios — a $180k/mo apparel brand, a replenishment-heavy supplement shop, and a home goods store graduating off Shopify Email — to see which platform changes weekly operations, not just demo aesthetics.
         </p>
+<SequenzyContextFit route="compare/klaviyo-vs-omnisend" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Overall at scale', tool: 'Klaviyo', reason: 'Deeper Shopify events, predictive CLV, and segmentation headroom for complex catalogs.' },
-            { label: 'Speed to live', tool: 'Omnisend', reason: 'Prebuilt cart, welcome, and post-purchase flows in days, not weeks.' },
-            { label: 'SMB economics', tool: 'Omnisend', reason: 'Lower entry friction before profile counts explode.' },
-            { label: 'Multichannel', tool: 'Omnisend', reason: 'Email + SMS + push in one journey builder.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle strategy layer with pay-per-email pricing if guidance beats raw data depth.' },
-          ]}
+{ label: 'Overall at scale', tool: 'Klaviyo', reason: 'Deeper Shopify events, predictive CLV, and segmentation headroom for complex catalogs.' },
+{ label: 'Speed to live', tool: 'Omnisend', reason: 'Prebuilt cart, welcome, and post-purchase flows in days, not weeks.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Compare Sequenzy for a manageable set of store-event email journeys using approved brand drafts."},
+{ label: 'SMB economics', tool: 'Omnisend', reason: 'Lower entry friction before profile counts explode.' },
+{ label: 'Multichannel', tool: 'Omnisend', reason: 'Email + SMS + push in one journey builder.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>You are graduating from Shopify Email or Mailchimp and want ecommerce-native defaults</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If the real bottleneck is not data depth but decision fatigue — what to send, when to suppress, how to sequence proof before discounts — Sequenzy deserves a parallel trial. It will not replace Klaviyo's predictive engine or Omnisend's push channel today. It can replace the blank-canvas problem both platforms still impose on small teams. Pay-per-email pricing with unlimited contacts changes math for stores with large lists and selective sending patterns.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

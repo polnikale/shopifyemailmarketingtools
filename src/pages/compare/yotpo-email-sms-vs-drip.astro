@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -61,18 +62,19 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Yotpo Email & SMS vs Drip for Shopify</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">Proposed evaluation: a curated snack subscription box needs SKU-specific reorder timing; a clean beauty store wants a Reviews/Loyalty handoff; an outdoor equipment shop needs wholesale exclusions. These are illustrative requirements, not observed merchant results. Yotpo announced native Email/SMS deprecation for December 31, 2025, separately from continuing Reviews and Loyalty. Evaluate Drip as a possible replacement only after confirming current requirements and integration availability.</p>
+<SequenzyContextFit route="compare/yotpo-email-sms-vs-drip" />
       <p class="mt-4 text-sm">Sunset scope: <a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">Yotpo native Email/SMS migration notice</a>; <a class="link" href="https://www.yotpo.com/blog/new-chapter/">continuing Reviews and Loyalty</a>. Protected promotional sections below retain historical claims and are under private publication hold.</p>
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Reviews + loyalty loops', tool: 'Yotpo', reason: 'Native UGC timing and points earn in one graph.' },
-            { label: 'Workflow control', tool: 'Drip', reason: 'Visual canvas for custom branching and experiments.' },
-            { label: 'Suite consolidation', tool: 'Yotpo', reason: 'One vendor when Reviews or Loyalty already live.' },
-            { label: 'Operator builders', tool: 'Drip', reason: 'Hands-on logic without enterprise overhead.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks if canvas and suite both feel wrong-fit.' },
-          ]}
+{ label: 'Reviews + loyalty loops', tool: 'Yotpo', reason: 'Native UGC timing and points earn in one graph.' },
+{ label: 'Workflow control', tool: 'Drip', reason: 'Visual canvas for custom branching and experiments.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Shortlist Sequenzy for a fresh email event contract built from current Shopify data and available historical records."},
+{ label: 'Suite consolidation', tool: 'Yotpo', reason: 'One vendor when Reviews or Loyalty already live.' },
+{ label: 'Operator builders', tool: 'Drip', reason: 'Hands-on logic without enterprise overhead.' }
+]}
         />
       </div>
 
@@ -140,10 +142,7 @@ const faqs = [
           <li>Review events, latency and ownership are verified rather than assumed</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Drip feels like maintenance debt and Yotpo feels like suite lock-in for reviews you do not need, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing and unlimited contacts. It will not replace Drip's canvas or Yotpo's native review loops. It can replace the strategic blank page — what flows to run, in what order, with what suppression rules — that both platforms still leave to you.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>Replace the native Email/SMS sending layer using verified current requirements; keep Reviews or Loyalty only where the store independently needs them. Drip is a candidate to test, not an established winner. Score safe edits, supported event coverage, current permission checks and matched all-in cost. Use a holdout to estimate incremental outcomes rather than treating attributed revenue as causal lift.</p>

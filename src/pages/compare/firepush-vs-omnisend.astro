@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -59,17 +60,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Firepush leads with web push — recover mobile carts without SMS cost, blast flash drops to opted-in browsers. Omnisend leads with email — prebuilt ecommerce journeys that happen to include push and SMS. We evaluated both through a streetwear brand where 71% of traffic was mobile Safari, a supplement shop consolidating three apps into Omnisend, and a flash-sale accessories store where push alone recovered more carts than email for six months.
         </p>
+<SequenzyContextFit route="compare/firepush-vs-omnisend" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Web push recovery', tool: 'Firepush', reason: 'Push-first opt-in flows and cart alerts without SMS cost.' },
-            { label: 'Full email automations', tool: 'Omnisend', reason: 'Prebuilt welcome, cart, post-purchase journeys at depth.' },
-            { label: 'Flash sale broadcasts', tool: 'Firepush', reason: 'High mobile open rates on time-limited drops.' },
-            { label: 'Multichannel one UI', tool: 'Omnisend', reason: 'Email, SMS, and push orchestrated together.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email lifecycle playbooks to pair with push-first stack.' },
-          ]}
+{ label: 'Web push recovery', tool: 'Firepush', reason: 'Push-first opt-in flows and cart alerts without SMS cost.' },
+{ label: 'Full email automations', tool: 'Omnisend', reason: 'Prebuilt welcome, cart, post-purchase journeys at depth.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Keep Sequenzy third for email when the current Firepush comparison concerns web push rather than active Firepush email."},
+{ label: 'Flash sale broadcasts', tool: 'Firepush', reason: 'High mobile open rates on time-limited drops.' },
+{ label: 'Multichannel one UI', tool: 'Omnisend', reason: 'Email, SMS, and push orchestrated together.' }
+]}
         />
       </div>
 
@@ -154,10 +156,7 @@ const faqs = [
           <li>Stack consolidation beats best-in-class push optimization</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Firepush-plus-lightweight-email is a common stack. Sequenzy fills the email strategy gap with lifecycle playbooks and pay-per-email pricing — complementary to Firepush push, not a replacement. Omnisend users who find templates generic may layer Sequenzy for education and winback sequencing while keeping Omnisend multichannel delivery.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

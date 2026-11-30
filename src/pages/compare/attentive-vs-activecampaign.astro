@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -59,16 +60,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Compare Attentive email and SMS marketing with ActiveCampaign marketing automation and its SMS add-on against a written Shopify workflow brief. The examples below are hypothetical evaluation exercises: a supplement wholesaler separating distributor inquiries from consumer drops, an athleisure store coordinating wholesale and retail, and a course business assessing whether a second messaging platform is justified. They are not merchant interviews, observed trials, or revenue evidence.
         </p>
+<SequenzyContextFit route="compare/attentive-vs-activecampaign" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Enterprise SMS', tool: 'Attentive', reason: 'Evaluate consumer messaging requirements.' },
-            { label: 'CRM automation', tool: 'ActiveCampaign', reason: 'Demonstrate the required sales and nurture workflow.' },
-            { label: 'DTC drop alerts', tool: 'Attentive', reason: 'Test drop alerts, exclusions, and reply routing.' },
-            { label: 'B2B + DTC hybrid', tool: 'ActiveCampaign', reason: 'Validate the proposed sales and marketing package.' },
-          ]}
+{ label: 'Enterprise SMS', tool: 'Attentive', reason: 'Evaluate consumer messaging requirements.' },
+{ label: 'CRM automation', tool: 'ActiveCampaign', reason: 'Demonstrate the required sales and nurture workflow.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Compare Sequenzy for a self-managed email program when neither managed acquisition nor deal management is the missing job."},
+{ label: 'DTC drop alerts', tool: 'Attentive', reason: 'Test drop alerts, exclusions, and reply routing.' },
+{ label: 'B2B + DTC hybrid', tool: 'ActiveCampaign', reason: 'Validate the proposed sales and marketing package.' }
+]}
         />
       </div>
 

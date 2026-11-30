@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Guided ecommerce retention platform versus Shopify-native data maximums. Sendlane serves DTC brands with enough order volume to justify migration support, deliverability consultation, and human onboarding. Klaviyo serves operators who want browse abandonment, predictive CLV, and unified email-plus-SMS reporting at the ceiling of Shopify integration depth. We compared both on a $142k/mo home goods store leaving Klaviyo with Sendlane guidance, a $95k/mo pet supplies brand staying on Klaviyo for browse recovery ROI, and a clean beauty label evaluating both during BFCM prep when Klaviyo bills spiked without proportional revenue lift.
         </p>
+<SequenzyContextFit route="compare/sendlane-vs-klaviyo" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shopify data depth', tool: 'Klaviyo', reason: 'Browse, predictive CLV, and flow revenue attribution maximums.' },
-            { label: 'Guided migration', tool: 'Sendlane', reason: 'White-glove onboarding and flow recreation for complex cutovers.' },
-            { label: 'Self-serve operators', tool: 'Klaviyo', reason: 'Transparent billing and ecosystem depth for skilled teams.' },
-            { label: 'Retention investment', tool: 'Sendlane', reason: 'Human support when team bandwidth is the constraint.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks if Klaviyo complexity and Sendlane pricing both feel heavy.' },
-          ]}
+{ label: 'Shopify data depth', tool: 'Klaviyo', reason: 'Browse, predictive CLV, and flow revenue attribution maximums.' },
+{ label: 'Guided migration', tool: 'Sendlane', reason: 'White-glove onboarding and flow recreation for complex cutovers.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Consider Sequenzy for a store team rebuilding understandable product email while reviewing account continuity and vendor terms."},
+{ label: 'Self-serve operators', tool: 'Klaviyo', reason: 'Transparent billing and ecosystem depth for skilled teams.' },
+{ label: 'Retention investment', tool: 'Sendlane', reason: 'Human support when team bandwidth is the constraint.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>Team bandwidth is the constraint, not platform feature ceiling</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Klaviyo's complexity feels unmanageable and Sendlane's package pricing feels heavy for your order volume, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing and unlimited contacts. It will not replace Sendlane's white-glove migration or Klaviyo's browse maximums. It can replace the strategic blank page and reduce rebuild tax for teams between self-serve depth and guided platform extremes — especially when the real problem is lifecycle strategy, not vendor choice.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Rejoiner optimizes for one job — recover revenue from sessions that almost converted. Klaviyo optimizes for owning the entire post-browse customer graph. We stress-tested both on a $88k/mo outdoor gear brand recovering 34% of email revenue from cart and browse alone, a beauty DTC drowning in Klaviyo profile bloat, and a furniture shop graduating off Mailchimp that needed recovery live before a warehouse sale.
         </p>
+<SequenzyContextFit route="compare/rejoiner-vs-klaviyo" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Cart & browse recovery', tool: 'Rejoiner', reason: 'Retargeting-first templates and session stitching out of the box.' },
-            { label: 'Shopify data depth', tool: 'Klaviyo', reason: 'Predictive CLV, browse events, RFM, and catalog granularity.' },
-            { label: 'Speed to live', tool: 'Rejoiner', reason: 'Core recovery flows in days without CDP configuration.' },
-            { label: 'Full lifecycle + SMS', tool: 'Klaviyo', reason: 'Unified email and SMS with shared suppression at scale.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided lifecycle playbooks if recovery-only feels too narrow.' },
-          ]}
+{ label: 'Cart & browse recovery', tool: 'Rejoiner', reason: 'Retargeting-first templates and session stitching out of the box.' },
+{ label: 'Shopify data depth', tool: 'Klaviyo', reason: 'Predictive CLV, browse events, RFM, and catalog granularity.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for merchant-owned campaign drafts and product journeys when comparing software with a managed retention engagement."},
+{ label: 'Speed to live', tool: 'Rejoiner', reason: 'Core recovery flows in days without CDP configuration.' },
+{ label: 'Full lifecycle + SMS', tool: 'Klaviyo', reason: 'Unified email and SMS with shared suppression at scale.' }
+]}
         />
       </div>
 
@@ -158,10 +160,7 @@ const faqs = [
           <li>Replenishment, winback, and VIP programs need the same platform as recovery</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Rejoiner feels too recovery-narrow and Klaviyo feels like paying for a data warehouse nobody queries, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing. It will not replace Rejoiner's browse session stitching or Klaviyo's predictive CLV. It can replace the strategic blank page — what flows beyond recovery to run, in what order, with what suppression — that both platforms still leave to you.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Compare Omnisend and Drip using equivalent Shopify workflows and the staff who will maintain them. Omnisend offers ecommerce templates and multichannel options; Drip offers a visual workflow editor. The pet supplies, coffee and home decor examples below are illustrative planning exercises, not completed merchant stress tests.
         </p>
+<SequenzyContextFit route="compare/omnisend-vs-drip" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Speed to live', tool: 'Omnisend', reason: 'Test template setup and operator review time.' },
-            { label: 'Workflow control', tool: 'Drip', reason: 'Visual canvas for custom branching and experiments.' },
-            { label: 'Multichannel', tool: 'Omnisend', reason: 'Verify plans, destinations and channel eligibility.' },
-            { label: 'Operator builders', tool: 'Drip', reason: 'Hands-on logic without enterprise overhead.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided lifecycle playbooks if both feel like wrong-fit extremes.' },
-          ]}
+{ label: 'Speed to live', tool: 'Omnisend', reason: 'Test template setup and operator review time.' },
+{ label: 'Workflow control', tool: 'Drip', reason: 'Visual canvas for custom branching and experiments.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for customer-context email that an operator can revise without recreating a large historical branch map."},
+{ label: 'Multichannel', tool: 'Omnisend', reason: 'Verify plans, destinations and channel eligibility.' },
+{ label: 'Operator builders', tool: 'Drip', reason: 'Hands-on logic without enterprise overhead.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>Push is not part of your channel strategy</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Omnisend feels too template-driven and Drip feels like maintenance debt, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing and unlimited contacts. It will not replace Omnisend's push or Drip's canvas. It can replace the strategic blank page — what flows to run, in what order, with what suppression rules — that both platforms still leave to you.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Yotpo scheduled native Email & SMS deprecation for December 31, 2025; its continuing Reviews and Loyalty products are separate. This is now a migration and replacement comparison. The footwear, beauty and home-fitness examples below are proposed evaluation scenarios, not observed merchants or measured results. Attentive capabilities and current commercial terms require confirmation for the intended configuration.
         </p>
+<SequenzyContextFit route="compare/yotpo-email-sms-vs-attentive" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Enterprise SMS scale', tool: 'Attentive', reason: 'Multi-brand governance, SLAs, and retail capture.' },
-            { label: 'Reviews + loyalty suite', tool: 'Yotpo', reason: 'Native UGC and points in email and SMS together.' },
-            { label: 'Retail + ecommerce', tool: 'Attentive', reason: 'In-store QR and franchise compliance workflows.' },
-            { label: 'Shopify DTC consolidation', tool: 'Yotpo', reason: 'One vendor when Reviews or Loyalty already live.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email lifecycle layer when SMS is enterprise-owned elsewhere.' },
-          ]}
+{ label: 'Enterprise SMS scale', tool: 'Attentive', reason: 'Multi-brand governance, SLAs, and retail capture.' },
+{ label: 'Reviews + loyalty suite', tool: 'Yotpo', reason: 'Native UGC and points in email and SMS together.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for retained subscribers' current email while choosing mobile acquisition or managed service independently."},
+{ label: 'Retail + ecommerce', tool: 'Attentive', reason: 'In-store QR and franchise compliance workflows.' },
+{ label: 'Shopify DTC consolidation', tool: 'Yotpo', reason: 'One vendor when Reviews or Loyalty already live.' }
+]}
         />
       </div>
 
@@ -169,10 +171,7 @@ const faqs = [
           <li>Compare written costs at matched usage without SMS-share thresholds</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Attentive does not replace email lifecycle strategy; Yotpo Email may feel suite-heavy if Reviews live but email needs guidance. Sequenzy offers guided playbooks with pay-per-email pricing — pair with Attentive when SMS is enterprise-owned and email needs agent-assisted flow design without Klaviyo canvas complexity. Sequenzy will not replace Attentive governance or Yotpo native review timing; it reduces email blank-page risk while text stays enterprise-specialized.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

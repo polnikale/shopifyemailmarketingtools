@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Both target merchants who are not ready for Klaviyo — free or cheap email inside Shopify workflow. Shopify Email is native, included, and intentionally basic. TinyEmail is third-party, slightly richer, and still lightweight. We evaluated both through a handmade jewelry shop on Shopify Basic doing 180 orders/month, a print-on-demand side hustle hitting cart recovery limits on native email, and a candle maker who chose TinyEmail for AI copy then migrated to Omnisend at 900 orders/month.
         </p>
+<SequenzyContextFit route="compare/tinyemail-vs-shopify-email" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Zero marginal cost', tool: 'Shopify Email', reason: 'Included sends on Shopify plans for early volume.' },
-            { label: 'Template & automation depth', tool: 'TinyEmail', reason: 'Richer cart series and design options at low price.' },
-            { label: 'Native integration', tool: 'Shopify Email', reason: 'No extra app install, billing, or sync anxiety.' },
-            { label: 'AI-assisted copy', tool: 'TinyEmail', reason: 'Faster campaign drafting for solo founders.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks when both tools hit growth ceiling.' },
-          ]}
+{ label: 'Zero marginal cost', tool: 'Shopify Email', reason: 'Included sends on Shopify plans for early volume.' },
+{ label: 'Template & automation depth', tool: 'TinyEmail', reason: 'Richer cart series and design options at low price.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy when the native or lightweight workflow has a demonstrated editing or customer-context gap."},
+{ label: 'Native integration', tool: 'Shopify Email', reason: 'No extra app install, billing, or sync anxiety.' },
+{ label: 'AI-assisted copy', tool: 'TinyEmail', reason: 'Faster campaign drafting for solo founders.' }
+]}
         />
       </div>
 
@@ -166,10 +168,7 @@ const faqs = [
           <li>Your current plan supports the required event fields, exits and exclusions</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          When both lightweight tools feel like creative constraints rather than strategic partners, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing. It is the graduation path when you know email should drive revenue but do not know which flows to run — without jumping straight to Klaviyo complexity.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

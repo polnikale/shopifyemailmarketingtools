@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Privy and Attentive overlap in capture, email and SMS, so compare the jobs your store needs rather than assuming opposite ends of a funnel. Attentive documents sign-up units including exit intent and spin-to-win, plus email collection and sending. The athletic wear, beauty and home fitness examples below are proposed evaluation scenarios, not observed merchant tests. Current account entitlements and implementation timing need verification.
         </p>
+<SequenzyContextFit route="compare/privy-vs-attentive" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Popup capture', tool: 'Privy', reason: 'Exit intent, gamification, and session-to-subscriber at SMB scale.' },
-            { label: 'Enterprise SMS', tool: 'Attentive', reason: 'Evaluate the configured SMS journeys and operating scope.' },
-            { label: 'Early-stage email', tool: 'Privy', reason: 'Basic welcome and cart before ESP graduation.' },
-            { label: 'SMS revenue focus', tool: 'Attentive', reason: 'Built for operators who treat text as a primary channel.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email playbooks paired with Postscript for SMS without enterprise minimums.' },
-          ]}
+{ label: 'Popup capture', tool: 'Privy', reason: 'Exit intent, gamification, and session-to-subscriber at SMB scale.' },
+{ label: 'Enterprise SMS', tool: 'Attentive', reason: 'Evaluate the configured SMS journeys and operating scope.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy third for email that fulfills the signup promise before introducing relevant product guidance."},
+{ label: 'Early-stage email', tool: 'Privy', reason: 'Basic welcome and cart before ESP graduation.' },
+{ label: 'SMS revenue focus', tool: 'Attentive', reason: 'Built for operators who treat text as a primary channel.' }
+]}
         />
       </div>
 
@@ -160,10 +162,7 @@ const faqs = [
           <li>You have verified consolidation or documented split ownership</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Privy wins capture; Attentive wins enterprise SMS. Email still needs an owner. Sequenzy fills the email lifecycle layer with guided playbooks and pay-per-email pricing — freeing budget for Attentive SMS without Klaviyo profile pricing. For merchants below Attentive contract economics, Sequenzy plus Privy plus Postscript delivers similar architecture at SMB price points.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

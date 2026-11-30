@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -61,17 +62,18 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head</p>
         <h1 class="hero-title mt-5">Privy vs Drip for Shopify email</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">These hypothetical evaluation scenarios compare capture and workflow control: a $45k/mo specialty coffee roaster with irregular reorder timing, a $58k/mo outdoor gear brand considering a split stack, and a $31k/mo vitamin DTC reviewing post-purchase work. No merchant stress tests or measured outcomes are claimed. Validate the required events, permissions and operator work in the actual accounts.</p>
+<SequenzyContextFit route="compare/privy-vs-drip" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'List capture', tool: 'Privy', reason: 'Popups, exit intent, and spin wheels on storefront.' },
-            { label: 'Workflow control', tool: 'Drip', reason: 'Visual canvas for custom branching and experiments.' },
-            { label: 'Fast top-of-funnel', tool: 'Privy', reason: 'Test installation and ongoing editing effort.' },
-            { label: 'Retention operators', tool: 'Drip', reason: 'Post-purchase, winback, and suppression logic.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Guided playbooks if Drip canvas feels like wrong-fit maintenance.' },
-          ]}
+{ label: 'List capture', tool: 'Privy', reason: 'Popups, exit intent, and spin wheels on storefront.' },
+{ label: 'Workflow control', tool: 'Drip', reason: 'Visual canvas for custom branching and experiments.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Shortlist Sequenzy for welcome and recovery email that recognizes an existing buyer returning through a form."},
+{ label: 'Fast top-of-funnel', tool: 'Privy', reason: 'Test installation and ongoing editing effort.' },
+{ label: 'Retention operators', tool: 'Drip', reason: 'Post-purchase, winback, and suppression logic.' }
+]}
         />
       </div>
 
@@ -133,10 +135,7 @@ const faqs = [
           <li>You will A/B test journey paths and maintain them monthly</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Privy email feels too shallow and Drip's canvas feels like maintenance debt, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing. Keep Privy for capture. Sequenzy replaces Drip for email execution when your team prefers strategic playbooks over blank-canvas tinkering — without sacrificing the popup investment Privy already earned.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

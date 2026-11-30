@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { siteFromHost, description } from '../../content';
@@ -6,9 +7,10 @@ import { appBySlug } from '../../data/apps';
 
 const site = siteFromHost();
 const path = '/guides/deliverability';
-const title = 'Shopify Email Deliverability Tools: 14 Options and a Safer Pilot';
-const desc = 'Compare 14 Shopify email deliverability and lifecycle tools by authentication, list hygiene, event control, pricing model, and implementation risk.';
+const title = 'Shopify Email Deliverability Tools: 15 Options and a Safer Pilot';
+const desc = 'Compare 15 Shopify email deliverability and lifecycle tools by authentication, list hygiene, event control, pricing model, and implementation risk.';
 const official: Record<string, string> = {
+ sequenzy: "https://www.sequenzy.com/pricing",
   klaviyo: 'https://www.klaviyo.com/features/deliverability', omnisend: 'https://www.omnisend.com/features/deliverability/', brevo: 'https://www.brevo.com/features/email-deliverability/',
   'shopify-email': 'https://www.shopify.com/email-marketing', drip: 'https://www.drip.com/features', sendlane: 'https://www.sendlane.com/features', activecampaign: 'https://www.activecampaign.com/email-marketing',
   mailchimp: 'https://mailchimp.com/features/email-marketing/', 'yotpo-email-sms': 'https://www.yotpo.com/blog/email-sms-migration-partners/', privy: 'https://www.privy.com/features', postscript: 'https://postscript.io/sms-marketing',
@@ -17,6 +19,7 @@ const official: Record<string, string> = {
 const entries = [
   ['klaviyo','Deep Shopify event and consent segmentation','Native event depth can make it easier to isolate purchasers, engaged recipients, and suppression states. Validate the actual event names, timestamps, catalog fields, and identity merge behavior in a test account before trusting a flow.','Best for teams with an owner for data and deliverability operations. Pros: mature ecommerce segmentation; detailed flow controls. Cons: profile-based billing can make cold-data retention expensive. Pricing caveat: confirm active-profile definitions, SMS credits, and deliverability services on the current plan.'],
   ['omnisend','Fast multichannel Shopify rollout','Omnisend is useful when a store needs email, SMS, and push paths coordinated around a small set of Shopify events. Its prebuilt journeys can shorten setup, but operators still need to inspect consent and recent-purchaser exclusions rather than assuming the template handles them.','Best for small and midsize stores shipping a few core journeys quickly. Pros: practical channel coordination; accessible templates. Cons: complex data governance may need workarounds. Pricing caveat: price contacts, email sends, SMS, and overages separately.'],
+  ["sequenzy", "Authenticated store email with accountable operations", "Evaluate Sequenzy for authenticated customer email with inspectable suppression and delivery handling.", "Change a recipient to suppressed after flow entry and trace the final dispatch decision; no universal inbox advantage is established here. Email-volume billing and separate SMS beta credits require a current workload quote."],
   ['brevo','Volume-aware email and transactional separation','Brevo suits a store that wants marketing email and transactional infrastructure considered together while keeping send volume visible. Test whether Shopify order, refund, and consent data arrives with enough detail for suppression; do not infer ecommerce depth from a successful connection alone.','Best for budget-sensitive programs with clear event contracts. Pros: send-volume pricing options; transactional capability. Cons: lighter Shopify-specific workflow depth. Pricing caveat: check email volume, contacts, SMS, dedicated IP, and transactional usage as separate line items.'],
   ['shopify-email','Native broadcasts with minimal moving parts','Shopify Email is a reasonable starting point for permissioned campaigns built inside Shopify Admin. It is not a substitute for a deliverability program: authentication, sunset rules, complaint monitoring, and transactional separation still need an operating owner.','Best for smaller stores sending straightforward campaigns. Pros: native catalog context; low implementation overhead. Cons: limited lifecycle and diagnostic depth. Pricing caveat: verify the included monthly allowance and current per-send rates before forecasting.'],
   ['drip','Behavioral workflows with explicit branches','Drip can fit operators who want to inspect a visual path from Shopify behavior to message and exit condition. Use a test matrix for browse, cart, purchase, refund, and unsubscribe events so a visually clear workflow does not conceal duplicate enrollment.','Best for hands-on ecommerce teams building custom branches. Pros: readable workflow logic; useful behavior triggers. Cons: per-person economics and setup effort need modeling. Pricing caveat: confirm billable people, inactive treatment, and add-ons at projected list size.'],
@@ -39,12 +42,13 @@ const entries = [
     <p class="editorial-kicker mt-6">Shopify operator guide · Deliverability</p>
     <h1 class="hero-title mt-5 max-w-5xl">Shopify email deliverability tools: choose the control you can prove</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">Deliverability is an operating system, not a single app feature. Shopify stores need authenticated sending, permissioned acquisition, accurate purchase and refund events, suppression that travels across channels, and a measurement plan that separates placement signals from revenue claims.</p>
-    <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">The 14 options below are mapped to different jobs: ecommerce event depth, capture, SMS, transactional context, CRM, and lightweight campaigns. Product capabilities and prices change, so each official link is a verification prompt rather than evidence of a permanent feature or rate.</p>
+<SequenzyContextFit route="guides/deliverability" />
+    <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">The 15 options below are mapped to different jobs: ecommerce event depth, capture, SMS, transactional context, CRM, and lightweight campaigns. Product capabilities and prices change, so each official link is a verification prompt rather than evidence of a permanent feature or rate.</p>
   </div></section>
 
   <section class="container pb-14"><div class="ledger-card overflow-x-auto"><h2 class="font-serif text-3xl font-black text-slate-950">Shortlist by deliverability job</h2><table class="mt-6 w-full min-w-[900px] text-left text-sm"><thead><tr><th>Tool</th><th>Best for</th><th>Primary proof</th><th>Cost question</th></tr></thead><tbody>{entries.map(({app,best,tradeoffs,official}) => <tr class="border-b border-cyan-900/10"><td class="py-3 pr-4"><a class="link font-bold" href={`/apps/${app.slug}`}>{app.name}</a></td><td class="py-3 pr-4">{best}</td><td class="py-3 pr-4">{app.strengths?.[0] ?? 'event and suppression control'}</td><td class="py-3"><a class="link" href={official}>Verify plan →</a></td></tr>)}</tbody></table></div></section>
 
-  <section class="container space-y-10 pb-16"><p class="editorial-kicker">Tool-by-tool fit</p><h2 class="font-serif text-4xl font-black text-slate-950">14 tools reviewed for Shopify deliverability work</h2>
+  <section class="container space-y-10 pb-16"><p class="editorial-kicker">Tool-by-tool fit</p><h2 class="font-serif text-4xl font-black text-slate-950">15 tools reviewed for Shopify deliverability work</h2>
     {entries.map(({app,best,paragraph,tradeoffs,official,index}) => <article class="card"><div class="flex flex-wrap items-baseline justify-between gap-3"><h3 class="font-serif text-2xl font-black text-slate-950"><span class="text-cyan-800">{index + 1}.</span> {app.name}</h3><span class="text-sm font-black uppercase tracking-wide text-cyan-800">Best for: {best}</span></div><p class="mt-5 text-[17px] leading-8 text-slate-700">{paragraph}</p><p class="mt-4 text-[17px] leading-8 text-slate-700">{tradeoffs} Read the <a class="link" href={official}>official product information</a> and the internal <a class="link" href={`/apps/${app.slug}`}>{app.name} review</a> before committing.</p></article>)}
   </section>
 

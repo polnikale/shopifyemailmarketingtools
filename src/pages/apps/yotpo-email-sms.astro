@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -22,6 +23,7 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
     <p class="editorial-kicker mt-6">Retired messaging · historical route</p>
     <h1 class="hero-title mt-5 max-w-5xl">Yotpo Email &amp; SMS — retirement and continuity review</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">This route preserves context for former messaging users. It is a continuity brief for recovering workflow ownership, permissions and assets, rather than a current messaging purchase recommendation. Historical interests included loyalty-aware welcome messages, cart recovery, review-related follow-up and points-expiry winback. Their presence in an old plan does not prove a working connector today.</p>
+<SequenzyContextFit route="apps/yotpo-email-sms" />
     <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600"><strong>Status checked November 25, 2026:</strong> Yotpo's <a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">official migration notice</a>, updated September 15, 2025, scheduled full Email and SMS deprecation for December 31, 2025. The <a class="link" href="https://email-and-sms.yotpo.com/">current lifecycle notice</a> says the SMS application is decommissioned and its dashboard and background services are inactive. The notice specifically describes SMS application access; it does not verify every former email account's access or data retention.</p>
     <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">Reviews and Loyalty have separate product scopes. Do not disable a retained Reviews request or Loyalty program solely because messaging retired. Current dashboard recovery, exports, migration tooling and support availability remain unknown until verified for the merchant account. The historical partner offer does not establish present access.</p>
     <div class="mt-9 flex flex-wrap gap-3">

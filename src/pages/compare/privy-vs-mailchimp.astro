@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Capture infrastructure versus broadcast familiarity. Privy lives on your storefront — popups, bars, and basic automations for merchants whose binding constraint is turning sessions into subscribers. Mailchimp lives in the campaign calendar — newsletters, Customer Journeys, and templates for merchants whose binding constraint is consistent brand communication. Use illustrative briefs for an $18k/mo pottery studio, a $28k/mo artisan candle brand with established newsletters, and a $34k/mo accessories shop assessing duplicate-send risks. These are proposed evaluations, not documented tests.
         </p>
+<SequenzyContextFit route="compare/privy-vs-mailchimp" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Popup capture', tool: 'Privy', reason: 'Exit intent, spin wheels, and session-to-subscriber optimization.' },
-            { label: 'Newsletters', tool: 'Mailchimp', reason: 'Campaign templates and broadcast scheduling veterans expect.' },
-            { label: 'Shopify-native capture', tool: 'Privy', reason: 'App Store default for early list growth on storefront.' },
-            { label: 'Team familiarity', tool: 'Mailchimp', reason: 'Lower training cost when staff already knows the UI.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks when both outgrow capture-plus-broadcast limits.' },
-          ]}
+{ label: 'Popup capture', tool: 'Privy', reason: 'Exit intent, spin wheels, and session-to-subscriber optimization.' },
+{ label: 'Newsletters', tool: 'Mailchimp', reason: 'Campaign templates and broadcast scheduling veterans expect.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy for purchase-aware email after reconciling Shopify customers with the existing marketing audience."},
+{ label: 'Shopify-native capture', tool: 'Privy', reason: 'App Store default for early list growth on storefront.' },
+{ label: 'Team familiarity', tool: 'Mailchimp', reason: 'Lower training cost when staff already knows the UI.' }
+]}
         />
       </div>
 
@@ -160,10 +162,7 @@ const faqs = [
           <li>You have tested current popup tooling alongside broadcast requirements</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Privy wins capture; Mailchimp wins familiarity. Both outgrow Shopify retention depth around the same order threshold. Sequenzy is the lifecycle graduation path — welcome, cart, winback playbooks with pay-per-email pricing and unlimited contacts. Keep Privy for popups or Mailchimp for broadcasts during transition; move strategic automations to Sequenzy when email revenue deserves its own line item in your P&amp;L.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

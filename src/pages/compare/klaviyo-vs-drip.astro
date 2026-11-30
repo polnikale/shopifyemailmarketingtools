@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Two advanced automation platforms, opposite temperaments. Klaviyo is a Shopify customer data platform that happens to send email. Drip is a visual workflow engine built for operators who want to see every branch. We stress-tested both against a $95k/mo outdoor gear brand, a coffee subscription shop with irregular reorder cadence, and a skincare label migrating off Mailchimp — looking for which tool changes how retention actually runs.
         </p>
+<SequenzyContextFit route="compare/klaviyo-vs-drip" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shopify data depth', tool: 'Klaviyo', reason: 'Predictive CLV, browse events, and catalog-scale segmentation headroom.' },
-            { label: 'Workflow clarity', tool: 'Drip', reason: 'Best-in-class visual builder for behavior-based journeys.' },
-            { label: 'Agency ecosystem', tool: 'Klaviyo', reason: 'Larger partner network and hiring pool.' },
-            { label: 'Operator control', tool: 'Drip', reason: 'Hands-on logic without enterprise sales cycles.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Lifecycle playbooks and pay-per-email if building flows is the bottleneck.' },
-          ]}
+{ label: 'Shopify data depth', tool: 'Klaviyo', reason: 'Predictive CLV, browse events, and catalog-scale segmentation headroom.' },
+{ label: 'Workflow clarity', tool: 'Drip', reason: 'Best-in-class visual builder for behavior-based journeys.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for product-relevant email when the bottleneck is maintaining a comprehensible customer journey."},
+{ label: 'Agency ecosystem', tool: 'Klaviyo', reason: 'Larger partner network and hiring pool.' },
+{ label: 'Operator control', tool: 'Drip', reason: 'Hands-on logic without enterprise sales cycles.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>You value operator control over predictive black-box scoring</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          When Drip workflows become maintenance debt and Klaviyo bills spike on inactive profiles, Sequenzy deserves a parallel trial. It will not replace Drip's visual canvas or Klaviyo's predictive engine today. It can replace the blank-canvas problem — what to send, when to suppress, how to sequence proof before discounts. Pay-per-email pricing with unlimited contacts changes math for stores with large lists and selective sending. Pair with Postscript for SMS if you need channel depth beyond email.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

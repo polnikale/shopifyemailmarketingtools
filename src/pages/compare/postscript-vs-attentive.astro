@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Postscript and Attentive are candidates for a Shopify SMS evaluation. Consider three illustrative needs: a beauty team planning keyword drops, a footwear retailer with parent-company procurement requirements, and a supplement shop checking whether it would use a proposed contract. These are planning scenarios, not documented merchant evaluations or measured outcomes.
         </p>
+<SequenzyContextFit route="compare/postscript-vs-attentive" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shopify DTC SMS', tool: 'Postscript', reason: 'Native cart triggers, keyword flows, and fast time-to-value for indie brands.' },
-            { label: 'Enterprise scale', tool: 'Attentive', reason: 'Multi-brand governance, SLAs, and omnichannel capture at retail scale.' },
-            { label: 'Two-way conversations', tool: 'Postscript', reason: 'Conversational recovery without six-month implementation cycles.' },
-            { label: 'Retail + ecommerce SMS', tool: 'Attentive', reason: 'In-store QR, franchise compliance, and portfolio reporting.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email lifecycle layer paired with either SMS platform — neither replaces email depth.' },
-          ]}
+{ label: 'Shopify DTC SMS', tool: 'Postscript', reason: 'Native cart triggers, keyword flows, and fast time-to-value for indie brands.' },
+{ label: 'Enterprise scale', tool: 'Attentive', reason: 'Multi-brand governance, SLAs, and omnichannel capture at retail scale.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Compare Sequenzy for the email side while specialist mobile acquisition and managed execution are evaluated on their own terms."},
+{ label: 'Two-way conversations', tool: 'Postscript', reason: 'Conversational recovery without six-month implementation cycles.' },
+{ label: 'Retail + ecommerce SMS', tool: 'Attentive', reason: 'In-store QR, franchise compliance, and portfolio reporting.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>A matched all-in quote and workflow trial support the enterprise contract</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Postscript and Attentive both assume email lives elsewhere. Sequenzy offers guided email lifecycle playbooks with pay-per-email economics — pair with Postscript for lean Shopify stacks or keep email on your current ESP while Attentive owns enterprise SMS. Neither SMS platform reduces email complexity; Sequenzy does not replace SMS specialization on either side. Sync suppression across email and SMS regardless of vendor pairing.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           A category mismatch merchants still search. Drip is visual email automation for operators who design behavior-based workflows on a canvas. Postscript is SMS infrastructure that assumes email lives elsewhere. We evaluated both through a $92k/mo streetwear label pairing Drip email nurture with Postscript drop alerts, a supplements shop that wrongly treated Postscript as its only marketing platform, and a $58k/mo skincare brand whose retention owner built custom cart branching in Drip while outsourcing SMS to Postscript.
         </p>
+<SequenzyContextFit route="compare/drip-vs-postscript" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Email workflows', tool: 'Drip', reason: 'Visual canvas for branching, tags, and behavior triggers.' },
-            { label: 'SMS specialization', tool: 'Postscript', reason: 'Compliance, two-way text, and Shopify SMS focus.' },
-            { label: 'Operator control', tool: 'Drip', reason: 'Hands-on logic without enterprise overhead.' },
-            { label: 'SMS revenue focus', tool: 'Postscript', reason: 'When text is a primary channel, not an add-on.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email playbooks paired with Postscript for SMS depth.' },
-          ]}
+{ label: 'Email workflows', tool: 'Drip', reason: 'Visual canvas for branching, tags, and behavior triggers.' },
+{ label: 'SMS specialization', tool: 'Postscript', reason: 'Compliance, two-way text, and Shopify SMS focus.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for the email baseline before deciding whether a phone reminder adds useful reach."},
+{ label: 'Operator control', tool: 'Drip', reason: 'Hands-on logic without enterprise overhead.' },
+{ label: 'SMS revenue focus', tool: 'Postscript', reason: 'When text is a primary channel, not an add-on.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>Email already lives in Drip, Klaviyo, or another ESP — Postscript is the SMS layer</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          If Drip's canvas feels like maintenance debt and you still need email depth alongside Postscript SMS, Sequenzy offers guided lifecycle playbooks with pay-per-email pricing and unlimited contacts. It will not replace Postscript's SMS specialization or Drip's visual workflow purism. It can replace the strategic blank page — what flows to run, in what order, with what suppression — while Postscript handles text urgency.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -59,16 +60,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Yotpo announced full deprecation of its Email and SMS products for December 31, 2025. For Shopify merchants, this comparison now concerns migration to an active messaging provider such as Omnisend while assessing retained Reviews and Loyalty separately. The scenarios below are planning exercises, not documented merchant tests.
         </p>
+<SequenzyContextFit route="compare/omnisend-vs-yotpo-email-sms" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Standalone automation', tool: 'Omnisend', reason: 'Email, SMS, push without Yotpo suite lock-in.' },
-            { label: 'Reviews + loyalty loops', tool: 'Verify integrations', reason: 'Retained Yotpo products need an active messaging provider.' },
-            { label: 'Push recovery', tool: 'Omnisend', reason: 'Test permissioned push alongside cart purchase exits.' },
-            { label: 'Existing Yotpo messaging', tool: 'Plan migration', reason: 'Email and SMS were announced for deprecation; inventory retained products.' },
-          ]}
+{ label: 'Standalone automation', tool: 'Omnisend', reason: 'Email, SMS, push without Yotpo suite lock-in.' },
+{ label: 'Reviews + loyalty loops', tool: 'Verify integrations', reason: 'Retained Yotpo products need an active messaging provider.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy as a current email replacement after Yotpo messaging retirement, with retained loyalty and review modules kept distinct."},
+{ label: 'Push recovery', tool: 'Omnisend', reason: 'Test permissioned push alongside cart purchase exits.' },
+{ label: 'Existing Yotpo messaging', tool: 'Plan migration', reason: 'Email and SMS were announced for deprecation; inventory retained products.' }
+]}
         />
       </div>
 

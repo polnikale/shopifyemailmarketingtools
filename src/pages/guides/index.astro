@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -34,6 +35,7 @@ const guides = [
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
         App rankings tell you which tools exist. Use-case playbooks tell you which flows to build. These ten guides teach you how to run the program — pick the right platform, migrate without burning the list, model pricing honestly, segment by behavior not vanity, attribute revenue incrementally, and stop flows from stacking three discounts on the same customer before lunch.
       </p>
+<SequenzyContextFit route="guides/index" />
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Written for retention leads, founders, and agency operators who own Shopify lifecycle email day-to-day. The guides cover rollout, migration, pricing, segmentation, deliverability, discounts, permission and measurement. Use scenarios as planning exercises and verify current plan capabilities and legal requirements independently; a guide is not a product or compliance certification.
       </p>
@@ -49,12 +51,12 @@ const guides = [
     <TldrBox
       title="How to use this hub"
       picks={[
-        { label: 'Evaluating tools', tool: 'Selection framework', reason: 'Score apps on lifecycle fit, Shopify data depth, pricing at your volume, and team capacity — before reading 70 comparison pages.' },
-        { label: 'Going live', tool: 'Implementation plan', reason: 'Sequence welcome, post-purchase, cart, and browse with suppression — with named senders, queue ownership and dispatch checks.' },
-        { label: 'Switching ESPs', tool: 'Migration playbook', reason: 'Paused cutover, queue reconciliation, replay deduplication and suppression export; no fixed recovery period is guaranteed.' },
-        { label: 'Protecting margin', tool: 'Discount discipline', reason: 'Governance ladder before BFCM — test actual checkout combinations and cross-sender eligibility before offering codes.' },
-        { label: 'Default platform', tool: 'Sequenzy', reason: 'Agent-first lifecycle strategy and pay-per-email pricing for lean teams — Klaviyo when Shopify data maximums bind.' },
-      ]}
+{ label: 'Evaluating tools', tool: 'Selection framework', reason: 'Score apps on lifecycle fit, Shopify data depth, pricing at your volume, and team capacity — before reading 70 comparison pages.' },
+{ label: 'Going live', tool: 'Implementation plan', reason: 'Sequence welcome, post-purchase, cart, and browse with suppression — with named senders, queue ownership and dispatch checks.' },
+{"label":"Email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for implementing the customer-email decisions these operator guides describe."},
+{ label: 'Switching ESPs', tool: 'Migration playbook', reason: 'Paused cutover, queue reconciliation, replay deduplication and suppression export; no fixed recovery period is guaranteed.' },
+{ label: 'Protecting margin', tool: 'Discount discipline', reason: 'Governance ladder before BFCM — test actual checkout combinations and cross-sender eligibility before offering codes.' }
+]}
     />
   </section>
 

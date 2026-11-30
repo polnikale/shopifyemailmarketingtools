@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Shopify storefront capture and CRM or transactional delivery are different evaluation needs. These are hypothetical planning scenarios, not observed merchant tests: a $55k/mo European fashion brand selling in three languages, a $48k/mo multilingual home goods shop reviewing influencer imports, and a $33k/mo cosmetics DTC considering API-triggered order notices. Compare actual entitlements and implementation effort before choosing a stack.
         </p>
+<SequenzyContextFit route="compare/privy-vs-brevo" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Shopify popups', tool: 'Privy', reason: 'Exit intent, gamification, and storefront capture.' },
-            { label: 'CRM + transactional', tool: 'Brevo', reason: 'Pipelines, API email, and EU GDPR tooling.' },
-            { label: 'Fast capture', tool: 'Privy', reason: 'Test theme setup and ongoing editing effort.' },
-            { label: 'Multilingual + EU', tool: 'Brevo', reason: 'Language variants and consent logging for European ops.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Shopify lifecycle playbooks when Brevo automation build feels slow.' },
-          ]}
+{ label: 'Shopify popups', tool: 'Privy', reason: 'Exit intent, gamification, and storefront capture.' },
+{ label: 'CRM + transactional', tool: 'Brevo', reason: 'Pipelines, API email, and EU GDPR tooling.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for an email path where captured identity should lead to useful current-cart messaging."},
+{ label: 'Fast capture', tool: 'Privy', reason: 'Test theme setup and ongoing editing effort.' },
+{ label: 'Multilingual + EU', tool: 'Brevo', reason: 'Language variants and consent logging for European ops.' }
+]}
         />
       </div>
 
@@ -160,10 +162,7 @@ const faqs = [
           <li>You will keep Privy for capture and Brevo for post-opt-in communication</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Merchants who solve capture with Privy but find Brevo automation construction slow should test Sequenzy for Shopify lifecycle playbooks — welcome, cart, winback with pay-per-email pricing. Keep Brevo for transactional API and GDPR if required; use Sequenzy for retention flows Brevo manual builds delay. EU merchants can run Privy capture plus Brevo transactional plus Sequenzy marketing — three tools, three documented roles.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

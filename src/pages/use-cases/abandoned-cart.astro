@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -77,6 +78,7 @@ const getApp = (slug: string) => appBySlug(slug);
       <p class="editorial-kicker mt-6">Shopify cart recovery · 2026 shortlist</p>
       <h1 class="hero-title mt-5 max-w-5xl">Best Shopify abandoned-cart email apps</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">An abandoned cart is checkout intent, not permission to send the same 15% coupon to every shopper. This guide compares 14 tools on trigger timing, variant accuracy, inventory handling, channel economics, and the amount of weekly maintenance a Shopify operator must own.</p>
+<SequenzyContextFit route="use-cases/abandoned-cart" />
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">Use it with the <a class="link" href="/guides/flow-collision-prevention">flow-collision guide</a>, <a class="link" href="/guides/discount-discipline">discount-discipline guide</a>, and <a class="link" href="/guides/revenue-attribution">attribution guide</a>. Pricing below is directional: vendors change tiers, contact definitions, SMS fees, allowances, and contract minimums.</p>
       <div class="mt-9 flex flex-wrap gap-3"><a class="btn btn-primary" href="/guides/implementation-plan">Run the implementation plan</a><a class="btn btn-secondary" href="/compare">Compare two finalists</a><a class="btn btn-secondary" href="/apps">See all app reviews</a></div>
     </div>

@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -24,6 +25,7 @@ const desc = description(site, 'apps/marsello');
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
         Marsello connects loyalty, email, SMS, and POS behavior for omnichannel Shopify retailers — not pure-play email specialists chasing Klaviyo on browse segmentation. When repeat purchase runs through points tiers, in-store visits, and referral loops, Marsello unifies customer identity across channels. Online-only DTC with no loyalty program should read Sequenzy instead. Marsello is for retailers where loyalty is the retention engine, not a sidebar widget.
       </p>
+<SequenzyContextFit route="apps/marsello" />
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Proposed evaluation contexts: a boutique with Shopify POS plus online, a coffee equipment shop considering referrals, and an online-only apparel brand assessing whether it needs loyalty features. These are evaluation scenarios, not tests performed for this review. Shopify depth: {app.shopifyDepth}.
       </p>

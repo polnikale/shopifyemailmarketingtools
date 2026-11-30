@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -59,17 +60,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Another comparison framed wrong by search intent. Privy is capture infrastructure with basic email — popups, spin wheels, session-to-subscriber optimization. Postscript is SMS-native retention — compliance, two-way text, cart recovery via mobile. We evaluated both through a $95k/mo streetwear label running Privy capture plus Postscript SMS plus Sequenzy email, a $72k/mo luxury skincare brand that tried Postscript as its only marketing tool, and a $41k/mo kids apparel shop deciding when SMS specialization earns its place in the stack.
         </p>
+<SequenzyContextFit route="compare/privy-vs-postscript" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Popup capture', tool: 'Privy', reason: 'Exit intent, gamification, and email list growth on storefront.' },
-            { label: 'SMS specialization', tool: 'Postscript', reason: 'Compliance, two-way SMS, and cart recovery via text.' },
-            { label: 'Early-stage email', tool: 'Privy', reason: 'Basic welcome and cart before ESP graduation.' },
-            { label: 'SMS revenue focus', tool: 'Postscript', reason: 'Built for operators who treat text as a channel, not an add-on.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email lifecycle playbooks paired with Postscript for SMS depth.' },
-          ]}
+{ label: 'Popup capture', tool: 'Privy', reason: 'Exit intent, gamification, and email list growth on storefront.' },
+{ label: 'SMS specialization', tool: 'Postscript', reason: 'Compliance, two-way SMS, and cart recovery via text.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for the email role when storefront capture and specialist SMS remain deliberate choices."},
+{ label: 'Early-stage email', tool: 'Privy', reason: 'Basic welcome and cart before ESP graduation.' },
+{ label: 'SMS revenue focus', tool: 'Postscript', reason: 'Built for operators who treat text as a channel, not an add-on.' }
+]}
         />
       </div>
 
@@ -156,10 +158,7 @@ const faqs = [
           <li>You have verified Postscript capture or a separate capture handoff</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Privy wins capture; Postscript wins SMS. Email still needs an owner between them. Sequenzy fills the email lifecycle layer with guided playbooks and pay-per-email pricing — pair with Privy capture and Postscript SMS without Klaviyo contract economics. Three-tool stacks work when each tool has a documented role and suppression sync.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>

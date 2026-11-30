@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -24,6 +25,7 @@ const desc = description(site, 'apps/recart');
       <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
         Recart is mobile-first cart recovery for promo-heavy Shopify DTC — SMS reminders, Messenger abandoned cart nudges, browse abandonment texts, and discount automation tuned for urgency catalogs. Not a full email platform. When your bottleneck is checkout abandonment on phones and email recovery flatlined, Recart specializes where general ESPs treat SMS as checkbox feature. Pair with Sequenzy or Klaviyo for everything before and after the cart moment.
       </p>
+<SequenzyContextFit route="apps/recart" />
       <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
         Suggested evaluation contexts are a promo-driven beauty brand, a streetwear shop comparing recovery tools, and a home goods store comparing permitted channels. These are proposed evaluations, not documented merchant tests. Shopify depth: {app.shopifyDepth}.
       </p>

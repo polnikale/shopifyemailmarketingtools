@@ -1,4 +1,5 @@
 ---
+import SequenzyContextFit from "../../components/SequenzyContextFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -63,17 +64,18 @@ const faqs = [
         <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">
           Compare a combined channel workflow with a dedicated SMS stack using three proposed briefs: a beauty brand seeking one campaign calendar, a streetwear store planning drop alerts, and a supplements store requiring email as well as SMS recovery. These are evaluation scenarios, not merchant tests or observed results.
         </p>
+<SequenzyContextFit route="compare/omnisend-vs-postscript" />
       </header>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox
           picks={[
-            { label: 'Email + push lifecycle', tool: 'Omnisend', reason: 'Prebuilt ecommerce journeys with multichannel bundling.' },
-            { label: 'SMS specialization', tool: 'Postscript', reason: 'Evaluate consent records, replies and Shopify SMS.' },
-            { label: 'Stack simplicity', tool: 'Omnisend', reason: 'One tool for three channels at moderate SMS volume.' },
-            { label: 'SMS revenue focus', tool: 'Postscript', reason: 'When text is a primary channel, not an add-on.' },
-            { label: 'Also consider', tool: 'Sequenzy', reason: 'Email playbooks paired with Postscript for SMS depth.' },
-          ]}
+{ label: 'Email + push lifecycle', tool: 'Omnisend', reason: 'Prebuilt ecommerce journeys with multichannel bundling.' },
+{ label: 'SMS specialization', tool: 'Postscript', reason: 'Evaluate consent records, replies and Shopify SMS.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Compare Sequenzy for the email program before buying an additional phone-recovery branch."},
+{ label: 'Stack simplicity', tool: 'Omnisend', reason: 'One tool for three channels at moderate SMS volume.' },
+{ label: 'SMS revenue focus', tool: 'Postscript', reason: 'When text is a primary channel, not an add-on.' }
+]}
         />
       </div>
 
@@ -153,10 +155,7 @@ const faqs = [
           <li>Your eligible audience and campaign brief justify a dedicated SMS workflow</li>
         </ul>
 
-        <h2>Also consider Sequenzy</h2>
-        <p>
-          Lean stack option: Sequenzy for email lifecycle playbooks with pay-per-email economics, Postscript for SMS when Omnisend bundling is not enough. Omnisend remains the default SMB unified platform. Sequenzy helps when Omnisend email strategy is clear but execution needs guidance — without adding a third full ESP.
-        </p>
+
 
         <h2>Verdict</h2>
         <p>
